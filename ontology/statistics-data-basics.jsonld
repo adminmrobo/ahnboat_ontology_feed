@@ -12,6 +12,1987 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sklearn_split"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:method/dropout"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/loss-curve"
+    },
+    {
+     "@id": "lab:concept/train-vs-validation-gap"
+    },
+    {
+     "@id": "lab:concept/test-set-reuse"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-test-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습/시험 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train-test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sklearn_split"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/overfitting"
+    },
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 (토큰)",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#tokenizers"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ai-output-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 결과 확인 질문 (단위·가정·상식)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Checking AI output",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 낸 결과를 받으면 단위, 가정, 상식에 맞는지를 묻는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#p3"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-math",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "math",
+     "@language": "ko"
+    },
+    {
+     "@value": "math",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "제곱근, 원주율, 올림·내림처럼 학교에서 배운 수학 계산을 한 줄로 해 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#math"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-random",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "random",
+     "@language": "ko"
+    },
+    {
+     "@value": "random",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무작위로 고르고, 섞고, 뽑는다. 추첨, 표본 뽑기, 연습용 가짜 데이터 만들기에 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#random"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-datetime",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "datetime",
+     "@language": "ko"
+    },
+    {
+     "@value": "datetime",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "날짜·시각을 만들고, 더하고 빼고, 원하는 모양의 글자로 바꾼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#datetime"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pathlib",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "pathlib",
+     "@language": "ko"
+    },
+    {
+     "@value": "pathlib",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "폴더를 만들고, 파일 경로를 잇고, 파일이 있는지 확인하고, 폴더 안 파일 목록을 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pathlib"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-statistics",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "statistics",
+     "@language": "ko"
+    },
+    {
+     "@value": "statistics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 목록의 대표값(평균, 중앙값, 최빈값)과 흩어진 정도(표준편차)를 구한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#statistics"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-re",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "re",
+     "@language": "ko"
+    },
+    {
+     "@value": "re",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "'숫자 3개-4개-4개' 같은 글자 모양(패턴)을 정해, 긴 글에서 그 모양만 찾고 바꾸고 지운다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#re"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-collections",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "collections",
+     "@language": "ko"
+    },
+    {
+     "@value": "collections",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Counter로 많이 나온 것을 세고, defaultdict로 같은 종류끼리 묶어 담는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#collections"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-json",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "json",
+     "@language": "ko"
+    },
+    {
+     "@value": "json",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파이썬의 사전·목록을 JSON 글자로 바꾸고(dumps), JSON 글자를 다시 사전으로 읽는다(loads).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#json"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-csv",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "csv",
+     "@language": "ko"
+    },
+    {
+     "@value": "csv",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쉼표로 값을 나눈 표 파일을 줄 단위로 쓰고 읽는다. 엑셀·구글 시트와 주고받기 좋다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#csv"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-itertools",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "itertools",
+     "@language": "ko"
+    },
+    {
+     "@value": "itertools",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 목록에서 가능한 짝·순서·조합을 빠짐없이 만들어 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#itertools"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-import",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "import",
+     "@language": "ko"
+    },
+    {
+     "@value": "import",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "라이브러리를 이름 그대로, 별명으로, 필요한 도구만 골라서 불러온다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#import"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-sys",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "sys · platform",
+     "@language": "ko"
+    },
+    {
+     "@value": "sys · platform",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파이썬 버전, 운영체제, 실행 중인 파이썬 위치를 알려 준다. 오류를 물어볼 때 맨 먼저 확인할 정보다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sys"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pip",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "pip · importlib.metadata",
+     "@language": "ko"
+    },
+    {
+     "@value": "pip · importlib.metadata",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "pip로 라이브러리를 설치하고, 설치된 버전을 코드에서 확인한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pip"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-venv",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "venv",
+     "@language": "ko"
+    },
+    {
+     "@value": "venv",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "프로젝트 폴더 안에 따로 쓰는 파이썬 방을 만들어, 라이브러리 버전이 서로 부딪히지 않게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#venv"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-modnotfound",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ModuleNotFoundError",
+     "@language": "ko"
+    },
+    {
+     "@value": "ModuleNotFoundError",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "'그런 모듈 없음' 오류가 났을 때 원인을 세 갈래(철자, 미설치, 다른 파이썬)로 나눠 확인한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#modnotfound"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-numpy",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NumPy",
+     "@language": "ko"
+    },
+    {
+     "@value": "NumPy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 종류 숫자를 줄 세운 배열(array)을 만들어, for문 없이 값마다 한 번에 계산한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#numpy"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pandas",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "pandas",
+     "@language": "ko"
+    },
+    {
+     "@value": "pandas",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "엑셀처럼 열 이름이 있는 표(DataFrame)를 만들고, 거르고, 묶어서 합계를 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pandas"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-scipy",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SciPy",
+     "@language": "ko"
+    },
+    {
+     "@value": "SciPy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "통계 검정, 적분, 최적화처럼 NumPy 위에서 하는 과학 계산을 함수로 제공한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#scipy"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-sympy",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SymPy",
+     "@language": "ko"
+    },
+    {
+     "@value": "SymPy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "x 같은 기호를 숫자로 바꾸지 않고 그대로 인수분해·전개·방정식 풀이·미분을 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sympy"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-polars",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Polars",
+     "@language": "ko"
+    },
+    {
+     "@value": "Polars",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "pandas와 비슷한 표 도구인데, 여러 CPU를 함께 써서 큰 데이터를 빠르게 처리한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#polars"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-matplotlib",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "matplotlib",
+     "@language": "ko"
+    },
+    {
+     "@value": "matplotlib",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가로·세로 값의 짝으로 점을 찍고 이어 선·막대·점 그래프를 그린다. 파이썬 그래프의 기본 바탕이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#matplotlib"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-subplots",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "matplotlib (subplots)",
+     "@language": "ko"
+    },
+    {
+     "@value": "matplotlib (subplots)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림판을 행·열로 나눠 막대·원·점 그래프를 한 장에 나란히 놓는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#subplots"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-seaborn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "seaborn",
+     "@language": "ko"
+    },
+    {
+     "@value": "seaborn",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "pandas 표를 받아 분포·비교·관계를 보여 주는 통계 그림을 짧은 코드로 그린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#seaborn"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-plotly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Plotly",
+     "@language": "ko"
+    },
+    {
+     "@value": "Plotly",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마우스를 올리면 값이 뜨고, 확대·이동이 되는 움직이는 그래프를 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#plotly"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-requests",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "requests",
+     "@language": "ko"
+    },
+    {
+     "@value": "requests",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "웹 주소에 요청을 보내고, 돌아온 글자·JSON·상태 번호를 받아 온다. 공공데이터 API에도 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#requests"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-bs4",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "BeautifulSoup",
+     "@language": "ko"
+    },
+    {
+     "@value": "BeautifulSoup",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "HTML 글자를 태그 나무로 읽어, 원하는 태그·이름표(class)의 글자만 뽑아낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#bs4"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-sqlite3",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "sqlite3",
+     "@language": "ko"
+    },
+    {
+     "@value": "sqlite3",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설치 없이 파일 하나로 된 데이터베이스를 만들어 SQL로 넣고, 찾고, 합계를 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sqlite3"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-openpyxl",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "openpyxl",
+     "@language": "ko"
+    },
+    {
+     "@value": "openpyxl",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "엑셀(.xlsx) 파일을 만들고, 셀에 값·수식·서식을 넣고, 기존 파일을 읽는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#openpyxl"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-sklearn-reg",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "scikit-learn (회귀)",
+     "@language": "ko"
+    },
+    {
+     "@value": "scikit-learn (회귀)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 보고 가장 잘 맞는 직선을 찾아(fit), 새 값의 결과를 예측한다(predict).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sklearn_reg"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-sklearn-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "scikit-learn (분류·나누기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "scikit-learn (분류·나누기)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 연습용(train)과 시험용(test)으로 나누고, 분류 모델을 연습용으로만 배우게 한 뒤 시험용으로 채점한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sklearn_split"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-xgboost",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "XGBoost",
+     "@language": "ko"
+    },
+    {
+     "@value": "XGBoost",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작은 결정나무를 차례로 여러 그루 만들어, 앞 나무가 틀린 부분을 다음 나무가 고치게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#xgboost"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-torch",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PyTorch",
+     "@language": "ko"
+    },
+    {
+     "@value": "PyTorch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 묶음(텐서)을 GPU에서도 계산하고, 결과가 각 숫자에 얼마나 민감한지(기울기)를 자동으로 구한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#torch"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-nltk",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NLTK",
+     "@language": "ko"
+    },
+    {
+     "@value": "NLTK",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문장을 단어·문장 부호로 자르고, 단어 빈도를 세는 자연어 처리의 기본 도구 모음이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#nltk"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-tokenizers",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "tokenizers",
+     "@language": "ko"
+    },
+    {
+     "@value": "tokenizers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자주 붙어 나오는 글자 조각을 사전으로 배워, 새 문장을 그 조각(토큰) 번호로 바꾼다. ChatGPT 같은 언어 모델의 첫 단계다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#tokenizers"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pillow",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Pillow (PIL)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pillow (PIL)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 파일을 열고 크기·색·방향을 바꾸고 글자를 얹어 저장한다. 그림을 숫자 표로 바꾸는 입구이기도 하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pillow"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-opencv",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "OpenCV (cv2)",
+     "@language": "ko"
+    },
+    {
+     "@value": "OpenCV (cv2)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림의 경계(윤곽선)를 찾고, 물체 개수를 세고, 카메라 영상을 처리하는 컴퓨터 비전 도구 모음이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#opencv"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-soundfile",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "soundfile",
+     "@language": "ko"
+    },
+    {
+     "@value": "soundfile",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "WAV 같은 소리 파일을 숫자 배열로 읽고, 숫자 배열을 소리 파일로 저장한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#soundfile"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pydantic",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Pydantic",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pydantic",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "'나이는 숫자, 이메일은 글자'처럼 데이터 모양을 정해 두고, 들어온 값을 검사하고 알맞게 바꾼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pydantic"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-fastapi",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FastAPI",
+     "@language": "ko"
+    },
+    {
+     "@value": "FastAPI",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파이썬 함수를 웹 주소에 연결해, 다른 프로그램이 요청을 보내 결과를 받아 가게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#fastapi"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-streamlit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Streamlit",
+     "@language": "ko"
+    },
+    {
+     "@value": "Streamlit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파이썬 몇 줄로 슬라이더·버튼·표·그래프가 있는 웹 화면을 만든다. 코드를 모르는 동료도 써 볼 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#streamlit"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-schedule",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "schedule",
+     "@language": "ko"
+    },
+    {
+     "@value": "schedule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "'매일 9시', '10분마다'처럼 사람 말에 가까운 문장으로 함수를 예약해 반복 실행한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#schedule"
+   }
+  },
+  {
+   "@id": "lab:method/pylib-pytest",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "pytest",
+     "@language": "ko"
+    },
+    {
+     "@value": "pytest",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "'이 입력이면 이 결과가 나와야 한다'를 시험 함수로 적어 두고, 코드를 고칠 때마다 한 번에 확인한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pytest"
+   }
+  },
+  {
+   "@id": "lab:concept/standard-library",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준 라이브러리",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard library",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파이썬을 설치하면 함께 들어 있어 import만 하면 쓰는 라이브러리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#p1"
+   }
+  },
+  {
+   "@id": "lab:concept/virtual-environment",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가상환경",
+     "@language": "ko"
+    },
+    {
+     "@value": "virtual environment",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "프로젝트마다 라이브러리 버전을 따로 두는 파이썬 방.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#venv"
+   }
+  },
+  {
+   "@id": "lab:concept/regular-expression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규표현식",
+     "@language": "ko"
+    },
+    {
+     "@value": "regular expression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "글자의 모양(패턴)을 기호로 적어 찾고 바꾸는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#re"
+   }
+  },
+  {
+   "@id": "lab:concept/floating-point-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소수 표현 오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "floating-point error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "0.1처럼 2진수로 정확히 못 나타내는 소수가 아주 조금 어긋나 저장되는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pytest"
+   }
+  },
+  {
+   "@id": "lab:concept/api",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "API",
+     "@language": "ko"
+    },
+    {
+     "@value": "API",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "프로그램끼리 정해진 주소로 요청하고 답을 주고받는 창구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#fastapi"
+   }
+  },
+  {
+   "@id": "lab:concept/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#mean_std"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/expectation-variance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    },
+    {
+     "@id": "lab:concept/normalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#mean_std"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/central-tendency"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dot-product",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "겹침 점수(내적)와 각도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dot product and angle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 자리끼리 곱해 더한 값. cos θ로 방향의 닮음을 잰다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#dot_norm"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/inner-product-orthogonality"
+    },
+    {
+     "@id": "lab:topic/linear-algebra"
+    },
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/matrix-multiplication"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ndarray",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배열(ndarray)",
+     "@language": "ko"
+    },
+    {
+     "@value": "NumPy array",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 종류의 숫자를 줄·표 모양으로 빽빽이 담아, 연산 하나로 모든 원소를 계산하는 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#list_vs_array"
+   }
+  },
+  {
+   "@id": "lab:concept/array-shape",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모양(shape)과 차원",
+     "@language": "ko"
+    },
+    {
+     "@value": "Array shape and ndim",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 방향(축)의 길이를 괄호로 묶은 것. 곱하면 원소 개수가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#shape_ndim_size"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/reshape"
+    },
+    {
+     "@id": "lab:concept/broadcasting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dtype",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자료형(dtype)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data type",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원소 하나의 종류와 크기(예: int32는 4바이트 정수).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#dtype_bytes"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/integer-overflow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/integer-overflow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정수 넘침",
+     "@language": "ko"
+    },
+    {
+     "@value": "Integer overflow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자료형이 담을 수 있는 범위를 넘으면 오류 없이 반대쪽 끝으로 돌아가는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#dtype_limits"
+   }
+  },
+  {
+   "@id": "lab:concept/array-axis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "축(axis)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Axis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "배열의 방향. 요약 함수에서 axis는 '사라지는 축'을 고른다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#sum_axis"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/mean"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/view-vs-copy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "뷰와 복사본",
+     "@language": "ko"
+    },
+    {
+     "@value": "View vs copy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "슬라이스는 원본 메모리를 같이 보는 뷰, copy()와 팬시 인덱싱은 새 메모리의 복사본.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#view"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/fancy-indexing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/boolean-mask",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "불리언 마스크",
+     "@language": "ko"
+    },
+    {
+     "@value": "Boolean masking",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건을 배열 전체에 던져 참인 자리만 고르는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#mask"
+   }
+  },
+  {
+   "@id": "lab:method/fancy-indexing",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "팬시 인덱싱",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fancy indexing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "번호 목록으로 원소를 골라 새 배열(복사본)을 만드는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#fancy"
+   }
+  },
+  {
+   "@id": "lab:method/reshape",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "reshape",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reshape",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원소 순서는 그대로 두고 끊어 읽는 모양만 바꾼다. 모양의 곱 = 원소 개수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#reshape"
+   }
+  },
+  {
+   "@id": "lab:method/concatenate-stack",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이어 붙이기와 쌓기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Concatenate vs stack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "concatenate는 있던 축으로 이어 붙이고, stack은 새 축을 만들어 쌓는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#concat_stack"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/array-axis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vectorization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터화(ufunc)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vectorization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반복문 없이 원소마다 같은 계산을 한 번에 하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#vector_arith"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ndarray"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/broadcasting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "브로드캐스팅",
+     "@language": "ko"
+    },
+    {
+     "@value": "Broadcasting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "오른쪽 축부터 길이를 비교해, 같거나 한쪽이 1이면 늘린 것처럼 계산하는 규칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#broadcast"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/vectorization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bankers-rounding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "은행가 반올림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Round half to even",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "딱 .5일 때 가까운 짝수로 반올림해 쏠림을 줄인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#round_clip"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mean"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ddof",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자유도 보정(ddof)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Delta degrees of freedom",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분산을 N으로 나눌지(모집단) N−1로 나눌지(표본) 정하는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#var_percentile"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/standard-deviation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cumulative-sum",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적합과 차분",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cumulative sum and difference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞에서부터 더한 누적합과 이웃 값의 차이. 서로 되돌리는 관계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#cumsum_diff"
+   }
+  },
+  {
+   "@id": "lab:concept/matrix-multiplication",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행렬곱",
+     "@language": "ko"
+    },
+    {
+     "@value": "Matrix multiplication",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "왼쪽 행과 오른쪽 열의 내적으로 표를 채운다. 안쪽 길이가 같아야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#matmul"
+   }
+  },
+  {
+   "@id": "lab:method/linear-solve",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "연립방정식 풀기(solve)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Solving linear systems",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Ax = b를 역행렬 없이 직접 푼다. 답은 A @ x로 검산한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#linear_system"
+   },
+   "lab:demonstratedBy": [
+    {
+     "@id": "lab:concept/ai-output-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/eigen-svd",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고윳값과 SVD",
+     "@language": "ko"
+    },
+    {
+     "@value": "Eigenvalues and SVD",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "방향은 그대로 두고 길이만 바뀌는 특별한 방향과 배율, 그리고 행렬을 돌리기·늘리기·돌리기로 쪼개는 분해.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#eig_svd"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/eigenvalues"
+    },
+    {
+     "@id": "lab:topic/matrix-decompositions"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/random-seed",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "난수 시드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random seed",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 시드·같은 호출 순서면 같은 난수가 나와 실험을 재현할 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#rng_basic"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/randomization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/nan-inf",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빈 값(nan)과 무한대(inf)",
+     "@language": "ko"
+    },
+    {
+     "@value": "NaN and infinity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계산을 망가뜨리는 특수 값. isfinite로 찾아 빼거나 바꾼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#nan_inf"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/boolean-mask"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ai-output-verification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 결과 검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "Verifying AI output",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 준 코드·숫자를 실제로 실행하거나 원래 식에 넣어 확인하는 습관.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#rng_basic"
+   }
+  },
+  {
    "@id": "lab:concept/conditional-probability",
    "@type": [
     "skos:Concept",
@@ -4864,72 +6845,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/how_to_start_db/index.html#m3"
    }
-  },
-  {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_visualization_lab/index.html#exp-4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:method/dropout"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/underfitting"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/loss-curve"
-    },
-    {
-     "@id": "lab:concept/train-vs-validation-gap"
-    },
-    {
-     "@id": "lab:concept/test-set-reuse"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
   },
   {
    "@id": "lab:metric/recall",
@@ -16921,43 +18836,6 @@
    }
   },
   {
-   "@id": "lab:concept/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/tables.html#h-words"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
-    },
-    {
-     "@id": "lab:concept/normalization"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/confusion-matrix",
    "@type": [
     "skos:Concept",
@@ -17037,40 +18915,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/random-walk"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-prompt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/central-tendency"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
     }
    ]
   },
@@ -23843,6 +25687,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
     },
     {
      "@id": "lab:concept/temporal-split"
