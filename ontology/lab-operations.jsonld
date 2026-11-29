@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/lab-operations.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 연구실 운영",
- "dct:modified": "2026-11-29",
+ "dct:modified": "2026-11-30",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -45,6 +45,40 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/turnaround",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "돌려 보기(턴어라운드)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Character turnaround",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞·옆·뒤의 폭과 두께를 한 모형에서 맞춘다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/character-sheet"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
     }
    ]
   },
@@ -106,6 +140,11 @@
    "lab:partOf": [
     {
      "@id": "lab:term/spec-md"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
     }
    ]
   },
@@ -835,7 +874,7 @@
    ],
    "skos:prefLabel": [
     {
-     "@value": "헤어 스타일 20종",
+     "@value": "헤어 스타일 30종",
      "@language": "ko"
     },
     {
@@ -844,7 +883,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "스타일은 정본 H00과 H01~H19를 합쳐 모두 20종이다.",
+    "@value": "스타일은 정본 H00과 H01~H29를 합쳐 모두 30종이다(H20~H29는 2026-11-30 추가).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -986,6 +1025,183 @@
    ]
   },
   {
+   "@id": "lab:concept/hairstyle-setting-style-guide",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "헤어스타일 설정 스타일 가이드",
+     "@language": "ko"
+    },
+    {
+     "@value": "hairstyle-setting-style-guide",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 캐릭터의 머리를 한 장에서 보이도록 그림 배치를 정해 둔 형식 모음이다. 지금은 G1 설정 시트형과 G2 변신 스케치형 두 가지다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#guide"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:assumes": [
+    {
+     "@id": "lab:concept/identity-preservation"
+    },
+    {
+     "@id": "lab:concept/reference-layout-only"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/guide-g1-setting-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "G1 설정 시트형",
+     "@language": "ko"
+    },
+    {
+     "@value": "guide-g1-setting-sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전신 뒷모습 1, 옆모습 상반신 1, 표정이 다른 얼굴 확대 2를 한 장에 두어 머리 길이와 흐름을 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#guide"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hairstyle-setting-style-guide"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/guide-g2-change-sketch",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "G2 변신 스케치형",
+     "@language": "ko"
+    },
+    {
+     "@value": "guide-g2-change-sketch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "하이 포니테일을 묶는 순간, 단발, 정본을 손으로 넘김, 옆 땋은 머리를 4컷으로 그려 같은 사람이 머리만 바꾸는 과정을 보인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#guide"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hairstyle-setting-style-guide"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/short-hair-group",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "짧은 머리 묶음",
+     "@language": "ko"
+    },
+    {
+     "@value": "short-hair-group",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "머리 길이 자체가 바뀌는 유일한 묶음으로 H20 울프컷과 H21 비대칭 단발이 들어 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hair-style-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sheet-cutting",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시트 자르기",
+     "@language": "ko"
+    },
+    {
+     "@value": "sheet-cutting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생성 시트를 앞·뒤 그림으로 나누고, 테두리와 이어진 회색 배경만 지워 512×512 투명 그림으로 맞춘다. 흰 옷이 배경으로 지워지지 않게 하려는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#grid"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/front-back-image-pair"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reference-layout-only",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배치만 참고하기",
+     "@language": "ko"
+    },
+    {
+     "@value": "reference-layout-only",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참고 그림의 인물·의상·글자는 쓰지 않고 머리 모양 목록과 그림 배치만 가져온다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/hair.html#guide"
+   }
+  },
+  {
    "@id": "lab:concept/motion-sheet",
    "@type": [
     "skos:Concept",
@@ -1098,6 +1314,238 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/motion-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/character-sheet-vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "캐릭터 설정 시트 벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "character-sheet-vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 식구를 여러 각도·표정·부위·화풍·옷으로 한 장에 모은 기준 그림의 묶음이며, 다른 해설에서 캐릭터를 같은 모습으로 다시 그릴 때 첨부한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#rules"
+   },
+   "lab:assumes": [
+    {
+     "@id": "lab:concept/no-text-in-image"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reference-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기본 설정 시트",
+     "@language": "ko"
+    },
+    {
+     "@value": "reference-sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전신 5각도·얼굴 5각도·표정·머리·이목구비·피부·신체 부위·일상 장면을 한 장에 배치한 시트로, 벡터·3D·실사 코스프레 세 화풍으로 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
+    }
+   ],
+   "lab:assumes": [
+    {
+     "@id": "lab:concept/identity-preservation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/era-style-comparison",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "연대별 화풍 비교",
+     "@language": "ko"
+    },
+    {
+     "@value": "era-style-comparison",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 바스트업을 1980년대·1990년대·2000년대·2010년대 애니 작화로 그려 선·눈·그림자·색이 어떻게 달라지는지 비교한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/profile-card",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외출복 프로필 카드",
+     "@language": "ko"
+    },
+    {
+     "@value": "profile-card",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "창가 거실 장면, 외출복 전신, 얼굴 인셋, 빈 이름 자리를 한 장에 배치한 카드다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/manga-anime-mix-grid",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "흑백 만화·컬러 애니 표정 9분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "manga-anime-mix-grid",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3×3 얼굴 클로즈업에서 흑백 만화 펜화와 컬러 애니 컷을 번갈아 배치해 같은 캐릭터가 두 매체에서 어떻게 보이는지 비교한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gag-face-grid",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고운 얼굴·개그 얼굴 9분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "gag-face-grid",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 가지 컬러 애니 작화 안에서 고운 표정과 무너진 개그 표정을 오가는 3×3 장면 모음이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/character-sheet-vector"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/no-text-in-image",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 안 글자 없음",
+     "@language": "ko"
+    },
+    {
+     "@value": "no-text-in-image",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구획 제목과 이름은 그림에 넣지 않고 페이지에서 HTML 글자로 얹는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#rules"
+   }
+  },
+  {
+   "@id": "lab:method/regeneration-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재생성 점검",
+     "@language": "ko"
+    },
+    {
+     "@value": "regeneration-check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "받은 그림을 글자·외형·비율·화풍 차이로 점검하고, 어긋난 그림에 재생성 권장 표시를 단다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/sheets.html#grid"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/identity-preservation"
     }
    ]
   }
