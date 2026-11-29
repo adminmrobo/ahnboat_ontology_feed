@@ -7919,65 +7919,41 @@
    ]
   },
   {
-   "@id": "lab:term/transformer",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "트랜스포머",
-     "@language": "ko"
-    },
-    {
-     "@value": "Transformer",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어텐션으로 문장의 모든 단어를 한 번에 보고 관계를 계산하는 신경망 구조(8회차).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/transformer"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/token",
+   "@id": "lab:method/pca",
    "@type": [
     "skos:Concept",
     "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "토큰",
+     "@value": "PCA",
      "@language": "ko"
     },
     {
-     "@value": "token",
+     "@value": "principal component analysis",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "분석의 최소 단위로 나눈 조각. 단어·형태소·글자·부분 단어 등.",
+    "@value": "주성분 분석. 분산이 가장 큰 방향의 축으로 투영하는 선형 차원 축소.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/06_autoencoder.html#why"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/tokenization"
+     "@id": "lab:topic/pca"
     }
    ],
    "lab:relatedTo": [
     {
-     "@id": "lab:concept/neural-network-architecture"
+     "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/reconstruction"
     }
    ]
   },
@@ -8002,7 +7978,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/08_gan.html#dwg"
    },
    "lab:topic": [
     {
@@ -8039,2753 +8015,6 @@
     },
     {
      "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/svm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SVM",
-     "@language": "ko"
-    },
-    {
-     "@value": "support vector machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 클래스 사이 여백(마진)이 가장 넓은 경계를 찾는 분류 알고리즘.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/svm"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/activation-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "activation function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "더한 신호를 꺾어 다음 층으로 넘기는 함수(ReLU, 시그모이드 등). 이것이 있어야 곡선 경계를 그릴 수 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neural-network"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "게이트",
-     "@language": "ko"
-    },
-    {
-     "@value": "gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보를 얼마나 통과시킬지 0~1 사이로 정하는 문. LSTM·GRU가 기억을 고를 때 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/autoencoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오토인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "autoencoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림을 숫자 몇 개로 접었다 펴서, 넣은 그림 자신을 맞히도록 배우는 신경망.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-autoencoder"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    },
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/latent"
-    },
-    {
-     "@id": "lab:concept/recon-error"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/pca"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/vae"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/reconstruction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "복원",
-     "@language": "ko"
-    },
-    {
-     "@value": "reconstruction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지도 위 숫자로 원래 그림을 다시 그리는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/pca"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/pca"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/markov-chain",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "마르코프 체인",
-     "@language": "ko"
-    },
-    {
-     "@value": "Markov chain",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다음 상태의 확률이 현재 상태에만 달려 있는(마르코프 성질) 상태 전이 모형. 전이 행렬 P로 나타낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-markov-chain"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/dbn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "심층 신뢰 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deep belief network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "RBM을 한 층씩 비지도 사전학습으로 쌓고, 정답표로 미세조정하는 생성 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-dbn"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:method/rbm"
-    },
-    {
-     "@id": "lab:concept/pretraining"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/rbm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제한 볼츠만 머신",
-     "@language": "ko"
-    },
-    {
-     "@value": "Restricted Boltzmann machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "보이는 층과 숨은 층 두 층만 서로 이어진 확률 모델. 같은 층끼리는 잇지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-rbm"
-   },
-   "lab:uses": [
-    {
-     "@id": "lab:concept/cd"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/vae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "변분 오토인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Variational autoencoder (VAE)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글씨를 병목의 점이 아니라 작은 구름(평균과 흩어짐)으로 줄이고, 구름이 표준 정규분포를 닮도록 벌점(KL)을 주는 생성 모델. 표준 정규분포에서 뽑은 z를 디코더에 넣으면 새 글씨가 나온다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-vae"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vae"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gan"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/denoising-ae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디노이징 오토인코더 (6-12)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Denoising autoencoder (6-12)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 가지 세기의 잡음을 한 번에 걷어 내는 망. 확산 모델은 그것을 200가지 세기로 나눠 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-denoising-ae"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/vit",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ViT (Vision Transformer)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vision Transformer",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림을 조각으로 잘라 토큰으로 쓰고, 맨 앞에 [CLS] 칸을 붙여 인코더 층을 지난 [CLS]로 답하는 Transformer.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-vit"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/transformer"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b1"
-    },
-    {
-     "@id": "lab:concept/attention-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "문맥 창",
-     "@language": "ko"
-    },
-    {
-     "@value": "context window",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 요청에서 처리·생성할 수 있는 토큰 총수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/mamba",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "맘바",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mamba",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀프 어텐션 대신 순환 상태 갱신으로 길이에 선형인 선택적 상태 공간 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-mamba"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b2"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/neural-network-architecture",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신경망 구조",
-     "@language": "ko"
-    },
-    {
-     "@value": "neural network architecture",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "세포(노드)의 종류와 연결선으로 본 신경망의 배선 형태. 활성함수·학습법이 같다고 가정하고 비교한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
-   }
-  },
-  {
-   "@id": "lab:concept/atlas-a1",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기본 순방향 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "기본 순방향 신경망",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신호가 입력에서 출력으로 한 방향으로만 흐릅니다. 모든 신경망의 출발점입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-a2"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/feed-forward",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "순방향 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Feed Forward",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력과 출력 사이에 은닉층 한 층을 넣었다. 은닉층 덕분에 곡선 경계도 그릴 수 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-feed-forward"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a1"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/rbf-network",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "방사 기저 함수망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Radial Basis Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "FF와 배선이 같다. 은닉 셀이 '기준점에서 얼마나 가까운가'를 종 모양(가우시안)으로 계산한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-rbf-network"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a1"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/deep-feed-forward",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "깊은 순방향 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deep Feed Forward",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "은닉층을 여러 겹 쌓은 FF. 흔히 MLP라고 부르며 딥러닝의 출발점이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deep-feed-forward"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a1"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-a2",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "순환 신경망과 기억",
-     "@language": "ko"
-    },
-    {
-     "@value": "순환 신경망과 기억",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "출력이 다시 자신에게 돌아옵니다(구조도 위쪽 고리). 순서와 시간을 다룹니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a2"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-a3",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오토인코더 계열",
-     "@language": "ko"
-    },
-    {
-     "@value": "오토인코더 계열",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력을 좁은 통로로 압축했다가 다시 펼쳐, 원래 입력을 복원하도록 배웁니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a3"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/sparse-ae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "희소 오토인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Sparse Auto Encoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가운데를 오히려 넓히되, 한 번에 몇 개 셀만 켜지도록 강제한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-sparse-ae"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-a4",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에너지·확률 기반 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "에너지·확률 기반 모델",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "층 구분 없이 서로 연결되거나, 확률적으로 켜지고 꺼지는 셀을 씁니다. 딥러닝 초창기의 주역입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a4"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-a5"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hopfield-network",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "홉필드 네트워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hopfield Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 셀이 서로 연결되어 저장된 패턴 쪽으로 스스로 굴러간다. 연상 기억 장치다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-hopfield-network"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/boltzmann-machine",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "볼츠만 머신",
-     "@language": "ko"
-    },
-    {
-     "@value": "Boltzmann Machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "홉필드에 확률적 은닉 셀을 더했다. 데이터의 확률분포 자체를 배우려 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-boltzmann-machine"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a4"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-a5",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "합성곱 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "합성곱 신경망",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분홍 커널이 작은 창을 밀며 이웃한 픽셀끼리만 묶어 봅니다. 같은 창을 화면 전체에 다시 씁니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/dcn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "깊은 합성곱 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deep Convolutional Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작은 창(커널)으로 이미지를 훑어 선, 모양, 물체 순으로 특징을 쌓은 뒤 분류한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-dcn"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a5"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/deconv-net",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역합성곱 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deconvolutional Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "DCN을 거꾸로 돌린다. 작은 정보에서 큰 이미지를 펼쳐 낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deconv-net"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a5"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/dcign",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "합성곱 역그래픽스망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deep Convolutional Inverse Graphics Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "합성곱 인코더 + 확률 잠재층 + 역합성곱 디코더. 사실상 이미지용 VAE다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-dcign"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a5"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-a6",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "생성·특수 구조",
-     "@language": "ko"
-    },
-    {
-     "@value": "생성·특수 구조",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 방식이나 연결 방식이 독특한 구조들입니다. 원본 차트에서 한 묶음으로 실렸습니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lsm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "액체 상태 기계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Liquid State Machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "스파이크를 내는 셀을 무작위로 엉성하게 연결해 두고, 출력층만 학습한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-lsm"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/brain-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/elm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "극단 학습 기계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Extreme Learning Machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "은닉층 가중치를 무작위로 정해 고정하고, 출력층만 한 번에 계산해서 끝낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-elm"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/esn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에코 상태 네트워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "Echo State Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무작위로 연결된 순환 셀 덩어리(저수지)를 고정해 두고 출력층만 학습하는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-esn"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/deep-residual-network",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "깊은 잔차 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deep Residual Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "몇 층마다 입력을 건너뛰어 더해 주는 지름길을 달았다. 그래서 수백 층도 학습된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deep-residual-network"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/kohonen-network",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "코호넨 네트워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "Kohonen Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 없이 비슷한 입력끼리 지도 위 가까운 칸에 모이게 정리한다(자기조직화 지도).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-kohonen-network"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ntm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신경 튜링 머신",
-     "@language": "ko"
-    },
-    {
-     "@value": "Neural Turing Machine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신경망에 외부 메모리(아래 파란 셀)를 붙여 어텐션으로 읽고 쓰게 했다. 알고리즘을 배우려는 시도다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-ntm"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a6"
-    },
-    {
-     "@id": "lab:concept/attention-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 신호에 곱하는 숫자. 클수록 그 입력을 더 중요하게 본다. 초파리로 치면 시냅스 전달 세기에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#guide"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/survey-weights"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neural-network"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/backpropagation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역전파",
-     "@language": "ko"
-    },
-    {
-     "@value": "backpropagation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "출력의 오차를 거꾸로 흘려 각 가중치를 얼마나 고칠지 계산하는 방법. 초파리 뇌는 쓰지 않는 것으로 여겨진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/loss-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손실함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "loss function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 얼마나 틀렸는지를 숫자 하나로 재는 함수. 학습은 이 값을 줄이는 과정이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#guide"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/loss-function"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/convolution",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "합성곱",
-     "@language": "ko"
-    },
-    {
-     "@value": "convolution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작은 창(커널)을 이미지 위로 밀며 같은 가중치로 이웃 픽셀을 묶어 계산하는 연산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#hero"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/attention",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 위치끼리 관련 점수를 매기고 그 점수만큼 정보를 섞는 계산. 이름만 사람의 주의에서 빌렸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/connectome",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "커넥톰",
-     "@language": "ko"
-    },
-    {
-     "@value": "connectome",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뇌의 뉴런과 시냅스 연결을 모두 적은 배선도. 구조일 뿐, 시냅스 세기와 뉴런 성질은 따로 필요하다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/connectome"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/synapse",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시냅스",
-     "@language": "ko"
-    },
-    {
-     "@value": "synapse",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런과 뉴런이 신호를 주고받는 접점.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-b1",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션 계열",
-     "@language": "ko"
-    },
-    {
-     "@value": "어텐션 계열",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 위치가 서로를 얼마나 참고할지 점수를 매겨, 먼 곳도 한 번에 봅니다. 2017년 이후 가장 큰 변화입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-b2"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/moe",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전문가 혼합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mixture of Experts",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전문가 망 여러 개를 두고, 길잡이(라우터)가 입력마다 몇 명만 골라 일을 시킨다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-moe"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b1"
-    },
-    {
-     "@id": "lab:concept/attention-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-b2",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "순환의 새 갈래",
-     "@language": "ko"
-    },
-    {
-     "@value": "순환의 새 갈래",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순환 신경망의 장점(작은 상태로 계속 갱신)은 살리고 약점(먼 과거를 잊음, 느린 학습)을 고치려는 구조들입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b2"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-b3"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ltc",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "액체 시상수 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Liquid Time-Constant Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런마다 반응 속도(시상수)가 입력에 따라 바뀐다. 아주 작은 망으로도 연속 신호를 다룬다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-ltc"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b2"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/neural-ode",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신경 상미분방정식",
-     "@language": "ko"
-    },
-    {
-     "@value": "Neural Ordinary Differential Equation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "층을 한 칸씩 쌓는 대신, 상태가 시간에 따라 연속으로 흐르는 방정식으로 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-neural-ode"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b2"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-b3",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이미지와 생성의 새 도구",
-     "@language": "ko"
-    },
-    {
-     "@value": "이미지와 생성의 새 도구",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "픽셀 단위로 정확히 칠하거나(U-Net), 잡음에서 그림을 만들거나(확산), 부분과 전체의 배치를 지키려는(캡슐) 구조들입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b3"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-b4"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/u-net",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유넷",
-     "@language": "ko"
-    },
-    {
-     "@value": "U-Net",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "줄이는 길과 키우는 길을 U자로 잇고, 같은 높이끼리 지름길을 놓아 세부를 살린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-u-net"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b3"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/diffusion-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확산 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diffusion Model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림에 잡음을 조금씩 더하는 과정을 배운 뒤, 거꾸로 잡음을 한 걸음씩 걷어 내며 새 그림을 만든다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-diffusion-model"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/diffusion"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/normalizing-flow",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규화 흐름",
-     "@language": "ko"
-    },
-    {
-     "@value": "Normalizing Flow",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "되돌릴 수 있는 변환을 여러 번 겹쳐, 단순한 분포를 복잡한 분포로 정확히 바꾼다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-normalizing-flow"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/capsule-net",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "캡슐 네트워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "Capsule Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런 하나 대신 '캡슐'이 방향과 크기를 가진 벡터를 낸다. 부분과 전체의 배치를 보존하려 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-capsule-net"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b3"
-    },
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-b4",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "구조를 다루는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "구조를 다루는 망",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점과 선으로 된 데이터를 그대로 다루거나(GNN), 연결선 자체를 배울 수 있는 함수로 바꿉니다(KAN).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b4"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/atlas-b5"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gnn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그래프 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Graph Neural Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점과 선으로 된 그래프에서, 이웃끼리 메시지를 주고받으며 각 점의 표현을 고친다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-gnn"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gnn"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b4"
-    },
-    {
-     "@id": "lab:concept/attention-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/kan",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "콜모고로프-아르놀트 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Kolmogorov-Arnold Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치 숫자 대신 연결선마다 '배울 수 있는 곡선 함수'를 둔다. 학습 결과를 식으로 읽어 내기 쉽다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-kan"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b4"
-    },
-    {
-     "@id": "lab:concept/feedforward-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/atlas-b5",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "뇌에서 배선을 빌린 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "뇌에서 배선을 빌린 망",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런이 전압을 쌓다 스파이크로 터지는 방식을 그대로 쓰고, 마지막에는 실제 초파리 배선도로 만든 모형까지 봅니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/snn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "스파이킹 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Spiking Neural Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런이 막 전압을 쌓다 문턱을 넘으면 짧은 스파이크를 낸다. 신호가 있을 때만 계산해 에너지를 아낀다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-snn"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b5"
-    },
-    {
-     "@id": "lab:concept/brain-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/connectome-constrained",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배선 제약 시각망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Connectome-Constrained Network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "초파리 시각계 배선도로 연결을 고정하고, 모르는 값(시냅스 세기 등)만 학습해 움직임 감지를 맞췄다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-connectome-constrained"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b5"
-    },
-    {
-     "@id": "lab:concept/brain-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/fly-connectome-lif",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "초파리 커넥톰 뇌 모형",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fruit Fly Connectome Brain Model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수컷 초파리 중추신경계 배선도를 연결 행렬로 쓰고, 뉴런을 누설 적분 발화 식으로 돌린다. 학습한 가중치는 0개다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-fly-connectome-lif"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-b5"
-    },
-    {
-     "@id": "lab:concept/brain-networks"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/fit-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/latent-space",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잠재공간",
-     "@language": "ko"
-    },
-    {
-     "@value": "latent space",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터를 압축해 놓은 좌표 공간. 이 좌표를 옮기면 생성되는 결과가 바뀐다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/spike",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "스파이크",
-     "@language": "ko"
-    },
-    {
-     "@value": "spike",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런의 막 전압이 문턱을 넘을 때 나오는 짧은 전기 신호.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/leaky-integrate-and-fire",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "누설 적분 발화",
-     "@language": "ko"
-    },
-    {
-     "@value": "leaky integrate-and-fire",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력을 전압으로 쌓되 조금씩 새어 나가게 하고, 문턱을 넘으면 발화하는 뉴런 식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "embedding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "토큰이나 패치를 여러 숫자로 된 좌표로 바꾼 것. 비슷한 뜻은 가까운 좌표가 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/robot-spec-sheet",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "초파리 로봇 사양표",
-     "@language": "ko"
-    },
-    {
-     "@value": "robot spec sheet",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "ATK·HIT(판단값)와 SPD·EN·MEM(규칙값) 다섯 능력치로 신경망을 비교하는 설명용 표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/fit-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stat-atk",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ATK 공격력",
-     "@language": "ko"
-    },
-    {
-     "@value": "attack",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표현력. 판단값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/robot-spec-sheet"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stat-hit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "HIT 명중률",
-     "@language": "ko"
-    },
-    {
-     "@value": "hit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실전 정확도(학습을 마친 모델이 처음 보는 입력을 맞히는 정도). 판단값. 명중 확률 = 0.5 + 0.1 × HIT.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/robot-spec-sheet"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stat-spd",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SPD 기동력",
-     "@language": "ko"
-    },
-    {
-     "@value": "speed",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 입력 하나에 답하기까지의 계산 단계. 규칙값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/robot-spec-sheet"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stat-en",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "EN 효율",
-     "@language": "ko"
-    },
-    {
-     "@value": "energy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공격 1회 소모 EN을 정하는 계산 규모. 규칙값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/robot-spec-sheet"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stat-mem",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MEM 기억",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 기억 방식. 규칙값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/robot-spec-sheet"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/power-tiers",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전원 체급",
-     "@language": "ko"
-    },
-    {
-     "@value": "power tiers",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "초파리 몸 60, 드론 200, 노트북 600, 서버(제한 없음) 네 단계의 설명용 전원 조건.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tier-fly",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "초파리 몸 60 EN",
-     "@language": "ko"
-    },
-    {
-     "@value": "tier fly",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/power-tiers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tier-drone",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "드론 200 EN",
-     "@language": "ko"
-    },
-    {
-     "@value": "tier drone",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/power-tiers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tier-laptop",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "노트북 600 EN",
-     "@language": "ko"
-    },
-    {
-     "@value": "tier laptop",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/power-tiers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tier-server",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "서버 (제한 없음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "tier server",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/power-tiers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/fit-score",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "체급별 공통 보스 적합도 (총 피해 ÷ 보스 HP)",
-     "@language": "ko"
-    },
-    {
-     "@value": "tiered common-boss fit score",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공통 보스에게 준 총 피해를 HP 200으로 나눈 설명용 지표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r3"
-   }
-  },
-  {
-   "@id": "lab:term/neuromorphic-chip",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "뉴로모픽",
-     "@language": "ko"
-    },
-    {
-     "@value": "neuromorphic chip",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "스파이크가 날 때만 계산하도록 만든 뇌 모방 반도체. 같은 일을 적은 전력으로 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/feedforward-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한 방향으로 흐르는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "feedforward networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신호가 입력에서 출력으로 한 방향으로만 흐른다. 모든 신경망의 출발점이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/convolution-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/convolution-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공간을 보는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "convolution networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작은 창으로 이웃한 픽셀끼리만 묶어 본다. 같은 창을 화면 전체에 재사용한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/recurrent-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시간을 기억하는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "recurrent networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞 시점의 상태를 다음 시점에 다시 넣는다. 순서가 있는 데이터를 다룬다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/attention-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/attention-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "필요한 곳을 직접 보는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 위치가 서로를 얼마나 참고할지 점수를 매겨, 먼 곳도 한 번에 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/generative-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/generative-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "압축하고 만들어 내는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "generative networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터를 좁은 통로로 압축하거나, 잡음에서 새 데이터를 만들어 낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/energy-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에너지로 기억을 찾는 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "energy networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "층 구분 없이 서로 연결되어, 가장 안정한 상태로 굴러가며 기억을 떠올린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/brain-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/brain-networks",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "뇌에서 배선을 빌린 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "brain networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뉴런이 전압을 쌓다 스파이크로 터진다. 마지막에는 실제 초파리 배선도로 만든 모형까지 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/pca",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "PCA",
-     "@language": "ko"
-    },
-    {
-     "@value": "principal component analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주성분 분석. 분산이 가장 큰 방향의 축으로 투영하는 선형 차원 축소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/06_autoencoder.html#why"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/pca"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/reconstruction"
     }
    ]
   },
@@ -10964,6 +8193,64 @@
    "lab:partOf": [
     {
      "@id": "lab:method/transformer"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/autoencoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오토인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "autoencoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 숫자 몇 개로 접었다 펴서, 넣은 그림 자신을 맞히도록 배우는 신경망.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/06_autoencoder.html#dwg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoencoder"
+    },
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/latent"
+    },
+    {
+     "@id": "lab:concept/recon-error"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/pca"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/vae"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
     }
    ]
   },
@@ -11400,6 +8687,93 @@
    }
   },
   {
+   "@id": "lab:method/dbn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "심층 신뢰 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep belief network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RBM을 한 층씩 비지도 사전학습으로 쌓고, 정답표로 미세조정하는 생성 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/07_dbn.html#dwg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:method/rbm"
+    },
+    {
+     "@id": "lab:concept/pretraining"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rbm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제한 볼츠만 머신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Restricted Boltzmann machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보이는 층과 숨은 층 두 층만 서로 이어진 확률 모델. 같은 층끼리는 잇지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/07_dbn.html#math"
+   },
+   "lab:uses": [
+    {
+     "@id": "lab:concept/cd"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/pretraining",
    "@type": [
     "skos:Concept",
@@ -11662,6 +9036,35 @@
    ]
   },
   {
+   "@id": "lab:term/transformer",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "트랜스포머",
+     "@language": "ko"
+    },
+    {
+     "@value": "Transformer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어텐션으로 문장의 모든 단어를 한 번에 보고 관계를 계산하는 신경망 구조(8회차).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/4_normalization.html#nnote"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/transformer"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/vanishing-gradient",
    "@type": [
     "skos:Concept",
@@ -11792,6 +9195,43 @@
     },
     {
      "@id": "lab:topic/system-prompts"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/svm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SVM",
+     "@language": "ko"
+    },
+    {
+     "@value": "support vector machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 클래스 사이 여백(마진)이 가장 넓은 경계를 찾는 분류 알고리즘.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/6_regions_probability.html#race"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/svm"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
     }
    ]
   },
@@ -16801,6 +14241,45 @@
    ]
   },
   {
+   "@id": "lab:term/activation-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "더한 신호를 꺾어 다음 층으로 넘기는 함수(ReLU, 시그모이드 등). 이것이 있어야 곡선 경계를 그릴 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-2_building_blocks.html#act"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neural-network"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/sgd",
    "@type": [
     "skos:Concept",
@@ -17053,6 +14532,40 @@
    ]
   },
   {
+   "@id": "lab:term/gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "게이트",
+     "@language": "ko"
+    },
+    {
+     "@value": "gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보를 얼마나 통과시킬지 0~1 사이로 정하는 문. LSTM·GRU가 기억을 고를 때 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-7_sequence_models.html#insG"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/cell-state",
    "@type": [
     "skos:Concept",
@@ -17270,6 +14783,2493 @@
     },
     {
      "@id": "lab:topic/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "토큰",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분석의 최소 단위로 나눈 조각. 단어·형태소·글자·부분 단어 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reconstruction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복원",
+     "@language": "ko"
+    },
+    {
+     "@value": "reconstruction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지도 위 숫자로 원래 그림을 다시 그리는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/pca"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/pca"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/markov-chain",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "마르코프 체인",
+     "@language": "ko"
+    },
+    {
+     "@value": "Markov chain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다음 상태의 확률이 현재 상태에만 달려 있는(마르코프 성질) 상태 전이 모형. 전이 행렬 P로 나타낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-markov-chain"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/vae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "변분 오토인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Variational autoencoder (VAE)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "글씨를 병목의 점이 아니라 작은 구름(평균과 흩어짐)으로 줄이고, 구름이 표준 정규분포를 닮도록 벌점(KL)을 주는 생성 모델. 표준 정규분포에서 뽑은 z를 디코더에 넣으면 새 글씨가 나온다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-vae"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vae"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gan"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/denoising-ae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디노이징 오토인코더 (6-12)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Denoising autoencoder (6-12)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 가지 세기의 잡음을 한 번에 걷어 내는 망. 확산 모델은 그것을 200가지 세기로 나눠 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-denoising-ae"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoencoder"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/vit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ViT (Vision Transformer)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vision Transformer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 조각으로 잘라 토큰으로 쓰고, 맨 앞에 [CLS] 칸을 붙여 인코더 층을 지난 [CLS]로 답하는 Transformer.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-vit"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/transformer"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b1"
+    },
+    {
+     "@id": "lab:concept/attention-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/context-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "문맥 창",
+     "@language": "ko"
+    },
+    {
+     "@value": "context window",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 요청에서 처리·생성할 수 있는 토큰 총수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/mamba",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "맘바",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mamba",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀프 어텐션 대신 순환 상태 갱신으로 길이에 선형인 선택적 상태 공간 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-mamba"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b2"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/neural-network-architecture",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신경망 구조",
+     "@language": "ko"
+    },
+    {
+     "@value": "neural network architecture",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "세포(노드)의 종류와 연결선으로 본 신경망의 배선 형태. 활성함수·학습법이 같다고 가정하고 비교한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/0_neural_network_essence.html#groups"
+   }
+  },
+  {
+   "@id": "lab:concept/atlas-a1",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기본 순방향 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "기본 순방향 신경망",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신호가 입력에서 출력으로 한 방향으로만 흐릅니다. 모든 신경망의 출발점입니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-a2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/feed-forward",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순방향 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feed Forward",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력과 출력 사이에 은닉층 한 층을 넣었다. 은닉층 덕분에 곡선 경계도 그릴 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-feed-forward"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a1"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rbf-network",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "방사 기저 함수망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Radial Basis Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "FF와 배선이 같다. 은닉 셀이 '기준점에서 얼마나 가까운가'를 종 모양(가우시안)으로 계산한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-rbf-network"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a1"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/deep-feed-forward",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "깊은 순방향 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep Feed Forward",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "은닉층을 여러 겹 쌓은 FF. 흔히 MLP라고 부르며 딥러닝의 출발점이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deep-feed-forward"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a1"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-a2",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순환 신경망과 기억",
+     "@language": "ko"
+    },
+    {
+     "@value": "순환 신경망과 기억",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출력이 다시 자신에게 돌아옵니다(구조도 위쪽 고리). 순서와 시간을 다룹니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a2"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-a3",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오토인코더 계열",
+     "@language": "ko"
+    },
+    {
+     "@value": "오토인코더 계열",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력을 좁은 통로로 압축했다가 다시 펼쳐, 원래 입력을 복원하도록 배웁니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a3"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sparse-ae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "희소 오토인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sparse Auto Encoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가운데를 오히려 넓히되, 한 번에 몇 개 셀만 켜지도록 강제한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-sparse-ae"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-a4",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에너지·확률 기반 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "에너지·확률 기반 모델",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층 구분 없이 서로 연결되거나, 확률적으로 켜지고 꺼지는 셀을 씁니다. 딥러닝 초창기의 주역입니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-a5"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hopfield-network",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "홉필드 네트워크",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hopfield Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 셀이 서로 연결되어 저장된 패턴 쪽으로 스스로 굴러간다. 연상 기억 장치다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-hopfield-network"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/boltzmann-machine",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "볼츠만 머신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Boltzmann Machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "홉필드에 확률적 은닉 셀을 더했다. 데이터의 확률분포 자체를 배우려 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-boltzmann-machine"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a4"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-a5",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성곱 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "합성곱 신경망",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분홍 커널이 작은 창을 밀며 이웃한 픽셀끼리만 묶어 봅니다. 같은 창을 화면 전체에 다시 씁니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a5"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dcn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "깊은 합성곱 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep Convolutional Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작은 창(커널)으로 이미지를 훑어 선, 모양, 물체 순으로 특징을 쌓은 뒤 분류한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-dcn"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a5"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/deconv-net",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역합성곱 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deconvolutional Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "DCN을 거꾸로 돌린다. 작은 정보에서 큰 이미지를 펼쳐 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deconv-net"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a5"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dcign",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성곱 역그래픽스망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep Convolutional Inverse Graphics Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "합성곱 인코더 + 확률 잠재층 + 역합성곱 디코더. 사실상 이미지용 VAE다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-dcign"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a5"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-a6",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "생성·특수 구조",
+     "@language": "ko"
+    },
+    {
+     "@value": "생성·특수 구조",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 방식이나 연결 방식이 독특한 구조들입니다. 원본 차트에서 한 묶음으로 실렸습니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lsm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "액체 상태 기계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Liquid State Machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "스파이크를 내는 셀을 무작위로 엉성하게 연결해 두고, 출력층만 학습한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-lsm"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/brain-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/elm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "극단 학습 기계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Extreme Learning Machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "은닉층 가중치를 무작위로 정해 고정하고, 출력층만 한 번에 계산해서 끝낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-elm"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/esn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에코 상태 네트워크",
+     "@language": "ko"
+    },
+    {
+     "@value": "Echo State Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무작위로 연결된 순환 셀 덩어리(저수지)를 고정해 두고 출력층만 학습하는 RNN.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-esn"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/deep-residual-network",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "깊은 잔차 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep Residual Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "몇 층마다 입력을 건너뛰어 더해 주는 지름길을 달았다. 그래서 수백 층도 학습된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-deep-residual-network"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kohonen-network",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "코호넨 네트워크",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kohonen Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 없이 비슷한 입력끼리 지도 위 가까운 칸에 모이게 정리한다(자기조직화 지도).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-kohonen-network"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ntm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신경 튜링 머신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Neural Turing Machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신경망에 외부 메모리(아래 파란 셀)를 붙여 어텐션으로 읽고 쓰게 했다. 알고리즘을 배우려는 시도다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-ntm"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a6"
+    },
+    {
+     "@id": "lab:concept/attention-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 신호에 곱하는 숫자. 클수록 그 입력을 더 중요하게 본다. 초파리로 치면 시냅스 전달 세기에 해당한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#guide"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/survey-weights"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neural-network"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/backpropagation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역전파",
+     "@language": "ko"
+    },
+    {
+     "@value": "backpropagation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출력의 오차를 거꾸로 흘려 각 가중치를 얼마나 고칠지 계산하는 방법. 초파리 뇌는 쓰지 않는 것으로 여겨진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/loss-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손실함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "loss function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 얼마나 틀렸는지를 숫자 하나로 재는 함수. 학습은 이 값을 줄이는 과정이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#guide"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/convolution",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성곱",
+     "@language": "ko"
+    },
+    {
+     "@value": "convolution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작은 창(커널)을 이미지 위로 밀며 같은 가중치로 이웃 픽셀을 묶어 계산하는 연산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#hero"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/attention",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 위치끼리 관련 점수를 매기고 그 점수만큼 정보를 섞는 계산. 이름만 사람의 주의에서 빌렸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/connectome",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "커넥톰",
+     "@language": "ko"
+    },
+    {
+     "@value": "connectome",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뇌의 뉴런과 시냅스 연결을 모두 적은 배선도. 구조일 뿐, 시냅스 세기와 뉴런 성질은 따로 필요하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/connectome"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/synapse",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시냅스",
+     "@language": "ko"
+    },
+    {
+     "@value": "synapse",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런과 뉴런이 신호를 주고받는 접점.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-b1",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션 계열",
+     "@language": "ko"
+    },
+    {
+     "@value": "어텐션 계열",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 위치가 서로를 얼마나 참고할지 점수를 매겨, 먼 곳도 한 번에 봅니다. 2017년 이후 가장 큰 변화입니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-b2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/moe",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전문가 혼합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mixture of Experts",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전문가 망 여러 개를 두고, 길잡이(라우터)가 입력마다 몇 명만 골라 일을 시킨다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-moe"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b1"
+    },
+    {
+     "@id": "lab:concept/attention-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-b2",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순환의 새 갈래",
+     "@language": "ko"
+    },
+    {
+     "@value": "순환의 새 갈래",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순환 신경망의 장점(작은 상태로 계속 갱신)은 살리고 약점(먼 과거를 잊음, 느린 학습)을 고치려는 구조들입니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b2"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-b3"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ltc",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "액체 시상수 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Liquid Time-Constant Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런마다 반응 속도(시상수)가 입력에 따라 바뀐다. 아주 작은 망으로도 연속 신호를 다룬다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-ltc"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b2"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/neural-ode",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신경 상미분방정식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Neural Ordinary Differential Equation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층을 한 칸씩 쌓는 대신, 상태가 시간에 따라 연속으로 흐르는 방정식으로 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-neural-ode"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b2"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-b3",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이미지와 생성의 새 도구",
+     "@language": "ko"
+    },
+    {
+     "@value": "이미지와 생성의 새 도구",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "픽셀 단위로 정확히 칠하거나(U-Net), 잡음에서 그림을 만들거나(확산), 부분과 전체의 배치를 지키려는(캡슐) 구조들입니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b3"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-b4"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/u-net",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유넷",
+     "@language": "ko"
+    },
+    {
+     "@value": "U-Net",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "줄이는 길과 키우는 길을 U자로 잇고, 같은 높이끼리 지름길을 놓아 세부를 살린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-u-net"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b3"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/diffusion-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확산 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diffusion Model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림에 잡음을 조금씩 더하는 과정을 배운 뒤, 거꾸로 잡음을 한 걸음씩 걷어 내며 새 그림을 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-diffusion-model"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/diffusion"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/normalizing-flow",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규화 흐름",
+     "@language": "ko"
+    },
+    {
+     "@value": "Normalizing Flow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "되돌릴 수 있는 변환을 여러 번 겹쳐, 단순한 분포를 복잡한 분포로 정확히 바꾼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-normalizing-flow"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/capsule-net",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "캡슐 네트워크",
+     "@language": "ko"
+    },
+    {
+     "@value": "Capsule Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런 하나 대신 '캡슐'이 방향과 크기를 가진 벡터를 낸다. 부분과 전체의 배치를 보존하려 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-capsule-net"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b3"
+    },
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-b4",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "구조를 다루는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "구조를 다루는 망",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점과 선으로 된 데이터를 그대로 다루거나(GNN), 연결선 자체를 배울 수 있는 함수로 바꿉니다(KAN).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/atlas-b5"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그래프 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Graph Neural Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점과 선으로 된 그래프에서, 이웃끼리 메시지를 주고받으며 각 점의 표현을 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-gnn"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gnn"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b4"
+    },
+    {
+     "@id": "lab:concept/attention-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kan",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "콜모고로프-아르놀트 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kolmogorov-Arnold Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치 숫자 대신 연결선마다 '배울 수 있는 곡선 함수'를 둔다. 학습 결과를 식으로 읽어 내기 쉽다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-kan"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b4"
+    },
+    {
+     "@id": "lab:concept/feedforward-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/atlas-b5",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "뇌에서 배선을 빌린 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "뇌에서 배선을 빌린 망",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런이 전압을 쌓다 스파이크로 터지는 방식을 그대로 쓰고, 마지막에는 실제 초파리 배선도로 만든 모형까지 봅니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/snn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스파이킹 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spiking Neural Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런이 막 전압을 쌓다 문턱을 넘으면 짧은 스파이크를 낸다. 신호가 있을 때만 계산해 에너지를 아낀다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-snn"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b5"
+    },
+    {
+     "@id": "lab:concept/brain-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/connectome-constrained",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배선 제약 시각망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Connectome-Constrained Network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "초파리 시각계 배선도로 연결을 고정하고, 모르는 값(시냅스 세기 등)만 학습해 움직임 감지를 맞췄다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-connectome-constrained"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b5"
+    },
+    {
+     "@id": "lab:concept/brain-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fly-connectome-lif",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "초파리 커넥톰 뇌 모형",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fruit Fly Connectome Brain Model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수컷 초파리 중추신경계 배선도를 연결 행렬로 쓰고, 뉴런을 누설 적분 발화 식으로 돌린다. 학습한 가중치는 0개다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#m-fly-connectome-lif"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-b5"
+    },
+    {
+     "@id": "lab:concept/brain-networks"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/fit-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/latent-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잠재공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "latent space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 압축해 놓은 좌표 공간. 이 좌표를 옮기면 생성되는 결과가 바뀐다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/spike",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스파이크",
+     "@language": "ko"
+    },
+    {
+     "@value": "spike",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런의 막 전압이 문턱을 넘을 때 나오는 짧은 전기 신호.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/leaky-integrate-and-fire",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누설 적분 발화",
+     "@language": "ko"
+    },
+    {
+     "@value": "leaky integrate-and-fire",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력을 전압으로 쌓되 조금씩 새어 나가게 하고, 문턱을 넘으면 발화하는 뉴런 식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "토큰이나 패치를 여러 숫자로 된 좌표로 바꾼 것. 비슷한 뜻은 가까운 좌표가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/robot-spec-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "초파리 로봇 사양표",
+     "@language": "ko"
+    },
+    {
+     "@value": "robot spec sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "ATK·HIT(판단값)와 SPD·EN·MEM(규칙값) 다섯 능력치로 신경망을 비교하는 설명용 표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/fit-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stat-atk",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ATK 공격력",
+     "@language": "ko"
+    },
+    {
+     "@value": "attack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표현력. 판단값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/robot-spec-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stat-hit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "HIT 명중률",
+     "@language": "ko"
+    },
+    {
+     "@value": "hit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실전 정확도(학습을 마친 모델이 처음 보는 입력을 맞히는 정도). 판단값. 명중 확률 = 0.5 + 0.1 × HIT.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/robot-spec-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stat-spd",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SPD 기동력",
+     "@language": "ko"
+    },
+    {
+     "@value": "speed",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 입력 하나에 답하기까지의 계산 단계. 규칙값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/robot-spec-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stat-en",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "EN 효율",
+     "@language": "ko"
+    },
+    {
+     "@value": "energy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격 1회 소모 EN을 정하는 계산 규모. 규칙값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/robot-spec-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stat-mem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MEM 기억",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간 기억 방식. 규칙값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/robot-spec-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/power-tiers",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전원 체급",
+     "@language": "ko"
+    },
+    {
+     "@value": "power tiers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "초파리 몸 60, 드론 200, 노트북 600, 서버(제한 없음) 네 단계의 설명용 전원 조건.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tier-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "초파리 몸 60 EN",
+     "@language": "ko"
+    },
+    {
+     "@value": "tier fly",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/power-tiers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tier-drone",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "드론 200 EN",
+     "@language": "ko"
+    },
+    {
+     "@value": "tier drone",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/power-tiers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tier-laptop",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "노트북 600 EN",
+     "@language": "ko"
+    },
+    {
+     "@value": "tier laptop",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/power-tiers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tier-server",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "서버 (제한 없음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "tier server",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/power-tiers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/fit-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "체급별 공통 보스 적합도 (총 피해 ÷ 보스 HP)",
+     "@language": "ko"
+    },
+    {
+     "@value": "tiered common-boss fit score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공통 보스에게 준 총 피해를 HP 200으로 나눈 설명용 지표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r3"
+   }
+  },
+  {
+   "@id": "lab:term/neuromorphic-chip",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "뉴로모픽",
+     "@language": "ko"
+    },
+    {
+     "@value": "neuromorphic chip",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "스파이크가 날 때만 계산하도록 만든 뇌 모방 반도체. 같은 일을 적은 전력으로 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/3_fruitfly_robot_rules.html#r2"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feedforward-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 방향으로 흐르는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "feedforward networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신호가 입력에서 출력으로 한 방향으로만 흐른다. 모든 신경망의 출발점이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/convolution-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/convolution-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공간을 보는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "convolution networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작은 창으로 이웃한 픽셀끼리만 묶어 본다. 같은 창을 화면 전체에 재사용한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/recurrent-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간을 기억하는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "recurrent networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 시점의 상태를 다음 시점에 다시 넣는다. 순서가 있는 데이터를 다룬다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/attention-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attention-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "필요한 곳을 직접 보는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 위치가 서로를 얼마나 참고할지 점수를 매겨, 먼 곳도 한 번에 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/generative-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/generative-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "압축하고 만들어 내는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "generative networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 좁은 통로로 압축하거나, 잡음에서 새 데이터를 만들어 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/energy-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/energy-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에너지로 기억을 찾는 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "energy networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층 구분 없이 서로 연결되어, 가장 안정한 상태로 굴러가며 기억을 떠올린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/brain-networks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/brain-networks",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "뇌에서 배선을 빌린 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "brain networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뉴런이 전압을 쌓다 스파이크로 터진다. 마지막에는 실제 초파리 배선도로 만든 모형까지 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/4_fruitfly_robot_match.html#hangar"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
     }
    ]
   }
