@@ -1603,6 +1603,11 @@
      "@id": "lab:method/autoencoder"
     }
    ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/fixed-values"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/dimensionality-reduction"
@@ -2144,6 +2149,11 @@
      "@id": "lab:concept/dimensionality-reduction"
     }
    ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/recon-error"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/self-supervised-learning"
@@ -2189,6 +2199,11 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/latent-space"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/pose-decode"
     }
    ]
   },
@@ -2296,6 +2311,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/k-means"
+    },
+    {
+     "@id": "lab:method/kmeans"
     }
    ]
   },
@@ -4352,6 +4370,9 @@
    "lab:motivates": [
     {
      "@id": "lab:method/thinking"
+    },
+    {
+     "@id": "lab:concept/lift"
     }
    ]
   },
@@ -5269,6 +5290,9 @@
    "lab:motivates": [
     {
      "@id": "lab:method/cut-prompt"
+    },
+    {
+     "@id": "lab:method/key-color"
     }
    ]
   },
@@ -11424,6 +11448,753 @@
      "@id": "lab:topic/feature-engineering"
     }
    ]
+  },
+  {
+   "@id": "lab:concept/unsupervised",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "unsupervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 없이 데이터의 숨은 구조를 찾는 학습. 군집, 차원 축소.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/index.html#pairs"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:includes": [
+    {
+     "@id": "lab:method/kmeans"
+    },
+    {
+     "@id": "lab:method/encoder"
+    },
+    {
+     "@id": "lab:method/pca"
+    },
+    {
+     "@id": "lab:method/interpolation"
+    },
+    {
+     "@id": "lab:concept/support"
+    },
+    {
+     "@id": "lab:method/outlier-score"
+    },
+    {
+     "@id": "lab:method/kde"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kmeans",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "K-means 군집",
+     "@language": "ko"
+    },
+    {
+     "@value": "K-means clustering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "K개 중심에 가까운 점을 배정하고 중심을 평균으로 옮기기를 반복하는 군집 알고리즘.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/01_cluster.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clustering"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/unsupervised"
+    },
+    {
+     "@id": "lab:concept/clustering"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/silhouette"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/silhouette"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/recon-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재구성 오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reconstruction error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 x와 되살린 x̂의 차이. 이상 탐지의 점수로도 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/02_autoencoder.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/feature-select"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특징 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feature distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거리 = √((x₁ − x₂)² + (y₁ − y₂)²), 가까우면 닮음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/01_cluster.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/kmeans"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:concept/fit-zone"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/key-color",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대표색 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Key color separation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "색 차이 = min(|A − B|, 360 − |A − B|), 60° 이상",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/01_cluster.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/encoder"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/pose-decode",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "골격에서 되살리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decoding from a pose skeleton",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "골격 13점 = 숫자 26개로 자세를 정한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/02_autoencoder.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/recon-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-select",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특징 고르기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feature selection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "장면마다 바뀌는 특징은 인물을 흔든다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/03_reduce.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/pca"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fixed-values",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외형 고정값 세 줄",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three fixed traits",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다름 · 남음 · 서로 다른 축",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/03_reduce.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/explained"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/checklist"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/explained",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적 설명력",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cumulative explained variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 k개 합 ÷ 전체 합",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/03_reduce.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/interpolation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/interpolation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Interpolation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "섞은 값 = A + t × (B − A)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/one-axis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/one-axis",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 축만 바꾸기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Changing one axis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비교표는 바뀐 축이 하나여야 한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/expression-path"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/expression-path",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표정의 방향",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expression direction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "눈썹·눈·입을 같은 t로 옮긴다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/equal-steps"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/equal-steps",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "같은 간격",
+     "@language": "ko"
+    },
+    {
+     "@value": "Equal steps",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "간격 = (끝 − 처음) ÷ (단계 수 − 1)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/04_interp.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/support"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/support",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Support",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "A가 든 요청서 ÷ 전체",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/05_rules.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/confidence"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lift",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "향상도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lift",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신뢰도 ÷ 지지도(B), 1보다 크면 묶음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/05_rules.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/spell-out"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/spell-out",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "옷을 풀어 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spelling out outfits",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "낱말 대신 재료·색·길이, 따라오는 것은 '없음'으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/05_rules.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/checklist"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/checklist",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "컷 점검표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Panel checklist",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정값 세 줄을 컷마다 대기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/outlier-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/outlier-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "튀는 정도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Outlier score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거리 ÷ 평균 거리",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/ahash"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/fit-zone"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ahash",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 지문",
+     "@language": "ko"
+    },
+    {
+     "@value": "Average hash",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "8×8 밝기 지문의 다른 자리 수",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/intent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/intent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실수와 연출",
+     "@language": "ko"
+    },
+    {
+     "@value": "Error versus intent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "까닭·알아챔·이어짐·고정값 셋 이상이면 연출",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/06_outlier.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/kde"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kde",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "밀도 지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kernel density map",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "밀도 = Σ e^(−거리² ÷ (2 × 폭²))",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/job-ad"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/job-ad",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "좌표를 공고로",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coordinates to a job ad",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "좌표 → 말 → 프롬프트",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/new-char-order"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/new-char-order",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "새 인물 만드는 순서",
+     "@language": "ko"
+    },
+    {
+     "@value": "New character workflow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공고 → 실루엣 → 고정값 → 시트 → 표정 → 장면",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/fit-zone"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fit-zone",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합격 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fit zone",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 사람과 ≥ 0.25, 중심과 ≤ 0.45",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_07/07_newface.html#s4"
+   }
   },
   {
    "@id": "lab:concept/processing-difficulty",
