@@ -2294,6 +2294,87 @@
    ]
   },
   {
+   "@id": "lab:method/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:framework/algorithm-family-tree"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:method/reinforcement-learning-evaluation"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/machine-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/precision-recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도와 재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "precision and recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "적은 쪽지 가운데 쓸모 있는 비율과, 쓸모 있는 말 가운데 적어 둔 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/regression-metrics"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/rule-vs-ml",
    "@type": [
     "skos:Concept",
@@ -2506,53 +2587,6 @@
     },
     {
      "@id": "lab:method/grid-search"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reinforcement-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강화학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "reinforcement learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:framework/algorithm-family-tree"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:method/reinforcement-learning-evaluation"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/machine-learning"
     }
    ]
   },
@@ -2989,40 +3023,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/precision-recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도와 재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "precision and recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "적은 쪽지 가운데 쓸모 있는 비율과, 쓸모 있는 말 가운데 적어 둔 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/regression-metrics"
     }
    ]
   },
@@ -8114,6 +8114,68 @@
    ]
   },
   {
+   "@id": "lab:concept/feature-vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "캐릭터의 속성을 축별 값으로 나타내는 묶음이며, 헤어 어레인지는 그중 네 번째 축이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/part1_lda.html#ch1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
+     "@id": "lab:topic/linear-algebra"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/euclidean-distance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/expectations",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expectations",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expectations"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/feature-map",
    "@type": [
     "skos:Concept",
@@ -8153,6 +8215,35 @@
    ]
   },
   {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/norm",
    "@type": [
     "skos:Concept",
@@ -8183,31 +8274,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/margin"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/expectations",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expectations",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/expectations"
     }
    ]
   },
@@ -8311,72 +8377,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/feature-vector",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "벡터",
-     "@language": "ko"
-    },
-    {
-     "@value": "vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "캐릭터의 속성을 축별 값으로 나타내는 묶음이며, 헤어 어레인지는 그중 네 번째 축이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/part1_lda.html#ch1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    },
-    {
-     "@id": "lab:topic/linear-algebra"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/euclidean-distance"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
     }
    ]
   },
@@ -12802,6 +12802,40 @@
    }
   },
   {
+   "@id": "lab:concept/flowchart",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "플로우차트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Flowchart",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마름모(조건)와 화살표로 판단 순서를 그린 그림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-0_job_posting.html#overview"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/rule-based"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/ensemble",
    "@type": [
     "skos:Concept",
@@ -13413,40 +13447,6 @@
    ]
   },
   {
-   "@id": "lab:concept/flowchart",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "플로우차트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Flowchart",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "마름모(조건)와 화살표로 판단 순서를 그린 그림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-0_job_posting.html#overview"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/rule-based"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/curvature-eigenvalue",
    "@type": [
     "skos:Concept",
@@ -13623,17 +13623,17 @@
      "@id": "lab:topic/precision-recall"
     }
    ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/confusion-matrix"
     },
     {
      "@id": "lab:metric/f1"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/recall"
     }
    ]
   },
@@ -13774,6 +13774,45 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:metric/precision-recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/q-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Q-러닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "Q-learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상태-행동 가치 Q를 보상으로 고쳐 가는 강화학습 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-14_rl_metrics.html#series"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/q-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/dqn"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/reinforcement-learning"
     }
    ]
   },
@@ -14051,45 +14090,6 @@
    "lab:partOf": [
     {
      "@id": "lab:framework/head-to-head-showdown"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/q-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Q-러닝",
-     "@language": "ko"
-    },
-    {
-     "@value": "Q-learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상태-행동 가치 Q를 보상으로 고쳐 가는 강화학습 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-14_rl_metrics.html#series"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/q-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/dqn"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/reinforcement-learning"
     }
    ]
   },
@@ -16489,6 +16489,262 @@
    ]
   },
   {
+   "@id": "lab:method/expert-system",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전문가 시스템",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expert system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전문가의 지식을 규칙으로 모으고 추론 엔진이 차례로 적용하는 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/state-space-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inference-engine",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추론 엔진",
+     "@language": "ko"
+    },
+    {
+     "@value": "Inference engine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "규칙을 사실과 맞춰 보며 결론을 이어 붙이는 장치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/expert-system"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/knowledge-base",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지식 베이스",
+     "@language": "ko"
+    },
+    {
+     "@value": "Knowledge base",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/expert-system"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/membership-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소속 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Membership function",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#sfz"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/fuzzy-logic"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/toolformer",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "툴포머",
+     "@language": "ko"
+    },
+    {
+     "@value": "Toolformer",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-1_agent.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/self-supervised"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/tool-use"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stop-conditions",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "멈춤 조건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Stop conditions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "검증 통과면 완료, 반복 한도·비용 예산·진전 없음이면 사람에게 넘기는 규칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-3_loop_engineering.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/monitoring"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/loop-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dpo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "DPO",
+     "@language": "ko"
+    },
+    {
+     "@value": "Direct preference optimization",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-8_rlhf.html#s8"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/policy-gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/react",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "REACT (ReAct)",
+     "@language": "ko"
+    },
+    {
+     "@value": "ReAct",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생각·행동·관찰을 반복하며 해법을 고치는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-1_agent.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/reflexion"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/tool-use"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/loop-cost",
    "@type": [
     "skos:Concept",
@@ -16693,45 +16949,6 @@
    ]
   },
   {
-   "@id": "lab:method/react",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REACT (ReAct)",
-     "@language": "ko"
-    },
-    {
-     "@value": "ReAct",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생각·행동·관찰을 반복하며 해법을 고치는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-1_agent.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/reflexion"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/tool-use"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/reflexion",
    "@type": [
     "skos:Concept",
@@ -16762,6 +16979,38 @@
    "lab:partOf": [
     {
      "@id": "lab:method/loop-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/harness",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하네스",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent harness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/prompting"
     }
    ]
   },
@@ -16846,40 +17095,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/gpt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/inference-engine",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추론 엔진",
-     "@language": "ko"
-    },
-    {
-     "@value": "Inference engine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "규칙을 사실과 맞춰 보며 결론을 이어 붙이는 장치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/expert-system"
     }
    ]
   },
@@ -17055,38 +17270,6 @@
    ]
   },
   {
-   "@id": "lab:concept/harness",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하네스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Agent harness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
-    },
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/skill-file",
    "@type": [
     "skos:Concept",
@@ -17147,70 +17330,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/rule-based"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/expert-system",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전문가 시스템",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expert system",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전문가의 지식을 규칙으로 모으고 추론 엔진이 차례로 적용하는 시스템.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/state-space-search"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/knowledge-base",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지식 베이스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Knowledge base",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/expert-system"
     }
    ]
   },
@@ -17438,36 +17557,6 @@
     },
     {
      "@id": "lab:method/neuro-fuzzy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/membership-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "소속 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Membership function",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-1_rulebase.html#sfz"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/fuzzy-logic"
     }
    ]
   },
@@ -18152,31 +18241,6 @@
    ]
   },
   {
-   "@id": "lab:method/dpo",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "DPO",
-     "@language": "ko"
-    },
-    {
-     "@value": "Direct preference optimization",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-8_rlhf.html#s8"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/policy-gradient"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/chain-of-thought",
    "@type": [
     "skos:Concept",
@@ -18400,36 +18464,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/real-api-loop"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/toolformer",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "툴포머",
-     "@language": "ko"
-    },
-    {
-     "@value": "Toolformer",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-1_agent.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/self-supervised"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/tool-use"
     }
    ]
   },
@@ -18677,40 +18711,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/verified-saving"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stop-conditions",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "멈춤 조건",
-     "@language": "ko"
-    },
-    {
-     "@value": "Stop conditions",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "검증 통과면 완료, 반복 한도·비용 예산·진전 없음이면 사람에게 넘기는 규칙.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-3_loop_engineering.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/monitoring"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/loop-engineering"
     }
    ]
   },
@@ -20277,6 +20277,35 @@
    ]
   },
   {
+   "@id": "lab:method/decoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "병목 값에서 64칸 글씨를 되살리는 쪽. 출력은 시그모이드로 0~1이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-11_autoencoder.html#m6"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/padding",
    "@type": [
     "skos:Concept",
@@ -21475,35 +21504,6 @@
    "lab:bioAnalogueOf": [
     {
      "@id": "lab:method/som"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/decoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "병목 값에서 64칸 글씨를 되살리는 쪽. 출력은 시그모이드로 0~1이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-11_autoencoder.html#m6"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
     }
    ]
   },

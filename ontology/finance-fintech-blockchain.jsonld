@@ -8243,6 +8243,56 @@
    ]
   },
   {
+   "@id": "lab:concept/expectations",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expectations",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expectations"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/groups",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "군",
+     "@language": "ko"
+    },
+    {
+     "@value": "Groups",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#foldvar"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/groups"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/one-hot",
    "@type": [
     "skos:Concept",
@@ -8271,31 +8321,6 @@
     },
     {
      "@id": "lab:topic/word-embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/expectations",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expectations",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/expectations"
     }
    ]
   },
@@ -8456,31 +8481,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/unbiasedness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/groups",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "군",
-     "@language": "ko"
-    },
-    {
-     "@value": "Groups",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#foldvar"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/groups"
     }
    ]
   },
@@ -9335,17 +9335,17 @@
      "@id": "lab:topic/precision-recall"
     }
    ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/confusion-matrix"
     },
     {
      "@id": "lab:metric/f1"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/recall"
     }
    ]
   },
@@ -9800,6 +9800,34 @@
    ]
   },
   {
+   "@id": "lab:concept/compensation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보상",
+     "@language": "ko"
+    },
+    {
+     "@value": "Compensation",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#data"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/compensation"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/threshold",
    "@type": [
     "skos:Concept",
@@ -9970,34 +9998,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/train-test-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compensation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compensation",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#data"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/compensation"
-    },
-    {
-     "@id": "lab:topic/reward"
     }
    ]
   },
@@ -12245,6 +12245,43 @@
    ]
   },
   {
+   "@id": "lab:method/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ml-taxonomy"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/dbms",
    "@type": [
     "skos:Concept",
@@ -14373,43 +14410,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/ml-taxonomy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reinforcement-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강화학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "reinforcement learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
     }
    ],
    "lab:partOf": [

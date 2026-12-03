@@ -3285,6 +3285,40 @@
    ]
   },
   {
+   "@id": "lab:concept/precision-recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도와 재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "precision and recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "적은 쪽지 가운데 쓸모 있는 비율과, 쓸모 있는 말 가운데 적어 둔 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/over-extraction"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/autocorrelation",
    "@type": [
     "skos:Concept",
@@ -3547,35 +3581,6 @@
    ]
   },
   {
-   "@id": "lab:concept/validation-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검증 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Validation set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않고 설정과 멈출 때를 고르는 데 쓰는 데이터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/attention",
    "@type": [
     "skos:Concept",
@@ -3612,6 +3617,35 @@
     },
     {
      "@id": "lab:concept/quadratic-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/validation-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation set",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않고 설정과 멈출 때를 고르는 데 쓰는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
     }
    ]
   },
@@ -4996,40 +5030,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
    }
-  },
-  {
-   "@id": "lab:concept/precision-recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도와 재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "precision and recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "적은 쪽지 가운데 쓸모 있는 비율과, 쓸모 있는 말 가운데 적어 둔 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/over-extraction"
-    }
-   ]
   },
   {
    "@id": "lab:concept/hot-path-write",
@@ -10481,6 +10481,11 @@
      "@id": "lab:topic/precision-recall"
     }
    ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/confusion-matrix"
@@ -10490,11 +10495,6 @@
     },
     {
      "@id": "lab:metric/f1"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/recall"
     }
    ],
    "lab:evaluatedOn": [
@@ -29188,6 +29188,38 @@
    }
   },
   {
+   "@id": "lab:concept/harness",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하네스",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent harness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Recursive-Self-Improvement/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/recursive-self-improvement",
    "@type": [
     "skos:Concept",
@@ -29334,38 +29366,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/verification-hierarchy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/harness",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하네스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Agent harness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Recursive-Self-Improvement/index.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
-    },
-    {
-     "@id": "lab:topic/prompting"
     }
    ]
   },
