@@ -39,6 +39,13 @@
 - [전체 분야 요약](https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/all.xml): 개념 이름만 담은 가벼운 피드
 - [분야 목록 JSON](https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/index.json)
 
+## 로컬 LLM · RAG · MCP용 전체 스냅샷
+
+- [스냅샷 안내(manifest)](https://adminmrobo.github.io/ahnboat_ontology_feed/snapshot/manifest.json): 스키마 버전, 기준일, 파일 주소·크기·sha256. 바뀌었는지는 이것만 보고 판단한다
+- [개념 전체 JSONL](https://adminmrobo.github.io/ahnboat_ontology_feed/snapshot/concepts.jsonl): 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계). `text` 필드를 그대로 임베딩하면 RAG 조각이 된다
+- [콘텐츠 전체 JSONL](https://adminmrobo.github.io/ahnboat_ontology_feed/snapshot/contents.jsonl): 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id)
+- 로컬 MCP 서버: `uvx --from "git+https://github.com/adminmrobo/ahnboat_ontology_feed#subdirectory=mcp" ahnboat-mcp` (사용법: https://github.com/adminmrobo/ahnboat_ontology_feed/tree/main/mcp)
+
 ## 도구 (사람이 쓰는 페이지)
 
 - [연구실 도구함](https://adminmrobo.github.io/ahnboat_ontology_feed/): 도구 목록

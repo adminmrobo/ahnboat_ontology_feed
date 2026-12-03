@@ -96,16 +96,29 @@ ahnboat.xyz에 끼워 넣는 '연구실 도구함' 배너입니다. 홈페이지
 | `ontology/<분야>.jsonld` | 분야 하나의 전체 온톨로지(SKOS 기반 JSON-LD). 기계가 읽는 용도 |
 | `feeds/index.json` | 분야 목록·통계. 지시문 생성 페이지가 읽음 |
 | `llms.txt` | 생성 AI가 이 사이트를 읽는 법 |
+| `snapshot/concepts.jsonl` | 로컬 LLM·RAG·MCP용 전체 스냅샷. 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계·이웃 12개, 임베딩용 `text`). 줄마다 라이선스·출처 표기 포함 |
+| `snapshot/contents.jsonl` | 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id) |
+| `snapshot/manifest.json` | 스냅샷 스키마 버전(지금 1.0)·기준일·파일 주소·크기·sha256. 받는 쪽은 이것만 보고 바뀌었는지 판단한다. 필드 추가는 1.x, 필드 삭제·의미 변경은 2.0 |
 | `config/field_slugs.json` | 분야 이름 → 피드 파일 이름. **한번 정한 이름은 바꾸지 않습니다**(피드 주소 고정). 분야 이름이 바뀌면 새 줄이 생기며, 예전 주소를 살리려면 새 이름에 예전 파일 이름을 손으로 적어 줍니다 |
 
 분야는 서버실 랙(대분류)과 같습니다: 머신러닝, 딥러닝·뇌과학, AI 감각·생성, LLM·추론 엔지니어링, 경제·수학·최적화, 금융·핀테크·블록체인, 통계·데이터 기초, 인공지능 응용.
+
+## 로컬 LLM에서 쓰기 (`mcp/`)
+
+`mcp/`는 위 스냅샷을 내 PC의 AI(LM Studio·Claude Desktop 등 MCP 클라이언트)에 도구로 건네는 로컬 MCP 서버입니다. 서버를 따로 띄우지 않고, 사용자 PC에서 스냅샷을 읽기만 합니다. 설치·설정은 [mcp/README.md](mcp/README.md).
+
+```bash
+uvx --from "git+https://github.com/adminmrobo/ahnboat_ontology_feed#subdirectory=mcp" ahnboat-mcp --warm
+```
+
+도구: `list_fields` · `search_concepts` · `get_concept` · `find_contents` · `verify_idea`(웹 아이디어 검증 v1.5와 같은 개념 찾기) · `check_links`(지어낸 링크 걸러 내기). 개념 찾기 점수 규칙은 `assets/labkit.js`와 같으니, 한쪽을 고치면 `mcp/src/ahnboat_mcp/search.py`도 함께 고칩니다.
 
 ## 데이터 흐름
 
 ```
 각 해설 저장소의 #kg(지식 색인)
    → ahnboat_lab_cover_status  scripts/build_ontology.py  → data/ontology.json   (하루 두 번)
-   → 이 저장소                 scripts/build_feeds.py     → feeds/ · ontology/ · llms.txt (하루 두 번)
+   → 이 저장소                 scripts/build_feeds.py     → feeds/ · ontology/ · snapshot/ · llms.txt (하루 두 번)
 ```
 
 온톨로지를 새로 모으지 않고, cover_status가 이미 만든 `data/ontology.json`(공개 카탈로그에 있는 콘텐츠만)을 받아 형식만 바꿉니다. 그래서 공개 범위와 분류는 cover_status의 관리실 설정을 그대로 따릅니다.

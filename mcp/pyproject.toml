@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ahnboat-mcp"
+version = "0.1.0"
+description = "ahnboat.xyz 개념 지도(온톨로지)를 로컬 LLM에 건네는 MCP 서버"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "CC BY-NC 4.0 (data) / code: same repository terms" }
+authors = [{ name = "안상선 (Ahn Sangsun)", email = "sangsun.ahn@gmail.com" }]
+dependencies = ["mcp>=1.2"]
+
+[project.scripts]
+ahnboat-mcp = "ahnboat_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ahnboat_mcp"]

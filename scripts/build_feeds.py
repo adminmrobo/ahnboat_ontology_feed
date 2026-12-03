@@ -339,6 +339,7 @@ def build(src):
     index["images"] = prepare_images()
     write_text_feeds(index)
     write_search_index(onto, fields, index)
+    index["snapshot"] = write_snapshot(onto, fields, index, contents, repo_info)
     with open(os.path.join(ROOT, "feeds", "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
         f.write("\n")
@@ -460,6 +461,85 @@ def write_search_index(onto, fields, index):
         json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
 
 
+SNAPSHOT_SCHEMA = "1.0"
+LICENSE = "CC BY-NC 4.0"
+LICENSE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+ATTRIBUTION = "안상선 (Ahn Sangsun), ahnboat lab — ahnboat.xyz"
+
+
+def write_snapshot(onto, fields, index, contents, repo_info):
+    """로컬 LLM·RAG·MCP용 전체 스냅샷. 한 줄에 하나씩(JSONL) 읽으면 되도록 평평하게 만든다.
+
+    snapshot/concepts.jsonl  개념 한 줄: id·이름·유형·정의·분야·출처·관계(나가는 것)·이웃(양방향 12개) + 임베딩에 바로 넣을 text
+    snapshot/contents.jsonl  콘텐츠(해설 시리즈) 한 줄: 제목·분야·사이트·페이지 목록·개념 id
+    snapshot/manifest.json   스키마 버전·기준일·개수·파일 주소·크기·sha256 (변경 확인용)
+    필드 추가는 1.x, 필드 삭제·의미 변경은 2.0으로 올린다."""
+    out_dir = os.path.join(ROOT, "snapshot")
+    os.makedirs(out_dir, exist_ok=True)
+    pages = {p["id"]: p for p in onto["pages"]}
+    known = {n["id"] for n in onto["nodes"]}
+    rels = collections.defaultdict(list)
+    nbrs = collections.defaultdict(list)   # 양방향 이웃 — search.json과 같은 순서·개수(12)라 웹 도구와 같은 개념이 나온다
+    for a, b, r in onto["edges"]:
+        if a in known and b in known:
+            rels[a].append({"rel": r, "rel_ko": REL_KO.get(r, r), "target": b})
+            nbrs[a].append([b, REL_KO.get(r, r)])
+            nbrs[b].append([a, REL_KO.get(r, r)])
+    base = {"schema_version": SNAPSHOT_SCHEMA, "license": LICENSE, "attribution": ATTRIBUTION}
+
+    lines = []
+    for n in onto["nodes"]:
+        urls = []
+        for pid, a in n.get("p", []):
+            p = pages.get(pid)
+            if p:
+                u = p["url"] + (a or "")
+                if u not in urls:
+                    urls.append(u)
+        ko, en = n.get("ko") or n["id"], n.get("en") or ""
+        t = n.get("t") or "Concept"
+        d = n.get("def") or ""
+        rec = dict(base, type="concept", id=n["id"], ko=ko, en=en, kind=t, kind_ko=TYPE_KO.get(t, t),
+                   definition=d, fields=[c for c in n.get("c", []) if c in fields], domains=n.get("d") or [],
+                   topics=n.get("tp") or [], source_url=urls[0] if urls else "", sources=urls[:8],
+                   relations=rels.get(n["id"], []), neighbors=nbrs.get(n["id"], [])[:12],
+                   text="%s%s (%s): %s" % (ko, " / " + en if en else "", TYPE_KO.get(t, t), d or "정의 없음"))
+        lines.append(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
+    cpath = os.path.join(out_dir, "concepts.jsonl")
+    with open(cpath, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+    clines = []
+    for c in contents.values():
+        if c["cat"] not in fields:
+            continue
+        rec = dict(base, type="content", id="%s:%s" % (c["repo"], hashlib.sha1(c["title"].encode()).hexdigest()[:10]),
+                   title=c["title"], field=c["cat"], repo=c["repo"], site=c["link"], updated=c["pushed"],
+                   pages=[{"title": p["title"], "url": p["url"]} for p in c["pages"]], concepts=c["nodes"])
+        clines.append(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
+    tpath = os.path.join(out_dir, "contents.jsonl")
+    with open(tpath, "w", encoding="utf-8") as f:
+        f.write("\n".join(clines) + "\n")
+
+    def finfo(path, count):
+        with open(path, "rb") as f:
+            raw = f.read()
+        name = os.path.relpath(path, ROOT).replace(os.sep, "/")
+        return {"url": BASE + name, "records": count, "bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+
+    manifest = {"schema_version": SNAPSHOT_SCHEMA, "updated": index["updated"], "base": BASE,
+                "license": LICENSE, "license_url": LICENSE_URL, "attribution": ATTRIBUTION,
+                "fields": [{"name": f["name"], "en": f.get("en", ""), "slug": f["slug"], "concepts": f.get("concepts")}
+                           for f in index["fields"]],
+                "files": {"concepts": finfo(cpath, len(lines)), "contents": finfo(tpath, len(clines))},
+                "relation_names": REL_KO, "kind_names": TYPE_KO,
+                "note": "개념 id는 바꾸지 않는다. 출처 인용 시 source_url과 attribution을 함께 적는다. 상업적 이용은 별도 문의."}
+    with open(os.path.join(out_dir, "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    return BASE + "snapshot/manifest.json"
+
+
 def write_llms(index):
     s = index.get("summary", {})
     site = index.get("site") or {}
@@ -495,6 +575,11 @@ def write_llms(index):
             out.append("  - 한 번에 읽기 어려우면 나눔 파일: " + " · ".join(f["parts"]))
     out += ["", "## 전체", "", "- [전체 분야 요약](%s): 개념 이름만 담은 가벼운 피드" % index["all"],
             "- [분야 목록 JSON](%sfeeds/index.json)" % index["base"],
+            "", "## 로컬 LLM · RAG · MCP용 전체 스냅샷", "",
+            "- [스냅샷 안내(manifest)](%ssnapshot/manifest.json): 스키마 버전, 기준일, 파일 주소·크기·sha256. 바뀌었는지는 이것만 보고 판단한다" % index["base"],
+            "- [개념 전체 JSONL](%ssnapshot/concepts.jsonl): 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계). `text` 필드를 그대로 임베딩하면 RAG 조각이 된다" % index["base"],
+            "- [콘텐츠 전체 JSONL](%ssnapshot/contents.jsonl): 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id)" % index["base"],
+            "- 로컬 MCP 서버: `uvx --from \"git+https://github.com/adminmrobo/ahnboat_ontology_feed#subdirectory=mcp\" ahnboat-mcp` (사용법: https://github.com/adminmrobo/ahnboat_ontology_feed/tree/main/mcp)",
             "", "## 도구 (사람이 쓰는 페이지)", "",
             "- [연구실 도구함](%s): 도구 목록" % index["base"],
             "- [아이디어 검증하기](%scheck/): 분야를 고르고 아이디어를 쓰면 이 피드를 근거로 AI에게 검증을 맡기는 지시문을 만든다" % index["base"],
