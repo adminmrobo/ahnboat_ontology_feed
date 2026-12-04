@@ -12,6 +12,322 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/guide.html#prep-h"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    },
+    {
+     "@id": "lab:topic/system-prompts"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/quantization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "양자화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Quantization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치를 2ᵇ개 눈금 중 가장 가까운 값으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/index.html#crew-h"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/audio-signal"
+    },
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/quantization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/runtime-layer"
+    },
+    {
+     "@id": "lab:concept/techniques"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inference-engine",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추론 엔진",
+     "@language": "ko"
+    },
+    {
+     "@value": "Inference engine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "규칙을 사실과 맞춰 보며 결론을 이어 붙이는 장치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/index.html#log-h"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:room/r02",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길 전체에 점수 매기기 — 작용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Action (path score)",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/index.html#lcTheme"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/euler-lagrange"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inference",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추론",
+     "@language": "ko"
+    },
+    {
+     "@value": "inference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생성 AI 모델을 서비스에서 돌리는 과정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/guide.html#faq-h"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knowledge-graph"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/inference-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inference-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추론 엔지니어링",
+     "@language": "ko"
+    },
+    {
+     "@value": "inference engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "CUDA부터 쿠버네티스까지, 생성 AI 서비스를 더 빠르고 싸고 안정적으로 만드는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_korea_study_page/guide.html#faq-h"
+   }
+  },
+  {
+   "@id": "lab:method/prompt-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트 엔지니어링",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 원하는 출력을 내도록 지시문을 설계하는 기술.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scroll"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompt-patterns"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/transfer-prompt"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/prompt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLM",
+     "@language": "ko"
+    },
+    {
+     "@value": "large language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scroll"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/decoder-only"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm-agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLM agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scroll"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/planning-agents"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/hallucination"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/lexicon-sentiment",
    "@type": [
     "skos:Concept",
@@ -664,43 +980,6 @@
    "lab:derivedFrom": [
     {
      "@id": "lab:concept/vector-database"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/LLM_summary_note/index.html#r11"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decoder-only"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rag"
     }
    ]
   },
@@ -3307,130 +3586,6 @@
    "lab:broader": [
     {
      "@id": "lab:concept/benchmark"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/prompt-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트 엔지니어링",
-     "@language": "ko"
-    },
-    {
-     "@value": "prompt engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 원하는 출력을 내도록 지시문을 설계하는 기술.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scroll"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompt-patterns"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/transfer-prompt"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/prompt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm-agent",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에이전트",
-     "@language": "ko"
-    },
-    {
-     "@value": "LLM agent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scroll"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/planning-agents"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    },
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/hallucination"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트",
-     "@language": "ko"
-    },
-    {
-     "@value": "prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Automate_prompt_lab/index.html#scrollText"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/system-prompts"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
     }
    ]
   },
@@ -7921,49 +8076,6 @@
    ]
   },
   {
-   "@id": "lab:method/quantization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "양자화",
-     "@language": "ko"
-    },
-    {
-     "@value": "Quantization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치를 2ᵇ개 눈금 중 가장 가까운 값으로",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/index.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/audio-signal"
-    },
-    {
-     "@id": "lab:topic/deployment"
-    },
-    {
-     "@id": "lab:topic/quantization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/runtime-layer"
-    },
-    {
-     "@id": "lab:concept/techniques"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/bottleneck",
    "@type": [
     "skos:Concept",
@@ -8965,40 +9077,6 @@
    ]
   },
   {
-   "@id": "lab:concept/inference",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추론",
-     "@language": "ko"
-    },
-    {
-     "@value": "inference",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생성 AI 모델을 서비스에서 돌리는 과정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch00/index.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knowledge-graph"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/inference-engineering"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/runtime-layer",
    "@type": [
     "skos:Concept",
@@ -9637,30 +9715,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_ch01/index.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:concept/inference-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추론 엔지니어링",
-     "@language": "ko"
-    },
-    {
-     "@value": "inference engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "CUDA부터 쿠버네티스까지, 생성 AI 서비스를 더 빠르고 싸고 안정적으로 만드는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_01_textbook_preface/index.html#why"
    }
   },
   {
@@ -16520,60 +16574,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/video-generation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/inference-engine",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추론 엔진",
-     "@language": "ko"
-    },
-    {
-     "@value": "Inference engine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "규칙을 사실과 맞춰 보며 결론을 이어 붙이는 장치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_korea_study_page/index.html#log-h"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:room/r02",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길 전체에 점수 매기기 — 작용",
-     "@language": "ko"
-    },
-    {
-     "@value": "Action (path score)",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_korea_study_page/index.html#lcTheme"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/euler-lagrange"
     }
    ]
   },

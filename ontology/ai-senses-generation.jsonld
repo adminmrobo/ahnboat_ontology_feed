@@ -12,6 +12,2293 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/latent-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잠재공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Latent space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 하나 = 지도 위 점 하나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/latent-variable-models"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/diffusion"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/character-faces-aug"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/diffusion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확산 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diffusion model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "섞인 그림 = √ᾱ 원본 + √(1−ᾱ) 잡음, 큰 구조부터",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part2.html#words"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/diffusion"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/cfg"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/img2img-strength"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cfg",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안내 강도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Classifier-free guidance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과 = 없음 + w × (있음 − 없음)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/conditioning-guidance"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/identity-tokens"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/prompt-assembly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트 조립",
+     "@language": "ko"
+    },
+    {
+     "@value": "Structured prompt assembly",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정값→자세→빛→소재→화풍→금지",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#sec6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompt-for-images"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/diagnosis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "토큰",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분석의 최소 단위로 나눈 조각. 단어·형태소·글자·부분 단어 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part1.html#tool"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gpt",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GPT",
+     "@language": "ko"
+    },
+    {
+     "@value": "generative pre-trained transformer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생성형 사전훈련 트랜스포머. 디코더로 다음 단어를 차례로 예측.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#tool"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoregressive-generation"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    },
+    {
+     "@id": "lab:topic/transformer"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/bert"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm-agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLM agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/planning-agents"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/react"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 (토큰)",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-s3_4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/classification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Classification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범주를 맞히는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#gallery"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    },
+    {
+     "@id": "lab:topic/system-prompts"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/exploration",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "탐험",
+     "@language": "ko"
+    },
+    {
+     "@value": "Exploration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가끔 일부러 아무 수나 둬서 새 길을 알아본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/exploration"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/q-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/exploration-exploitation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "탐험과 활용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Exploration vs exploitation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/rl"
+    },
+    {
+     "@id": "lab:topic/exploration"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/autoencoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오토인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "autoencoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 숫자 몇 개로 접었다 펴서, 넣은 그림 자신을 맞히도록 배우는 신경망.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoencoder"
+    },
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/masked-training"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/neural-network"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/recon-error"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/faces16"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/anomaly-detection"
+    },
+    {
+     "@id": "lab:concept/self-supervised-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/pca"
+    },
+    {
+     "@id": "lab:method/pca"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/dimensionality-reduction"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/recon-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bottleneck",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "병목",
+     "@language": "ko"
+    },
+    {
+     "@value": "bottleneck",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상자 가운데 가장 좁은 층. 접은 지도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#s2_4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoencoder"
+    },
+    {
+     "@id": "lab:topic/capacity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/latent-space"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/pose-decode"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/encoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Encoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 64칸을 병목 값으로 줄이는 쪽. 이 편은 64-128-32-k 구조다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#img-cover_p1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoencoder"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/bottleneck"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rule-based",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규칙 기반",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rule-based system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#words"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/expert-system"
+    },
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lora",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LoRA",
+     "@language": "ko"
+    },
+    {
+     "@value": "LoRA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원래 가중치는 잠그고 낮은 순위의 보정 행렬만 배우는 미세조정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#tool"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/llm-training"
+    },
+    {
+     "@id": "lab:topic/lora"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/supervised-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "supervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 붙인 이름표(정답)를 맞히도록 배우는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/index.html#journey"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/unsupervised-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/reinforcement-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/unsupervised-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "unsupervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 없이 데이터를 묶거나 패턴을 찾는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#sec1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/self-supervised-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/label",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이름표",
+     "@language": "ko"
+    },
+    {
+     "@value": "label",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 데이터에 붙인 정답.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/index.html#journey"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/k-means",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "k-평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "k-means",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "k개 중심을 두고, 가까운 중심으로 묶고 중심을 평균으로 옮기기를 되풀이하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#s1_2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/semi-supervised-learning"
+    },
+    {
+     "@id": "lab:concept/unsupervised-learning"
+    },
+    {
+     "@id": "lab:method/color-histogram"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/local-minimum"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/purity"
+    },
+    {
+     "@id": "lab:metric/inertia"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/tetris-toy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/hierarchical-clustering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reconstruction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복원",
+     "@language": "ko"
+    },
+    {
+     "@value": "reconstruction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지도 위 숫자로 원래 그림을 다시 그리는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/index.html#img-g6_34"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/pca"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/pca"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/recon-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/recon-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복원 오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "reconstruction error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다시 그린 그림과 원본의 픽셀 차이 제곱 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#s2_3"
+   }
+  },
+  {
+   "@id": "lab:concept/mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/central-tendency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/confidence",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신뢰도",
+     "@language": "ko"
+    },
+    {
+     "@value": "confidence",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "A를 산 거래 중 B도 산 비율. 조건부 확률 P(B|A).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#words"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/lift"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/lift",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "향상도",
+     "@language": "ko"
+    },
+    {
+     "@value": "lift",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신뢰도 ÷ B의 평소 구매율. 1보다 크면 함께 사는 경향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#words"
+   }
+  },
+  {
+   "@id": "lab:concept/model-as-engine",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "엔진 (모델)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Model as engine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attitude",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자세",
+     "@language": "ko"
+    },
+    {
+     "@value": "Attitude (orientation)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "물체가 어느 쪽을 보고 얼마나 기울었는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-cover_p1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/expectations",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expectations",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-g3_23"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expectations"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/facial-expression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Facial expression",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-g1_01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/facial-expression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-25",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MATCH",
+     "@language": "ko"
+    },
+    {
+     "@value": "MATCH",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "찾는 값이 범위에서 몇 번째인지 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-m1_1b"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/contrastive",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대조 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "Contrastive learning",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/contrastive"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/compensation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보상",
+     "@language": "ko"
+    },
+    {
+     "@value": "Compensation",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/compensation"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/sorry-placeholder",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빈자리(sorry)",
+     "@language": "ko"
+    },
+    {
+     "@value": "sorry-placeholder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/direct-proof"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/identity-preservation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외형 고정(머리 모양만 변경)",
+     "@language": "ko"
+    },
+    {
+     "@value": "identity-preservation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "스타일을 바꿔도 얼굴·눈·머리 색·의상은 그대로 유지된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/decoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "병목 값에서 64개 숫자 글씨를 되살리는 쪽. 출력은 시그모이드로 0~1이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html#img-cover_index"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/latent-diffusion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잠재 확산",
+     "@language": "ko"
+    },
+    {
+     "@value": "Latent diffusion",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part1.html#img-s4_4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dpo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "DPO",
+     "@language": "ko"
+    },
+    {
+     "@value": "Direct preference optimization",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/policy-gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/react",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "REACT (ReAct)",
+     "@language": "ko"
+    },
+    {
+     "@value": "ReAct",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생각·행동·관찰을 반복하며 해법을 고치는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/index.html#real"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/under-light",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "아래에서 오는 빛",
+     "@language": "ko"
+    },
+    {
+     "@value": "Light from below",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빛이 아래에서 오면 눈 위와 이마가 어두워진다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/light-shadow"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/impact"
+    },
+    {
+     "@id": "lab:method/four-line-prompt"
+    },
+    {
+     "@id": "lab:concept/side-cast"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/joy-signals",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기쁨의 세 신호",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three signals of joy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아래 눈꺼풀·눈썹 꼬리·입꼬리가 함께 올라간다. 위 눈꺼풀은 거의 그대로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/intensity-knob"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/intensity-knob",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세기 손잡이",
+     "@language": "ko"
+    },
+    {
+     "@value": "Intensity knob",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부품값 = 무표정 값 + (세기 ÷ 5) × (중간 값 − 무표정 값)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/weak-joy"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/four-line-prompt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weak-joy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약한 기쁨 — 미소",
+     "@language": "ko"
+    },
+    {
+     "@value": "Slight joy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입꼬리 두 끝이면 미소. 고개 기울임·입 폭은 양념",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/spread"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/spread",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "번짐",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spreading beyond the face",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "번짐 층 수 = 최대(0, 세기 − 6). 고개 → 눈 감김 → 몸·손 → 기호",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/brow-eye-gap"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/body-direction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/brow-eye-gap",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈썹–눈 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Brow-to-eye distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거리 비율 = 지금 거리 ÷ 무표정 거리. 0.5 이하면 분노 쪽",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/weak-anger"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/three-arches"
+    },
+    {
+     "@id": "lab:concept/disgust-vs-anger"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weak-anger",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약한 분노 — 불쾌",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mild displeasure",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입은 다문다. 미간·입·시선 가운데 둘",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/white-ratio"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/white-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "흰자 비율과 노려봄",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sclera ratio and glaring",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흰자 비율 = (눈 높이 − 검은자 지름) ÷ 눈 높이",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/rage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "격노 — 입꼬리 아래",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fury",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "외치는 입은 입꼬리가 아래, 몸은 앞으로, 위에서 내려다본 구도",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/sad-brow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sad-brow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "八자 눈썹",
+     "@language": "ko"
+    },
+    {
+     "@value": "Raised inner brows",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "눈썹 기울기 = 안쪽 − 바깥쪽. 안쪽이 올라가야 슬픔",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/weak-sad"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/fear-pieces"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weak-sad",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약한 슬픔 — 시무룩",
+     "@language": "ko"
+    },
+    {
+     "@value": "Downcast",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고개와 시선이 먼저 내려간다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/holding-tears"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/holding-tears",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈물 참기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Holding back tears",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "힘을 입에 주면 분함, 눈에서 빼면 쓸쓸함",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/tear-weight"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/tear-weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈물은 눈금이 아니다",
+     "@language": "ko"
+    },
+    {
+     "@value": "Tears are not the scale",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "읽힌 세기 = 0.8 × 얼굴 세기 + 0.2 × 눈물 양(예시)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/three-arches"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/three-arches",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "놀람의 세 개의 산",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three arches of surprise",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "눈썹·위 눈꺼풀·윗입술이 위로 둥글게, 검은자는 작게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/weak-surprise"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/fear-pieces"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weak-surprise",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약한 놀람 — 멈칫",
+     "@language": "ko"
+    },
+    {
+     "@value": "A slight start",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입을 다물어도 양쪽 눈썹이 멀면 놀람, 한쪽만이면 의문",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/jaw-drop"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/jaw-drop",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "턱이 내려간 얼굴",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dropped jaw",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "얼굴 길이 = 원래 + 0.7 × 입 세로 크기(예시)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/body-direction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/body-direction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경악과 몸의 방향",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shock and body direction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흥미면 앞으로, 충격이면 뒤로, 손이 올라온다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/fear-pieces"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fear-pieces",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공포의 세 조각",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three pieces of fear",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "놀람의 눈 + 슬픔의 八자 + 미간 주름",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/anxiety-map"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/anxiety-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "불안의 지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Anxiety map",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "八자라도 눈이 크면 불안, 꼬리를 올리면 분노",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/flight"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/flight",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오싹함과 도피",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chills and flight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질끈·고개 돌림·떨림. 시선은 대상에",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/despair-mix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/despair-mix",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "절망의 섞기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mixing despair",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "섞은 값 = 비율 × 공포 + (1 − 비율) × 슬픔",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/disgust-points"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/disgust-branches"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/disgust-points",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혐오의 세 점",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three points of disgust",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "미간 주름·눈 밑 곡선·아랫입술 아래 주름",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/gaze-direction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaze-direction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시선 방향과 약한 혐오",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gaze and mild disgust",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "피하면 질림, 감으면 어이없음, 내려다보면 경멸",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/disgust-vs-anger"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/disgust-vs-anger",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혐오와 분노 가르기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Disgust versus anger",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분노는 다가가며 크게, 혐오는 물러나며 가늘게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/disgust-branches"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/disgust-branches",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강한 혐오의 두 갈래",
+     "@language": "ko"
+    },
+    {
+     "@value": "Two branches of strong disgust",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격(분노 섞임) 또는 구역질",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/emotion-shadow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/emotion-shadow",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감정의 그림자 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shadows for emotion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "슬픔은 반쪽, 공포는 움푹한 곳, 분노는 비스듬한 뒤쪽 빛",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/under-light"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/four-line-prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감정 × 세기 네 줄 문장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Four-line emotion prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "감정 · 세기 · 열쇠 부품 · 번짐(또는 금지). 나온 세기 ≈ 5 + 0.5 × (요청 − 5)(부품 없을 때, 예시)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/sheet-18"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sheet-18",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표정 시트 18장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Eighteen-expression sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 맞을 확률 = p^18. 기준 확정 후 한 장씩 부분 수정",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/diagnosis-order"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/diagnosis-order",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "진단 순서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diagnosis order",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "① 감정 → ② 부품 방향 → ③ 세기 → ④ 빛·기호 → ⑤ 고정값",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_08/08_failure_lab.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/comedy-failures"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/classification",
    "@type": [
     "skos:Concept",
@@ -105,38 +2392,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/cross-entropy-loss"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트",
-     "@language": "ko"
-    },
-    {
-     "@value": "prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_image_classification/4-1_bream_smelt.html#prompt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/system-prompts"
     }
    ]
   },
@@ -1468,123 +3723,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/max-pooling"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/autoencoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오토인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "autoencoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림을 숫자 몇 개로 접었다 펴서, 넣은 그림 자신을 맞히도록 배우는 신경망.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html#bMethod"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    },
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/masked-training"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/neural-network"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/recon-error"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/faces16"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/anomaly-detection"
-    },
-    {
-     "@id": "lab:concept/self-supervised-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/pca"
-    },
-    {
-     "@id": "lab:method/pca"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/dimensionality-reduction"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/recon-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/encoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Encoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 64칸을 병목 값으로 줄이는 쪽. 이 편은 64-128-32-k 구조다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/cnn_face_game_lab/digitmap/index.html#bMethod"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/bottleneck"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
     }
    ]
   },
@@ -2968,92 +5106,6 @@
    ]
   },
   {
-   "@id": "lab:concept/latent-space",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잠재공간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Latent space",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림 하나 = 지도 위 점 하나",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-3_encoder_decoder.html#knobV"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/latent-variable-models"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/diffusion"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/character-faces-aug"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/diffusion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확산 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diffusion model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "섞인 그림 = √ᾱ 원본 + √(1−ᾱ) 잡음, 큰 구조부터",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-5_prompt_to_dance.html#gen"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/diffusion"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/cfg"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/img2img-strength"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/transformer",
    "@type": [
     "skos:Concept",
@@ -3144,46 +5196,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/dimensionality-reduction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gpt",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "GPT",
-     "@language": "ko"
-    },
-    {
-     "@value": "generative pre-trained transformer",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생성형 사전훈련 트랜스포머. 디코더로 다음 단어를 차례로 예측.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-4_text_to_motion.html#insT2M"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoregressive-generation"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    },
-    {
-     "@id": "lab:topic/transformer"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/bert"
     }
    ]
   },
@@ -3357,90 +5369,6 @@
    ]
   },
   {
-   "@id": "lab:concept/bottleneck",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "병목",
-     "@language": "ko"
-    },
-    {
-     "@value": "bottleneck",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상자 가운데 가장 좁은 층. 접은 지도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-3_encoder_decoder.html#insFun"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    },
-    {
-     "@id": "lab:topic/capacity"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/latent-space"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/pose-decode"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rule-based",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "규칙 기반",
-     "@language": "ko"
-    },
-    {
-     "@value": "Rule-based system",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-1_cctv_litter.html#analogy"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/expert-system"
-    },
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/centroid",
    "@type": [
     "skos:Concept",
@@ -3546,152 +5474,6 @@
    ]
   },
   {
-   "@id": "lab:concept/reconstruction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "복원",
-     "@language": "ko"
-    },
-    {
-     "@value": "reconstruction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지도 위 숫자로 원래 그림을 다시 그리는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-3_encoder_decoder.html#insFun"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/pca"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/pca"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/recon-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/recon-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "복원 오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "reconstruction error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다시 그린 그림과 원본의 픽셀 차이 제곱 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-3_encoder_decoder.html#insFun"
-   }
-  },
-  {
-   "@id": "lab:concept/contrastive",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대조 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "Contrastive learning",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-4_text_to_motion.html#insMatch"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/contrastive"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/decoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "병목 값에서 64개 숫자 글씨를 되살리는 쪽. 출력은 시그모이드로 0~1이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-3_encoder_decoder.html#series"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/motion_ai_series_01/5-2_recognize_to_generate.html#series"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/privacy",
    "@type": [
     "skos:Concept",
@@ -3786,46 +5568,6 @@
     },
     {
      "@id": "lab:concept/under-light"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/under-light",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "아래에서 오는 빛",
-     "@language": "ko"
-    },
-    {
-     "@value": "Light from below",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "빛이 아래에서 오면 눈 위와 이마가 어두워진다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/structure_first_drawing_lab_02/04_light_dir.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/light-shadow"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/impact"
-    },
-    {
-     "@id": "lab:method/four-line-prompt"
-    },
-    {
-     "@id": "lab:concept/side-cast"
     }
    ]
   },
@@ -4434,903 +6176,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/light-shadow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm-agent",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에이전트",
-     "@language": "ko"
-    },
-    {
-     "@value": "LLM agent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-out"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/planning-agents"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    },
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/react"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/classification",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Classification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범주를 맞히는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-out"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ],
-   "lab:appliesIn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/supervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지도 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "supervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람이 붙인 이름표(정답)를 맞히도록 배우는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-out"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/unsupervised-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/reinforcement-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/label",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이름표",
-     "@language": "ko"
-    },
-    {
-     "@value": "label",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람이 데이터에 붙인 정답.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-ctl"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/model-as-engine",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "엔진 (모델)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Model as engine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-ctl"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reinforcement-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강화학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "reinforcement learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai/index.html#demoA-out"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/cfg",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "안내 강도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Classifier-free guidance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결과 = 없음 + w × (있음 − 없음)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/conditioning-guidance"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/identity-tokens"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/prompt-assembly",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트 조립",
-     "@language": "ko"
-    },
-    {
-     "@value": "Structured prompt assembly",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정값→자세→빛→소재→화풍→금지",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#sec6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompt-for-images"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/diagnosis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토큰",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분석의 최소 단위로 나눈 조각. 단어·형태소·글자·부분 단어 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/part1.html#tool"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 (토큰)",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-s3_4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/exploration",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "탐험",
-     "@language": "ko"
-    },
-    {
-     "@value": "Exploration",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가끔 일부러 아무 수나 둬서 새 길을 알아본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/exploration"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/q-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/exploration-exploitation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "탐험과 활용",
-     "@language": "ko"
-    },
-    {
-     "@value": "Exploration vs exploitation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/rl"
-    },
-    {
-     "@id": "lab:topic/exploration"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lora",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LoRA",
-     "@language": "ko"
-    },
-    {
-     "@value": "LoRA",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원래 가중치는 잠그고 낮은 순위의 보정 행렬만 배우는 미세조정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part2.html#tool"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/llm-training"
-    },
-    {
-     "@id": "lab:topic/lora"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/unsupervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비지도 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "unsupervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 없이 데이터를 묶거나 패턴을 찾는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#sec1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/self-supervised-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/k-means",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "k-평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "k-means",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "k개 중심을 두고, 가까운 중심으로 묶고 중심을 평균으로 옮기기를 되풀이하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part1.html#s1_2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/semi-supervised-learning"
-    },
-    {
-     "@id": "lab:concept/unsupervised-learning"
-    },
-    {
-     "@id": "lab:method/color-histogram"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/local-minimum"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/purity"
-    },
-    {
-     "@id": "lab:metric/inertia"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/tetris-toy"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/hierarchical-clustering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/central-tendency"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/confidence",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신뢰도",
-     "@language": "ko"
-    },
-    {
-     "@value": "confidence",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "A를 산 거래 중 B도 산 비율. 조건부 확률 P(B|A).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#words"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/lift"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/lift",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "향상도",
-     "@language": "ko"
-    },
-    {
-     "@value": "lift",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신뢰도 ÷ B의 평소 구매율. 1보다 크면 함께 사는 경향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/part2.html#words"
-   }
-  },
-  {
-   "@id": "lab:concept/attitude",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자세",
-     "@language": "ko"
-    },
-    {
-     "@value": "Attitude (orientation)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "물체가 어느 쪽을 보고 얼마나 기울었는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-cover_p1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/expectations",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expectations",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-g3_23"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/expectations"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/facial-expression",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Facial expression",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-g1_01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/facial-expression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-25",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MATCH",
-     "@language": "ko"
-    },
-    {
-     "@value": "MATCH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "찾는 값이 범위에서 몇 번째인지 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/part1.html#img-m1_1b"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compensation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compensation",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#img-cover_index"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/compensation"
-    },
-    {
-     "@id": "lab:topic/reward"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/sorry-placeholder",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "빈자리(sorry)",
-     "@language": "ko"
-    },
-    {
-     "@value": "sorry-placeholder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#img-cover_index"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/direct-proof"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/identity-preservation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "외형 고정(머리 모양만 변경)",
-     "@language": "ko"
-    },
-    {
-     "@value": "identity-preservation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "스타일을 바꿔도 얼굴·눈·머리 색·의상은 그대로 유지된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/00_rule/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/latent-diffusion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잠재 확산",
-     "@language": "ko"
-    },
-    {
-     "@value": "Latent diffusion",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/01_unsupervised/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/dpo",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "DPO",
-     "@language": "ko"
-    },
-    {
-     "@value": "Direct preference optimization",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/03_reinforcement/index.html#img-cover_index"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/policy-gradient"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/react",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REACT (ReAct)",
-     "@language": "ko"
-    },
-    {
-     "@value": "ReAct",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생각·행동·관찰을 반복하며 해법을 고치는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/04_agent/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
     }
    ]
   },
@@ -7088,851 +7933,6 @@
    "lab:motivates": [
     {
      "@id": "lab:method/diagnosis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/joy-signals",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기쁨의 세 신호",
-     "@language": "ko"
-    },
-    {
-     "@value": "Three signals of joy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아래 눈꺼풀·눈썹 꼬리·입꼬리가 함께 올라간다. 위 눈꺼풀은 거의 그대로",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/intensity-knob"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/intensity-knob",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "세기 손잡이",
-     "@language": "ko"
-    },
-    {
-     "@value": "Intensity knob",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "부품값 = 무표정 값 + (세기 ÷ 5) × (중간 값 − 무표정 값)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/weak-joy"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:method/four-line-prompt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weak-joy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약한 기쁨 — 미소",
-     "@language": "ko"
-    },
-    {
-     "@value": "Slight joy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입꼬리 두 끝이면 미소. 고개 기울임·입 폭은 양념",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/spread"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/spread",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "번짐",
-     "@language": "ko"
-    },
-    {
-     "@value": "Spreading beyond the face",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "번짐 층 수 = 최대(0, 세기 − 6). 고개 → 눈 감김 → 몸·손 → 기호",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/01_joy.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/brow-eye-gap"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/body-direction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/brow-eye-gap",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "눈썹–눈 거리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Brow-to-eye distance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거리 비율 = 지금 거리 ÷ 무표정 거리. 0.5 이하면 분노 쪽",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/weak-anger"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/three-arches"
-    },
-    {
-     "@id": "lab:concept/disgust-vs-anger"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weak-anger",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약한 분노 — 불쾌",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mild displeasure",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입은 다문다. 미간·입·시선 가운데 둘",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/white-ratio"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/white-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "흰자 비율과 노려봄",
-     "@language": "ko"
-    },
-    {
-     "@value": "Sclera ratio and glaring",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "흰자 비율 = (눈 높이 − 검은자 지름) ÷ 눈 높이",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/rage"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "격노 — 입꼬리 아래",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fury",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "외치는 입은 입꼬리가 아래, 몸은 앞으로, 위에서 내려다본 구도",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/02_anger.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/sad-brow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sad-brow",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "八자 눈썹",
-     "@language": "ko"
-    },
-    {
-     "@value": "Raised inner brows",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "눈썹 기울기 = 안쪽 − 바깥쪽. 안쪽이 올라가야 슬픔",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/weak-sad"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/fear-pieces"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weak-sad",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약한 슬픔 — 시무룩",
-     "@language": "ko"
-    },
-    {
-     "@value": "Downcast",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고개와 시선이 먼저 내려간다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/holding-tears"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/holding-tears",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "눈물 참기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Holding back tears",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "힘을 입에 주면 분함, 눈에서 빼면 쓸쓸함",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/tear-weight"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/tear-weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "눈물은 눈금이 아니다",
-     "@language": "ko"
-    },
-    {
-     "@value": "Tears are not the scale",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "읽힌 세기 = 0.8 × 얼굴 세기 + 0.2 × 눈물 양(예시)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/03_sad.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/three-arches"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/three-arches",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "놀람의 세 개의 산",
-     "@language": "ko"
-    },
-    {
-     "@value": "Three arches of surprise",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "눈썹·위 눈꺼풀·윗입술이 위로 둥글게, 검은자는 작게",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/weak-surprise"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/fear-pieces"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weak-surprise",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약한 놀람 — 멈칫",
-     "@language": "ko"
-    },
-    {
-     "@value": "A slight start",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입을 다물어도 양쪽 눈썹이 멀면 놀람, 한쪽만이면 의문",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/jaw-drop"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/jaw-drop",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "턱이 내려간 얼굴",
-     "@language": "ko"
-    },
-    {
-     "@value": "Dropped jaw",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "얼굴 길이 = 원래 + 0.7 × 입 세로 크기(예시)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/body-direction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/body-direction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경악과 몸의 방향",
-     "@language": "ko"
-    },
-    {
-     "@value": "Shock and body direction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "흥미면 앞으로, 충격이면 뒤로, 손이 올라온다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/04_surprise.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/fear-pieces"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/fear-pieces",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공포의 세 조각",
-     "@language": "ko"
-    },
-    {
-     "@value": "Three pieces of fear",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "놀람의 눈 + 슬픔의 八자 + 미간 주름",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/anxiety-map"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/anxiety-map",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "불안의 지도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Anxiety map",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "八자라도 눈이 크면 불안, 꼬리를 올리면 분노",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/flight"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/flight",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오싹함과 도피",
-     "@language": "ko"
-    },
-    {
-     "@value": "Chills and flight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질끈·고개 돌림·떨림. 시선은 대상에",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/despair-mix"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/despair-mix",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "절망의 섞기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mixing despair",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "섞은 값 = 비율 × 공포 + (1 − 비율) × 슬픔",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/05_fear.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/disgust-points"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:method/disgust-branches"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/disgust-points",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혐오의 세 점",
-     "@language": "ko"
-    },
-    {
-     "@value": "Three points of disgust",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "미간 주름·눈 밑 곡선·아랫입술 아래 주름",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/gaze-direction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gaze-direction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시선 방향과 약한 혐오",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gaze and mild disgust",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "피하면 질림, 감으면 어이없음, 내려다보면 경멸",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/disgust-vs-anger"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/disgust-vs-anger",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혐오와 분노 가르기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Disgust versus anger",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분노는 다가가며 크게, 혐오는 물러나며 가늘게",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/disgust-branches"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/disgust-branches",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강한 혐오의 두 갈래",
-     "@language": "ko"
-    },
-    {
-     "@value": "Two branches of strong disgust",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공격(분노 섞임) 또는 구역질",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/06_disgust.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/emotion-shadow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/emotion-shadow",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "감정의 그림자 자리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Shadows for emotion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "슬픔은 반쪽, 공포는 움푹한 곳, 분노는 비스듬한 뒤쪽 빛",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/under-light"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/four-line-prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "감정 × 세기 네 줄 문장",
-     "@language": "ko"
-    },
-    {
-     "@value": "Four-line emotion prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "감정 · 세기 · 열쇠 부품 · 번짐(또는 금지). 나온 세기 ≈ 5 + 0.5 × (요청 − 5)(부품 없을 때, 예시)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/sheet-18"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/sheet-18",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표정 시트 18장",
-     "@language": "ko"
-    },
-    {
-     "@value": "Eighteen-expression sheet",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모두 맞을 확률 = p^18. 기준 확정 후 한 장씩 부분 수정",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/07_shadow_ai.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/diagnosis-order"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/diagnosis-order",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "진단 순서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diagnosis order",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "① 감정 → ② 부품 방향 → ③ 세기 → ④ 빛·기호 → ⑤ 고정값",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/08_failure_lab.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/comedy-failures"
     }
    ]
   },
