@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/economics-math-optimization.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 경제·수학·최적화",
- "dct:modified": "2026-12-04",
+ "dct:modified": "2026-12-05",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -124,11 +124,19 @@
    "lab:topic": [
     {
      "@id": "lab:topic/distance-angle"
+    },
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
     }
    ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/spherical-excess"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/great-circle-distance"
     }
    ]
   },
@@ -155,9 +163,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curvature"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/gaussian-curvature"
+    },
+    {
+     "@id": "lab:concept/gaussian-curvature-sign"
     }
    ]
   },
@@ -245,6 +261,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/tangent-space"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/retraction"
     }
    ]
   },
@@ -11225,6 +11246,9 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/lon-degree-length"
+    },
+    {
+     "@id": "lab:concept/spherical-to-cartesian"
     }
    ]
   },
@@ -21719,11 +21743,17 @@
     },
     {
      "@id": "lab:topic/divergence-curl"
+    },
+    {
+     "@id": "lab:topic/vectors-geometry"
     }
    ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/laplacian"
+    },
+    {
+     "@id": "lab:concept/stokes-theorem"
     }
    ],
    "lab:derivedFrom": [
@@ -22014,6 +22044,9 @@
     },
     {
      "@id": "lab:concept/train-validation-split"
+    },
+    {
+     "@id": "lab:concept/variance"
     }
    ]
   },
@@ -22546,6 +22579,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html#map"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
    "lab:relatedTo": [
     {
      "@id": "lab:method/gradient-descent"
@@ -24122,6 +24160,11 @@
     {
      "@id": "lab:concept/curl"
     }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/stokes-theorem"
+    }
    ]
   },
   {
@@ -25682,6 +25725,69 @@
    ]
   },
   {
+   "@id": "lab:concept/stokes-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스토크스 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Stokes' theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곡면 위 회전의 합 = 테두리 순환량.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/02_integral.html#room-9"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/differential-forms"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/divergence-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "발산 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Divergence theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "닫힌 겉면으로 나가는 양 = 안의 발산(솟는 양)의 합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/02_integral.html#room-8"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/differential-forms"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/stokes-theorem"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/scalar-and-vector-fields",
    "@type": [
     "skos:Concept",
@@ -26100,59 +26206,6 @@
      "@id": "lab:concept/divergence-theorem"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/divergence-theorem",
-   "@type": [
-    "skos:Concept",
-    "lab:Identity"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "발산 정리",
-     "@language": "ko"
-    },
-    {
-     "@value": "divergence theorem",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "영역 안 발산의 합은 겉면으로 빠져나가는 양의 합과 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/vector_calculus_lab/02_integral.html#room-8"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/stokes-theorem"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stokes-theorem",
-   "@type": [
-    "skos:Concept",
-    "lab:Identity"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "스토크스 정리",
-     "@language": "ko"
-    },
-    {
-     "@value": "stokes theorem",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "면 위 회전의 합은 그 면 테두리를 한 바퀴 도는 흐름의 합과 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/vector_calculus_lab/02_integral.html#room-9"
-   }
   },
   {
    "@id": "lab:term/integral",
@@ -28978,6 +29031,967 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/vector_db_lab/index.html#data"
    }
+  },
+  {
+   "@id": "lab:concept/circulation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순환량",
+     "@language": "ko"
+    },
+    {
+     "@value": "Circulation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "닫힌 테두리를 한 바퀴 돌며 흐름이 길 방향으로 민 양의 합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#ch01"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/stokes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/interior-edge-cancellation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안쪽 경계 상쇄",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cancellation of interior edges",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이웃 조각의 공유 경계는 반대 방향으로 지나가 값이 지워지고 바깥 테두리만 남는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#ch03"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/stokes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/surface-independence",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "같은 테두리 다른 곡면",
+     "@language": "ko"
+    },
+    {
+     "@value": "Surface independence",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "테두리와 방향이 같고 흐름이 매끄러우면 어느 곡면으로 계산해도 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#ch05"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curves-surfaces"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/multiple-boundaries",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "구멍과 여러 테두리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Surfaces with holes",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구멍이 있으면 테두리가 여럿. 곡면을 왼쪽에 두고 걸어 안쪽 테두리는 반대로 돈다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#ch06"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/right-hand-rule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/greens-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그린 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Green's theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평면판 스토크스 정리. 테두리 순환량 = 안쪽 Qₓ − Pᵧ의 합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#ch07"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/differential-forms"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/generalized-stokes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/mass-balance-leak",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "물질 수지로 누수 찾기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mass balance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "들어온 양 − 정상 출구 양 = 새는 양(비압축성).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#ch08"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/divergence-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fundamental-theorem-calculus",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미적분 기본정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fundamental theorem of calculus",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기울기의 합 = 끝 값 − 처음 값. 스토크스 정리의 1차원판.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#ch09"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/generalized-stokes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/generalized-stokes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일반화된 스토크스 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Generalized Stokes theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "∫_M dω = ∫_∂M ω. 미분형식으로 쓴 안 = 테두리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#ch10"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/differential-forms"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/differential-form",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미분형식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Differential form",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "테두리에서 더할 것 ω와 안에서 더할 꼴 dω의 공통 언어.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part2.html#ch10"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/generalized-stokes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/boundary-patrol",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "구역 테두리 순찰",
+     "@language": "ko"
+    },
+    {
+     "@value": "Boundary patrol by regions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구역마다 테두리 순환량을 재 소용돌이 위치를 좁힌다. 구역 수는 사람이 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part3.html#ch11"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sensor-group-anomaly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "센서 묶음 이상 탐지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Grouped-sensor anomaly detection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "묶음마다 출입량을 학습한 정상 범위와 비교. 묶음이 크면 작은 이상이 묻힌다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part3.html#ch12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/anomaly-detection"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/optical-flow-vorticity",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "영상 흐름의 회전으로 군중 감지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Crowd vorticity from optical flow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "영상 흐름 화살표의 구역 평균 회전이 기준을 넘으면 경보.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part3.html#ch13"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/vision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/spherical-to-cartesian",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위도·경도 → 3차원 좌표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spherical to Cartesian coordinates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ. 계산은 중심을 원점으로 한 좌표로 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/central-angle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/central-angle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중심각",
+     "@language": "ko"
+    },
+    {
+     "@value": "Central angle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행성 중심에서 두 점을 바라본 각. 두 좌표의 내적 ÷ R² = cos(중심각).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/spherical-law-of-cosines"
+    },
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/great-circle-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "땅 위 최단 거리 (큰 원 거리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Great-circle distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반지름 × 중심각(라디안). 둥근 땅 위에서 두 점 사이의 가장 짧은 거리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/great-circle"
+    },
+    {
+     "@id": "lab:method/trilateration"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/chord-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "땅속 직선 (현)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chord distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2R sin(θ/2). 두 점을 땅속으로 곧게 잇는 직선. 땅 위로는 갈 수 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/great-circle-distance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/equirectangular-map-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평평한 지도 위 자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Equirectangular map distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "위도·경도 차를 그대로 가로세로로 놓고 피타고라스로 잰 거리. 1° = 1.745 m.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/projections"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/parallel-of-latitude",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위도선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Parallel of latitude",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 위도를 잇는 작은 원. 적도가 아니면 곧은 길이 아니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/great-circle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/antipode",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대척점",
+     "@language": "ko"
+    },
+    {
+     "@value": "Antipodal point",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행성의 정반대 쪽 점. 가장 짧은 길이 끝없이 많다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/finite-unbounded-surface"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaussian-curvature-sign",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "휘어짐의 부호 (평평·공·안장)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sign of curvature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "K = 0 평평, K > 0 공, K < 0 안장. 원 둘레가 2πr보다 짧으면 공, 길면 안장.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hyperbolic-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안장 놀이터 (쌍곡 공간)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hyperbolic space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "휘어짐이 음수인 공간. 바깥으로 갈수록 원 둘레가 지수적으로 커져 갈라지는 자료를 담기 좋다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/great-circle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/trilateration",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "삼변측량",
+     "@language": "ko"
+    },
+    {
+     "@value": "Trilateration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준점 셋까지의 거리를 겹쳐 자리를 한 점으로 정한다. 거리 하나가 일차식 하나가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/retraction",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "땅에 붙이기 (리트랙션)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Retraction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "판 위로 간 점을 다시 곡면 위로 돌려놓는 계산. 공에서는 길이를 R로 맞추는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tangent-space"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/riemannian-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/geodesic-step",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "큰 원 걸음",
+     "@language": "ko"
+    },
+    {
+     "@value": "Geodesic (exponential-map) step",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 원을 따라 정확히 s만큼 가는 걸음. 가장 정확하지만 계산이 조금 더 든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/retraction"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lead-pursuit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/riemannian-optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "리만 최적화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Riemannian optimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건이 있는 휘어진 공간 위에서 접평면 한 걸음 + 붙이기를 되풀이해 최적값을 찾는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/manifold"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/normalized-embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/normalized-embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길이 1 임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "Unit-normalized embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자료를 숫자 화살표로 바꾸고 길이를 1로 맞춘 것. 둥근 공간 위의 점이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/high-dim-geometry"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/pure-pursuit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보이는 곳 쫓기 (순수 추적)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pure pursuit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "매 걸음 도망자의 지금 자리를 큰 원으로 겨냥한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/lead-pursuit"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/capture-time"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lead-pursuit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앞질러 가기 (예측 추적)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lead pursuit (interception)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도망자의 속도·방향으로 만날 수 있는 가장 빠른 곳을 계산해 그곳을 겨냥한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/capture-time"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/capture-time",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡는 데 걸린 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Time to capture",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2 m 안으로 다가갈 때까지 걸린 시간. 짧을수록 좋다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#duel"
+   }
+  },
+  {
+   "@id": "lab:concept/finite-unbounded-surface",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "끝은 없지만 넓이는 정해진 땅",
+     "@language": "ko"
+    },
+    {
+     "@value": "Finite but unbounded surface",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 원을 따라 곧게 달려도 멀어지기만 할 수 없다(대척점을 지나면 다시 다가온다). 그래서 같은 속도에서도 앞질러 가기로 잡을 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/sphere_tag_lab/index.html#practice"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ]
   },
   {
    "@id": "lab:concept/token",

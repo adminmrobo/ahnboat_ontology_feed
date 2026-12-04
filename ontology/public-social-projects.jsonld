@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/public-social-projects.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 공공·사회 프로젝트",
- "dct:modified": "2026-12-04",
+ "dct:modified": "2026-12-05",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -423,6 +423,64 @@
    ]
   },
   {
+   "@id": "lab:method/button-chatbot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "버튼식 챗봇",
+     "@language": "ko"
+    },
+    {
+     "@value": "Button-based chatbot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정해진 질문을 버튼으로 묻고 답하는 챗봇.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/robot-journalism",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로봇저널리즘",
+     "@language": "ko"
+    },
+    {
+     "@value": "Robot journalism (template generation)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건으로 문장 틀을 고르고 빈 자리에 값을 넣어 글을 자동으로 쓰는 기술.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/index.html#why"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/button-chatbot"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/crawling-parsing",
    "@type": [
     "skos:Concept",
@@ -685,30 +743,6 @@
      "@id": "lab:method/robot-journalism"
     }
    ]
-  },
-  {
-   "@id": "lab:method/robot-journalism",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로봇 저널리즘",
-     "@language": "ko"
-    },
-    {
-     "@value": "robot journalism",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "컴퓨터 소프트웨어로 기사를 자동으로 생성하는 기술.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/patent_lab/01_stock_article_robot/index.html#why"
-   }
   },
   {
    "@id": "lab:method/news-bot",
@@ -1356,30 +1390,6 @@
    }
   },
   {
-   "@id": "lab:method/button-chatbot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "버튼형 폭염 챗봇",
-     "@language": "ko"
-    },
-    {
-     "@value": "button-based chatbot",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정해진 질문 버튼에 예측 결과로 만든 예방 메시지와 대피 정보를 답하는 챗봇.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/patent_lab/04_solar_heatwave/index.html#lv4"
-   }
-  },
-  {
    "@id": "lab:method/keyword-extraction",
    "@type": [
     "skos:Concept",
@@ -1716,6 +1726,652 @@
     },
     {
      "@id": "lab:method/transformer"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "회귀 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "regression model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "텍스트로부터 연속적인 수치(평점, 감정 점수)를 예측하는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/correlation-vs-causation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중요도 ≠ 인과",
+     "@language": "ko"
+    },
+    {
+     "@value": "importance is not causation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 많이 기댄 변수가 공정에서 바꾸면 결과가 바뀌는 변수라는 보장은 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#aiJudge"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confounding"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mvp",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최소 기능 제품",
+     "@language": "ko"
+    },
+    {
+     "@value": "minimum viable product",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작게 만들어 빨리 배우기 위한 첫 제품. 문제 정의→가설→설계→학습을 돈다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#easy"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/button-chatbot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/heat-wave",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폭염",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat wave",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여름철 통상 33℃ 이상의 고온이 이어지는 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/heat-illness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/heat-illness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "온열질환",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat-related illness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "열사병·열탈진·열실신처럼 더위에 오래 노출되어 생기는 급성 질환.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#why"
+   }
+  },
+  {
+   "@id": "lab:concept/urban-heat-island",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "열섬현상",
+     "@language": "ko"
+    },
+    {
+     "@value": "Urban heat island",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도심이 주변보다 더 뜨거워지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#why"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/heat-illness"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/vulnerability-weight"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/heat-wave-alert",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폭염특보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat wave warning",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#why"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/heat-wave-forecast"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/heat-wave-forecast",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폭염예측시스템 (폭염 예보)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat wave forecasting system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기상 빅데이터로 폭염 시작·종료일과 폭염일수를 예측하는 정부 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/heat-damage-forecast"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/heat-damage-forecast",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폭염 피해 예보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat-damage forecasting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 더위가 누구에게 얼마나 위험한지 피해(Y)를 예측 대상으로 삼는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/risk-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/risk-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위험 점수 (RISK SCORE)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat-damage risk score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "더위의 세기·지역 정보·기상 정보를 합쳐 피해 가능성을 하나의 숫자로 나타낸 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#bigpic"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/solar-energy-proxy",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "태양광 발전량 대리 지표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Solar generation as a heat-intensity proxy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "태양광 발전소의 시간대별 발전량을 그 지역에 쏟아진 햇볕 에너지의 신호로 쓰는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-score"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/public-data",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공공데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Open government data",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정부·공공기관이 만들어 누구나 쓸 수 있게 공개한 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/solar-energy-proxy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/percent-change",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "증가율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Percent change",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "(올해 − 작년) ÷ 작년 × 100.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cumulative-energy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적 에너지 (곡선 아래 넓이)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cumulative daily energy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간대별 에너지를 하루 동안 더한 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/solar-energy-proxy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/least-squares",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최소제곱",
+     "@language": "ko"
+    },
+    {
+     "@value": "Least squares",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빗나감을 제곱해 더한 값이 가장 작은 선을 고르는 규칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/r-squared",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "설명력 R²",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coefficient of determination",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Y의 차이 가운데 선이 설명하는 몫.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/vulnerability-weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지역 가중치 (약한 정도)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Regional vulnerability weighting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "위험 = 에너지 × (1 + w × (고령비율 − 20) ÷ 10) × 도심 가중.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-score"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/risk-map"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/elderly-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고령인구비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Share of population aged 65+",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체 인구 가운데 65세 이상 인구의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/vulnerability-weight"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/risk-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폭염 피해 위험 지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heat-damage risk choropleth",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시도별 위험 점수를 색으로 칠해 비교하는 지도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s4"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/red-zone"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/red-zone",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "레드존",
+     "@language": "ko"
+    },
+    {
+     "@value": "Red zone (heat-risk area)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지도 위에 표시한 폭염 위험 지역.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s5"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/button-chatbot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/location-as-problem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "장소 문제로 다시 정의",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reframing as a location problem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "위험할 때 안전한 곳으로 옮기게 하는 것을 목표로 삼는 관점.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/heat_wave_lab/index.html#s5"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/button-chatbot"
     }
    ]
   }

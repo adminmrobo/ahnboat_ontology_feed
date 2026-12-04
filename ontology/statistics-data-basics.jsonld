@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/statistics-data-basics.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 통계·데이터 기초",
- "dct:modified": "2026-12-04",
+ "dct:modified": "2026-12-05",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -18560,6 +18560,9 @@
      "@id": "lab:method/loss-curve"
     },
     {
+     "@id": "lab:concept/variance"
+    },
+    {
      "@id": "lab:concept/train-vs-validation-gap"
     },
     {
@@ -20622,6 +20625,16 @@
     {
      "@id": "lab:concept/generalization"
     }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/bias"
+    }
    ]
   },
   {
@@ -21548,6 +21561,9 @@
    },
    "lab:prerequisiteOf": [
     {
+     "@id": "lab:concept/underfitting"
+    },
+    {
      "@id": "lab:method/lstm"
     },
     {
@@ -21839,6 +21855,50 @@
     }
    ],
    "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/capacity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 용량",
+     "@language": "ko"
+    },
+    {
+     "@value": "capacity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 표현할 수 있는 관계의 범위",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_3_baseline_first.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:hasLimitation": [
     {
      "@id": "lab:concept/overfitting"
     }
@@ -23483,50 +23543,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_3_baseline_first.html#lv2"
    }
-  },
-  {
-   "@id": "lab:concept/capacity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표현력",
-     "@language": "ko"
-    },
-    {
-     "@value": "model capacity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 그려 낼 수 있는 함수의 폭. 층·뉴런이 많을수록 넓어진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_3_baseline_first.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
   },
   {
    "@id": "lab:concept/inductive-learning",

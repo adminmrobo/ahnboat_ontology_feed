@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/applied-ai.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 인공지능 응용",
- "dct:modified": "2026-12-04",
+ "dct:modified": "2026-12-05",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -1020,6 +1020,16 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/bias"
     }
    ],
    "lab:evaluatedBy": [
@@ -18888,6 +18898,10 @@
      "@language": "en"
     }
    ],
+   "skos:definition": {
+    "@value": "결정나무의 깊이·가지를 제한",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/data_science_for_business/week10_regression_2.html#lv3"
    },
@@ -35462,6 +35476,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#sum"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/parameter"
@@ -37708,7 +37727,12 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/testlab.html#gap"
-   }
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ]
   },
   {
    "@id": "lab:method/standard-scaler",
