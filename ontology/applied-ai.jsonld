@@ -32,7 +32,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch02"
    },
    "lab:topic": [
     {
@@ -56,6 +56,287 @@
    "lab:broader": [
     {
      "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-based"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/language-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "언어 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "단어의 순서(시퀀스)에 확률을 할당하는 모델. 다음 단어 예측과 문장의 그럴듯함 판정에 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/index.html#quests"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/pretrained-lm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/artificial-neuron",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인공 뉴런과 활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "artificial neuron and activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 입력에 가중치를 곱해 더하고(편향 포함) 활성화 함수(시그모이드, tanh, ReLU)로 비선형성을 부여해 출력하는 신경망의 기본 계산 단위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch06"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/perceptron"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/stationarity"
+    },
+    {
+     "@id": "lab:method/perceptron"
+    },
+    {
+     "@id": "lab:method/backpropagation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sigmoid"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RNN",
+     "@language": "ko"
+    },
+    {
+     "@value": "recurrent neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch09"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:method/transformer"
+    },
+    {
+     "@id": "lab:concept/attention"
+    },
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/hidden-state"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lstm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LSTM",
+     "@language": "ko"
+    },
+    {
+     "@value": "long short-term memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/representation-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/transformer",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "트랜스포머와 셀프 어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "transformer and self-attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RNN 없이 셀프 어텐션·멀티헤드 어텐션·포지셔널 인코딩·잔차 연결·층 정규화로 시퀀스를 처리하는 신경망 구조. 병렬 처리와 장거리 의존성에 강하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch11"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/transformer"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rag",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLM과 RAG",
+     "@language": "ko"
+    },
+    {
+     "@value": "large language models and retrieval-augmented generation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대규모 언어모델에 벡터 데이터베이스에서 검색한 관련 문서를 함께 넣어, 최신·조직 고유 정보를 근거로 답을 생성하게 하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rag"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/prompt-engineering"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/context-engineering"
+    },
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/ai-agent"
     }
    ]
   },
@@ -173,7 +454,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-3_scores_split.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -260,7 +541,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -315,7 +596,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -343,6 +624,11 @@
     },
     {
      "@id": "lab:metric/f1"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/test-set"
     }
    ]
   },
@@ -498,7 +784,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-6_golem_reward.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -517,6 +803,11 @@
     },
     {
      "@id": "lab:concept/concept-reward-table"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-based"
     }
    ]
   },
@@ -559,6 +850,56 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/learning-curve"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/perceptron",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "퍼셉트론",
+     "@language": "ko"
+    },
+    {
+     "@value": "Perceptron",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 입력에 가중치를 곱해 더하고 편향을 더한 뒤 시그모이드로 0~1 확률로 바꾸는 뉴런 하나.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/perceptron"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/mlp"
+    },
+    {
+     "@id": "lab:method/cnn"
+    },
+    {
+     "@id": "lab:method/backpropagation"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
     }
    ]
   },
@@ -609,10 +950,74 @@
    ],
    "lab:prerequisiteOf": [
     {
+     "@id": "lab:method/cnn"
+    },
+    {
      "@id": "lab:method/autoencoder"
     },
     {
      "@id": "lab:method/ensemble"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/backpropagation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역전파",
+     "@language": "ko"
+    },
+    {
+     "@value": "Backpropagation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출력의 오차를 누구 책임인가에 따라 거꾸로 나눠 주는 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch07"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/cnn"
     }
    ]
   },
@@ -674,7 +1079,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -684,6 +1089,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/rule-vs-ml"
+    },
+    {
+     "@id": "lab:concept/supervised-learning"
     }
    ],
    "lab:broader": [
@@ -715,6 +1123,40 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/activation-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -779,7 +1221,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-6_early_stop.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -789,6 +1231,9 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/generalization"
     }
    ],
    "lab:evaluatedBy": [
@@ -802,6 +1247,51 @@
    "lab:evaluatedOn": [
     {
      "@id": "lab:concept/validation-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch10"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/softmax"
+    },
+    {
+     "@id": "lab:concept/attention"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -876,7 +1366,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch01"
    },
    "lab:topic": [
     {
@@ -915,7 +1405,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch01"
    },
    "lab:topic": [
     {
@@ -923,6 +1413,14 @@
     },
     {
      "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/loss-function"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
     }
    ]
   },
@@ -947,11 +1445,22 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-3_step_size.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch03"
    },
    "lab:topic": [
     {
      "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/perceptron"
+    },
+    {
+     "@id": "lab:method/logistic-regression"
+    },
+    {
+     "@id": "lab:concept/learning-based"
     }
    ],
    "lab:prerequisiteOf": [
@@ -963,11 +1472,9 @@
     },
     {
      "@id": "lab:method/ridge-regression"
-    }
-   ],
-   "lab:partOf": [
+    },
     {
-     "@id": "lab:method/logistic-regression"
+     "@id": "lab:concept/generalization"
     }
    ],
    "lab:hasPart": [
@@ -1010,7 +1517,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-4_underfit.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -1084,6 +1591,58 @@
    }
   },
   {
+   "@id": "lab:method/cnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성곱 신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "Convolutional neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "좁은 영역만 보는 같은 계산을 모든 위치에 반복하고, 층이 올라갈수록 보는 범위가 넓어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch08"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/convolution"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/mlp"
+    },
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/data-augmentation"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/confusion-matrix",
    "@type": [
     "skos:Concept",
@@ -1140,6 +1699,40 @@
    ]
   },
   {
+   "@id": "lab:concept/residual-connection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잔차 연결",
+     "@language": "ko"
+    },
+    {
+     "@value": "Residual connection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "블록의 입력을 출력에 그대로 더하는 지름길. 기울기가 이 길로 줄지 않고 흐른다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/residual-connections"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/backpropagation"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/supervised-learning",
    "@type": [
     "skos:Concept",
@@ -1160,7 +1753,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-5_taught_or_found.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -1180,6 +1773,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/learning-paradigms"
+    },
+    {
+     "@id": "lab:concept/learning-based"
     }
    ]
   },
@@ -1204,7 +1800,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-5_taught_or_found.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -1224,6 +1820,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/learning-paradigms"
+    },
+    {
+     "@id": "lab:concept/learning-based"
     }
    ]
   },
@@ -1391,6 +1990,51 @@
    ]
   },
   {
+   "@id": "lab:method/adversarial-training",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적대적 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "Adversarial training",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "min 평균[max 손실(그림 + 변조)]",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    },
+    {
+     "@id": "lab:topic/data-augmentation"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:concept/adversarial-example"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/cnn"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/epoch",
    "@type": [
     "skos:Concept",
@@ -1462,6 +2106,40 @@
    ]
   },
   {
+   "@id": "lab:concept/deep-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "딥러닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층을 여러 겹 쌓은 신경망으로 데이터에서 단서를 스스로 찾아 배우는 방법. 머신러닝의 한 갈래.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/index.html#quests"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mlp"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/generalization",
    "@type": [
     "skos:Concept",
@@ -1482,7 +2160,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch04"
    },
    "lab:topic": [
     {
@@ -1492,11 +2170,24 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/python-data-structures"
+    },
+    {
+     "@id": "lab:concept/test-set"
     }
    ],
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/r2"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/memorization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-based"
     }
    ]
   },
@@ -1521,7 +2212,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-1_three_rooms.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch05"
    },
    "lab:topic": [
     {
@@ -1537,11 +2228,24 @@
     },
     {
      "@id": "lab:concept/train-validation-split"
+    },
+    {
+     "@id": "lab:concept/learning-based"
     }
    ],
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -1595,8 +2299,60 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-7_bad_records.html"
-   }
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/learning-based"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attention",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch11"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/attention-mechanism"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/transformer"
+    },
+    {
+     "@id": "lab:concept/accountability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
   },
   {
    "@id": "lab:concept/loss-landscape",
@@ -1729,11 +2485,63 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch04"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/baseline",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Baseline model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 모델과 비교할 단순한 출발 모델 (TF-IDF + 로지스틱 회귀)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/underfitting"
+    },
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
     }
    ]
   },
@@ -1787,7 +2595,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-7_rolling_ball.html"
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
    },
    "lab:topic": [
     {
@@ -1797,7 +2605,7 @@
      "@id": "lab:topic/momentum-adam"
     }
    ],
-   "lab:broader": [
+   "lab:partOf": [
     {
      "@id": "lab:method/gradient-descent"
     }
@@ -1853,6 +2661,40 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ai-agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "AI agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계획·행동·확인을 되풀이하며 여러 단계 일을 하는 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -1937,9 +2779,23 @@
      "@language": "ko"
     }
    ],
+   "skos:definition": {
+    "@value": "측정기 하나 대신 여러 측정기로 함께 재는 평가.",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-7_many_meters.html"
-   }
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ]
   },
   {
    "@id": "lab:method/spot-check",
@@ -2083,6 +2939,171 @@
    }
   },
   {
+   "@id": "lab:concept/accountability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "책임",
+     "@language": "ko"
+    },
+    {
+     "@value": "accountability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기계에 일을 맡기되 결과에 대한 책임은 사람이 놓지 않는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/debiasing-projection",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "편향 방향 빼기",
+     "@language": "ko"
+    },
+    {
+     "@value": "debiasing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "치우친 방향을 찾아 덜어 내는 완화 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/fairness"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fact-checking",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사실 확인(출처 대조)",
+     "@language": "ko"
+    },
+    {
+     "@value": "fact-checking",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출처를 찾아 대조하고 판정을 표시하는 절차.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/attention"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/defense-in-depth",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다층 방어",
+     "@language": "ko"
+    },
+    {
+     "@value": "defense in depth",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 방어를 겹쳐 하나가 뚫려도 막기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#seals"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/accountability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/testing-the-machine",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기계를 시험할 줄 아는 자",
+     "@language": "ko"
+    },
+    {
+     "@value": "one who can test the machine",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기계를 믿는 자가 아니라, 숫자로 재 보고 정직하게 시험하고 모르면 모른다고 하는 자를 마법사로 부르는 이 연대기의 마지막 칭호.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/epilogue.html#final"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/policy",
    "@type": [
     "skos:Concept",
@@ -2127,50 +3148,6 @@
     },
     {
      "@id": "lab:concept/state-action-reward"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/rag",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM과 RAG",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language models and retrieval-augmented generation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대규모 언어모델에 벡터 데이터베이스에서 검색한 관련 문서를 함께 넣어, 최신·조직 고유 정보를 근거로 답을 생성하게 하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rag"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/context-engineering"
     }
    ]
   },
@@ -4160,6 +5137,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn"
     }
    ]
   },
@@ -7727,42 +8709,10 @@
     {
      "@id": "lab:concept/context-window"
     }
-   ]
-  },
-  {
-   "@id": "lab:concept/embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "embedding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
-    }
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:concept/softmax"
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -15089,6 +16039,9 @@
     },
     {
      "@id": "lab:topic/expectation-variance"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
     }
    ],
    "lab:prerequisiteOf": [
@@ -15215,6 +16168,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/single-neuron"
+    },
+    {
+     "@id": "lab:method/perceptron"
     },
     {
      "@id": "lab:method/logistic-regression"
@@ -19201,6 +20157,11 @@
     {
      "@id": "lab:method/mlp"
     }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/baseline"
+    }
    ]
   },
   {
@@ -19234,6 +20195,11 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/mape"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/baseline"
     }
    ]
   },
@@ -20817,6 +21783,11 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/deep-learning"
     }
    ]
   },
@@ -30303,35 +31274,6 @@
    ]
   },
   {
-   "@id": "lab:concept/attention",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/generative-ai-prompt-strategy/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/attention-mechanism"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/smart-manufacturing",
    "@type": [
     "skos:Concept",
@@ -34893,53 +35835,6 @@
    ]
   },
   {
-   "@id": "lab:method/backpropagation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역전파",
-     "@language": "ko"
-    },
-    {
-     "@value": "Backpropagation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "출력의 오차를 누구 책임인가에 따라 거꾸로 나눠 주는 계산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/gradient"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/single-neuron",
    "@type": [
     "skos:Concept",
@@ -35000,6 +35895,9 @@
     }
    ],
    "lab:partOf": [
+    {
+     "@id": "lab:method/perceptron"
+    },
     {
      "@id": "lab:concept/parameter"
     }
@@ -35216,6 +36114,11 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/baseline"
     }
    ]
   },
@@ -37831,6 +38734,11 @@
     {
      "@id": "lab:concept/adversarial-example"
     }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adversarial-training"
+    }
    ]
   },
   {
@@ -38482,48 +39390,6 @@
    "lab:appliesIn": [
     {
      "@id": "lab:method/ks-statistical-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lstm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSTM",
-     "@language": "ko"
-    },
-    {
-     "@value": "long short-term memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_04_adversarial_finance_attack/01_adversarial_finance.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/representation-learning"
     }
    ]
   },
