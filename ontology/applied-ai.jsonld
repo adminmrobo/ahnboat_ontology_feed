@@ -12,6 +12,2067 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/loss-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 손실 함수의 0·log 0",
+     "@language": "ko"
+    },
+    {
+     "@value": "0·log 0 in loss functions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI 손실 함수의 0 · log 0처럼 다가갈 때의 값을 다루는 곳에서 이 극한 개념이 쓰인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/backpropagation"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/loss-landscape"
+    },
+    {
+     "@id": "lab:method/l2-regularization"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/learning-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 나무의 예측을 반영하는 배수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-3_step_size.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/learning-rate-schedule"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-boosting-regression"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/q-learning-selfplay"
+    },
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:concept/batch-size"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-validation-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습·검증·시험 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train/validation/test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고르기는 검증으로, 자랑은 시험으로 한 번만.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-3_scores_split.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    },
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/train-accuracy"
+    },
+    {
+     "@id": "lab:metric/validation-accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:method/data-split"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:method/data-augmentation"
+    },
+    {
+     "@id": "lab:method/train-test-split"
+    },
+    {
+     "@id": "lab:method/l2-regularization"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 불량 중 잡은 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/macro-f1"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pseudonymization"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/precision",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Precision",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량이라 한 것 중 진짜 불량의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-4_missed_wrong.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/macro-f1"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/decision-threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분류 임계값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decision threshold",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량 확률이 이 값 이상이면 불량으로 판정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-5_design_choice.html"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/recall"
+    },
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cost-sensitive-decision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/grid-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "격자 탐색",
+     "@language": "ko"
+    },
+    {
+     "@value": "grid search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-1_no_map.html"
+   },
+   "lab:solves": [
+    {
+     "@id": "lab:concept/objective-function"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/curse-of-dimensionality"
+    }
+   ],
+   "lab:raises": [
+    {
+     "@id": "lab:concept/flat-optimum"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 절대 오차(MAE)",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|실제 − 예측|의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mse-loss"
+    },
+    {
+     "@id": "lab:metric/rmse"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동을 해 보고 점수(보상)를 받으며 더 좋은 행동을 익히는 학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-6_golem_reward.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/rl"
+    },
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/exploration-exploitation"
+    },
+    {
+     "@id": "lab:concept/concept-reward-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/exploration-exploitation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "탐험과 활용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Exploration vs exploitation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-6_golem_reward.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/rl"
+    },
+    {
+     "@id": "lab:topic/exploration"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/epsilon-greedy"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-curve"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/mlp",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다층 퍼셉트론",
+     "@language": "ko"
+    },
+    {
+     "@value": "Multilayer perceptron",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력과 출력 사이에 은닉층을 끼워 굽거나 띠 모양인 경계도 만드는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-1_one_lap.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mlp"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-accuracy"
+    },
+    {
+     "@id": "lab:metric/train-accuracy"
+    },
+    {
+     "@id": "lab:metric/accuracy"
+    },
+    {
+     "@id": "lab:metric/r2"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    },
+    {
+     "@id": "lab:method/ensemble"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특징",
+     "@language": "ko"
+    },
+    {
+     "@value": "feature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이와 무게 같은 변수에서 분류에 쓸 단서로 뽑아낸 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/feature-engineering"
+    },
+    {
+     "@id": "lab:method/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/knn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "k-NN",
+     "@language": "ko"
+    },
+    {
+     "@value": "k-nearest neighbors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/rule-vs-ml"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/supervised"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/loo-accuracy"
+    },
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/svm"
+    },
+    {
+     "@id": "lab:method/decision-tree"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-2_slope.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/early-stopping",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조기 종료",
+     "@language": "ko"
+    },
+    {
+     "@value": "Early stopping",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "검증 손실이 다시 오르기 전에 학습을 멈추는 방법",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-6_early_stop.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/early-stopping"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/parameter",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파라미터",
+     "@language": "ko"
+    },
+    {
+     "@value": "parameter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습으로 정해지는 값(계수·가중치). ①층위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-1_no_map.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/discrete-distributions"
+    },
+    {
+     "@id": "lab:topic/unbiasedness"
+    },
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/single-neuron"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:distribution/binomial"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rule-based",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규칙 기반",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rule-based system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/learning-based"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/learning-based",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습 기반",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning-based system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예시와 결과만 주고 예상이 틀린 만큼 가중치를 고쳐 규칙을 스스로 찾게 하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    },
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gradient-descent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경사하강법",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gradient descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-3_step_size.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/backpropagation"
+    },
+    {
+     "@id": "lab:method/minibatch-sgd"
+    },
+    {
+     "@id": "lab:method/ridge-regression"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:hasPart": [
+    {
+     "@id": "lab:concept/learning-rate"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/mse"
+    },
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/underfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과소적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Underfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 점수도 낮은 상태. 모델이 너무 단순하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-4_underfit.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-accuracy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/validation-accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation accuracy",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/train-accuracy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/train-accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "훈련 정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training accuracy",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-1_one_lap.html"
+   }
+  },
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-3_lying_accuracy.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/validation-accuracy"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/churn-demo"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/precision-recall"
+    },
+    {
+     "@id": "lab:metric/roc-auc"
+    },
+    {
+     "@id": "lab:concept/recall"
+    },
+    {
+     "@id": "lab:concept/specificity"
+    },
+    {
+     "@id": "lab:concept/multimodal-fusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/supervised-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "supervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 붙인 이름표(정답)를 맞히도록 배우는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-5_taught_or_found.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/unsupervised-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-paradigms"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/unsupervised-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "unsupervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 없이 데이터를 묶거나 패턴을 찾는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-5_taught_or_found.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/learning-paradigms"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/k-means",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "k-평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "k-means",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "k개 중심을 두고, 가까운 중심으로 묶고 중심을 평균으로 옮기기를 되풀이하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-5_taught_or_found.html"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/unsupervised-learning"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/local-minimum"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/outlier",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외톨이",
+     "@language": "ko"
+    },
+    {
+     "@value": "outlier",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 데이터와 멀리 떨어진 데이터. 묶음 하나를 혼자 차지하기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-4_big_small_mistakes.html"
+   }
+  },
+  {
+   "@id": "lab:method/data-augmentation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 늘리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "data augmentation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원본을 조금 옮기고 뒤집고 밝기를 바꿔 그림을 늘린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-8_more_records.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-augmentation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/q-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Q-러닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "Q-learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상태-행동 가치 Q를 보상으로 고쳐 가는 강화학습 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-6_golem_reward.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/q-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/reinforcement-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cross-entropy-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손실(교차 엔트로피)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cross-entropy loss",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답에 준 확률이 낮을수록 커지는 벌점. L = −Σ y log ŷ.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-3_distance_confidence.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    },
+    {
+     "@id": "lab:concept/loss"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/epoch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에포크",
+     "@language": "ko"
+    },
+    {
+     "@value": "epoch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 데이터 전체를 한 번 다 보기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-1_one_lap.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    },
+    {
+     "@id": "lab:method/early-stopping"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/mse",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MSE",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean squared error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 제곱 오차. 큰 오차에 민감.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-4_big_small_mistakes.html"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/generalization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일반화와 과대적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "generalization and overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처음 보는 데이터에서도 잘 맞히는 능력(일반화). 학습 데이터만 잘 맞히고 새 데이터에 약하면 과대적합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/python-data-structures"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/test-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시험 세트",
+     "@language": "ko"
+    },
+    {
+     "@value": "test set",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않고 최종 성능 평가에만 쓰는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-1_three_rooms.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/label",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라벨",
+     "@language": "ko"
+    },
+    {
+     "@value": "label",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 맞혀야 할 정답. 분류에서는 0/1 등 숫자로 바꿔 씀.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-3_show_records.html"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/data-quality",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 품질 차원과 표준화",
+     "@language": "ko"
+    },
+    {
+     "@value": "data quality dimensions and standardization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "완전성·유효성·일관성·유일성·정확성 등으로 데이터 품질을 진단하고, 용어·형식·코드를 표준화해 관리하는 체계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-7_bad_records.html"
+   }
+  },
+  {
+   "@id": "lab:concept/loss-landscape",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오차 지형",
+     "@language": "ko"
+    },
+    {
+     "@value": "Loss landscape",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치를 바닥 좌표로, 오차를 높이로 세운 그림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-1_no_map.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    },
+    {
+     "@id": "lab:topic/unconstrained-optimization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/l2-regularization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "L2 규제",
+     "@language": "ko"
+    },
+    {
+     "@value": "L2 regularization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치가 커질수록 손실에 벌점을 더해 곡선을 매끄럽게 만드는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-7_discipline.html"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/complete-separation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/minibatch-sgd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미니배치 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mini-batch training",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 데이터를 묶음(배치)으로 나눠 묶음마다 한 걸음씩 고치는 학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-8_handful.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/full-fine-tuning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/epoch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memorization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외우기",
+     "@language": "ko"
+    },
+    {
+     "@value": "memorization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공통 구조로 묶지 않고 사실을 하나하나 저장하는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reward-design",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보상 설계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reward design",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보상 바꿔 보기와 일반화",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-6_golem_reward.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reward"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/momentum",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추세 추종 (승자 묶음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "momentum portfolio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 많이 오른 종목 묶음을 사는 전략.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-7_rolling_ball.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/model",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "알고리즘이 데이터에서 찾아낸 규칙 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-4_record_verdict.html"
+   }
+  },
+  {
+   "@id": "lab:concept/false-positive",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오경보",
+     "@language": "ko"
+    },
+    {
+     "@value": "False positive",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양품을 불량으로 잘못 판정한 경우. 재현율과 맞바꾸는 비용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-5_design_choice.html"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/technomagia-fruit",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성 과일 데이터(시드 101)",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch01/1-1_rule_scroll.html"
+   }
+  },
+  {
+   "@id": "lab:concept/false-negative",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 음성",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-5_design_choice.html"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/false-positive"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cost-sensitive-decision",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 민감 판단",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-5_design_choice.html"
+   }
+  },
+  {
+   "@id": "lab:concept/proxy-metric",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대리 지표",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-6_metric_gaming.html"
+   }
+  },
+  {
+   "@id": "lab:method/multiple-metrics",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다중 지표 평가",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-7_many_meters.html"
+   }
+  },
+  {
+   "@id": "lab:method/spot-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 검사",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-7_many_meters.html"
+   }
+  },
+  {
+   "@id": "lab:concept/global-minimum",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전역 최솟값",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-6_false_bottom.html"
+   }
+  },
+  {
+   "@id": "lab:method/random-restarts",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다중 시작점",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-6_false_bottom.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/technomagia-twin-valley",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "두 골짜기 설명용 지형",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-6_false_bottom.html"
+   }
+  },
+  {
+   "@id": "lab:concept/model-complexity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 복잡도",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-5_complexity.html"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/overfitting"
+    },
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bias-variance-tradeoff",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "편향-분산 균형",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-5_complexity.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/patience",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "참을성(patience)",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-6_early_stop.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/technomagia-clinic",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성 불균형 진료 기록",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch05/5-3_lying_accuracy.html"
+   }
+  },
+  {
    "@id": "lab:concept/policy",
    "@type": [
     "skos:Concept",
@@ -2311,60 +4372,6 @@
    ]
   },
   {
-   "@id": "lab:concept/learning-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Learning rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 나무의 예측을 반영하는 배수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/learning-rate-schedule"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-boosting-regression"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/q-learning-selfplay"
-    },
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:concept/batch-size"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/rmse",
    "@type": [
     "skos:Concept",
@@ -2424,110 +4431,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/train-validation-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습·검증·시험 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train/validation/test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고르기는 검증으로, 자랑은 시험으로 한 번만.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    },
-    {
-     "@id": "lab:metric/validation-loss"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:method/data-split"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    },
-    {
-     "@id": "lab:method/train-test-split"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/train-validation-split"
     }
    ]
   },
@@ -2700,142 +4603,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:method/train-test-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 불량 중 잡은 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/precision"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/macro-f1"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/pseudonymization"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/precision",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Precision",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "불량이라 한 것 중 진짜 불량의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/macro-f1"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-threshold",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분류 임계값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision threshold",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "불량 확률이 이 값 이상이면 불량으로 판정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/recall"
     }
    ]
   },
@@ -3728,50 +5495,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
    }
-  },
-  {
-   "@id": "lab:method/grid-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "격자 탐색",
-     "@language": "ko"
-    },
-    {
-     "@value": "grid search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/objective-function"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/curse-of-dimensionality"
-    }
-   ],
-   "lab:raises": [
-    {
-     "@id": "lab:concept/flat-optimum"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ]
   },
   {
    "@id": "lab:method/slsqp",
@@ -4882,6 +6605,9 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/mae"
+    },
+    {
+     "@id": "lab:metric/mse"
     }
    ],
    "lab:prerequisiteOf": [
@@ -4906,6 +6632,11 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/single-neuron"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -5122,48 +6853,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv2"
    }
-  },
-  {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 절대 오차(MAE)",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "|실제 − 예측|의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mse-loss"
-    },
-    {
-     "@id": "lab:metric/rmse"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ]
   },
   {
    "@id": "lab:term/kiln",
@@ -6068,40 +7757,6 @@
    ]
   },
   {
-   "@id": "lab:concept/rule-based",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "규칙 기반",
-     "@language": "ko"
-    },
-    {
-     "@value": "Rule-based system",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rule-vs-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/context-engineering",
    "@type": [
     "skos:Concept",
@@ -6234,91 +7889,6 @@
    ]
   },
   {
-   "@id": "lab:concept/reinforcement-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강화학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "reinforcement learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "행동을 해 보고 점수(보상)를 받으며 더 좋은 행동을 익히는 학습.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch6_rl.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/rl"
-    },
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/exploration-exploitation"
-    },
-    {
-     "@id": "lab:concept/concept-reward-table"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/exploration-exploitation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "탐험과 활용",
-     "@language": "ko"
-    },
-    {
-     "@value": "Exploration vs exploitation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아는 것을 쓸지, 덜 알려진 것을 해 볼지의 줄다리기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch9_general.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/rl"
-    },
-    {
-     "@id": "lab:topic/exploration"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/epsilon-greedy"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/learning-curve"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/mlp",
    "@type": [
     "skos:Concept",
@@ -6381,145 +7951,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/waveform"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch5_voice.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/churn-demo"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/precision-recall"
-    },
-    {
-     "@id": "lab:metric/roc-auc"
-    },
-    {
-     "@id": "lab:concept/recall"
-    },
-    {
-     "@id": "lab:concept/specificity"
-    },
-    {
-     "@id": "lab:concept/multimodal-fusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/supervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지도 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "supervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람이 붙인 이름표(정답)를 맞히도록 배우는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch6_rl.html#s0"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/unsupervised-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/learning-paradigms"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/unsupervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비지도 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "unsupervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 없이 데이터를 묶거나 패턴을 찾는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch6_rl.html#s0"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/learning-paradigms"
     }
    ]
   },
@@ -6739,35 +8170,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/average-reward-model-selection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/reward-design",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상 설계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Reward design",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "보상 바꿔 보기와 일반화",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch9_general.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
     }
    ]
   },
@@ -12666,40 +14068,6 @@
    ]
   },
   {
-   "@id": "lab:concept/feature",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특징",
-     "@language": "ko"
-    },
-    {
-     "@value": "feature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "길이와 무게 같은 변수에서 분류에 쓸 단서로 뽑아낸 값이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/catch_phishing/ch2_clues.html#dict"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/feature-engineering"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/z-score",
    "@type": [
     "skos:Concept",
@@ -13803,71 +15171,6 @@
    "lab:evaluatedOn": [
     {
      "@id": "lab:dataset/fish-3class"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/knn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "k-NN",
-     "@language": "ko"
-    },
-    {
-     "@value": "k-nearest neighbors",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/index.html#weeks"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rule-vs-ml"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/supervised"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/loo-accuracy"
-    },
-    {
-     "@id": "lab:concept/cross-entropy-loss"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/svm"
-    },
-    {
-     "@id": "lab:method/decision-tree"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/logistic-regression"
     }
    ]
   },
@@ -15680,6 +16983,11 @@
     {
      "@id": "lab:concept/reidentification"
     }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/data-quality"
+    }
    ]
   },
   {
@@ -16273,6 +17581,11 @@
     },
     {
      "@id": "lab:metric/spearman"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
     }
    ]
   },
@@ -17870,6 +19183,9 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -24836,6 +26152,11 @@
     {
      "@id": "lab:method/q-learning-selfplay"
     }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/q-learning"
+    }
    ]
   },
   {
@@ -25347,6 +26668,11 @@
    "lab:solves": [
     {
      "@id": "lab:concept/multi-armed-bandit"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/q-learning"
     }
    ]
   },
@@ -33580,6 +34906,11 @@
      "@id": "lab:topic/backpropagation"
     }
    ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
    "lab:solves": [
     {
      "@id": "lab:concept/gradient"
@@ -33661,46 +34992,6 @@
    ]
   },
   {
-   "@id": "lab:concept/gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/gradient"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/adam",
    "@type": [
     "skos:Concept",
@@ -33734,50 +35025,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/early-stopping",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조기 종료",
-     "@language": "ko"
     },
     {
-     "@value": "Early stopping",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "검증 손실이 다시 오르기 전에 학습을 멈추는 방법",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w8"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/early-stopping"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:concept/validation-set"
+     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -33815,56 +35065,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/anomaly-detection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/parameter",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파라미터",
-     "@language": "ko"
-    },
-    {
-     "@value": "parameter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습으로 정해지는 값(계수·가중치). ①층위.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/discrete-distributions"
-    },
-    {
-     "@id": "lab:topic/unbiasedness"
-    },
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/single-neuron"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:distribution/binomial"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/hyperparameter"
     }
    ]
   },
@@ -33931,66 +35131,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/parameter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gradient-descent",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경사하강법",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/backpropagation"
-    },
-    {
-     "@id": "lab:method/minibatch-sgd"
-    },
-    {
-     "@id": "lab:method/ridge-regression"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ],
-   "lab:hasPart": [
-    {
-     "@id": "lab:concept/learning-rate"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/gradient"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/adam"
     }
    ]
   },
@@ -34187,87 +35327,6 @@
    ]
   },
   {
-   "@id": "lab:concept/cross-entropy-loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손실(교차 엔트로피)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cross-entropy loss",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답에 준 확률이 낮을수록 커지는 벌점. L = −Σ y log ŷ.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/loss-function"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/loss"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/epoch",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에포크",
-     "@language": "ko"
-    },
-    {
-     "@value": "epoch",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "훈련 데이터 전체를 한 번 다 보기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w8"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sgd-minibatch"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/hyperparameter"
-    },
-    {
-     "@id": "lab:method/early-stopping"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/batch-size",
    "@type": [
     "skos:Concept",
@@ -34447,45 +35506,6 @@
    ]
   },
   {
-   "@id": "lab:concept/test-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험 세트",
-     "@language": "ko"
-    },
-    {
-     "@value": "test set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않고 최종 성능 평가에만 쓰는 데이터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#ship"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/validation",
    "@type": [
     "skos:Concept",
@@ -34655,35 +35675,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/blast.html#sep"
    }
-  },
-  {
-   "@id": "lab:method/l2-regularization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "L2 규제",
-     "@language": "ko"
-    },
-    {
-     "@value": "L2 regularization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치가 커질수록 손실에 벌점을 더해 곡선을 매끄럽게 만드는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/blast.html#sep"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/complete-separation"
-    }
-   ]
   },
   {
    "@id": "lab:method/firth-correction",
@@ -34922,45 +35913,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:method/backpropagation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/minibatch-sgd",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "미니배치 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mini-batch training",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "훈련 데이터를 묶음(배치)으로 나눠 묶음마다 한 걸음씩 고치는 학습.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w8"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sgd-minibatch"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/full-fine-tuning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/gradient-descent"
     }
    ]
   },

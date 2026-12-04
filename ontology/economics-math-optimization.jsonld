@@ -12,6 +12,592 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/great-circle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대원 (공 위의 최단 길)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Great circle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지구 중심을 지나는 평면으로 자른 가장 큰 원. 그 호가 공 위의 최단 길(측지선)이다. 서울→클리퍼턴 12,115 km.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rhumb-line",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "항정선 (해도 위 직선)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rhumb line",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메르카토르 해도 위 직선. 방위가 일정하지만 최단은 아니다. 서울→뉴욕에서 대원보다 24% 길다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/great-circle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/parallel-postulate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평행선 공준",
+     "@language": "ko"
+    },
+    {
+     "@value": "Parallel postulate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직선 밖 한 점을 지나 만나지 않는 직선은 하나뿐이라는 유클리드의 다섯째 약속. 공 위에서는 평행선이 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/spherical-law-of-cosines",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "구면 코사인 법칙 (항해 삼각형)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spherical law of cosines",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "cos a = cos b cos c + sin b sin c cos A. 북극·두 지점의 삼각형으로 위도·경도에서 거리를 구한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/spherical-excess"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/spherical-excess",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "넘친 각 (구면 과잉)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spherical excess",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공 위 삼각형 각의 합 − 180°. 넓이 = 넘친 각(라디안) × R². 세 섬 삼각형은 59.9°.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/gaussian-curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaussian-curvature",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가우스 곡률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gaussian curvature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "굽은 정도와 방향. 공 K>0, 평면 0, 말안장 K<0. 원 둘레를 2πr과 비교해 표면 안에서 잰다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/theorema-egregium",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "놀라운 정리 (내재적 곡률)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Theorema Egregium",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곡률은 표면 안의 길이 측정만으로 정해진다(가우스 1827).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s4"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/gaussian-curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tangent-plane",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "접평면",
+     "@language": "ko"
+    },
+    {
+     "@value": "Tangent plane",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곡면의 한 점에 댄 평평한 판. 그 위의 화살표가 방향과 거리를 나타낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tangent-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/log-exp-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로그 사상·지수 사상",
+     "@language": "ko"
+    },
+    {
+     "@value": "Logarithmic and exponential maps",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점 ↔ 접평면 화살표를 서로 바꾸는 짝. 본부에서 펼친 지도(정거 방위 도법)가 로그 사상이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/tangent-plane"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/riemannian-gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/parallel-transport-holonomy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평행 이동과 한 바퀴 어긋남",
+     "@language": "ko"
+    },
+    {
+     "@value": "Parallel transport and holonomy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "화살표를 돌리지 않고 세 섬 둘레를 옮기면 59.9° 돌아온다. 넘친 각과 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/parallel-transport"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/spherical-excess"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/riemannian-gradient-descent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "리만 경사하강",
+     "@language": "ko"
+    },
+    {
+     "@value": "Riemannian gradient descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "로그 사상 화살표의 평균 방향으로 지수 사상(리트랙션)을 따라 걷는 최적화.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/frechet-mean"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/frechet-mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지구 위 평균 (프레셰 평균)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fréchet (Karcher) mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거리 제곱 합이 가장 작은 곡면 위의 점. 세 섬은 남위 64.92°, 서경 61.74°, 비용 139.0.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
+   }
+  },
+  {
+   "@id": "lab:concept/matrix-manifolds",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행렬 다양체 (슈티펠·그라스만·SPD)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Matrix manifolds",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직교·길이·양의 정부호 조건을 만족하는 행렬들이 이루는 굽은 공간. 주성분 분석·뇌파 분류에 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/manifold"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/poincare-disk",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "푸앵카레 원판",
+     "@language": "ko"
+    },
+    {
+     "@value": "Poincaré disk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쌍곡 공간을 원판 하나에 그린 지도. 가장자리까지 거리가 끝이 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/poincare-embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "푸앵카레 임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "Poincaré embeddings",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계층(나무) 데이터를 쌍곡 공간에 넣어 적은 차원으로 표현하는 방법(Nickel·Kiela 2017).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/poincare-disk"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hyperboloid-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로런츠(쌍곡면) 모형",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hyperboloid (Lorentz) model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쌍곡 공간을 3차원 좌표의 쌍곡면 z² − x² − y² = 1 위에 놓는 방법. 거리는 cosh d = z₁z₂ − x₁x₂ − y₁y₂.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/non-euclidean-geometry"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/poincare-disk"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/antipodal-points",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정반대편 두 점 (대척점)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Antipodal points",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지구 중심을 사이에 둔 두 점. 이을 수 있는 대원이 무수히 많아 최단 길이 하나로 정해지지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#route"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/great-circle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/geodesic-circle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "굽은 면 위의 원 (측지 원)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Geodesic circle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 점에서 같은 최단 거리에 있는 점들. 공에서는 둘레·넓이가 평면보다 작고, 말안장에서는 크다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#search"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curvature"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/gaussian-curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/step-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보폭 (학습률)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Step size (learning rate)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 걸음에 얼마나 움직일지 정하는 값. 작으면 느리고, 2를 넘기면 비행선이 자리를 찾지 못하고 흔들린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#relay"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/riemannian-gradient-descent"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/diagnosis",
    "@type": [
     "skos:Concept",
@@ -10929,6 +11515,11 @@
     },
     {
      "@id": "lab:topic/unconstrained-optimization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/gradient"
     }
    ]
   },
@@ -21993,6 +22584,11 @@
     {
      "@id": "lab:concept/validation-set"
     }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
    ]
   },
   {
@@ -22075,6 +22671,11 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/full-data-loss"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/epoch"
     }
    ]
   },
@@ -28377,495 +28978,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/vector_db_lab/index.html#data"
    }
-  },
-  {
-   "@id": "lab:concept/great-circle",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대원 (공 위의 최단 길)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Great circle",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지구 중심을 지나는 평면으로 자른 가장 큰 원. 그 호가 공 위의 최단 길(측지선)이다. 서울→클리퍼턴 12,115 km.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/geodesics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rhumb-line",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "항정선 (해도 위 직선)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Rhumb line",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메르카토르 해도 위 직선. 방위가 일정하지만 최단은 아니다. 서울→뉴욕에서 대원보다 24% 길다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/great-circle"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/parallel-postulate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평행선 공준",
-     "@language": "ko"
-    },
-    {
-     "@value": "Parallel postulate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "직선 밖 한 점을 지나 만나지 않는 직선은 하나뿐이라는 유클리드의 다섯째 약속. 공 위에서는 평행선이 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/non-euclidean-geometry"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/spherical-law-of-cosines",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "구면 코사인 법칙 (항해 삼각형)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Spherical law of cosines",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "cos a = cos b cos c + sin b sin c cos A. 북극·두 지점의 삼각형으로 위도·경도에서 거리를 구한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distance-angle"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/spherical-excess"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/spherical-excess",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "넘친 각 (구면 과잉)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Spherical excess",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공 위 삼각형 각의 합 − 180°. 넓이 = 넘친 각(라디안) × R². 세 섬 삼각형은 59.9°.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/gaussian-curvature"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gaussian-curvature",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가우스 곡률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gaussian curvature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "굽은 정도와 방향. 공 K>0, 평면 0, 말안장 K<0. 원 둘레를 2πr과 비교해 표면 안에서 잰다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/curvature"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/theorema-egregium",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "놀라운 정리 (내재적 곡률)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Theorema Egregium",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "곡률은 표면 안의 길이 측정만으로 정해진다(가우스 1827).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s4"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/gaussian-curvature"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tangent-plane",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "접평면",
-     "@language": "ko"
-    },
-    {
-     "@value": "Tangent plane",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "곡면의 한 점에 댄 평평한 판. 그 위의 화살표가 방향과 거리를 나타낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tangent-space"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/log-exp-map",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로그 사상·지수 사상",
-     "@language": "ko"
-    },
-    {
-     "@value": "Logarithmic and exponential maps",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점 ↔ 접평면 화살표를 서로 바꾸는 짝. 본부에서 펼친 지도(정거 방위 도법)가 로그 사상이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/tangent-plane"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/riemannian-gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/parallel-transport-holonomy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평행 이동과 한 바퀴 어긋남",
-     "@language": "ko"
-    },
-    {
-     "@value": "Parallel transport and holonomy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "화살표를 돌리지 않고 세 섬 둘레를 옮기면 59.9° 돌아온다. 넘친 각과 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/parallel-transport"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/spherical-excess"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/riemannian-gradient-descent",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "리만 경사하강",
-     "@language": "ko"
-    },
-    {
-     "@value": "Riemannian gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "로그 사상 화살표의 평균 방향으로 지수 사상(리트랙션)을 따라 걷는 최적화.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/frechet-mean"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/frechet-mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지구 위 평균 (프레셰 평균)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fréchet (Karcher) mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거리 제곱 합이 가장 작은 곡면 위의 점. 세 섬은 남위 64.92°, 서경 61.74°, 비용 139.0.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
-   }
-  },
-  {
-   "@id": "lab:concept/matrix-manifolds",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "행렬 다양체 (슈티펠·그라스만·SPD)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Matrix manifolds",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "직교·길이·양의 정부호 조건을 만족하는 행렬들이 이루는 굽은 공간. 주성분 분석·뇌파 분류에 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/manifold"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/poincare-disk",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "푸앵카레 원판",
-     "@language": "ko"
-    },
-    {
-     "@value": "Poincaré disk",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "쌍곡 공간을 원판 하나에 그린 지도. 가장자리까지 거리가 끝이 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/non-euclidean-geometry"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/poincare-embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "푸앵카레 임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "Poincaré embeddings",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계층(나무) 데이터를 쌍곡 공간에 넣어 적은 차원으로 표현하는 방법(Nickel·Kiela 2017).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/poincare-disk"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hyperboloid-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로런츠(쌍곡면) 모형",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hyperboloid (Lorentz) model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "쌍곡 공간을 3차원 좌표의 쌍곡면 z² − x² − y² = 1 위에 놓는 방법. 거리는 cosh d = z₁z₂ − x₁x₂ − y₁y₂.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/curved_space_lab/index.html#s7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/non-euclidean-geometry"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/poincare-disk"
-    }
-   ]
   },
   {
    "@id": "lab:concept/token",
@@ -46993,6 +47105,9 @@
     },
     {
      "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/loss-landscape"
     }
    ]
   },
