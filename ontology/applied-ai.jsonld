@@ -3104,6 +3104,4047 @@
    ]
   },
   {
+   "@id": "lab:concept/pseudonymization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가명처리·익명화",
+     "@language": "ko"
+    },
+    {
+     "@value": "pseudonymization and anonymization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "식별자 제거, 일반화, 마스킹, 해시·토큰화 등으로 개인을 알아볼 수 없게 처리하는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    }
+   ],
+   "lab:governedBy": [
+    {
+     "@id": "lab:standard/pipa-2020"
+    },
+    {
+     "@id": "lab:standard/gdpr"
+    },
+    {
+     "@id": "lab:standard/ccpa"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "crime:reidentification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/real-vs-mock-values",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실제 값과 모의값의 구분",
+     "@language": "ko"
+    },
+    {
+     "@value": "Real values versus mock values",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실험마다 실제 출처가 있는 값과 설명용 가상 수치(모의값)를 나눠 적는 원칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/in-browser-reproducibility"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/in-browser-reproducibility",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "브라우저 안 재현",
+     "@language": "ko"
+    },
+    {
+     "@value": "In-browser reproducibility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실험은 외부 라이브러리 없이 assets/lk.js 한 파일로 브라우저 안에서 돌고, scripts/build.py로 content/*.md에서 모든 HTML을 다시 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/chapter-kg",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "편별 지식 색인 data/kg.json",
+     "@language": "ko"
+    },
+    {
+     "@value": "Per-chapter knowledge index",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "편별 지식 색인을 담은 데이터 파일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/in-browser-reproducibility"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:dataset/backbone-crypt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/backbone-crypt",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "암호학 분야 팩 초안 data/backbone_crypt.json",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cryptography domain pack draft",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "암호학 분야 팩 초안 파일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/in-browser-reproducibility"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:password-hashing",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비밀번호 해싱",
+     "@language": "ko"
+    },
+    {
+     "@value": "Password hashing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "해시 방식별 GPU 속도로 비밀번호를 다 맞춰 보는 시간을 어림하는 1장 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer2-identity-gateway"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "crime:identity-verification"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "crime:expected-utility-crime"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/rehash-on-login"
+    }
+   ],
+   "lab:governedBy": [
+    {
+     "@id": "lab:standard/pipc-notice-art7"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:slow-hash",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "느린 해시",
+     "@language": "ko"
+    },
+    {
+     "@value": "Slow hash",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "bcrypt 비용을 1 올리면 계산이 2배가 되어 비용 12는 비용 5의 1/128 속도가 되는 해시.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "crypt:password-hashing"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "crime:expected-utility-crime"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:salt",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "솔트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Salt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1장 산점도에서 회원 16명의 해시 좌표를 흩어 놓는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "crypt:password-hashing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/birthday-problem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "생일 문제",
+     "@language": "ko"
+    },
+    {
+     "@value": "Birthday problem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뽑을 수 있는 소수가 줄 때 겹칠 확률을 1−e^(−M²/2P)로 근사하는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:factoring-records",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인수분해 기록",
+     "@language": "ko"
+    },
+    {
+     "@value": "Factoring records",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RSA-250(829비트)·RSA-260(862비트)·RSA-896(896비트) 같은 공개 인수분해 기록.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/public-factoring-record"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:pqc-standards",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "양자내성 표준",
+     "@language": "ko"
+    },
+    {
+     "@value": "Post-quantum standards",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "FIPS 204(ML-DSA)·FIPS 205(SLH-DSA)처럼 서명 크기가 기존보다 훨씬 큰 양자내성 표준.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer3-institutions-market"
+    }
+   ],
+   "lab:equivalentTo": [
+    {
+     "@id": "crime:post-quantum-risk"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/nist-federal-deadline"
+    },
+    {
+     "@id": "lab:indicator/korea-kpqc-pilot"
+    }
+   ],
+   "lab:governedBy": [
+    {
+     "@id": "lab:standard/eo-14412"
+    },
+    {
+     "@id": "lab:standard/nist-ir-8547"
+    },
+    {
+     "@id": "lab:standard/nsa-pp-26-4956"
+    }
+   ]
+  },
+  {
+   "@id": "crime:expected-utility-crime",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "범죄의 기대효용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expected utility of crime",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "13장 베커 계산서의 π·g·p·f·c 기본값으로 기대이익을 계산한다(모의값).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expected-utility-crime"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer2-identity-gateway"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/information-bits",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보량(비트)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Information in bits",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한국 인구 약 5,170만 명을 기준으로 나를 특정하는 데 필요한 비트를 계산한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/information-theory"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crime:reidentification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/amplification-loop",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "증폭 고리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Amplification loop",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "14장에서 증폭 계수(모의값)를 바꿔 위험이 번지는 정도를 보는 고리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/data.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-three-layers"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "crypt:rumor-verification"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:credential-stuffing",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "크리덴셜 스터핑",
+     "@language": "ko"
+    },
+    {
+     "@value": "Credential stuffing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 곳에서 털린 아이디·비밀번호를 그대로 넣어 보는 공격.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   }
+  },
+  {
+   "@id": "crypt:avalanche-effect",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈사태 효과",
+     "@language": "ko"
+    },
+    {
+     "@value": "Avalanche effect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 한 글자만 바뀌어도 출력이 완전히 달라지는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hash"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:collision-resistance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "충돌 저항성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Collision resistance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 출력을 내는 두 입력을 찾기 어렵다는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hash"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:auth-factors",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인증 3요소",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three authentication factors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아는 것·가진 것·나 자체.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   }
+  },
+  {
+   "@id": "crypt:totp",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TOTP",
+     "@language": "ko"
+    },
+    {
+     "@value": "TOTP",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "현재 시각을 30초 단위로 자른 수로 만드는 OTP(RFC 6238).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:term/one-time-password"
+    },
+    {
+     "@id": "crypt:auth-factors"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:passkey",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "패스키",
+     "@language": "ko"
+    },
+    {
+     "@value": "Passkey",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기기 안 비밀 키로 서명하고 서버에는 공개키만 두는 로그인 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "crypt:auth-factors"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:one-time-pad",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일회용 패드(OTP)",
+     "@language": "ko"
+    },
+    {
+     "@value": "One-time pad",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메시지만큼 긴 무작위 열쇠를 한 번만 쓰는 암호.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/information-theory"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "crypt:key-distribution"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:lattice-lwe",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LWE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning with errors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일부러 작은 오차를 섞은 일차식 묶음에서 비밀을 찾는 문제(Regev 2009).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-algebra"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    },
+    {
+     "@id": "crypt:pqc-standards"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/lattice-attack-result"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:mosca-inequality",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모스카 부등식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mosca inequality",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "x(비밀 유지 기간) + y(전환 기간) > z(CRQC까지 남은 기간)이면 위험.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:pqc-standards"
+    },
+    {
+     "@id": "crypt:hndl"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/qubit-estimate"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:hndl",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "HNDL",
+     "@language": "ko"
+    },
+    {
+     "@value": "Harvest now, decrypt later",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지금 훔치고 나중에 푼다(Harvest Now, Decrypt Later).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:mosca-inequality"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "crypt:hybrid-kex"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:crypto-agility",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "암호 민첩성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Crypto agility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "코드 전체를 고치지 않고 설정·모듈 교체로 알고리즘을 바꿀 수 있게 하는 설계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer3-institutions-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hash",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "해시",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hash",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력을 고정 길이의 지문으로 바꾸는 되돌릴 수 없는 함수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:slow-hash"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/encryption",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "암호화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Encryption",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "열쇠로 되돌릴 수 있게 메시지를 잠그는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/hash"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/one-time-password",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일회용 비밀번호(OTP)",
+     "@language": "ko"
+    },
+    {
+     "@value": "One-time password",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번 쓰고 버리는 인증 숫자로, 6장의 일회용 패드와 다른 물건.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "crypt:one-time-pad"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/physical-qubit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "물리 큐비트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Physical qubit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 장비 위의 큐비트로, 잡음이 많다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/logical-qubit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/logical-qubit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "논리 큐비트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Logical qubit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "물리 큐비트 수백 개를 묶어 오류를 고친 큐비트 하나.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:mosca-inequality"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/theoretical-attack",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이론적 공격",
+     "@language": "ko"
+    },
+    {
+     "@value": "Theoretical attack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점근적으로는 기존보다 빠르지만 실제 크기에서는 실행 불가능한 공격.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/practical-attack"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/practical-attack",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실용적 공격",
+     "@language": "ko"
+    },
+    {
+     "@value": "Practical attack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 장비와 시간으로 해낼 수 있는 공격.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/pseudonymous-information",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가명정보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pseudonymised information",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "추가 정보 없이는 특정 개인을 알아볼 수 없게 처리한 정보로, 여전히 개인정보다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/anonymous-information"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/anonymous-information",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "익명정보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Anonymous information",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 정보를 써도 알아볼 수 없는 상태의 정보.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/deprecated",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중단 권고(deprecated)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deprecated",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쓸 수는 있지만 위험을 감수하는 단계(2030년 이후).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/disallowed"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/disallowed",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "금지(disallowed)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Disallowed",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표준·지침상 쓸 수 없는 단계(2035년 이후).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   }
+  },
+  {
+   "@id": "stats:k-anonymity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "k-익명성",
+     "@language": "ko"
+    },
+    {
+     "@value": "k-anonymity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 동치류가 k명 이상이 되게 만드는 기준(Sweeney 2002).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/glossary.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lock-and-key",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자물쇠와 열쇠(시리즈 주제)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Locks and keys (series theme)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자물쇠는 전문가가 바꾸지만 열쇠를 누구에게 건넬지는 매번 사람이 정한다는 시리즈의 결론을 담은 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/three-meanings-of-amho",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "“암호”라는 말의 세 얼굴",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three meanings of \"amho\"",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한국어 “암호”는 비밀번호·암호 기술·암호화폐 세 가지를 함께 가리킨다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/risk-three-layers",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위험의 세 층",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three layers of risk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1차 기술, 2차 신원과 관문, 3차 제도와 시장으로 위험이 흔들리는 대상을 나눈 틀.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer1-technology",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1차 기술",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 1: technology",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "알고리즘·키·계산 자원이 흔들리는 위험으로, 드물지만 되돌릴 수 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-three-layers"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/amplification-loop"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer2-identity-gateway",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "2차 신원과 관문",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 2: identity and gateways",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "로그인·지갑·인증서·거래소가 흔들리는 위험으로, 잦고 지금 일어난다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer3-institutions-market",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3차 제도와 시장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 3: institutions and markets",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표준·법·가격·신뢰가 흔들리는 위험으로, 뉴스 하나로 번진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/risk-three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/four-tools",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "네 가지 도구",
+     "@language": "ko"
+    },
+    {
+     "@value": "Four analytical tools",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공간좌표·거래비용과 희소성·베이지안·위상수학으로 시리즈 전체를 읽는 분석 도구 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    }
+   ]
+  },
+  {
+   "@id": "geom:coordinates",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공간좌표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Spatial coordinates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "열쇠는 거대한 공간 속 한 점이고, 공격은 그 공간을 좁히는 일이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/four-tools"
+    }
+   ]
+  },
+  {
+   "@id": "econ:transaction-costs",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거래비용(신규 제안)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Transaction costs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "방어는 공격 비용을 올리는 일이고, 범죄자는 가장 싼 길을 고른다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/four-tools"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "fin:blockchain-consensus"
+    },
+    {
+     "@id": "crime:expected-utility-crime"
+    },
+    {
+     "@id": "crypt:pqc-standards"
+    }
+   ]
+  },
+  {
+   "@id": "econ:scarcity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "희소성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scarcity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "소수처럼 비율은 낮아도 개수는 필요보다 훨씬 많을 수 있는 자원의 성질(5장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/scarcity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/four-tools"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "math:primes"
+    }
+   ],
+   "lab:analogyOf": [
+    {
+     "@id": "crypt:key-space"
+    }
+   ]
+  },
+  {
+   "@id": "stats:bayes-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베이즈 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bayes theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 소식 하나로 판단을 뒤집지 말고 증거마다 믿음을 조금씩 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bayes-theorem"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/four-tools"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crime:reidentification"
+    }
+   ]
+  },
+  {
+   "@id": "geom:continuity-topology",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "연속과 위상",
+     "@language": "ko"
+    },
+    {
+     "@value": "Continuity and topology",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무엇이 무엇과 이어져 있는지가 약한 곳을 정한다(비유 포함, 8장 해시 3D·7장 토러스).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#layers"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/four-tools"
+    }
+   ],
+   "lab:analogyOf": [
+    {
+     "@id": "crypt:avalanche-effect"
+    }
+   ]
+  },
+  {
+   "@id": "econ:information-asymmetry",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 비대칭",
+     "@language": "ko"
+    },
+    {
+     "@value": "Information asymmetry",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전문가와 투자자 사이 정보 차이가 공포 매도를 키운다(서장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/information-asymmetry"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer3-institutions-market"
+    }
+   ]
+  },
+  {
+   "@id": "crime:area/crime-games",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "범죄 게임(검사 게임)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Crime games (inspection game)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "감시 비용과 위반 유인의 균형(2장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer2-identity-gateway"
+    }
+   ]
+  },
+  {
+   "@id": "crime:identity-verification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "본인 확인",
+     "@language": "ko"
+    },
+    {
+     "@value": "Identity verification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아는 것·가진 것·나 자체 세 요소로 나를 증명하는 관문(3장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/identity-verification"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer2-identity-gateway"
+    }
+   ]
+  },
+  {
+   "@id": "crime:reidentification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재식별",
+     "@language": "ko"
+    },
+    {
+     "@value": "Re-identification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흩어진 정보 조각으로 익명 데이터를 실제 사람에 다시 연결하는 일(4장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    },
+    {
+     "@id": "lab:topic/reidentification"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer2-identity-gateway"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "stats:k-anonymity"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "crime:synthetic-identity"
+    }
+   ]
+  },
+  {
+   "@id": "math:primes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Prime numbers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RSA의 재료가 되는 수로, 희소하지만 넘쳐난다(5장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:diffie-hellman"
+    },
+    {
+     "@id": "crypt:rsa"
+    },
+    {
+     "@id": "lab:concept/euclidean-gcd"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:diffie-hellman",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디피·헬먼",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diffie-Hellman",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "열쇠를 미리 나눠 갖지 않은 두 사람이 공개 통로로 같은 비밀을 만드는 방법(6장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:rsa"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:digital-signatures",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전자서명",
+     "@language": "ko"
+    },
+    {
+     "@value": "Digital signatures",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비트코인에서 소유를 증명하는 도장(8장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "fin:blockchain-consensus"
+    },
+    {
+     "@id": "fin:bitcoin"
+    },
+    {
+     "@id": "crypt:passkey"
+    },
+    {
+     "@id": "crypt:hash-chain"
+    }
+   ]
+  },
+  {
+   "@id": "fin:blockchain-consensus",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "블록체인 합의",
+     "@language": "ko"
+    },
+    {
+     "@value": "Blockchain consensus",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "명령할 주체 없이 합의로 바꾸는 시스템의 업그레이드 비용과 관문 위험(9장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer3-institutions-market"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:ai-cryptanalysis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 암호 분석",
+     "@language": "ko"
+    },
+    {
+     "@value": "AI cryptanalysis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 암호를 계산 대행·수학 탐색·검증으로 다루는 일(11장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer1-technology"
+    }
+   ]
+  },
+  {
+   "@id": "econ:narrative-economics",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "서사 경제학(신규 제안)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Narrative economics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기술 사건이 공포 이야기로 시장과 제도에 번지는 과정(14장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/index.html#chapters"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lock-and-key"
+    },
+    {
+     "@id": "lab:concept/layer3-institutions-market"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/amplification-loop"
+    },
+    {
+     "@id": "crime:expected-utility-crime"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/crypt-domain-pack",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분야 팩 crypt",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cryptography domain pack (crypt)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "ahnboat 온톨로지에 없던 암호학 분야를 메우려고 만든 새 분야 팩 초안으로, 영역 7개·주제 36개·다리 간선 8개로 이루어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/bridge-edge",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다리 간선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bridge edge",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "암호학 주제를 수학·경제·통계·범죄·금융 등 다른 분야의 기존 노드와 잇는 간선.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/crypt-domain-pack"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:one-wayness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일방향성",
+     "@language": "ko"
+    },
+    {
+     "@value": "One-wayness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "해시 출력에서 입력을 되돌려 찾기 어렵다는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   }
+  },
+  {
+   "@id": "crypt:aes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AES",
+     "@language": "ko"
+    },
+    {
+     "@value": "AES",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잠그는 열쇠와 여는 열쇠가 같은 대칭키 암호의 대표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   }
+  },
+  {
+   "@id": "crypt:rsa",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RSA",
+     "@language": "ko"
+    },
+    {
+     "@value": "RSA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 수의 인수분해가 어렵다는 데 기댄 공개키 암호.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "crypt:key-generation"
+    },
+    {
+     "@id": "crypt:shor-grover"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:digital-signatures"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:elliptic-curve",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "타원곡선 암호",
+     "@language": "ko"
+    },
+    {
+     "@value": "Elliptic-curve cryptography",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "타원곡선 위 점의 덧셈과 이산로그 문제에 기댄 공개키 암호.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "crypt:lattice-lwe"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "crypt:shor-grover"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:shor-grover",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "쇼어·그로버",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shor and Grover algorithms",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양자컴퓨터로 인수분해를 빠르게 하거나 탐색을 제곱근만큼 줄이는 알고리즘.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "crypt:mosca-inequality"
+    },
+    {
+     "@id": "crypt:hndl"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:rumor-verification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "루머 검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rumor verification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "\"암호가 깨졌다\"는 소식을 이론적 공격과 실용적 공격으로 나눠 확인하는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   }
+  },
+  {
+   "@id": "crypt:key-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "키 공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Key space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가능한 열쇠 전체의 수로, 희소재의 풍부한 공급에 비유된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   }
+  },
+  {
+   "@id": "crime:post-quantum-risk",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "양자 이후 위험",
+     "@language": "ko"
+    },
+    {
+     "@value": "Post-quantum risk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양자컴퓨터가 공개키 암호를 위협하는 위험.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/qubit-estimate"
+    },
+    {
+     "@id": "lab:indicator/exchange-wallet-migration"
+    }
+   ]
+  },
+  {
+   "@id": "fin:bitcoin",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비트코인",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bitcoin",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서명으로 소유를 증명하는 암호자산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/ontology.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bitcoin"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/bitcoin-bip-status"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/three-layers",
+   "@type": [
+    "skos:Concept",
+    "lab:Framework"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세 층",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three layers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기사 제목을 1차 기술, 2차 신원과 관문, 3차 제도와 시장으로 나누는 틀.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fast-hash",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빠른 해시(MD5·SHA-256)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fast hash (MD5, SHA-256)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계산이 빨라 초당 맞춰 보는 횟수가 많은 해시로, 비밀번호 저장에는 약하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "crypt:slow-hash"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/impersonation-sms",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사칭 문자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Impersonation text message",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공포·링크·이동 요구로 정보 입력이나 송금을 유도하는 문자로, 끊고 공식 경로로 확인해야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/euclidean-gcd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최대공약수(유클리드 호제법)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Greatest common divisor (Euclidean algorithm)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 수를 모두 나누는 가장 큰 수를 빠르게 구하는 방법으로, 소수를 공유한 두 키를 한꺼번에 푼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   }
+  },
+  {
+   "@id": "crypt:key-generation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "난수와 키 생성 실패",
+     "@language": "ko"
+    },
+    {
+     "@value": "Key generation failure",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 키가 소수 하나를 공유하게 만드는 키 생성 실패.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/crypto-inventory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "암호 인벤토리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Crypto inventory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시스템·알고리즘·키 길이·데이터 수명·교체 난이도·외부 노출을 적는 조직의 암호 목록.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:crypto-agility"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/ninety-day-plan"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ninety-day-plan",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조직용 90일 계획",
+     "@language": "ko"
+    },
+    {
+     "@value": "90-day organisational plan",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "30일 인벤토리 · 60일 우선순위 · 90일 하이브리드 시범으로 나눈 전환 계획.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:crypto-agility"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:hybrid-kex",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이브리드 시범",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hybrid key exchange pilot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기존 방식과 양자내성 방식을 함께 쓰는 키 교환을 시범 적용하는 단계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ninety-day-plan"
+    },
+    {
+     "@id": "crypt:pqc-standards"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/browser-hybrid-default"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rehash-on-login",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다음 로그인 때 다시 해시",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rehash on next login",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원래 비밀번호를 모르니 한꺼번에 다시 해시할 수 없어, 다음 로그인 때 확인에 성공하면 새 방식으로 옮긴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:password-hashing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bcrypt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "bcrypt",
+     "@language": "ko"
+    },
+    {
+     "@value": "bcrypt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비용 계수를 1 올릴 때마다 계산이 두 배가 되는 느린 해시.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:slow-hash"
+    }
+   ],
+   "lab:supersededBy": [
+    {
+     "@id": "lab:method/argon2id"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/argon2id",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Argon2id",
+     "@language": "ko"
+    },
+    {
+     "@value": "Argon2id",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메모리와 반복 횟수를 매개변수로 정하는 느린 해시로, 솔트·매개변수는 해시 문자열 안에 들어간다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:slow-hash"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:pepper",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "페퍼(비밀 키)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pepper (secret key)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "DB가 아니라 키 저장소·HSM에 두고, 교체할 수 있게 키 번호를 함께 저장하는 비밀값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/practice/index.html#main"
+   }
+  },
+  {
+   "@id": "crypt:guessing-dictionary",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추측 공격과 사전",
+     "@language": "ko"
+    },
+    {
+     "@value": "Guessing attacks and dictionaries",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 고른 비밀번호처럼 후보가 적은 열쇠를 사전으로 맞춰 보는 공격.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/references.html#r-ch01"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "crypt:salt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/report-verification",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "리포트 검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "Report verification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출간 뒤 나오는 사건·논문을 편별로 대조해 쌓아 가고, 1차 문서로 확인된 것만 책 원고에 옮기는 절차.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:broader": [
+    {
+     "@id": "crypt:rumor-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/two-source-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "출처 두 개 대조",
+     "@language": "ko"
+    },
+    {
+     "@value": "Two-source cross-check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사실마다 출처 두 개를 대조한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/report-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/verification-grade",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확인 등급(A~D)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Verification grade (A–D)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대조한 사실마다 붙이는 근거의 등급.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/report-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/number-context",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준일·집계 주체·분모 함께 적기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Report date, compiler and denominator with every number",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수치는 기준일·집계 주체·분모와 함께 적는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/report-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/primary-document",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1차 문서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Primary document",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원문 자료로, 1차 문서가 없으면 숫자를 쓰지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/report-verification"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:term/book-manuscript"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/no-attack-procedure",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공격 절차를 쓰지 않는 원칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "No-attack-procedure rule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "리포트는 공격이 왜 통하는가까지만 다루고 절차는 쓰지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/report-verification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/book-manuscript",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "책 원고",
+     "@language": "ko"
+    },
+    {
+     "@value": "Book manuscript",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "웹 연재의 원본으로, 1차 문서로 확인된 것만 옮겨 적는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   }
+  },
+  {
+   "@id": "lab:term/nsa-advisory-1202",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "12월 2일 NSA 권고",
+     "@language": "ko"
+    },
+    {
+     "@value": "NSA advisory of 2 December",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "첫 리포트가 대조할 항목으로, 보도로 확인(B)된 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/eight-company-statement",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "8개사 성명",
+     "@language": "ko"
+    },
+    {
+     "@value": "Joint statement of eight companies",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "첫 리포트가 대조할 항목으로, 보도로 확인(B)된 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/reports/index.html#main"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer-tech",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1차 기술(선행)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 1: technology (leading)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공개 인수분해 기록·큐비트 필요량·격자 공격 결과처럼 기술 쪽에서 먼저 움직이는 층.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer-gateway",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "2차 신원·관문",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 2: identity and gateways",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "브라우저 기본값·거래소 공지·BIP 상태처럼 관문이 움직였는지 보는 층.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/layer-institution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3차 제도·시장(후행)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Layer 3: institutions and markets (lagging)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마감·피해 통계·국내 시범처럼 제도와 시장이 나중에 움직이는 층.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/leading-indicator",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "선행 지표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Leading indicator",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "먼저 드물게 크게 움직이는 지표(주로 1차).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/lagging-indicator"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/layer-tech"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lagging-indicator",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "후행 지표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lagging indicator",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "나중에 자주 작게 움직이는 지표(주로 3차).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/layer-institution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/public-factoring-record",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공개 인수분해 기록",
+     "@language": "ko"
+    },
+    {
+     "@value": "Public factoring record",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계산 대행이 비용 곡선을 얼마나 옮겼나를 보는 지표(7장·11장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-tech"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/qubit-estimate",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "큐비트 필요량 추정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Qubit requirement estimate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "z(양자 도래)를 가늠하는 가장 큰 신호(10장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-tech"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/lattice-attack-result",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "격자 공격 결과",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lattice attack results",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 자물쇠의 여유를 보는 지표(7장·11장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-tech"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/browser-hybrid-default",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "브라우저 하이브리드 기본값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Browser hybrid default",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관문이 이미 움직였는가를 보는 지표(12장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-gateway"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/exchange-wallet-migration",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거래소·지갑 이전 공지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Exchange and wallet migration notices",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보유자가 움직일 수 있는가를 보는 지표(9장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-gateway"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/bitcoin-bip-status",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비트코인 BIP 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bitcoin BIP status",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "합의가 진행되는가를 보는 지표(8장·9장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-gateway"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/nist-federal-deadline",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NIST·미국 연방 마감",
+     "@language": "ko"
+    },
+    {
+     "@value": "NIST and US federal deadlines",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공포 대신 일정을 보는 지표(12장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-institution"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/damage-statistics",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피해 통계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Damage statistics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "열쇠 쪽 피해의 크기를 분모와 함께 확인하는 지표(13장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-institution"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:indicator/korea-kpqc-pilot",
+   "@type": [
+    "skos:Concept",
+    "lab:Indicator"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한국 KpqC 시범",
+     "@language": "ko"
+    },
+    {
+     "@value": "Korea KpqC pilot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "국내 전환 속도를 보는 지표(12장).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/layer-institution"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/verification-grade"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/scenario-planning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시나리오 계획",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scenario planning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 대신 \"무엇을 보면 어느 쪽으로 가는지\"를 정리하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/scenario-orderly-transition",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "(가) 질서 있는 전환",
+     "@language": "ko"
+    },
+    {
+     "@value": "(A) Orderly transition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마감이 그대로 지켜지고 관문(브라우저·표준)의 기본값이 바뀌는지 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/scenario-planning"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/nist-federal-deadline"
+    },
+    {
+     "@id": "lab:indicator/browser-hybrid-default"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scenario-surprise-acceleration",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "(나) 놀람 후 가속",
+     "@language": "ko"
+    },
+    {
+     "@value": "(B) Surprise then acceleration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1차 선행 지표(큐비트 추정·공격 시연)가 크게 움직이고 마감 변경이 뒤따르는지 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/scenario-planning"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/qubit-estimate"
+    },
+    {
+     "@id": "lab:indicator/lattice-attack-result"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scenario-late-transition",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "(다) 늦은 전환",
+     "@language": "ko"
+    },
+    {
+     "@value": "(C) Late transition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관문의 이전 공지가 없고 BIP가 멈춰 있으며 피해 통계가 커지는지 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/signals.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/scenario-planning"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:indicator/exchange-wallet-migration"
+    },
+    {
+     "@id": "lab:indicator/bitcoin-bip-status"
+    },
+    {
+     "@id": "lab:indicator/damage-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fifty-minute-lesson",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "50분 수업 구성",
+     "@language": "ko"
+    },
+    {
+     "@value": "50-minute lesson plan",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도입 5분 → 실험 25분 → 대결 토론 10분 → 퀴즈·정리 10분으로 편마다 한 차시를 짜는 수업 흐름.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/risk-three-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/separation-of-duties",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "직무 분리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Separation of duties",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 사람이 처음부터 끝까지 할 수 없게 해 매수·공모가 필요하도록 범죄 비용을 올리는 통제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "crime:expected-utility-crime"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/chinese-wall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "차이니스 월",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chinese wall model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이미 본 자료에 따라 같은 충돌 집합의 다른 회사 자료가 막히는 접근 통제 모형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/separation-of-duties"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/far-frr",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FAR과 FRR",
+     "@language": "ko"
+    },
+    {
+     "@value": "False acceptance and false rejection rates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생체 인증 기준을 엄격하게 하면 남을 받아들이는 비율은 줄고 나를 거부하는 비율은 느는 맞교환 관계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "crypt:auth-factors"
+    }
+   ]
+  },
+  {
+   "@id": "crime:synthetic-identity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합성 신원",
+     "@language": "ko"
+    },
+    {
+     "@value": "Synthetic identity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흩어진 정보 조각으로 존재하지 않는 사람을 만드는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/synthetic-identity"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/amplification-loop"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:key-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "키 배달 문제",
+     "@language": "ko"
+    },
+    {
+     "@value": "Key distribution problem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1,000명이 서로 대칭키를 나누려면 n(n−1)/2 ≈ 50만 개의 열쇠가 필요하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "crypt:diffie-hellman"
+    }
+   ]
+  },
+  {
+   "@id": "crypt:hash-chain",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "해시 사슬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hash chain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 블록이 앞 블록의 해시를 품어 중간 기록을 바꾸면 그 뒤 모든 지문이 어긋나는 장부.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/teach.html#main"
+   }
+  },
+  {
+   "@id": "lab:concept/single-manuscript-source",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원본은 책 원고 하나",
+     "@language": "ko"
+    },
+    {
+     "@value": "Single manuscript as source",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "웹 편은 책 원고에서 만들고, 웹에서 고친 사실은 같은 날 원고에도 반영하는 운영 원칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   }
+  },
+  {
+   "@id": "lab:method/chapter-workflow",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 장의 흐름",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chapter production workflow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문단 개요 → 핵심 문장 → 본문(책 원고) → 웹 편 → 독자 반응 → 원고 수정으로 이어지는 작업 순서.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/single-manuscript-source"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/version-numbering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "버전 번호 규칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Version numbering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원고와 웹 편이 같은 번호를 쓰며, 원고는 v0.2이고 웹 편은 그 원고로 만든 v0.3(웹 연재 초판)이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/single-manuscript-source"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/news-update-rule",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시사 갱신 규칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Current-events update rule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2026년 사건은 리포트 페이지에 먼저 싣고, 1차 문서로 확인된 것만 원고에 옮긴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/single-manuscript-source"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/safety-rule",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안전 규칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Safety rule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격은 “왜 통하는가”까지, 실습은 모의 데이터로만 하고 계산기 입력값은 저장하지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/single-manuscript-source"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "crypt:password-hashing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fact-check-grade",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확인 등급(B: 보도 교차 확인)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fact-check grade",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사실마다 원문 확인·보도 교차 확인 같은 등급을 붙이고, 확인하지 못한 수치는 본문에 숫자로 쓰지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/news-update-rule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bip-361",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "BIP-361",
+     "@language": "ko"
+    },
+    {
+     "@value": "BIP-361",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비트코인 양자 대비 제안으로, 번호 배정(2026-02-11)과 초안 공개(2026-04-15)를 구분해 적는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   },
+   "lab:partOf": [
+    {
+     "@id": "fin:bitcoin"
+    }
+   ]
+  },
+  {
+   "@id": "lab:standard/eo-14412",
+   "@type": [
+    "skos:Concept",
+    "lab:Standard"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행정명령 14412",
+     "@language": "ko"
+    },
+    {
+     "@value": "Executive Order 14412",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "미국 행정명령으로, 백악관 원문 파일명 eo-14412로 번호를 확정했다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   }
+  },
+  {
+   "@id": "lab:standard/nist-ir-8547",
+   "@type": [
+    "skos:Concept",
+    "lab:Standard"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IR 8547 최종판",
+     "@language": "ko"
+    },
+    {
+     "@value": "NIST IR 8547 (final)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양자내성 전환 일정을 담은 NIST 문서.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   }
+  },
+  {
+   "@id": "lab:standard/pipc-notice-art7",
+   "@type": [
+    "skos:Concept",
+    "lab:Standard"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고시 제7조 제1항",
+     "@language": "ko"
+    },
+    {
+     "@value": "Notice Article 7(1)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비밀번호 암호화 근거로 적은 「개인정보의 안전성 확보조치 기준」 조항.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   }
+  },
+  {
+   "@id": "lab:standard/nsa-pp-26-4956",
+   "@type": [
+    "skos:Concept",
+    "lab:Standard"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NSA 권고 PP-26-4956",
+     "@language": "ko"
+    },
+    {
+     "@value": "NSA advisory PP-26-4956",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "12월 2일 NSA 권고로, 보도 교차 확인(B)으로 넣었다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/lock_and_key_lab/workbook.html#main"
+   }
+  },
+  {
    "@id": "lab:concept/policy",
    "@type": [
     "skos:Concept",
@@ -17990,46 +22031,6 @@
     },
     {
      "@id": "lab:concept/pseudonymization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/pseudonymization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가명처리·익명화",
-     "@language": "ko"
-    },
-    {
-     "@value": "pseudonymization and anonymization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "식별자 제거, 일반화, 마스킹, 해시·토큰화 등으로 개인을 알아볼 수 없게 처리하는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week02_data_collection.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/privacy"
-    }
-   ],
-   "lab:governedBy": [
-    {
-     "@id": "lab:standard/pipa-2020"
-    },
-    {
-     "@id": "lab:standard/gdpr"
-    },
-    {
-     "@id": "lab:standard/ccpa"
     }
    ]
   },
