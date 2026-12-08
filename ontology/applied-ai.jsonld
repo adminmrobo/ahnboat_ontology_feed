@@ -12,6 +12,3958 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:topic/data-leakage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 누수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data leakage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제(모델 평가의 데이터 누수). 비밀값 유출과는 이름만 닮은 다른 뜻이라 broader 관계를 '근사'로 둔다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/index",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인덱스",
+     "@language": "ko"
+    },
+    {
+     "@value": "index",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/keys-constraints"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/list-and-dict"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hidden-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hidden state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자를 맞히는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/classification"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/classification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Classification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범주를 맞히는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:term/baseline"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/input-output",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "입력 X와 출력 y",
+     "@language": "ko"
+    },
+    {
+     "@value": "Input features and target",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력은 예측 시점에 아는 값, 출력은 알고 싶은 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gradient-boosting-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gradient-boosting-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부스팅 트리 회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gradient boosting regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작은 나무를 차례로 더해 앞 나무들의 잔차를 맞히는 회귀 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/rmse"
+    },
+    {
+     "@id": "lab:metric/r2"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/cement-process"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gradient-boosting-classification",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부스팅 트리 분류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gradient boosting classification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부스팅으로 불량 확률을 내는 분류 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/residual",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잔차",
+     "@language": "ko"
+    },
+    {
+     "@value": "Residual",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제값 − 예측값. 다음 나무가 맞힐 숙제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-boosting-regression"
+    },
+    {
+     "@id": "lab:method/polynomial-regression"
+    },
+    {
+     "@id": "lab:concept/regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/learning-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 나무의 예측을 반영하는 배수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/learning-rate-schedule"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-boosting-regression"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/q-learning-selfplay"
+    },
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:concept/batch-size"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/rmse",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RMSE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Root mean squared error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 제곱근 오차. 목표와 같은 단위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/llm-benchmarks"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/safety-margin"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/r2",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "R² (결정계수)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coefficient of determination",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설명된 변동의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-validation-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습·검증·시험 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train/validation/test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고르기는 검증으로, 자랑은 시험으로 한 번만.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    },
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/train-accuracy"
+    },
+    {
+     "@id": "lab:metric/validation-accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:method/data-split"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:method/data-augmentation"
+    },
+    {
+     "@id": "lab:method/train-test-split"
+    },
+    {
+     "@id": "lab:method/l2-regularization"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/data-leakage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 누수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data leakage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 시점에 알 수 없는 정보가 입력에 들어간 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/data-leakage"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/lag-feature-table"
+    },
+    {
+     "@id": "lab:concept/test-set"
+    },
+    {
+     "@id": "lab:method/grid-search"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/group-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그룹 단위 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Group split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 가마의 데이터를 통째로 학습이나 시험 한쪽에만 둔다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/one-hot-encoding",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원-핫 인코딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "One-hot encoding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범주를 0/1 열들로 바꾸는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/group-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Accuracy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "맞힌 비율. 불균형 데이터에서 속기 쉽다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/class-imbalance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/train-test-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 불량 중 잡은 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/macro-f1"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pseudonymization"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/precision",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Precision",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량이라 한 것 중 진짜 불량의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/macro-f1"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/decision-threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분류 임계값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decision threshold",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량 확률이 이 값 이상이면 불량으로 판정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/recall"
+    },
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cost-sensitive-decision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shap",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SHAP 기여도",
+     "@language": "ko"
+    },
+    {
+     "@value": "SHAP values",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측값을 기준값 + 변수별 기여로 나누는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cost-optimization"
+    },
+    {
+     "@id": "lab:method/constrained-cost-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/shapley-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섀플리 값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shapley value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "협력 게임의 성과를 공헌도로 나누는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/derived-feature",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파생 변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Derived feature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공정 지식으로 계산해 넣은 새 입력.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/importance-vs-causation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중요도 ≠ 인과",
+     "@language": "ko"
+    },
+    {
+     "@value": "Importance is not causation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 본 것과 공정이 움직이는 방식은 다르다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
+   }
+  },
+  {
+   "@id": "lab:concept/objective-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "목적함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Objective function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "줄이거나 늘릴 값. 여기서는 톤당 원가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/constraint",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제약 조건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Constraint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 강도 ≥ 목표 강도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lagrange-multipliers"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-optimization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/objective-function"
+    },
+    {
+     "@id": "lab:metric/label-error-rate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/decision-variable",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정 변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decision variable",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "슬래그, 석고, 분말도, 소성 온도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cost-optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "목표 강도 제약 하 최소원가 탐색",
+     "@language": "ko"
+    },
+    {
+     "@value": "Constrained cost minimization by candidate search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "후보 배합을 모델로 가상 시험하고 제약을 지키는 가장 싼 후보를 고른다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/optimization"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:area/optimization"
+    },
+    {
+     "@id": "lab:concept/prescriptive-analytics"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/cost-per-ton"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/safety-margin",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안전 여유",
+     "@language": "ko"
+    },
+    {
+     "@value": "Safety margin",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델 오차를 고려해 목표를 규격보다 높게 잡는 몫.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expected-value-decision"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/constraint"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/shortfall-rate"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/shipping-decision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/cement-process",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "cement_process.csv",
+     "@language": "ko"
+    },
+    {
+     "@value": "Synthetic cement process dataset",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가마 6기 × 로트 500개, 14열의 교육용 가상 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
+   }
+  },
+  {
+   "@id": "lab:topic/boosting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부스팅",
+     "@language": "ko"
+    },
+    {
+     "@value": "Boosting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/boosting"
+    },
+    {
+     "@id": "lab:topic/decision-tree"
+    }
+   ]
+  },
+  {
+   "@id": "lab:topic/data-splitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "훈련·검증·시험 분리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train/validation/test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:topic/precision-recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도·재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Precision and recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:topic/feature-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특징 공학",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feature engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:area/optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최적화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Optimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:concept/prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#cover"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    },
+    {
+     "@id": "lab:topic/system-prompts"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/context-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/decision-trees-biz",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정 나무(의사결정 분석)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decision trees (decision analysis)",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#toc"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/decision-trees-biz"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/training-development",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교육",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training and development",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#how"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/training-development"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dashboards",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대시보드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dashboards",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#cover"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shap-waterfall",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SHAP 워터폴(배치 하나 설명)",
+     "@language": "ko"
+    },
+    {
+     "@value": "SHAP waterfall explanation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 하나를 기준값 + 변수별 몫으로 나눠 폭포 모양으로 보여 주는 설명.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap-summary"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shap-summary",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SHAP 비스웜·의존도(전체 설명)",
+     "@language": "ko"
+    },
+    {
+     "@value": "SHAP beeswarm and dependence plots",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "배치 전체의 몫을 점으로 모아 순위·방향·포화·상호작용을 보는 그림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/derived-features"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/saturation"
+    },
+    {
+     "@id": "lab:concept/interaction"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/derived-features",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파생 변수 설계",
+     "@language": "ko"
+    },
+    {
+     "@value": "derived feature engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원료 산화물을 LSF·SM·AM·보그 광물 같은 현장 지표로 바꿔 넣는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/check-card-a"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/interpretability"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/check-card-a",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확인 카드 A",
+     "@language": "ko"
+    },
+    {
+     "@value": "Check card A (actionability screen)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 중요하다고 한 변수를 실제 조절 레버로 써도 되는지 점검하는 5문항 체크리스트.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#cardA"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cost-optimization"
+    },
+    {
+     "@id": "lab:concept/decision-variable"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/correlation-vs-causation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shapley-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섀플리 값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shapley value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여럿이 함께 낸 성과를 모든 합류 순서에서의 기여 평균으로 나누는 계산법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap-waterfall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/xgboost",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "XGBoost 강도 예측 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "XGBoost regressor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "트리를 이어 붙여 오차를 줄여 가는 부스팅 모델. 강의에서 28일 강도 예측에 사용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap-waterfall"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    },
+    {
+     "@id": "lab:metric/rmse"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bogue-calculation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보그 계산",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bogue calculation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "산화물 분석값으로 클링커 광물(C3S·C2S·C3A·C4AF) 비율을 추정하는 공식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/derived-features"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/differential-evolution",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "차분 진화",
+     "@language": "ko"
+    },
+    {
+     "@value": "differential evolution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "후보 여러 개를 섞고 고치며 세대를 거듭해 좋은 답을 찾는 탐색법. 기울기가 필요 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:method/grid-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "격자 탐색",
+     "@language": "ko"
+    },
+    {
+     "@value": "grid search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:solves": [
+    {
+     "@id": "lab:concept/objective-function"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/curse-of-dimensionality"
+    }
+   ],
+   "lab:raises": [
+    {
+     "@id": "lab:concept/flat-optimum"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/slsqp",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경사 기반 탐색(SLSQP)",
+     "@language": "ko"
+    },
+    {
+     "@value": "SLSQP gradient-based optimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기울기를 따라 내려가는 탐색. 트리 예측은 계단 모양이라 잘 맞지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/differential-evolution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/penalty-method",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "페널티(벌금) 방식",
+     "@language": "ko"
+    },
+    {
+     "@value": "penalty method",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건을 어기면 원가에 벌점을 더하는 제약 처리법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/hard-constraint"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hard-constraint",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하드 제약(울타리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "hard constraint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건을 어기는 배합을 아예 후보에서 빼는 제약 처리법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:method/quantile-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분위수 회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "quantile regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 대신 \"나쁘게 나와도 이 정도\"인 아래쪽 값을 직접 예측하는 방법(심화).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/safety-margin"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/trial-batch",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시험 배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "trial batch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "소량으로 실제 생산해 실측 강도로 확인하는 배치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:concept/base-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준값",
+     "@language": "ko"
+    },
+    {
+     "@value": "base value (expected prediction)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아무 정보가 없을 때의 예측 = 배경 배치의 평균 예측.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/shap-waterfall"
+    },
+    {
+     "@id": "lab:term/shap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/additivity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "합 검증(가법성)",
+     "@language": "ko"
+    },
+    {
+     "@value": "local accuracy / additivity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준값 + 몫의 합 = 예측이 정확히 성립하는 SHAP의 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/shap-waterfall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/saturation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "포화",
+     "@language": "ko"
+    },
+    {
+     "@value": "saturation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "더 늘려도 효과가 거의 늘지 않는 상태(분말도 약 3,800 이후).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/objective-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/interaction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상호작용",
+     "@language": "ko"
+    },
+    {
+     "@value": "interaction effect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 변수의 효과가 다른 변수 값에 따라 달라지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/feature-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/interpretability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "해석력",
+     "@language": "ko"
+    },
+    {
+     "@value": "interpretability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과를 사람이 이해하고 행동으로 옮길 수 있는 정도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/information-leakage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 누설",
+     "@language": "ko"
+    },
+    {
+     "@value": "information leakage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 시점엔 알 수 없는 미래 정보가 입력에 섞여 성능이 부풀려지는 실수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/derived-features"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/correlation-vs-causation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중요도 ≠ 인과",
+     "@language": "ko"
+    },
+    {
+     "@value": "importance is not causation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 많이 기댄 변수가 공정에서 바꾸면 결과가 바뀌는 변수라는 보장은 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confounding"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/correlation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/ab-test"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confounder",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교란변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "confounder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 변수를 동시에 움직여 가짜 관계를 만드는 숨은 원인(예: 원료 품질).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confounding"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/correlation-vs-causation"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/stratification"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/correlation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/correlated-pair",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상관된 짝",
+     "@language": "ko"
+    },
+    {
+     "@value": "correlated pair",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "늘 함께 움직여 SHAP 몫을 나눠 갖는 두 변수(분말도–분쇄 전력).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/correlation-vs-causation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/extrapolation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외삽",
+     "@language": "ko"
+    },
+    {
+     "@value": "extrapolation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터 범위 밖을 예측하는 것. AI가 가장 잘 틀리는 곳.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/knn-regression"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/linear-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/prescriptive-analytics",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "처방 분석",
+     "@language": "ko"
+    },
+    {
+     "@value": "prescriptive analytics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "\"무엇을 해야 하나\"를 숫자로 제안하는 분석.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:concept/pareto-front",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파레토 경계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pareto front",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 강도에서 이보다 싼 배합은 없는 최선의 점들을 이은 선.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/marginal-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/marginal-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한계 비용",
+     "@language": "ko"
+    },
+    {
+     "@value": "marginal cost",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "강도 1 MPa를 더 올릴 때 추가로 드는 돈(강의: 약 1,450원/t).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cost-curves"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sunk-cost"
+    },
+    {
+     "@id": "lab:concept/cost-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scenario-analysis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시나리오 분석",
+     "@language": "ko"
+    },
+    {
+     "@value": "scenario analysis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "단가 같은 조건을 바꿔 가며 최적 답이 어떻게 바뀌는지 보는 분석.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/cost-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/blaine",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분말도(Blaine)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Blaine fineness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시멘트 가루 1g의 겉넓이(cm²/g).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/saturation"
+    },
+    {
+     "@id": "lab:concept/correlated-pair"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/lsf",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LSF(석회포화도)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lime saturation factor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "CaO / (2.8·SiO2 + 1.18·Al2O3 + 0.65·Fe2O3). 일반 관리 범위 0.92–0.98.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/derived-features"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/c3s",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "C3S(규산삼석회)",
+     "@language": "ko"
+    },
+    {
+     "@value": "tricalcium silicate (alite)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "강도를 주로 내는 클링커 광물.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/derived-features"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/slag",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "슬래그",
+     "@language": "ko"
+    },
+    {
+     "@value": "ground granulated blast-furnace slag",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "제철소에서 나온 가루. 클링커 일부를 대신하는 혼합재.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/interaction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/free-cao",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유리석회(free CaO)",
+     "@language": "ko"
+    },
+    {
+     "@value": "free lime",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가마에서 반응하지 못하고 남은 석회. 많으면 강도↓.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/shap-waterfall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/cost-per-ton",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원/톤",
+     "@language": "ko"
+    },
+    {
+     "@value": "cost per ton of cement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시멘트 1톤을 만드는 데 드는 돈.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:metric/shortfall-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강도 미달률",
+     "@language": "ko"
+    },
+    {
+     "@value": "strength shortfall rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "생산 배치 중 KS 기준 강도에 못 미친 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#duel"
+   }
+  },
+  {
+   "@id": "lab:topic/interpretability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "설명 가능성·해석",
+     "@language": "ko"
+    },
+    {
+     "@value": "Interpretability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시리즈 등록부의 상위 주제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/interpretability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lag",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시차(공정 지연)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lag / process delay",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/lag-search"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/autocorrelation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lag-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시차 탐색(상관 비교)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lag search by correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원인 신호를 0~60분 옮기며 결과와의 상관을 재 꼭대기를 찾는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/state-filter"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/correlation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/correlation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상관",
+     "@language": "ko"
+    },
+    {
+     "@value": "Correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 값이 함께 움직이는 정도. −1(반대로)~+1(똑같이).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/correlation"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/regression"
+    },
+    {
+     "@id": "lab:method/chart-selection"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/categorical-variable"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/random-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "무작위 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "random train-test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "줄을 섞어 80/20으로 나누기. 연속 공정에선 과대평가 위험.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/chrono-gap-split"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/time-join",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시각 기준 결합",
+     "@language": "ko"
+    },
+    {
+     "@value": "timestamp-based join",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기록 속도가 다른 표를 행 번호가 아니라 시각으로 맞춰 붙이는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lag-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/state-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운전 상태 필터 + 그림자 점검",
+     "@language": "ko"
+    },
+    {
+     "@value": "operation-state filtering with lag boundary",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 시각과 시차만큼 전 시각이 모두 정상 운전인 줄만 남기는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
+   }
+  },
+  {
+   "@id": "lab:method/check-card-b",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확인 카드 B — 시간·운전 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "check card B",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "운전 기록 확인, 센서 대조, 안정화 시간, 그림자, 제외 범위 기록·승인의 다섯 확인.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#cardB"
+   },
+   "lab:assesses": [
+    {
+     "@id": "lab:method/state-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/resampling",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "리샘플링",
+     "@language": "ko"
+    },
+    {
+     "@value": "resampling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간 간격을 기준으로 다시 묶기(평균·직전 값·그대로).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/time-join"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/linear-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일차함수 예측식(단순 선형 회귀)",
+     "@language": "ko"
+    },
+    {
+     "@value": "simple linear regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/polynomial-regression"
+    },
+    {
+     "@id": "lab:method/ridge-regression"
+    },
+    {
+     "@id": "lab:method/lasso"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/single-neuron"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/time-series",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시계열",
+     "@language": "ko"
+    },
+    {
+     "@value": "time series",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간 순서대로 쌓인 측정값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    },
+    {
+     "@id": "lab:topic/trend-seasonality"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/time-join"
+    },
+    {
+     "@id": "lab:concept/autocorrelation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/stationarity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/timestamp",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "타임스탬프",
+     "@language": "ko"
+    },
+    {
+     "@value": "timestamp",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "측정값에 붙은 날짜와 시각.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/time-series"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sampling-interval",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 주기",
+     "@language": "ko"
+    },
+    {
+     "@value": "sampling interval",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "몇 분마다 기록하는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/time-join"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/missing-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결측값 ≠ 0",
+     "@language": "ko"
+    },
+    {
+     "@value": "missing value is not zero",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "측정하지 않은 칸은 0점이 아니라 \"모름\".",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/time-join"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/delay-shadow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지연의 그림자",
+     "@language": "ko"
+    },
+    {
+     "@value": "delay shadow after startup",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "재가동이 끝나도 시차만큼 품질에 남는 영향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/state-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/known-at-time",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그 시점에 알던 값만 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "information available at prediction time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측에 쓰는 값은 그 시점에 이미 알고 있던 것만.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/resampling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/correlation",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상관계수 r",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pearson correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "−1 ~ +1, 함께 움직이는 정도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 절대 오차(MAE)",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|실제 − 예측|의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mse-loss"
+    },
+    {
+     "@id": "lab:metric/rmse"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/kiln",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "킬른(회전 가마)",
+     "@language": "ko"
+    },
+    {
+     "@value": "rotary kiln",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원료를 구워 클링커를 만드는 가마.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#map"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/lag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/clinker",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "클링커",
+     "@language": "ko"
+    },
+    {
+     "@value": "clinker",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가마에서 구운 회색 덩어리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#map"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:term/kiln"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/compressive-strength",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "압축강도(28일)",
+     "@language": "ko"
+    },
+    {
+     "@value": "28-day compressive strength",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양생한 시험체가 누르는 힘에 버티는 세기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/lag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/operation-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운전 상태 RUN·STOP·STARTUP",
+     "@language": "ko"
+    },
+    {
+     "@value": "operation state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "운전 기록에 남는 설비 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/state-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lag-feature-table",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시차 변수 학습표",
+     "@language": "ko"
+    },
+    {
+     "@value": "lag-feature training table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 측정 한 번 = 한 줄, 입력은 37분 전 온도·산소와 37~46분 전 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/random-forest"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/random-forest",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "랜덤포레스트 소프트센서",
+     "@language": "ko"
+    },
+    {
+     "@value": "random forest soft sensor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/random-forest"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/chrono-gap-split"
+    },
+    {
+     "@id": "lab:method/naive-bayes"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/chrono-gap-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간 순서 분할 + 간격",
+     "@language": "ko"
+    },
+    {
+     "@value": "chronological split with gap",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 기간 공부, 60분 비우고 뒤 기간 시험.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/check-card-c"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/check-card-c",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확인 카드 C — 다섯 질문",
+     "@language": "ko"
+    },
+    {
+     "@value": "check card C",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "미래 정보, 등록 시각, 정지 구간, 미래 MAE, 재평가 계획.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#cardC"
+   }
+  },
+  {
+   "@id": "lab:method/rolling-mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이동평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "rolling mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 10개 값의 평균. 그 시점 이전 값만.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lag-feature-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/decision-tree",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "판단나무",
+     "@language": "ko"
+    },
+    {
+     "@value": "decision tree",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예/아니오 질문을 차례로. 5주에 배움.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/decision-tree"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/random-forest"
+    },
+    {
+     "@id": "lab:method/gradient-boosting"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/gini-impurity"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/stop-policy",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정지 구간 정책 4단계",
+     "@language": "ko"
+    },
+    {
+     "@value": "stop-period policy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기록 → 37분 전 상태 확인 → RUN만 → 제외 건수 보고.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/check-card-c"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/test-leakage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "테스트 누설",
+     "@language": "ko"
+    },
+    {
+     "@value": "test leakage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시험 구간 정보가 공부·변수 선택·전처리에 스미는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/chrono-gap-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sample-vs-result-time",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "채취 시각 ≠ 등록 시각",
+     "@language": "ko"
+    },
+    {
+     "@value": "sample time vs result time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과가 시스템에 올라온 시각은 따로 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/check-card-c"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/model-drift",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공장 변화와 재평가",
+     "@language": "ko"
+    },
+    {
+     "@value": "model drift and re-evaluation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원료·연료·센서가 바뀌면 다시 잰다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv4"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/check-card-c"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/strength-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "28일 압축강도 시험",
+     "@language": "ko"
+    },
+    {
+     "@value": "28-day compressive strength test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모르타르 시험체를 양생 후 눌러 재는 강도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:term/lab-tests",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시멘트 시험실 측정 항목",
+     "@language": "ko"
+    },
+    {
+     "@value": "cement lab tests",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "성분, 유리석회, 분말도, 응결, 압축강도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#map"
+   }
+  },
+  {
+   "@id": "lab:concept/cost-quality-tradeoff",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용과 품질의 상충",
+     "@language": "ko"
+    },
+    {
+     "@value": "cost-quality trade-off",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "싸게 만들면 품질이 나빠진다는 제조업의 근본 문제. 재료비·연료·폐자원 연료 세 가지로 다룬다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#overview"
+   }
+  },
+  {
+   "@id": "lab:method/boosting-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부스팅 트리 회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "boosted tree regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3주차 첫 예측 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/shap"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/uci-concrete"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/constrained-cost-optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제약조건 하 원가 최적화",
+     "@language": "ko"
+    },
+    {
+     "@value": "cost minimization under constraints",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "목표 성능을 지키는 최소 원가를 찾는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
+   }
+  },
+  {
+   "@id": "lab:method/soft-sensor",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소프트센서",
+     "@language": "ko"
+    },
+    {
+     "@value": "soft sensor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간 지연이 있는 공정 시계열로 측정이 늦은 품질을 추정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/expected-loss"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/kiln-operation"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:term/f-cao"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/expected-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대손실 기반 운전점",
+     "@language": "ko"
+    },
+    {
+     "@value": "expected-loss operating point",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량 확률과 절감액의 균형점에서 허용 위험별 권고안을 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
+   }
+  },
+  {
+   "@id": "lab:term/f-cao",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "덜 구워진 정도(f-CaO)",
+     "@language": "ko"
+    },
+    {
+     "@value": "free lime (f-CaO)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 지표. 높으면 강도 부족, 낮추려면 연료를 더 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#terms"
+   }
+  },
+  {
+   "@id": "lab:term/alt-fuel-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "폐자원 연료 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "alternative fuel ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체 연료 중 폐타이어·폐플라스틱 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#terms"
+   }
+  },
+  {
+   "@id": "lab:dataset/uci-concrete",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "UCI 콘크리트 압축강도 데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "UCI Concrete Compressive Strength",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1,030건 · 8개 항목 · CC BY 4.0. 3~6주 사용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#data"
+   }
+  },
+  {
+   "@id": "lab:dataset/kiln-operation",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가마 운전 데이터 (수업용 제작)",
+     "@language": "ko"
+    },
+    {
+     "@value": "kiln operation data (teaching)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "8~11주 사용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#data"
+   }
+  },
+  {
    "@id": "lab:concept/loss-function",
    "@type": [
     "skos:Concept",
@@ -337,429 +4289,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/ai-agent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/learning-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Learning rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 나무의 예측을 반영하는 배수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-3_step_size.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/learning-rate-schedule"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-boosting-regression"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/q-learning-selfplay"
-    },
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:concept/batch-size"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/train-validation-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습·검증·시험 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train/validation/test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고르기는 검증으로, 자랑은 시험으로 한 번만.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch04/4-2_memorize_understand.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    },
-    {
-     "@id": "lab:metric/validation-loss"
-    },
-    {
-     "@id": "lab:metric/train-accuracy"
-    },
-    {
-     "@id": "lab:metric/validation-accuracy"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:method/data-split"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    },
-    {
-     "@id": "lab:method/data-augmentation"
-    },
-    {
-     "@id": "lab:method/train-test-split"
-    },
-    {
-     "@id": "lab:method/l2-regularization"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/underfitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/train-validation-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 불량 중 잡은 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/precision"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/macro-f1"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/pseudonymization"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/precision",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Precision",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "불량이라 한 것 중 진짜 불량의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/macro-f1"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/test-set"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-threshold",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분류 임계값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision threshold",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "불량 확률이 이 값 이상이면 불량으로 판정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-5_design_choice.html"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/recall"
-    },
-    {
-     "@id": "lab:metric/precision"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cost-sensitive-decision"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/grid-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "격자 탐색",
-     "@language": "ko"
-    },
-    {
-     "@value": "grid search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-1_no_map.html"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/objective-function"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/curse-of-dimensionality"
-    }
-   ],
-   "lab:raises": [
-    {
-     "@id": "lab:concept/flat-optimum"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 절대 오차(MAE)",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "|실제 − 예측|의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mse-loss"
-    },
-    {
-     "@id": "lab:metric/rmse"
-    },
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/loss-function"
     }
    ]
   },
@@ -9140,3535 +12669,6 @@
      "@id": "lab:method/brand-asset-process"
     }
    ]
-  },
-  {
-   "@id": "lab:topic/data-leakage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "데이터 누수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Data leakage",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제(모델 평가의 데이터 누수). 비밀값 유출과는 이름만 닮은 다른 뜻이라 broader 관계를 '근사'로 둔다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-leakage"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/index",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "인덱스",
-     "@language": "ko"
-    },
-    {
-     "@value": "index",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/keys-constraints"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/list-and-dict"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hidden-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hidden state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "숫자를 맞히는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/classification"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/classification",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Classification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범주를 맞히는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ],
-   "lab:measuredBy": [
-    {
-     "@id": "lab:term/baseline"
-    }
-   ],
-   "lab:appliesIn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/input-output",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "입력 X와 출력 y",
-     "@language": "ko"
-    },
-    {
-     "@value": "Input features and target",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력은 예측 시점에 아는 값, 출력은 알고 싶은 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gradient-boosting-regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gradient-boosting-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "부스팅 트리 회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gradient boosting regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작은 나무를 차례로 더해 앞 나무들의 잔차를 맞히는 회귀 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/rmse"
-    },
-    {
-     "@id": "lab:metric/r2"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/cement-process"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/train-validation-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gradient-boosting-classification",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "부스팅 트리 분류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gradient boosting classification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "부스팅으로 불량 확률을 내는 분류 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/residual",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잔차",
-     "@language": "ko"
-    },
-    {
-     "@value": "Residual",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제값 − 예측값. 다음 나무가 맞힐 숙제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-boosting-regression"
-    },
-    {
-     "@id": "lab:method/polynomial-regression"
-    },
-    {
-     "@id": "lab:concept/regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/rmse",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RMSE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Root mean squared error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 제곱근 오차. 목표와 같은 단위.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/llm-benchmarks"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/safety-margin"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/r2",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "R² (결정계수)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Coefficient of determination",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "설명된 변동의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/data-leakage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "데이터 누수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Data leakage",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 시점에 알 수 없는 정보가 입력에 들어간 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-leakage"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/data-leakage"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/lag-feature-table"
-    },
-    {
-     "@id": "lab:concept/test-set"
-    },
-    {
-     "@id": "lab:method/grid-search"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/accuracy"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/group-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그룹 단위 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "Group split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 가마의 데이터를 통째로 학습이나 시험 한쪽에만 둔다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/one-hot-encoding",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원-핫 인코딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "One-hot encoding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범주를 0/1 열들로 바꾸는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/group-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "맞힌 비율. 불균형 데이터에서 속기 쉽다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/class-imbalance"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/cross-entropy-loss"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/train-test-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/shap",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SHAP 기여도",
-     "@language": "ko"
-    },
-    {
-     "@value": "SHAP values",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측값을 기준값 + 변수별 기여로 나누는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cost-optimization"
-    },
-    {
-     "@id": "lab:method/constrained-cost-optimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/shapley-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "섀플리 값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Shapley value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "협력 게임의 성과를 공헌도로 나누는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/derived-feature",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파생 변수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Derived feature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공정 지식으로 계산해 넣은 새 입력.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/importance-vs-causation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "중요도 ≠ 인과",
-     "@language": "ko"
-    },
-    {
-     "@value": "Importance is not causation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 본 것과 공정이 움직이는 방식은 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
-   }
-  },
-  {
-   "@id": "lab:concept/objective-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "목적함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Objective function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "줄이거나 늘릴 값. 여기서는 톤당 원가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cost-optimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/constraint",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제약 조건",
-     "@language": "ko"
-    },
-    {
-     "@value": "Constraint",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 강도 ≥ 목표 강도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lagrange-multipliers"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cost-optimization"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/objective-function"
-    },
-    {
-     "@id": "lab:metric/label-error-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-variable",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정 변수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision variable",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "슬래그, 석고, 분말도, 소성 온도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cost-optimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/cost-optimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "목표 강도 제약 하 최소원가 탐색",
-     "@language": "ko"
-    },
-    {
-     "@value": "Constrained cost minimization by candidate search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "후보 배합을 모델로 가상 시험하고 제약을 지키는 가장 싼 후보를 고른다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/optimization"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:area/optimization"
-    },
-    {
-     "@id": "lab:concept/prescriptive-analytics"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/cost-per-ton"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/safety-margin",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "안전 여유",
-     "@language": "ko"
-    },
-    {
-     "@value": "Safety margin",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델 오차를 고려해 목표를 규격보다 높게 잡는 몫.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/expected-value-decision"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/constraint"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/shortfall-rate"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/shipping-decision"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/cement-process",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "cement_process.csv",
-     "@language": "ko"
-    },
-    {
-     "@value": "Synthetic cement process dataset",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가마 6기 × 로트 500개, 14열의 교육용 가상 데이터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#data"
-   }
-  },
-  {
-   "@id": "lab:topic/boosting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "부스팅",
-     "@language": "ko"
-    },
-    {
-     "@value": "Boosting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/boosting"
-    },
-    {
-     "@id": "lab:topic/decision-tree"
-    }
-   ]
-  },
-  {
-   "@id": "lab:topic/data-splitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "훈련·검증·시험 분리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train/validation/test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:topic/precision-recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도·재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Precision and recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:topic/feature-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특징 공학",
-     "@language": "ko"
-    },
-    {
-     "@value": "Feature engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:area/optimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최적화",
-     "@language": "ko"
-    },
-    {
-     "@value": "Optimization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/cement_quality.html#lv4"
-   }
-  },
-  {
-   "@id": "lab:concept/prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트",
-     "@language": "ko"
-    },
-    {
-     "@value": "prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI에게 무엇을 만들지 알려 주는 글.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#cover"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/system-prompts"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/context-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-trees-biz",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정 나무(의사결정 분석)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision trees (decision analysis)",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#toc"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decision-trees-biz"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/training-development",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "교육",
-     "@language": "ko"
-    },
-    {
-     "@value": "Training and development",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#how"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/training-development"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/dashboards",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대시보드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Dashboards",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch05_explainable_ai_importance/index.html#cover"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/shap-waterfall",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SHAP 워터폴(배치 하나 설명)",
-     "@language": "ko"
-    },
-    {
-     "@value": "SHAP waterfall explanation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 하나를 기준값 + 변수별 몫으로 나눠 폭포 모양으로 보여 주는 설명.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap-summary"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/shap-summary",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SHAP 비스웜·의존도(전체 설명)",
-     "@language": "ko"
-    },
-    {
-     "@value": "SHAP beeswarm and dependence plots",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "배치 전체의 몫을 점으로 모아 순위·방향·포화·상호작용을 보는 그림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/derived-features"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/saturation"
-    },
-    {
-     "@id": "lab:concept/interaction"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/derived-features",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파생 변수 설계",
-     "@language": "ko"
-    },
-    {
-     "@value": "derived feature engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원료 산화물을 LSF·SM·AM·보그 광물 같은 현장 지표로 바꿔 넣는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/check-card-a"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/interpretability"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/check-card-a",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확인 카드 A",
-     "@language": "ko"
-    },
-    {
-     "@value": "Check card A (actionability screen)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 중요하다고 한 변수를 실제 조절 레버로 써도 되는지 점검하는 5문항 체크리스트.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#cardA"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cost-optimization"
-    },
-    {
-     "@id": "lab:concept/decision-variable"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/correlation-vs-causation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/shapley-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "섀플리 값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Shapley value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여럿이 함께 낸 성과를 모든 합류 순서에서의 기여 평균으로 나누는 계산법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap-waterfall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/xgboost",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "XGBoost 강도 예측 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "XGBoost regressor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "트리를 이어 붙여 오차를 줄여 가는 부스팅 모델. 강의에서 28일 강도 예측에 사용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap-waterfall"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    },
-    {
-     "@id": "lab:metric/rmse"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:topic/boosting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/bogue-calculation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보그 계산",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bogue calculation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "산화물 분석값으로 클링커 광물(C3S·C2S·C3A·C4AF) 비율을 추정하는 공식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/derived-features"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/differential-evolution",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "차분 진화",
-     "@language": "ko"
-    },
-    {
-     "@value": "differential evolution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "후보 여러 개를 섞고 고치며 세대를 거듭해 좋은 답을 찾는 탐색법. 기울기가 필요 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:method/slsqp",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경사 기반 탐색(SLSQP)",
-     "@language": "ko"
-    },
-    {
-     "@value": "SLSQP gradient-based optimization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기울기를 따라 내려가는 탐색. 트리 예측은 계단 모양이라 잘 맞지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/differential-evolution"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/penalty-method",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "페널티(벌금) 방식",
-     "@language": "ko"
-    },
-    {
-     "@value": "penalty method",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건을 어기면 원가에 벌점을 더하는 제약 처리법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/hard-constraint"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hard-constraint",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하드 제약(울타리)",
-     "@language": "ko"
-    },
-    {
-     "@value": "hard constraint",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건을 어기는 배합을 아예 후보에서 빼는 제약 처리법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:method/quantile-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분위수 회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "quantile regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 대신 \"나쁘게 나와도 이 정도\"인 아래쪽 값을 직접 예측하는 방법(심화).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/safety-margin"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/trial-batch",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험 배치",
-     "@language": "ko"
-    },
-    {
-     "@value": "trial batch",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "소량으로 실제 생산해 실측 강도로 확인하는 배치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:concept/base-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기준값",
-     "@language": "ko"
-    },
-    {
-     "@value": "base value (expected prediction)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아무 정보가 없을 때의 예측 = 배경 배치의 평균 예측.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/shap-waterfall"
-    },
-    {
-     "@id": "lab:term/shap"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/additivity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "합 검증(가법성)",
-     "@language": "ko"
-    },
-    {
-     "@value": "local accuracy / additivity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기준값 + 몫의 합 = 예측이 정확히 성립하는 SHAP의 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/shap-waterfall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/saturation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "포화",
-     "@language": "ko"
-    },
-    {
-     "@value": "saturation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "더 늘려도 효과가 거의 늘지 않는 상태(분말도 약 3,800 이후).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/objective-function"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/interaction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상호작용",
-     "@language": "ko"
-    },
-    {
-     "@value": "interaction effect",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 변수의 효과가 다른 변수 값에 따라 달라지는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/feature-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/interpretability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "해석력",
-     "@language": "ko"
-    },
-    {
-     "@value": "interpretability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결과를 사람이 이해하고 행동으로 옮길 수 있는 정도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/information-leakage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정보 누설",
-     "@language": "ko"
-    },
-    {
-     "@value": "information leakage",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 시점엔 알 수 없는 미래 정보가 입력에 섞여 성능이 부풀려지는 실수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/derived-features"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/correlation-vs-causation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "중요도 ≠ 인과",
-     "@language": "ko"
-    },
-    {
-     "@value": "importance is not causation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 많이 기댄 변수가 공정에서 바꾸면 결과가 바뀌는 변수라는 보장은 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confounding"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/correlation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/ab-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confounder",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "교란변수",
-     "@language": "ko"
-    },
-    {
-     "@value": "confounder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 변수를 동시에 움직여 가짜 관계를 만드는 숨은 원인(예: 원료 품질).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confounding"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/correlation-vs-causation"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/stratification"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/correlation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/correlated-pair",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상관된 짝",
-     "@language": "ko"
-    },
-    {
-     "@value": "correlated pair",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "늘 함께 움직여 SHAP 몫을 나눠 갖는 두 변수(분말도–분쇄 전력).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv4"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/correlation-vs-causation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/extrapolation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "외삽",
-     "@language": "ko"
-    },
-    {
-     "@value": "extrapolation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터 범위 밖을 예측하는 것. AI가 가장 잘 틀리는 곳.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/knn-regression"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/linear-regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/prescriptive-analytics",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "처방 분석",
-     "@language": "ko"
-    },
-    {
-     "@value": "prescriptive analytics",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "\"무엇을 해야 하나\"를 숫자로 제안하는 분석.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:concept/pareto-front",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파레토 경계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pareto front",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 강도에서 이보다 싼 배합은 없는 최선의 점들을 이은 선.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/marginal-cost"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/marginal-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한계 비용",
-     "@language": "ko"
-    },
-    {
-     "@value": "marginal cost",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "강도 1 MPa를 더 올릴 때 추가로 드는 돈(강의: 약 1,450원/t).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cost-curves"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/sunk-cost"
-    },
-    {
-     "@id": "lab:concept/cost-function"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/scenario-analysis",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시나리오 분석",
-     "@language": "ko"
-    },
-    {
-     "@value": "scenario analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "단가 같은 조건을 바꿔 가며 최적 답이 어떻게 바뀌는지 보는 분석.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/cost-optimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/blaine",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분말도(Blaine)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Blaine fineness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시멘트 가루 1g의 겉넓이(cm²/g).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/saturation"
-    },
-    {
-     "@id": "lab:concept/correlated-pair"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/lsf",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSF(석회포화도)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lime saturation factor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "CaO / (2.8·SiO2 + 1.18·Al2O3 + 0.65·Fe2O3). 일반 관리 범위 0.92–0.98.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/derived-features"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/c3s",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "C3S(규산삼석회)",
-     "@language": "ko"
-    },
-    {
-     "@value": "tricalcium silicate (alite)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "강도를 주로 내는 클링커 광물.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/derived-features"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/slag",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "슬래그",
-     "@language": "ko"
-    },
-    {
-     "@value": "ground granulated blast-furnace slag",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "제철소에서 나온 가루. 클링커 일부를 대신하는 혼합재.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/interaction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/free-cao",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유리석회(free CaO)",
-     "@language": "ko"
-    },
-    {
-     "@value": "free lime",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가마에서 반응하지 못하고 남은 석회. 많으면 강도↓.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/shap-waterfall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/cost-per-ton",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원/톤",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost per ton of cement",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시멘트 1톤을 만드는 데 드는 돈.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:metric/shortfall-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강도 미달률",
-     "@language": "ko"
-    },
-    {
-     "@value": "strength shortfall rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생산 배치 중 KS 기준 강도에 못 미친 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#duel"
-   }
-  },
-  {
-   "@id": "lab:topic/interpretability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "설명 가능성·해석",
-     "@language": "ko"
-    },
-    {
-     "@value": "Interpretability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시리즈 등록부의 상위 주제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch06_cost_function_optimization/cement_strength_cost.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/interpretability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lag",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차(공정 지연)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lag / process delay",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/lag-search"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lag-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차 탐색(상관 비교)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lag search by correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원인 신호를 0~60분 옮기며 결과와의 상관을 재 꼭대기를 찾는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/state-filter"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/correlation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상관",
-     "@language": "ko"
-    },
-    {
-     "@value": "Correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 값이 함께 움직이는 정도. −1(반대로)~+1(똑같이).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/correlation"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/regression"
-    },
-    {
-     "@id": "lab:method/chart-selection"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/categorical-variable"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/random-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "무작위 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "random train-test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "줄을 섞어 80/20으로 나누기. 연속 공정에선 과대평가 위험.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-leakage"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/chrono-gap-split"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/time-join",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시각 기준 결합",
-     "@language": "ko"
-    },
-    {
-     "@value": "timestamp-based join",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기록 속도가 다른 표를 행 번호가 아니라 시각으로 맞춰 붙이는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lag-search"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/state-filter",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "운전 상태 필터 + 그림자 점검",
-     "@language": "ko"
-    },
-    {
-     "@value": "operation-state filtering with lag boundary",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 시각과 시차만큼 전 시각이 모두 정상 운전인 줄만 남기는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
-   }
-  },
-  {
-   "@id": "lab:method/check-card-b",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확인 카드 B — 시간·운전 상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "check card B",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "운전 기록 확인, 센서 대조, 안정화 시간, 그림자, 제외 범위 기록·승인의 다섯 확인.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#cardB"
-   },
-   "lab:assesses": [
-    {
-     "@id": "lab:method/state-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/resampling",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "리샘플링",
-     "@language": "ko"
-    },
-    {
-     "@value": "resampling",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 간격을 기준으로 다시 묶기(평균·직전 값·그대로).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/time-join"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/linear-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일차함수 예측식(단순 선형 회귀)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simple linear regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/linear-regression"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    },
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/polynomial-regression"
-    },
-    {
-     "@id": "lab:method/ridge-regression"
-    },
-    {
-     "@id": "lab:method/lasso"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/single-neuron"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/time-series",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시계열",
-     "@language": "ko"
-    },
-    {
-     "@value": "time series",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 순서대로 쌓인 측정값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/time-series"
-    },
-    {
-     "@id": "lab:topic/trend-seasonality"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/time-join"
-    },
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/stationarity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/timestamp",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "타임스탬프",
-     "@language": "ko"
-    },
-    {
-     "@value": "timestamp",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "측정값에 붙은 날짜와 시각.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/time-series"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sampling-interval",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 주기",
-     "@language": "ko"
-    },
-    {
-     "@value": "sampling interval",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "몇 분마다 기록하는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/time-join"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/missing-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결측값 ≠ 0",
-     "@language": "ko"
-    },
-    {
-     "@value": "missing value is not zero",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "측정하지 않은 칸은 0점이 아니라 \"모름\".",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/time-join"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/delay-shadow",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지연의 그림자",
-     "@language": "ko"
-    },
-    {
-     "@value": "delay shadow after startup",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "재가동이 끝나도 시차만큼 품질에 남는 영향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/state-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/known-at-time",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그 시점에 알던 값만 쓰기",
-     "@language": "ko"
-    },
-    {
-     "@value": "information available at prediction time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측에 쓰는 값은 그 시점에 이미 알고 있던 것만.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/resampling"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상관계수 r",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pearson correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "−1 ~ +1, 함께 움직이는 정도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:term/kiln",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "킬른(회전 가마)",
-     "@language": "ko"
-    },
-    {
-     "@value": "rotary kiln",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원료를 구워 클링커를 만드는 가마.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#map"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/lag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/clinker",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "클링커",
-     "@language": "ko"
-    },
-    {
-     "@value": "clinker",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가마에서 구운 회색 덩어리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#map"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:term/kiln"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/compressive-strength",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "압축강도(28일)",
-     "@language": "ko"
-    },
-    {
-     "@value": "28-day compressive strength",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "양생한 시험체가 누르는 힘에 버티는 세기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/lag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/operation-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "운전 상태 RUN·STOP·STARTUP",
-     "@language": "ko"
-    },
-    {
-     "@value": "operation state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "운전 기록에 남는 설비 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/process_lag.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/state-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lag-feature-table",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차 변수 학습표",
-     "@language": "ko"
-    },
-    {
-     "@value": "lag-feature training table",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 측정 한 번 = 한 줄, 입력은 37분 전 온도·산소와 37~46분 전 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/random-forest"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/random-forest",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "랜덤포레스트 소프트센서",
-     "@language": "ko"
-    },
-    {
-     "@value": "random forest soft sensor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/random-forest"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/chrono-gap-split"
-    },
-    {
-     "@id": "lab:method/naive-bayes"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/chrono-gap-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시간 순서 분할 + 간격",
-     "@language": "ko"
-    },
-    {
-     "@value": "chronological split with gap",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞 기간 공부, 60분 비우고 뒤 기간 시험.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/check-card-c"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/check-card-c",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확인 카드 C — 다섯 질문",
-     "@language": "ko"
-    },
-    {
-     "@value": "check card C",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "미래 정보, 등록 시각, 정지 구간, 미래 MAE, 재평가 계획.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#cardC"
-   }
-  },
-  {
-   "@id": "lab:method/rolling-mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이동평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "rolling mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 10개 값의 평균. 그 시점 이전 값만.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lag-feature-table"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/decision-tree",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "판단나무",
-     "@language": "ko"
-    },
-    {
-     "@value": "decision tree",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예/아니오 질문을 차례로. 5주에 배움.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decision-tree"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/random-forest"
-    },
-    {
-     "@id": "lab:method/gradient-boosting"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/gini-impurity"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/stop-policy",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정지 구간 정책 4단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "stop-period policy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기록 → 37분 전 상태 확인 → RUN만 → 제외 건수 보고.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/check-card-c"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/test-leakage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "테스트 누설",
-     "@language": "ko"
-    },
-    {
-     "@value": "test leakage",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시험 구간 정보가 공부·변수 선택·전처리에 스미는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/chrono-gap-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sample-vs-result-time",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "채취 시각 ≠ 등록 시각",
-     "@language": "ko"
-    },
-    {
-     "@value": "sample time vs result time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결과가 시스템에 올라온 시각은 따로 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/check-card-c"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/model-drift",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공장 변화와 재평가",
-     "@language": "ko"
-    },
-    {
-     "@value": "model drift and re-evaluation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원료·연료·센서가 바뀌면 다시 잰다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv4"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/check-card-c"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/strength-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "28일 압축강도 시험",
-     "@language": "ko"
-    },
-    {
-     "@value": "28-day compressive strength test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모르타르 시험체를 양생 후 눌러 재는 강도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:term/lab-tests",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시멘트 시험실 측정 항목",
-     "@language": "ko"
-    },
-    {
-     "@value": "cement lab tests",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "성분, 유리석회, 분말도, 응결, 압축강도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch09_soft_sensor_validation/soft_sensor.html#map"
-   }
-  },
-  {
-   "@id": "lab:concept/cost-quality-tradeoff",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용과 품질의 상충",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost-quality trade-off",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "싸게 만들면 품질이 나빠진다는 제조업의 근본 문제. 재료비·연료·폐자원 연료 세 가지로 다룬다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#overview"
-   }
-  },
-  {
-   "@id": "lab:method/boosting-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "부스팅 트리 회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "boosted tree regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "3주차 첫 예측 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/shap"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/uci-concrete"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/constrained-cost-optimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제약조건 하 원가 최적화",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost minimization under constraints",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표 성능을 지키는 최소 원가를 찾는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
-   }
-  },
-  {
-   "@id": "lab:method/soft-sensor",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "소프트센서",
-     "@language": "ko"
-    },
-    {
-     "@value": "soft sensor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 지연이 있는 공정 시계열로 측정이 늦은 품질을 추정한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/expected-loss"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/kiln-operation"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:term/f-cao"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/expected-loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대손실 기반 운전점",
-     "@language": "ko"
-    },
-    {
-     "@value": "expected-loss operating point",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "불량 확률과 절감액의 균형점에서 허용 위험별 권고안을 낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#syllabus"
-   }
-  },
-  {
-   "@id": "lab:term/f-cao",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "덜 구워진 정도(f-CaO)",
-     "@language": "ko"
-    },
-    {
-     "@value": "free lime (f-CaO)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 지표. 높으면 강도 부족, 낮추려면 연료를 더 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#terms"
-   }
-  },
-  {
-   "@id": "lab:term/alt-fuel-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "폐자원 연료 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "alternative fuel ratio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체 연료 중 폐타이어·폐플라스틱 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#terms"
-   }
-  },
-  {
-   "@id": "lab:dataset/uci-concrete",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "UCI 콘크리트 압축강도 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "UCI Concrete Compressive Strength",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "1,030건 · 8개 항목 · CC BY 4.0. 3~6주 사용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#data"
-   }
-  },
-  {
-   "@id": "lab:dataset/kiln-operation",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가마 운전 데이터 (수업용 제작)",
-     "@language": "ko"
-    },
-    {
-     "@value": "kiln operation data (teaching)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "8~11주 사용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/index.html#data"
-   }
   },
   {
    "@id": "lab:method/tokenization",
