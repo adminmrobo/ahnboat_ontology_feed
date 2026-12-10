@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/applied-ai.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 인공지능 응용",
- "dct:modified": "2026-12-10",
+ "dct:modified": "2026-12-11",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -14156,6 +14156,49 @@
    ]
   },
   {
+   "@id": "lab:concept/role-prompting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역할 지정",
+     "@language": "ko"
+    },
+    {
+     "@value": "role prompting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "역할은 말투와 관점을 바꾼다 — 같은 내용, 다른 역할",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/policy"
+    },
+    {
+     "@id": "lab:concept/audience-persona"
+    },
+    {
+     "@id": "lab:concept/style-tone"
+    },
+    {
+     "@id": "lab:concept/knowledge-injection"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/rtpaskfc"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/prompt-engineering",
    "@type": [
     "skos:Concept",
@@ -14257,49 +14300,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/requirement-hit-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/role-prompting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역할 설정 (R)",
-     "@language": "ko"
-    },
-    {
-     "@value": "role prompting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI에게 전문가의 시선과 답의 깊이를 정해 주는 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/policy"
-    },
-    {
-     "@id": "lab:concept/audience-persona"
-    },
-    {
-     "@id": "lab:concept/style-tone"
-    },
-    {
-     "@id": "lab:concept/knowledge-injection"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
     }
    ]
   },
@@ -28889,6 +28889,30 @@
    ]
   },
   {
+   "@id": "lab:concept/human-in-the-loop",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "예외 처리",
+     "@language": "ko"
+    },
+    {
+     "@value": "human in the loop",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 꼭 보는 곳 — 예외와 확인 지점 정하기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch6_practice.html#s4"
+   }
+  },
+  {
    "@id": "lab:concept/specificity",
    "@type": [
     "skos:Concept",
@@ -29496,30 +29520,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch5_imbalance.html#s2"
-   }
-  },
-  {
-   "@id": "lab:concept/human-in-the-loop",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사람이 최종 결정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Human decision",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델은 제안, 사람이 결정",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch6_practice.html#s4"
    }
   },
   {

@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/llm-inference-engineering.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — LLM·추론 엔지니어링",
- "dct:modified": "2026-12-10",
+ "dct:modified": "2026-12-11",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -79,6 +79,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/softmax-policy"
+    },
+    {
+     "@id": "lab:concept/next-token-prediction"
     }
    ]
   },
@@ -150,6 +153,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/tokenization"
+    },
+    {
+     "@id": "lab:concept/next-token-prediction"
     },
     {
      "@id": "lab:concept/token-sampling"
@@ -1235,6 +1241,35 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/baseline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/context-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "문맥 창",
+     "@language": "ko"
+    },
+    {
+     "@value": "context window",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 한 번에 읽고 다룰 수 있는 글(토큰)의 양.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_textbook_ch02_p1_p2/02_models.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/token-sampling"
     }
    ]
   },
@@ -4378,35 +4413,6 @@
    ],
    "skos:definition": {
     "@value": "역할이 있는 대화, 도구 설명 등을 한 줄 입력으로 합치는 형식. 모델마다 조금씩 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_textbook_ch02_p1_p2/02_models.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/token-sampling"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "문맥 창",
-     "@language": "ko"
-    },
-    {
-     "@value": "context window",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 요청에서 처리·생성할 수 있는 토큰 총수.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -12343,6 +12349,40 @@
    ]
   },
   {
+   "@id": "lab:concept/few-shot-prompting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "퓨샷 프롬프팅",
+     "@language": "ko"
+    },
+    {
+     "@value": "few-shot prompting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예시를 0개 · 1개 · 3개 — 답 모양이 얼마나 고르게 나오나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/LLM_evaluation/llm_evaluation.html#lv5"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:dataset/mmlu"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dev-test-split"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/confidence-interval",
    "@type": [
     "skos:Concept",
@@ -12975,40 +13015,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/test-set-protection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/few-shot-prompting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "few-shot",
-     "@language": "ko"
-    },
-    {
-     "@value": "few-shot prompting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문제 앞에 예시 몇 개를 보여 주고 풀게 하는 방식. 학습이 아니라 보여 주기다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/LLM_evaluation/llm_evaluation.html#lv5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:dataset/mmlu"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dev-test-split"
     }
    ]
   },
@@ -16787,6 +16793,43 @@
    ]
   },
   {
+   "@id": "lab:concept/next-token-prediction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다음 토큰 예측",
+     "@language": "ko"
+    },
+    {
+     "@value": "next token prediction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI 작가의 3단계 — 많이 읽고, 다음 조각을 고르고, 피드백으로 다듬기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoregressive-generation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/property-induction"
+    },
+    {
+     "@id": "lab:method/bpe"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/context-window",
    "@type": [
     "skos:Concept",
@@ -17285,43 +17328,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/property-induction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/next-token-prediction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다음 단어 맞히기",
-     "@language": "ko"
-    },
-    {
-     "@value": "next-token prediction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞 글을 보고 다음 토큰을 맞히며 배우는 언어모델의 기본 학습.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoregressive-generation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/property-induction"
-    },
-    {
-     "@id": "lab:method/bpe"
     }
    ]
   },
@@ -17847,6 +17853,35 @@
    "lab:partOf": [
     {
      "@id": "lab:method/gpt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bag-of-words",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Bag of Words",
+     "@language": "ko"
+    },
+    {
+     "@value": "bag of words",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Bag of Words — 단어 개수만 세면 생기는 일",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nlp20_five_floor_map/index.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:topic/naive-bayes"
     }
    ]
   },
@@ -18434,35 +18469,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/bag-of-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bag-of-words",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낱말 주머니",
-     "@language": "ko"
-    },
-    {
-     "@value": "bag of words",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순서를 버리고 낱말 개수만 세는 표현.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nlp20_five_floor_map/index.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:topic/naive-bayes"
     }
    ]
   },
@@ -26326,6 +26332,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/natural-language-data"
+    },
+    {
+     "@id": "lab:concept/tokenization"
     }
    ]
   },
@@ -32258,6 +32267,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/language-model-scaling"
+    },
+    {
+     "@id": "lab:concept/few-shot-prompting"
     }
    ]
   },
@@ -32635,6 +32647,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/transfer-learning"
+    },
+    {
+     "@id": "lab:concept/next-token-prediction"
     }
    ]
   },
@@ -32970,16 +32985,16 @@
    ],
    "skos:prefLabel": [
     {
-     "@value": "토큰 나누기 (토큰화)",
+     "@value": "토큰화",
      "@language": "ko"
     },
     {
-     "@value": "Tokenization",
+     "@value": "tokenization",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "글을 모델이 읽을 조각(토큰)으로 자르는 일.",
+    "@value": "토큰화 — 문장을 조각으로 자르기",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -32988,6 +33003,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/bag-of-words"
     }
    ]
   },

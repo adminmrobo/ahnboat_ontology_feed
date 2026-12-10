@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/deep-learning-neuroscience.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 딥러닝·뇌과학",
- "dct:modified": "2026-12-10",
+ "dct:modified": "2026-12-11",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -14953,6 +14953,93 @@
    ]
   },
   {
+   "@id": "lab:term/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "단어를 뜻이 담긴 숫자 묶음(벡터)으로 바꾸는 일. 비슷한 뜻은 가까운 좌표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/attention",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문장 안 단어들이 서로를 얼마나 참고할지 점수를 매기는 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/context-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "문맥 창",
+     "@language": "ko"
+    },
+    {
+     "@value": "context window",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 한 번에 읽고 다룰 수 있는 글(토큰)의 양.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/neural-network-architecture"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/markov-chain",
    "@type": [
     "skos:Concept",
@@ -15106,35 +15193,6 @@
    ]
   },
   {
-   "@id": "lab:term/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "문맥 창",
-     "@language": "ko"
-    },
-    {
-     "@value": "context window",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 요청에서 처리·생성할 수 있는 토큰 총수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/mamba",
    "@type": [
     "skos:Concept",
@@ -15202,7 +15260,7 @@
      "@language": "ko"
     },
     {
-     "@value": "기본 순방향 신경망",
+     "@value": "Basic feedforward networks",
      "@language": "en"
     }
    ],
@@ -15332,7 +15390,7 @@
      "@language": "ko"
     },
     {
-     "@value": "순환 신경망과 기억",
+     "@value": "Recurrent networks and memory",
      "@language": "en"
     }
    ],
@@ -15366,7 +15424,7 @@
      "@language": "ko"
     },
     {
-     "@value": "오토인코더 계열",
+     "@value": "Autoencoder family",
      "@language": "en"
     }
    ],
@@ -15432,7 +15490,7 @@
      "@language": "ko"
     },
     {
-     "@value": "에너지·확률 기반 모델",
+     "@value": "Energy-based and probabilistic models",
      "@language": "en"
     }
    ],
@@ -15530,7 +15588,7 @@
      "@language": "ko"
     },
     {
-     "@value": "합성곱 신경망",
+     "@value": "Convolutional neural networks",
      "@language": "en"
     }
    ],
@@ -15660,7 +15718,7 @@
      "@language": "ko"
     },
     {
-     "@value": "생성·특수 구조",
+     "@value": "Generative and special architectures",
      "@language": "en"
     }
    ],
@@ -16006,35 +16064,6 @@
    ]
   },
   {
-   "@id": "lab:term/attention",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 위치끼리 관련 점수를 매기고 그 점수만큼 정보를 섞는 계산. 이름만 사람의 주의에서 빌렸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#a6"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/connectome",
    "@type": [
     "skos:Concept",
@@ -16109,7 +16138,7 @@
      "@language": "ko"
     },
     {
-     "@value": "어텐션 계열",
+     "@value": "Attention family",
      "@language": "en"
     }
    ],
@@ -16175,7 +16204,7 @@
      "@language": "ko"
     },
     {
-     "@value": "순환의 새 갈래",
+     "@value": "New recurrent branches",
      "@language": "en"
     }
    ],
@@ -16273,7 +16302,7 @@
      "@language": "ko"
     },
     {
-     "@value": "이미지와 생성의 새 도구",
+     "@value": "New tools for images and generation",
      "@language": "en"
     }
    ],
@@ -16440,7 +16469,7 @@
      "@language": "ko"
     },
     {
-     "@value": "구조를 다루는 망",
+     "@value": "Structure-aware networks",
      "@language": "en"
     }
    ],
@@ -16543,7 +16572,7 @@
      "@language": "ko"
     },
     {
-     "@value": "뇌에서 배선을 빌린 망",
+     "@value": "Brain-wiring-inspired networks",
      "@language": "en"
     }
    ],
@@ -16741,35 +16770,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/neural-network-architecture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "embedding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "토큰이나 패치를 여러 숫자로 된 좌표로 바꾼 것. 비슷한 뜻은 가까운 좌표가 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/2_neural_network_atlas_after.html#b1"
    },
    "lab:relatedTo": [
     {
