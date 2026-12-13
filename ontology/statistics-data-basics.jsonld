@@ -7,10 +7,915 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/statistics-data-basics.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 통계·데이터 기초",
- "dct:modified": "2026-12-11",
+ "dct:modified": "2026-12-13",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/pdf",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률밀도함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "PDF",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/continuous-distributions"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:dist/continuous-uniform"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/tables.html#h-words"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/expectation-variance"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/standardization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    },
+    {
+     "@id": "lab:concept/normalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#cmgrid"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/specificity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-prompt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/standardize"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/covariance"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/random-walk"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-prompt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/central-tendency"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/independence",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "독립 사건",
+     "@language": "ko"
+    },
+    {
+     "@value": "independent events",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 사건이 일어났다는 사실이 다른 사건의 확률을 바꾸지 않는 관계. P(A∩B) = P(A) × P(B).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#reltable"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/independence"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:distribution/binomial"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ab-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "A/B 테스트",
+     "@language": "ko"
+    },
+    {
+     "@value": "A/B test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사용자를 무작위로 두 무리로 나눠 한쪽에만 바꾼 버전을 보여 주고 지표를 비교하는 실험.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#sim-ins"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ab-testing"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/bayesian-average"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/power",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검정력",
+     "@language": "ko"
+    },
+    {
+     "@value": "statistical power",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "진짜 효과가 있을 때 그것을 잡아낼 확률(보통 80%).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/statistical-power"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/bayesian-ab-rollout"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/p-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "p값",
+     "@language": "ko"
+    },
+    {
+     "@value": "p-value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없다고 가정할 때 이만큼 또는 더 극단적인 결과가 나올 확률. 가설이 참일 확률이 아님.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/p-value"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/bayesian-ab-rollout"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-notes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sample-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 크기",
+     "@language": "ko"
+    },
+    {
+     "@value": "sample size",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sample-size"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ab-test"
+    },
+    {
+     "@id": "lab:concept/standard-error"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:metric/power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/norm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길이(노름)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Norm",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "‖w‖ = √(w₁² + w₂²)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/normed-spaces"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/qq-plot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QQ 플롯",
+     "@language": "ko"
+    },
+    {
+     "@value": "Quantile-Quantile plot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "내 데이터가 정규분포(또는 기준 분포)를 따르나? 점이 대각선 위에 있으면 기준 분포와 닮았습니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-prompt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    },
+    {
+     "@id": "lab:topic/statistical-graphics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/chart-distribution-view"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/residual-plot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type-i-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Type I error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없는데 있다고 판정하는 실수(헛경보), 확률 α",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/type-ii-error"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type-ii-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "2종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Type II error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 있는데 놓치는 실수, 확률 β",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/distributions",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률분포(정규·포아송·지수·균등·이항)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Probability distributions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터 모양의 이름표. 확률 = 넓이",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distribution-family-map"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/degrees-of-freedom",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자유도",
+     "@language": "ko"
+    },
+    {
+     "@value": "degrees of freedom",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본표준편차를 계산할 때 평균을 이미 썼으므로 자유롭게 움직이는 값이 하나 줄어 n−1이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/appendix_df.html#h-df"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:distribution/t"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/t-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t-분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "t distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정규분포보다 꼬리가 두꺼운 분포. 자유도가 작을수록 극단값이 잦다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/t-chi2-f"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/multiple-testing",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다중검정",
+     "@language": "ko"
+    },
+    {
+     "@value": "multiple testing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 번 검정하면 우연히 '유의'가 나올 기회도 늘어나는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/type-i-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/pmf",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률질량함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "PMF",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/discrete-distributions"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/pdf"
+    },
+    {
+     "@id": "lab:dist/bernoulli"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cdf",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적분포함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "CDF",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/continuous-distributions"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:dist/discrete-uniform"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type-errors",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1종·2종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "type I and II errors",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dist/chi-square",
+   "@type": [
+    "skos:Concept",
+    "lab:Distribution"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "카이제곱분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "chi-square distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립인 표준정규 k개의 제곱합. 적합도·독립성 검정, 분산의 신뢰구간에 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_chi2.html#h-c"
+   }
+  },
+  {
+   "@id": "lab:dist/f",
+   "@type": [
+    "skos:Concept",
+    "lab:Distribution"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "F분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "F distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 카이제곱을 각자의 자유도로 나눈 비율. 분산분석에 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_f.html#h-f"
+   }
+  },
+  {
+   "@id": "lab:dist/t",
+   "@type": [
+    "skos:Concept",
+    "lab:Distribution"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "Student t distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "σ를 모를 때 쓰는 분포. 자유도가 커지면 표준정규분포로 수렴하고, 표의 t값이 z값에 다가간다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_t.html#h-t"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/t-interval"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dist/standard-normal",
+   "@type": [
+    "skos:Concept",
+    "lab:Distribution"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준정규분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard normal distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 0, 표준편차 1인 정규분포. Z표는 z 왼쪽 넓이를 담는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_z.html#h-z"
+   }
+  },
+  {
+   "@id": "lab:concept/alternative",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대립가설",
+     "@language": "ko"
+    },
+    {
+     "@value": "alternative hypothesis",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/tables.html#h-words"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/null-alternative"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/false-discovery-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 발견 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "false discovery rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양성 판정 가운데 실제로는 효과가 없는 비율 P(Y=0 | Ŷ=1). α와 다르다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
+   }
+  },
   {
    "@id": "lab:concept/loss-function",
    "@type": [
@@ -1558,40 +2463,6 @@
    ]
   },
   {
-   "@id": "lab:concept/mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/central-tendency"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/model-selection",
    "@type": [
     "skos:Concept",
@@ -2087,35 +2958,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/arima"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/degrees-of-freedom",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자유도",
-     "@language": "ko"
-    },
-    {
-     "@value": "degrees of freedom",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표본표준편차를 계산할 때 평균을 이미 썼으므로 자유롭게 움직이는 값이 하나 줄어 n−1이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/1_6_samples.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:distribution/t"
     }
    ]
   },
@@ -4818,48 +5660,6 @@
    ]
   },
   {
-   "@id": "lab:concept/sample-size",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 크기",
-     "@language": "ko"
-    },
-    {
-     "@value": "sample size",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/index.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sample-size"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ab-test"
-    },
-    {
-     "@id": "lab:concept/standard-error"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:metric/power"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/standard-error",
    "@type": [
     "skos:Concept",
@@ -5019,35 +5819,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/parameter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/t-distribution",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t-분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "t distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정규분포보다 꼬리가 두꺼운 분포. 자유도가 작을수록 극단값이 잦다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note_ch04_Statistical-Estimation_01_a/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/t-chi2-f"
     }
    ]
   },
@@ -5896,36 +6667,6 @@
    }
   },
   {
-   "@id": "lab:concept/pdf",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확률밀도함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "PDF",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch03/1-1_discrete_distributions.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/continuous-distributions"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:dist/continuous-uniform"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/correlation",
    "@type": [
     "skos:Concept",
@@ -6100,55 +6841,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-7_beer_yeast_t.html#lv1"
    }
-  },
-  {
-   "@id": "lab:concept/variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분산",
-     "@language": "ko"
-    },
-    {
-     "@value": "variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-10_mock_exam.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
-    }
-   ],
-   "lab:usedIn": [
-    {
-     "@id": "lab:method/standardize"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/covariance"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/random-walk"
-    }
-   ]
   },
   {
    "@id": "lab:concept/data-types",
@@ -6335,40 +7027,6 @@
    ]
   },
   {
-   "@id": "lab:concept/independence",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "독립 사건",
-     "@language": "ko"
-    },
-    {
-     "@value": "independent events",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 사건이 일어났다는 사실이 다른 사건의 확률을 바꾸지 않는 관계. P(A∩B) = P(A) × P(B).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/independence"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:distribution/binomial"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/probability",
    "@type": [
     "skos:Concept",
@@ -6484,74 +7142,6 @@
    ]
   },
   {
-   "@id": "lab:concept/power",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검정력",
-     "@language": "ko"
-    },
-    {
-     "@value": "statistical power",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "진짜 효과가 있을 때 그것을 잡아낼 확률(보통 80%).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-1_hypothesis_testing.html#lv6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/statistical-power"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/bayesian-ab-rollout"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/p-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "p값",
-     "@language": "ko"
-    },
-    {
-     "@value": "p-value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없다고 가정할 때 이만큼 또는 더 극단적인 결과가 나올 확률. 가설이 참일 확률이 아님.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-1_hypothesis_testing.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/p-value"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/bayesian-ab-rollout"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/central-tendency",
    "@type": [
     "skos:Concept",
@@ -6587,35 +7177,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/dispersion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/distributions",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확률분포(정규·포아송·지수·균등·이항)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Probability distributions",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터 모양의 이름표. 확률 = 넓이",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distribution-family-map"
     }
    ]
   },
@@ -6915,177 +7476,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/minkowski-spacetime"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/pmf",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확률질량함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "PMF",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch03/1-1_discrete_distributions.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/discrete-distributions"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/pdf"
-    },
-    {
-     "@id": "lab:dist/bernoulli"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/cdf",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "누적분포함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "CDF",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch03/1-2_pmf_pdf.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/continuous-distributions"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:dist/discrete-uniform"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type-errors",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1종·2종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "type I and II errors",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-1_hypothesis_testing.html#lv6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/power"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dist/f",
-   "@type": [
-    "skos:Concept",
-    "lab:Distribution"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "F분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "F distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 카이제곱을 각자의 자유도로 나눈 비율. 분산분석에 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-3_t_chi_f.html#lv6"
-   }
-  },
-  {
-   "@id": "lab:dist/t",
-   "@type": [
-    "skos:Concept",
-    "lab:Distribution"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "Student t distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "σ를 모를 때 쓰는 분포. 자유도가 커지면 표준정규분포로 수렴하고, 표의 t값이 z값에 다가간다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-3_t_chi_f.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/t-interval"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/alternative",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대립가설",
-     "@language": "ko"
-    },
-    {
-     "@value": "alternative hypothesis",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-1_hypothesis_testing.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/null-alternative"
     }
    ]
   },
@@ -9095,54 +9485,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/selection-criteria"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/numpy_basic_lab/index.html#mean_std"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/expectation-variance"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/standardization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
-    },
-    {
-     "@id": "lab:concept/normalization"
     }
    ]
   },
@@ -12974,48 +13316,6 @@
    ]
   },
   {
-   "@id": "lab:method/qq-plot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QQ 플롯",
-     "@language": "ko"
-    },
-    {
-     "@value": "Quantile-Quantile plot",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "내 데이터가 정규분포(또는 기준 분포)를 따르나? 점이 대각선 위에 있으면 기준 분포와 닮았습니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_visualization_lab/index.html#c-qq"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    },
-    {
-     "@id": "lab:topic/statistical-graphics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/chart-distribution-view"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/residual-plot"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/ks-plot",
    "@type": [
     "skos:Concept",
@@ -14452,79 +14752,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/pca"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type-i-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Type I error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없는데 있다고 판정하는 실수(헛경보), 확률 α",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_visualization_lab/index.html#c-err"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/type-ii-error"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type-ii-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "2종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Type II error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 있는데 놓치는 실수, 확률 β",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_visualization_lab/index.html#c-err"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix"
     }
    ]
   },
@@ -16678,40 +16905,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/naive-bayes"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ab-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "A/B 테스트",
-     "@language": "ko"
-    },
-    {
-     "@value": "A/B test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사용자를 무작위로 두 무리로 나눠 한쪽에만 바꾼 버전을 보여 주고 지표를 비교하는 실험.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/04_ab_test.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ab-testing"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/bayesian-average"
     }
    ]
   },
@@ -37802,199 +37995,6 @@
      "@id": "lab:concept/gradient"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#cmgrid"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/specificity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-notes"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/norm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길이(노름)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Norm",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "‖w‖ = √(w₁² + w₂²)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-py"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/normed-spaces"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/multiple-testing",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다중검정",
-     "@language": "ko"
-    },
-    {
-     "@value": "multiple testing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 번 검정하면 우연히 '유의'가 나올 기회도 늘어나는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/type-i-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dist/chi-square",
-   "@type": [
-    "skos:Concept",
-    "lab:Distribution"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "카이제곱분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "chi-square distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립인 표준정규 k개의 제곱합. 적합도·독립성 검정, 분산의 신뢰구간에 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_chi2.html#h-c"
-   }
-  },
-  {
-   "@id": "lab:dist/standard-normal",
-   "@type": [
-    "skos:Concept",
-    "lab:Distribution"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준정규분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard normal distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 0, 표준편차 1인 정규분포. Z표는 z 왼쪽 넓이를 담는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/table_z.html#h-z"
-   }
-  },
-  {
-   "@id": "lab:concept/false-discovery-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거짓 발견 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "false discovery rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "양성 판정 가운데 실제로는 효과가 없는 비율 P(Y=0 | Ŷ=1). α와 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#h-trap"
-   }
   }
  ]
 }
