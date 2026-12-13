@@ -7,10 +7,2035 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/ai-senses-generation.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — AI 감각·생성",
- "dct:modified": "2026-12-13",
+ "dct:modified": "2026-12-14",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/eye-level",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈높이 선과 소실점",
+     "@language": "ko"
+    },
+    {
+     "@value": "Eye level line and vanishing point",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "크기는 거리에 반비례, 눈높이 선은 모두의 같은 높이를 지난다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/03_pitch.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/camera-angle"
+    },
+    {
+     "@id": "lab:method/low-angle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lead-room",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시선 여백과 3분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lead room and rule of thirds",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바라보는 쪽 여백 ÷ 반대쪽 여백 ≈ 2",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/07_motion.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/axis-line"
+    },
+    {
+     "@id": "lab:method/motion-library"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/diagnosis-order",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "진단 순서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diagnosis order",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "① 감정 → ② 부품 방향 → ③ 세기 → ④ 빛·기호 → ⑤ 고정값",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/09_failure_lab.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/comedy-failures"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/six-parts",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트 여섯 요소",
+     "@language": "ko"
+    },
+    {
+     "@value": "Six prompt parts",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주제·표현·구도·조명·배경·제약조건",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/01_six_parts.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/one-fix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/one-fix",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 조각만 고치기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fix one part at a time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "증상에 맞는 조각 하나만 바꿔야 원인이 보인다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/01_six_parts.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/multimodal"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/multimodal",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "멀티모달 고정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Multimodal anchoring",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 맞을 확률 = p^n, 참고 그림이 p를 올린다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/01_six_parts.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/normalize"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/normalize",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한국어 요청 정규화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Prompt normalization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흐린 말을 숫자와 영어 지시문으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/01_six_parts.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/yaw"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/yaw",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "옆 회전(요)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Camera yaw",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "0° 정면 · 45° 3/4 · 90° 옆 · 180° 뒤",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/02_yaw.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/face-width"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/face-width",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보이는 얼굴 폭",
+     "@language": "ko"
+    },
+    {
+     "@value": "Apparent face width",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보이는 폭 ≈ 실제 폭 × cos(돌린 각)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/02_yaw.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/profile"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/profile",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "옆선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Profile line",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "코끝·턱선·머리 모양은 옆에서 가장 잘 보인다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/02_yaw.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/three-quarter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/three-quarter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3/4가 쓰이는 까닭",
+     "@language": "ko"
+    },
+    {
+     "@value": "Why three-quarter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 정보 + 옆 정보 = cos + sin, 45°에서 가장 크다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/02_yaw.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/eye-level"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/low-angle",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로우 앵글의 몸 변형",
+     "@language": "ko"
+    },
+    {
+     "@value": "Low-angle distortion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "화면 크기 ∝ 1 ÷ 거리, 턱이 이마보다 커진다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/03_pitch.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/high-angle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/high-angle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이 앵글의 위축",
+     "@language": "ko"
+    },
+    {
+     "@value": "High-angle shrink",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "머리는 크고 다리는 짧게, 작고 연약해 보인다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/03_pitch.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/worm-limit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/worm-limit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "웜즈아이와 허용 범위",
+     "@language": "ko"
+    },
+    {
+     "@value": "Worm's-eye limit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변형 허용 범위를 숫자로 정한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/03_pitch.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/frame-height"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/frame-height",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "담기는 높이",
+     "@language": "ko"
+    },
+    {
+     "@value": "Framed height",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "담기는 높이 = 2 × 거리 × tan(화각 ÷ 2)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/04_shot.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/medium"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/medium",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미디엄 샷",
+     "@language": "ko"
+    },
+    {
+     "@value": "Medium shot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상반신, 누구인지와 옷을 설명",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/04_shot.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/full-long"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/full-long",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "풀샷과 롱샷",
+     "@language": "ko"
+    },
+    {
+     "@value": "Full and long shot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전신은 스타일, 전신 + 배경은 공간과 이야기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/04_shot.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/ots-dutch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ots-dutch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오버더숄더와 더치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Over-the-shoulder and Dutch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관계성과 불안",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/04_shot.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/gaze-at"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaze-at",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "나를 보는 눈",
+     "@language": "ko"
+    },
+    {
+     "@value": "Looking at viewer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직접성·호소력",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/05_gaze_light.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/gaze-away"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaze-away",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비켜 보는 눈",
+     "@language": "ko"
+    },
+    {
+     "@value": "Looking away",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "회상·망설임, 시선 쪽에 여백",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/05_gaze_light.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/color-temp"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/color-temp",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "색온도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Color temperature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3200K 따뜻 · 5500K 한낮 · 7000K 차가움",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/05_gaze_light.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/light-ratio"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/light-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조명비",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lighting ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "밝은 쪽 ÷ 어두운 쪽, 단계 = log₂(비)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/05_gaze_light.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/emotion-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/emotion-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감정 시트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Emotion sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 인물의 감정을 한 장에 모아 기준으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/06_expression.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/intensity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/intensity",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표정 세기 %",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expression intensity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표정 = 기본 + 세기 × 변화량",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/06_expression.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/micro-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/micro-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미세 표정 조합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Micro-expression matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입꼬리·눈매·눈썹·시선의 조합",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/06_expression.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/angle-expression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/angle-expression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앵글이 바꾸는 표정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Angle changes expression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "내려다보면 입꼬리가 올라 보이고, 올려다보면 내려 보인다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/06_expression.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/keypose-camera"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/keypose-camera",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "키 포즈 세 장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three key poses",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시작·정점·끝을 같은 카메라로 찍는다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/07_motion.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/motion-camera"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/motion-camera",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "동작별 카메라 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Camera position for motion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "움직이는 방향의 옆에서 본다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/07_motion.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/lead-room"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/motion-library",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "동작 라이브러리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Motion library",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "동작명·세기·길이·카메라·쓰임, 프레임 수 = 초 × fps",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/07_motion.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/spec-json"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/spec-json",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "캐릭터 사양서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Character spec",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "프로필·포즈·표정 규칙·색·점검표를 JSON으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/08_shot_sheet.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/shot-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shot-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "샷 시트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shot sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "컷마다 카메라 값·시선·빛·표정을 한 줄로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/08_shot_sheet.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/file-naming"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/file-naming",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파일 이름 규칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "File naming",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "[Project]_[Component]_[Type]_[LOD]_[Version]",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/08_shot_sheet.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/consistency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/consistency",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일관성 점검표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Consistency checklist",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "머리색·장식 위치·옷·색값이 컷마다 같은가",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_15/08_shot_sheet.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/diagnosis-order"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mitten-hand",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미톤 손",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mitten hand",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손바닥과 네 손가락은 장갑 하나, 손가락 ÷ 손바닥 = 0.85~1.05",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/01_hand.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/knuckle-arch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/knuckle-arch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "관절 줄의 산과 아치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Knuckle arch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "끝 줄은 산, 뿌리 줄은 아치, 굽히면 주름선이 한 점으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/01_hand.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/fist"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fist",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주먹의 관절과 엄지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fist knuckles and thumb",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관절 줄 엇갈림, 엄지 방향이 힘을 정한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/01_hand.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/grip-count"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/grip-count",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "쥐는 손가락 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Grip finger count",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쥐는 손가락 수와 받침이 성격",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/01_hand.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/two-lines-foot"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/hand-prompt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/two-lines-foot",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "발의 두 선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Two lines of the foot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "발목 아치 + 발등 곡선 = 입체",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/02_foot.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/ankle-tilt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ankle-tilt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복사뼈 기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ankle tilt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기울기 = atan(높이 차 ÷ 발목 폭), 안쪽이 높다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/02_foot.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/shoe-box"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shoe-box",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신발 상자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shoe as a box",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신발 = 상자 + 밑창 + 앞코",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/02_foot.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/ground-contact"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ground-contact",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "접지율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ground contact",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "접지율 = 1 − 0.04 × 뒤꿈치° − 0.2 × 앞코",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/02_foot.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/equal-segments"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/equal-segments",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "같은 길이의 마디",
+     "@language": "ko"
+    },
+    {
+     "@value": "Equal limb segments",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "위 마디 = 아래 마디",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/03_limb.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/forearm-bones"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/forearm-bones",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "요골과 척골·대퇴골",
+     "@language": "ko"
+    },
+    {
+     "@value": "Forearm bones and femur",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손을 뒤집으면 X자, 대퇴골은 안으로 휜다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/03_limb.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/muscle-mass"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/muscle-mass",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "근육 덩어리 식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Muscle mass",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "덩어리 폭 = 기본 × (1 + 0.8 × 근육량), 관절은 그대로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/03_limb.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/hex-torso"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hex-torso",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "육각 몸통과 열린 선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hexagon torso and open lines",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "육각 밑그림, 어깨 근육, 선을 군데군데 연다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/03_limb.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/head-count"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/head-count",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "등신과 가운데",
+     "@language": "ko"
+    },
+    {
+     "@value": "Head count and midpoint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가랑이 높이 = 등신 ÷ 2",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/04_ratio.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/shoulder-hip"
+    },
+    {
+     "@id": "lab:method/sd-parts"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shoulder-hip",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어깨 ÷ 골반",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shoulder-to-hip ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "1.1 아래 여성적, 1.4 위 남성적(예시)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/04_ratio.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/chibi"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/chibi",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "꼬마 등신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chibi head count",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "성인 캐릭터의 디자인 축소, 등신이 쓰임을 정한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/04_ratio.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/chibi-face"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/chibi-face",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "꼬마 얼굴 배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Chibi face layout",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부품 높이와 눈–입 거리",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/04_ratio.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/sketch-chart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sketch-chart",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "밑그림 진단표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sketch chart",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "목적·성향·고민으로 밑그림을 고른다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/05_atari.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/four-sketches"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/four-sketches",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "밑그림 네 가지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Four sketch types",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞뒤는 박스형, 흐름은 자유형, 균형은 뼈대형",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/05_atari.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/shoulder-lift"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shoulder-lift",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어깨 들림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shoulder lift",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어깨 들림 = (각 − 90) ÷ 90 × 0.25머리",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/05_atari.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/leg-range"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/fold-sag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/leg-range",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다리의 가동 범위",
+     "@language": "ko"
+    },
+    {
+     "@value": "Leg range of motion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "벌림 합 90° 안팎, 70°·100°를 넘으면 무릎·상체",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/05_atari.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/s-axis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/s-axis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "S자 축",
+     "@language": "ko"
+    },
+    {
+     "@value": "S-curved axis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곧으면 긴장, 휠수록 움직임",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/06_pose.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/contrapposto"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/contrapposto",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "콘트라포스토",
+     "@language": "ko"
+    },
+    {
+     "@value": "Contrapposto",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무게 실은 쪽 골반 ↑, 어깨는 반대",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/06_pose.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/in-out"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/in-out",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "바깥과 안쪽",
+     "@language": "ko"
+    },
+    {
+     "@value": "Outward and inward limbs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바깥 + 힘 = 당당, 안쪽 + 힘 = 얌전",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/06_pose.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/sit-shape"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sit-shape",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앉은 실루엣 도형",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sitting silhouette shapes",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "역삼각 = 자신감, 삼각 = 아담·단단",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/06_pose.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/lens-ratio"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lens-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "렌즈와 손의 배율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lens and hand size",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손 배율 = 거리 ÷ (거리 − 내민 거리)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/07_camera.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/fov"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/lens-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fov",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화각",
+     "@language": "ko"
+    },
+    {
+     "@value": "Field of view",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "화각 = 2 × atan(18 ÷ 초점거리)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/07_camera.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/thirds"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/thirds",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "삼분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rule of thirds",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보여 줄 곳을 네 교점에",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/07_camera.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/shape-composition"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/shape-composition",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도형 구도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shape composition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "삼각 = 안정, 역삼각 = 약동, 황금비 = 흐름, 대칭 = 관계",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/07_camera.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/fold-sag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fold-sag",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "늘어짐과 당김",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sag and tension folds",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처짐 ≈ √(3 × 거리 × 여유 ÷ 8)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/08_cloth.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/skirt-cone"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/skirt-cone",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스커트 원뿔과 8자 밑단",
+     "@language": "ko"
+    },
+    {
+     "@value": "Skirt cone and figure-eight hem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "움직이면 밑단을 8자로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/08_cloth.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/frill"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/frill",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프릴의 종류와 아랫선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Frill types",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원 프릴은 부풀고 개더 프릴은 잘다, 아랫선도 U",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/08_cloth.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/prop-perspective"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/prop-perspective",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소품의 원근",
+     "@language": "ko"
+    },
+    {
+     "@value": "Prop perspective",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "렌즈 폭 = 폭 × cos(돌린 각 ∓ 15°)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/08_cloth.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/six-slots"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/six-slots",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "여섯 조각 문장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Six-slot prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비율 → 포즈 → 손 → 발 → 렌즈·구도 → 옷·소품",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/hand-prompt"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/diagnosis-order"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hand-prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손 문장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hand prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "개수보다 모양과 쥐는 법, 손을 크게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/lens-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lens-words",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "렌즈 낱말",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lens words",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "광각 = 가까운 것을 크게, 망원 = 평평",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/pose-sheet"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/pose-sheet",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "포즈 시트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pose sheet",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 맞을 확률 = p^n, 한 장씩이면 n ÷ p",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#s4"
+   }
+  },
   {
    "@id": "lab:concept/temperature",
    "@type": [
@@ -2338,35 +4363,6 @@
    ]
   },
   {
-   "@id": "lab:method/diagnosis-order",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "진단 순서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diagnosis order",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "① 감정 → ② 부품 방향 → ③ 세기 → ④ 빛·기호 → ⑤ 고정값",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_08/08_failure_lab.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/comedy-failures"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/embedding",
    "@type": [
     "skos:Concept",
@@ -3981,35 +5977,6 @@
    "lab:motivates": [
     {
      "@id": "lab:method/tone-methods"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/head-count",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "등신",
-     "@language": "ko"
-    },
-    {
-     "@value": "Head-height proportion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "등신 = 키 ÷ 머리 높이",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_fun_02/04_proportion.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/sd-parts"
     }
    ]
   },
@@ -9293,35 +11260,6 @@
    ]
   },
   {
-   "@id": "lab:concept/eye-level",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "눈높이 선과 소실점",
-     "@language": "ko"
-    },
-    {
-     "@value": "Eye level line and vanishing point",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "크기는 거리에 반비례, 눈높이 선은 모두의 같은 높이를 지난다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_05/02_camera.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/camera-angle"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/camera-angle",
    "@type": [
     "skos:Concept",
@@ -9347,35 +11285,6 @@
    "lab:motivates": [
     {
      "@id": "lab:method/lead-room"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lead-room",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시선 여백과 3분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "Lead room and rule of thirds",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "바라보는 쪽 여백 ÷ 반대쪽 여백 ≈ 2",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_05/02_camera.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/axis-line"
     }
    ]
   },

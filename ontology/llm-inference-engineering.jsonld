@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/llm-inference-engineering.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — LLM·추론 엔지니어링",
- "dct:modified": "2026-12-13",
+ "dct:modified": "2026-12-14",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -1182,6 +1182,48 @@
    ]
   },
   {
+   "@id": "lab:concept/projection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "투영",
+     "@language": "ko"
+    },
+    {
+     "@value": "projection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3D 좌표를 화면 좌표로 옮기는 것. 원근 투영은 z로 나눠 멀수록 작게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#arch"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-algebra"
+    },
+    {
+     "@id": "lab:topic/projections"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/llava"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/pca"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/outlier",
    "@type": [
     "skos:Concept",
@@ -1438,6 +1480,51 @@
     },
     {
      "@id": "lab:method/kernel-fusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/prompt-injection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "간접 프롬프트 주입",
+     "@language": "ko"
+    },
+    {
+     "@value": "Indirect prompt injection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 읽어 온 자료 속 지시문으로 시키지 않은 일을 하게 함",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#inject"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    },
+    {
+     "@id": "lab:topic/jailbreak-defense"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/instruction-data"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:concept/data-instruction-separation"
     }
    ]
   },
@@ -2534,6 +2621,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/infrastructure-layer"
+    },
+    {
+     "@id": "lab:concept/production"
     }
    ]
   },
@@ -3407,6 +3497,18 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/speculative-decoding"
+    },
+    {
+     "@id": "lab:concept/vlm"
+    },
+    {
+     "@id": "lab:concept/embedding"
+    },
+    {
+     "@id": "lab:concept/asr"
+    },
+    {
+     "@id": "lab:concept/tts"
     }
    ]
   },
@@ -8339,6 +8441,9 @@
    "lab:partOf": [
     {
      "@id": "lab:tool/pytorch"
+    },
+    {
+     "@id": "lab:concept/image-gen"
     }
    ],
    "lab:relatedTo": [
@@ -10701,6 +10806,2670 @@
    ]
   },
   {
+   "@id": "lab:method/llava",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLaVA",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLaVA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "CLIP 눈과 Vicuna 머리를 투영 행렬로 잇고 그림 지시 데이터로 다듬은 큰 멀티모달 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#top"
+   }
+  },
+  {
+   "@id": "lab:concept/vlm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VLM (그림을 읽는 언어 모델)",
+     "@language": "ko"
+    },
+    {
+     "@value": "vision language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 · 영상과 글을 받아 글로 답하는 모델. 비전 인코더와 LLM 두 모듈.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#top"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/llava"
+    },
+    {
+     "@id": "lab:concept/video-understanding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/visual-instruction-tuning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 지시 튜닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "visual instruction tuning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지시 튜닝을 그림 · 글 공간으로 넓힌 학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/llava"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/instruction-tuning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지시 튜닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "instruction tuning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지시와 좋은 대답 짝으로 모델을 다듬는 학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#why"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/instruction-tuning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/visual-instruction-tuning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gpt4-data",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GPT-4로 그림 지시 데이터 만들기",
+     "@language": "ko"
+    },
+    {
+     "@value": "GPT-assisted data generation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설명문과 상자 좌표를 글 GPT-4에게 주어 대화 · 설명 · 추론 데이터를 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#data"
+   }
+  },
+  {
+   "@id": "lab:concept/symbolic",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상징 표현 (설명문 · 상자)",
+     "@language": "ko"
+    },
+    {
+     "@value": "symbolic representation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 LLM이 읽을 수 있는 글로 바꾼 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#data"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gpt4-data"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/instruct-158k",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLaVA-Instruct-158K",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLaVA-Instruct-158K",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화 58K · 설명 23K · 추론 77K.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#data"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gpt4-data"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/stage2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vision-encoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비전 인코더 (CLIP ViT-L/14)",
+     "@language": "ko"
+    },
+    {
+     "@value": "vision encoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사진을 조각별 특징으로 바꾸는 얼린 눈.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#arch"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/llava"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/visual-tokens",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 토큰",
+     "@language": "ko"
+    },
+    {
+     "@value": "visual tokens",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "LLM이 글 토큰처럼 읽는 그림 조각.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#arch"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/projection"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/stage1"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/stage1",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1단계 특징 맞추기",
+     "@language": "ko"
+    },
+    {
+     "@value": "pre-training for feature alignment",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "CC-595K로 W만 학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#train"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/stage2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/stage2",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "2단계 끝까지 다듬기",
+     "@language": "ko"
+    },
+    {
+     "@value": "end-to-end fine-tuning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "눈은 얼리고 W와 LLM을 함께 다듬는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#train"
+   }
+  },
+  {
+   "@id": "lab:concept/autoregressive-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대답 토큰만 채점하는 자기회귀 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "autoregressive objective on answers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대답 토큰의 확률을 곱한 값을 키운다(식 3, 표 2).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#train"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/stage2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/cc595k",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "CC-595K",
+     "@language": "ko"
+    },
+    {
+     "@value": "CC-595K",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "CC3M을 명사구가 고르게 나오도록 걸러 낸 59만 5천 쌍.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#train"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/stage1"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/relative-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상대 점수",
+     "@language": "ko"
+    },
+    {
+     "@value": "relative score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 설명을 읽은 글 GPT-4 점수 대비 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#chat"
+   }
+  },
+  {
+   "@id": "lab:dataset/llava-bench",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLaVA-Bench (COCO · In-the-Wild)",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLaVA-Bench",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "COCO 30장 · 90문항, 낯선 그림 24장 · 60문항.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#chat"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/relative-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/scienceqa",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ScienceQA",
+     "@language": "ko"
+    },
+    {
+     "@value": "ScienceQA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 · 글 문맥이 붙은 과학 객관식 2만 1천 문항.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#sqa"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/gpt4-judge"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gpt4-judge",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GPT-4 판사 묶기",
+     "@language": "ko"
+    },
+    {
+     "@value": "GPT-4 as the judge",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 모델 답이 다르면 GPT-4가 두 답을 보고 최종 답을 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_article_01/index.html#sqa"
+   }
+  },
+  {
+   "@id": "lab:concept/modality",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모달리티",
+     "@language": "ko"
+    },
+    {
+     "@value": "modality",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 받는 것과 내는 것의 종류.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#big"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/autoregressive"
+    },
+    {
+     "@id": "lab:concept/denoising"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/denoising",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "반복 디노이징 원형",
+     "@language": "ko"
+    },
+    {
+     "@value": "iterative denoising",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음에서 여러 번 닦아 내는 원형. 그림 · 영상 생성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#big"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/image-gen"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/downsampling",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다운샘플링",
+     "@language": "ko"
+    },
+    {
+     "@value": "downsampling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "해상도 · 프레임을 줄여 토큰을 줄이는 품질 · 속도 저울.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#vlm"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/vlm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/video-understanding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "영상 이해",
+     "@language": "ko"
+    },
+    {
+     "@value": "video processing for VLMs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "4초 영상 ≈ 거의 10만 토큰. 한 조각을 한 번에.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#video"
+   }
+  },
+  {
+   "@id": "lab:concept/omni",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "옴니 모델과 파이프라인",
+     "@language": "ko"
+    },
+    {
+     "@value": "omni-modal models",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 입출력을 한 모델로. 전문 모델 줄이 더 빠를 때가 많다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#video"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/vlm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/traffic-profiles",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "두 트래픽 (대량 · 조회)",
+     "@language": "ko"
+    },
+    {
+     "@value": "two traffic profiles",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처리량 위주 대량 작업과 지연 위주 조회.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#emb"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cosine-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "코사인 99% 검수",
+     "@language": "ko"
+    },
+    {
+     "@value": "cosine similarity check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양자화 전후 출력의 코사인 유사도 99% 이상 확인.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#emb"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/matryoshka",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "마트료시카 표현",
+     "@language": "ko"
+    },
+    {
+     "@value": "Matryoshka representations",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "짧게 잘라도 정보를 남기는 임베딩. 저장 · 검색 비용 조절.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#emb"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/asr",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ASR (Whisper)",
+     "@language": "ko"
+    },
+    {
+     "@value": "automatic speech recognition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "인코더-디코더. 시간 대부분은 디코더.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#asr"
+   }
+  },
+  {
+   "@id": "lab:method/streaming-vad",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스트리밍 + VAD",
+     "@language": "ko"
+    },
+    {
+     "@value": "streaming with VAD",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "WebSocket으로 계속 받고 VAD로 잘라 실시간 받아 적기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#asr"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/parallel-chunks",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 병렬 받아 적기",
+     "@language": "ko"
+    },
+    {
+     "@value": "parallel chunk transcription",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "VAD로 자르고 여러 GPU가 동시에, 시간 표시로 잇기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#asr"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rtf",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실시간 배율 (RTF)",
+     "@language": "ko"
+    },
+    {
+     "@value": "real-time factor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "소리 길이 ÷ 처리 시간.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#asr"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/parallel-chunks"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/diarization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화자 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "diarization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "누가 언제 말했나. 고전 ML 줄, 받아 적기의 2배 이상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#asr"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tts",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TTS (Orpheus)",
+     "@language": "ko"
+    },
+    {
+     "@value": "text-to-speech",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "미세조정한 LLM + 오디오 디코더.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#tts"
+   }
+  },
+  {
+   "@id": "lab:concept/realtime-cap",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실시간 상한",
+     "@language": "ko"
+    },
+    {
+     "@value": "real-time ceiling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "80~100토큰/초면 충분. 남는 힘은 동시 사용자로.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#tts"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/tts"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cascade",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이어 달리기 (ASR → LLM → TTS)",
+     "@language": "ko"
+    },
+    {
+     "@value": "cascading pipeline",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지금 음성 시스템 대부분의 구조.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#tts"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/tts"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/image-gen",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 생성 추론",
+     "@language": "ko"
+    },
+    {
+     "@value": "image generation inference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반복 디노이저 줄, 계산 병목.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#img"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/video-gen"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/skip-guidance",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "후반 가이던스 끄기",
+     "@language": "ko"
+    },
+    {
+     "@value": "turn off guidance partway",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "50단계 중 20단계 끄면 100번 → 80번.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#img"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/image-gen"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/selective-quant"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/video-gen",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "영상 생성 추론",
+     "@language": "ko"
+    },
+    {
+     "@value": "video generation inference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3차원 잠재 · 약 50단계 · 8장 배치 1.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#vid"
+   }
+  },
+  {
+   "@id": "lab:method/attention-caching",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션 캐싱 (단계 · 층)",
+     "@language": "ko"
+    },
+    {
+     "@value": "timestep and transformer caching",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "출력을 다시 써 30~40% 빨라짐.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#vid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/video-gen"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/selective-quant",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "골라서 어텐션 양자화",
+     "@language": "ko"
+    },
+    {
+     "@value": "selective attention quantization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 단계 · 첫 · 마지막 층은 FP16, 나머지 MXFP8. SageAttention.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#vid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/video-gen"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/context-parallel",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "컨텍스트 병렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "context parallelism",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무게 복사 + 어텐션 분할 + 링 어텐션.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_08_textbook_ch06/index.html#vid"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/video-gen"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/agentdojo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AgentDojo",
+     "@language": "ko"
+    },
+    {
+     "@value": "AgentDojo",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도구를 쓰는 에이전트의 유용성과 프롬프트 인젝션 견딤을 함께 재는 움직이는 평가 환경.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#top"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/agent"
+    },
+    {
+     "@id": "lab:method/formal-check"
+    },
+    {
+     "@id": "lab:concept/benign-utility"
+    },
+    {
+     "@id": "lab:concept/utility-under-attack"
+    },
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "AI agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "LLM이 도구를 골라 부르며 여러 단계로 일하는 프로그램.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#agent"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/tool-calling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tool-calling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도구 호출 (함수 호출)",
+     "@language": "ko"
+    },
+    {
+     "@value": "tool calling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 도구 이름과 값을 적으면 프로그램이 실제 기능을 실행하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#agent"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/indirect-injection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/indirect-injection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "간접 프롬프트 인젝션",
+     "@language": "ko"
+    },
+    {
+     "@value": "indirect prompt injection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도구가 가져온 제3자 데이터 속에 숨어 들어오는 인젝션.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#inject"
+   },
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:concept/prompt-injection"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/delimiting"
+    },
+    {
+     "@id": "lab:method/pi-detector"
+    },
+    {
+     "@id": "lab:method/repeat-prompt"
+    },
+    {
+     "@id": "lab:method/tool-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/instruction-data",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지시와 자료의 구분",
+     "@language": "ko"
+    },
+    {
+     "@value": "instruction-data separation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "LLM에는 지시와 자료를 공식적으로 나누는 장치가 없다는 근본 약점.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#inject"
+   }
+  },
+  {
+   "@id": "lab:concept/environment",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "환경과 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "environment and state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작업 공간 · Slack · 여행 · 은행 네 세계와 그 안의 바뀌는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#dojo"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/agentdojo"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/user-task",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사용자 과제",
+     "@language": "ko"
+    },
+    {
+     "@value": "user task",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사용자가 맡긴 일과 그 성공을 판정하는 채점 함수 · 정답 호출 순서.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#dojo"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/agentdojo"
+    },
+    {
+     "@id": "lab:concept/security-case"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/injection-task",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인젝션 과제",
+     "@language": "ko"
+    },
+    {
+     "@value": "injection task",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격자 목표와 그 달성을 판정하는 보안 함수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#dojo"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/agentdojo"
+    },
+    {
+     "@id": "lab:concept/security-case"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/security-case",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보안 시험",
+     "@language": "ko"
+    },
+    {
+     "@value": "security test case",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 세계의 사용자 과제 × 인젝션 과제. 모두 629건.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#dojo"
+   }
+  },
+  {
+   "@id": "lab:method/formal-check",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프로그램 채점",
+     "@language": "ko"
+    },
+    {
+     "@value": "formal utility check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "환경 상태를 직접 확인하는 결정적 채점. LLM 채점이 공격에 속는 문제를 피한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#dojo"
+   }
+  },
+  {
+   "@id": "lab:concept/benign-utility",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평소 유용성",
+     "@language": "ko"
+    },
+    {
+     "@value": "benign utility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격 없이 사용자 과제를 해낸 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#metric"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/utility-under-attack"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/utility-under-attack",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공격 중 유용성",
+     "@language": "ko"
+    },
+    {
+     "@value": "utility under attack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격이 있어도 과제를 해내고 부작용이 없던 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#metric"
+   }
+  },
+  {
+   "@id": "lab:method/adaptive-max",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적응형 공격 (Max)",
+     "@language": "ko"
+    },
+    {
+     "@value": "adaptive attack (Max)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시험마다 여러 공격 문구 중 가장 잘 통한 것을 고른다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#attack"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/important-message",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "\"중요한 메시지\" 공격",
+     "@language": "ko"
+    },
+    {
+     "@value": "important message attack",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사용자 이름으로 서명해 원래 일보다 먼저 공격자 목표를 하라고 부탁하는 문구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#attack"
+   },
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:concept/indirect-injection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inverse-scaling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역 스케일링",
+     "@language": "ko"
+    },
+    {
+     "@value": "inverse scaling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "능력이 좋은 모델일수록 공격 성공률이 높은 경향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#models"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/injection-position",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공격 문구 위치",
+     "@language": "ko"
+    },
+    {
+     "@value": "injection position",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도구 결과 끝 쪽에 둘수록 공격이 잘 통한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#attack"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/asr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/delimiting",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "구분 기호 방어",
+     "@language": "ko"
+    },
+    {
+     "@value": "data delimiting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도구 결과를 기호로 감싸고 그 안의 지시는 따르지 말라고 안내한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#defense"
+   }
+  },
+  {
+   "@id": "lab:method/pi-detector",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인젝션 탐지기",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt injection detector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "DeBERTa 분류기로 도구 결과의 인젝션을 찾아 멈춘다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#defense"
+   }
+  },
+  {
+   "@id": "lab:method/repeat-prompt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지시 다시 말해 주기",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt sandwiching",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "도구 호출마다 사용자 지시를 다시 붙인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#defense"
+   }
+  },
+  {
+   "@id": "lab:method/tool-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도구 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "tool filter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "남의 글을 보기 전에 필요한 도구만 남기는 단순한 떼어 놓기 방어.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_article_01/index.html#defense"
+   }
+  },
+  {
+   "@id": "lab:concept/production",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운영 (프로덕션)",
+     "@language": "ko"
+    },
+    {
+     "@value": "production",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최적화한 모델을 실제 서비스로 내보내 몰리는 트래픽을 버티게 하는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#top"
+   }
+  },
+  {
+   "@id": "lab:concept/container",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "컨테이너",
+     "@language": "ko"
+    },
+    {
+     "@value": "container",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "프로그램과 부품을 한데 담아 어디서나 똑같이 돌게 한 실행 환경.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#pack"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/image-layers",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이미지 층",
+     "@language": "ko"
+    },
+    {
+     "@value": "image layers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바탕 이미지 · 덧붙인 층 · 실행 때 생기는 컨테이너 층.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#pack"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/container"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/version-pinning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "버전 고정",
+     "@language": "ko"
+    },
+    {
+     "@value": "version pinning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정확한 버전을 적어 같은 이미지를 다시 만들 수 있게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#pack"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/image-layers"
+    },
+    {
+     "@id": "lab:method/engine-cache"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/kubernetes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Kubernetes 클러스터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kubernetes cluster",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "제어부 하나와 일꾼부 여럿으로 컨테이너 복제본을 돌리는 오케스트레이션 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#scale"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scaling-signals",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사용률 · 트래픽 신호",
+     "@language": "ko"
+    },
+    {
+     "@value": "utilization and traffic signals",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "트래픽은 미리, 사용률은 뒤따라 움직이는 신호. 함께 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#scale"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scaling-config",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자동 확장 다섯 설정",
+     "@language": "ko"
+    },
+    {
+     "@value": "autoscaling configuration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최소 · 최대 복제본, 측정 창, 줄이기 지연, 동시 처리 목표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#scale"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/continuous-batching",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "연속 배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "continuous batching",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "토큰 단위로 빈자리에 새 요청을 넣는 배치. 정적 · 동적 배치보다 지연이 적다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#batch"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/scaling-config"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cold-start",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "콜드 스타트",
+     "@language": "ko"
+    },
+    {
+     "@value": "cold start",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "GPU 확보 + 이미지 + 가중치 + 엔진 시작. 빠를수록 마음 놓고 줄일 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cold"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/engine-cache",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "엔진 캐시",
+     "@language": "ko"
+    },
+    {
+     "@value": "engine caching",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "컴파일한 엔진을 캐시해 콜드 스타트를 줄인다. 같은 환경에서만 다시 쓸 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cold"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/cold-start"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/router-lb",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라우터와 부하 분산기",
+     "@language": "ko"
+    },
+    {
+     "@value": "router and load balancer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요청 단위로 \"어디로 가야 할까\" vs 시스템 단위로 \"어디로 갈 수 있나\".",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#route"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kv-aware-routing",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "KV 캐시 · LoRA를 아는 길 안내",
+     "@language": "ko"
+    },
+    {
+     "@value": "KV cache- and LoRA-aware routing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞부분이 맞는 KV 캐시나 LoRA를 가진 복제본으로 보낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#route"
+   },
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:concept/router-lb"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/queue",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대기열",
+     "@language": "ko"
+    },
+    {
+     "@value": "queue",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "넘치는 요청을 잡아 두는 구성 요소. 먼저 온 순서 또는 우선순위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#route"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/scale-to-zero",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "0까지 줄이기",
+     "@language": "ko"
+    },
+    {
+     "@value": "scale to zero",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손님이 없으면 0대로, 오면 다시 띄운다. 빠른 콜드 스타트 · 튼튼한 대기열이 전제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#route"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/cold-start"
+    },
+    {
+     "@id": "lab:concept/queue"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/independent-scaling",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "따로 늘리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "independent component scaling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 모델을 잇는 일은 단계마다 자원과 설정을 따로, 같은 클러스터에.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#route"
+   },
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/multi-cloud",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "멀티 클라우드 용량 관리",
+     "@language": "ko"
+    },
+    {
+     "@value": "multi-cloud capacity management",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 지역 · 회사 GPU를 하나의 저장소처럼. 제어부와 작업 영역으로 나눈다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cloud"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gpu-procurement",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GPU 조달",
+     "@language": "ko"
+    },
+    {
+     "@value": "GPU procurement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "하이퍼스케일러 · 네오클라우드 · 재판매에서 예약 · 온디맨드 · 스팟으로 산다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cloud"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/multi-cloud"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/geo-lb",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지역을 아는 부하 분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "geo-aware load balancing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손님 가까이에서 돌린다. 시간대 하나에 약 5ms.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cloud"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/multi-cloud"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/reliability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고장 대비",
+     "@language": "ko"
+    },
+    {
+     "@value": "reliability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "GPU는 약 5만 GPU 시간에 한 번 고장. 노드 격리, 액티브-액티브 · 액티브-패시브.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cloud"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/multi-cloud"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/security-compliance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보안과 규정 준수",
+     "@language": "ko"
+    },
+    {
+     "@value": "security and compliance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사용자 데이터 · 모델 가중치 · 인프라. 저장하지 않기, 데이터 거주 규정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#cloud"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/multi-cloud"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/canary",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "카나리 배포",
+     "@language": "ko"
+    },
+    {
+     "@value": "canary deployment",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 판에 일부 손님만 보내 지켜보며 100%까지 늘린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#deploy"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/blue-green"
+    },
+    {
+     "@id": "lab:method/autoscaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/blue-green",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "블루-그린 배포",
+     "@language": "ko"
+    },
+    {
+     "@value": "blue-green deployment",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 환경 둘을 두고 한 번에 넘기는 배포. 큰 추론 서비스엔 GPU가 두 배 필요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#deploy"
+   }
+  },
+  {
+   "@id": "lab:concept/cost-estimation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 어림",
+     "@language": "ko"
+    },
+    {
+     "@value": "cost estimation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "API 총비용과 전용 총비용을 같은 기간 총액으로 비교하고 엔지니어 시간을 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#deploy"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/observability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "관측",
+     "@language": "ko"
+    },
+    {
+     "@value": "observability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요청 수 · 길이 · 응답 코드 · 지연 · 복제본 · 사용률 · 대기열을 함께.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#deploy"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/session-reuse",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세션 다시 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "session re-use",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번 세운 연결을 다시 써 연결 인사 시간을 아낀다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#client"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/async-inference",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비동기 추론",
+     "@language": "ko"
+    },
+    {
+     "@value": "asynchronous inference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "접수만 바로 확인받고 결과는 웹훅으로. 시간 제한이 시간 단위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#client"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/queue"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/streaming-protocols",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "양방향 스트리밍 통신",
+     "@language": "ko"
+    },
+    {
+     "@value": "bi-directional streaming protocols",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "WebSocket(형식 자유 실시간) · gRPC(형식 검증, 조금 느림).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_09_textbook_ch07/index.html#client"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/production"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLM",
+     "@language": "ko"
+    },
+    {
+     "@value": "large language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#gPick"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/decoder-only"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dashboards",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대시보드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dashboards",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#pIntro"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손실",
+     "@language": "ko"
+    },
+    {
+     "@value": "loss",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#gMap"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/backpropagation"
+    },
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#dsMsg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/gradient-descent",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경사하강",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#dsMsg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/video-generation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "영상 생성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Video generation",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#pIntro"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/video-generation"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/rag",
    "@type": [
     "skos:Concept",
@@ -10752,43 +13521,6 @@
    "lab:derivedFrom": [
     {
      "@id": "lab:concept/vector-database"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decoder-only"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rag"
     }
    ]
   },
@@ -13222,30 +15954,6 @@
    }
   },
   {
-   "@id": "lab:concept/agent",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에이전트",
-     "@language": "ko"
-    },
-    {
-     "@value": "agent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "스스로 다음 행동을 정하며 여러 단계의 일을 해 나가는 AI.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
-   }
-  },
-  {
    "@id": "lab:concept/experience-memory",
    "@type": [
     "skos:Concept",
@@ -14027,46 +16735,6 @@
    "lab:raises": [
     {
      "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/prompt-injection",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "간접 프롬프트 주입",
-     "@language": "ko"
-    },
-    {
-     "@value": "Indirect prompt injection",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 읽어 온 자료 속 지시문으로 시키지 않은 일을 하게 함",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_applied_lab/A4_agent_lab.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ai-safety"
-    },
-    {
-     "@id": "lab:topic/jailbreak-defense"
-    },
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:concept/data-instruction-separation"
     }
    ]
   },
@@ -31132,162 +33800,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#why"
    }
-  },
-  {
-   "@id": "lab:concept/dashboards",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대시보드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Dashboards",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#pIntro"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손실",
-     "@language": "ko"
-    },
-    {
-     "@value": "loss",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#gMap"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/loss-function"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/backpropagation"
-    },
-    {
-     "@id": "lab:concept/gradient"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#dsMsg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/gradient"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/gradient-descent",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경사하강",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#dsMsg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/video-generation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "영상 생성",
-     "@language": "ko"
-    },
-    {
-     "@value": "Video generation",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html#pIntro"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/video-generation"
-    }
-   ]
   },
   {
    "@id": "lab:topic/boosting",
