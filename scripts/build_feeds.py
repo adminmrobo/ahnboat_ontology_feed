@@ -579,11 +579,16 @@ def write_llms(index):
             "- [스냅샷 안내(manifest)](%ssnapshot/manifest.json): 스키마 버전, 기준일, 파일 주소·크기·sha256. 바뀌었는지는 이것만 보고 판단한다" % index["base"],
             "- [개념 전체 JSONL](%ssnapshot/concepts.jsonl): 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계). `text` 필드를 그대로 임베딩하면 RAG 조각이 된다" % index["base"],
             "- [콘텐츠 전체 JSONL](%ssnapshot/contents.jsonl): 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id)" % index["base"],
+            "", "## 층·관점·통로 (덧붙인 구조)", "",
+            "- [층·관점·통로 JSON-LD](%sontology/_layers.jsonld): 원본 개념은 모두 skos:Concept 한 등급이라, 그 위에 분야(lab:Field)·토픽(lab:Topic)을 층 노드로 세우고 개념을 lab:inField·lab:inTopic으로 건다. 분야·도메인·토픽 이름과 같은 개념에는 lab:rankHint와 skos:exactMatch가 붙는다" % index["base"],
+            "- 관점(lab:Perspective 8종: 수식·계산, 기전·인과, 데이터·측정, 절차·방법, 생물·자연 대응, 제도·경제, 역사·맥락, 현장 응용)은 규칙으로 자동 태깅한 '보기'(lab:View = 개념 × 관점 × 출처, lab:evidence = 규칙 id, lab:status = auto)다. 사람이 확인한 것이 아니다",
+            "- 통로(lab:Passage, lab:crossField): 여러 분야에 함께 든 공유 개념 수(sharedConcepts, confirmed), 분야가 다른 같은 이름 노드(sameLabel, candidate), 정의가 비슷한 분야 간 노드(similarDef, candidate, lab:score). 원본에는 서로 다른 분야를 잇는 관계가 없으므로, 분야를 넘는 근거로 쓸 때는 후보임을 밝힌다",
             "- 로컬 MCP 서버: `uvx --from \"git+https://github.com/adminmrobo/ahnboat_ontology_feed#subdirectory=mcp\" ahnboat-mcp` (사용법: https://github.com/adminmrobo/ahnboat_ontology_feed/tree/main/mcp)",
             "", "## 도구 (사람이 쓰는 페이지)", "",
             "- [연구실 도구함](%s): 도구 목록" % index["base"],
             "- [아이디어 검증하기](%scheck/): 분야를 고르고 아이디어를 쓰면 이 피드를 근거로 AI에게 검증을 맡기는 지시문을 만든다" % index["base"],
             "- [결과물 평가하기](%sreview/): 아이디어·논문·제안서·사내 개선안·강의안·도안을 기준표(%srubrics/)로 채점하는 지시문을 만들고 AI 점수를 다시 확인한다" % (index["base"], index["base"]),
+            "- [층별 온톨로지 보기](%slayers/): 분야를 층으로 쌓아 보고 층 사이 통로와 관점 분포를 살핀다" % index["base"],
             "- [강의 PPT 지시서 만들기](%sdeck/): 강의 아이디어로 AI 슬라이드 도구(Genspark 등)에 줄 강의 제작 지시서(md)를 만든다. 예시 지시서: %sdeck/examples/" % (index["base"], index["base"]), ""]
     with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
         f.write("\n".join(out))

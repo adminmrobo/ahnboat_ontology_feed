@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>층별 온톨로지 보기 — ahnboat lab 연구실 도구함</title>
+<meta name="description" content="연구실 온톨로지를 분야별 층으로 쌓아 보고, 층 사이 통로(공유 개념·후보)와 개념을 설명한 관점을 함께 살핍니다.">
+<meta property="og:title" content="층별 온톨로지 보기 — ahnboat lab 연구실 도구함">
+<meta property="og:description" content="분야는 층, 개념은 점, 관점은 색, 층 사이 통로는 주황 선. 같은 층을 넓히는 것과 층을 바꾸는 것을 지도에서 봅니다.">
+<meta property="og:image" content="https://adminmrobo.github.io/ahnboat_ontology_feed/assets/og.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../assets/labkit.css">
+<style>
+  :root { --ink:#1d2330; --sub:#5b6474; --line:#e3e6ec; --soft:#f6f7f9; --accent:#2f5f9e; --pass:#f08c00; --cand:#7a5af8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font:16px/1.75 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; }
+  main { max-width:1180px; margin:0 auto; padding:28px 18px 80px; }
+  h1 { font-size:30px; line-height:1.35; margin:0 0 6px; }
+  h2 { font-size:21px; margin:56px 0 12px; padding-top:10px; border-top:1px solid var(--line); }
+  .kicker { font-size:13px; letter-spacing:.08em; color:var(--accent); font-weight:700; }
+  .lead { color:var(--sub); margin:0 0 8px; }
+  .note { font-size:13.5px; color:var(--sub); }
+  a { color:var(--accent); }
+  .three { border:2px solid #1f2224; border-radius:14px; box-shadow:3px 3px 0 #1f2224; padding:12px 16px; margin:16px 0; background:#fbfaf7; }
+  .three b { display:block; font-size:14px; margin-bottom:4px; }
+  .three ol { margin:0; padding-left:20px; font-size:15px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; margin:14px 0; }
+  .stat { border:1px solid var(--line); border-radius:12px; padding:8px 12px; background:#fff; }
+  .stat b { display:block; font-size:22px; line-height:1.2; }
+  .stat span { font-size:12.5px; color:var(--sub); }
+  .stat.warn b { color:#c23b3b; }
+  @media (max-width:600px) { .stats { grid-template-columns:repeat(4,1fr); gap:6px; } .stat { padding:6px 8px; } .stat b { font-size:17px; } .stat span { font-size:11px; line-height:1.3; display:block; } }
+  .bar { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0; }
+  .bar .lbl { font-size:13px; color:var(--sub); margin-right:2px; }
+  .chip { border:1.5px solid var(--line); background:#fff; border-radius:99px; padding:2px 10px; font-size:13px; cursor:pointer; white-space:nowrap; font-family:inherit; color:var(--ink); }
+  .chip.on { border-color:#1f2224; background:#1f2224; color:#fff; }
+  .chip i { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:0; }
+  .chip small { opacity:.7; margin-left:3px; }
+  .wrap { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:14px; align-items:start; }
+  @media (max-width:900px) { .wrap { grid-template-columns:1fr; } }
+  .stagebox { position:relative; border:2px solid #1f2224; border-radius:14px; box-shadow:3px 3px 0 #1f2224; background:#fff; overflow:hidden; }
+  canvas { display:block; width:100%; touch-action:none; }
+  .stagehead { display:flex; gap:6px; flex-wrap:wrap; align-items:center; padding:8px 10px; border-bottom:1px solid var(--line); background:#fbfaf7; }
+  .stagehead .title { font-weight:700; margin-right:auto; font-size:15px; }
+  .btn { border:1.5px solid #1f2224; background:#fff; border-radius:10px; padding:3px 10px; font-size:13px; cursor:pointer; font-family:inherit; }
+  .btn:disabled { opacity:.35; cursor:default; }
+  .search { position:relative; flex:1 1 220px; }
+  .search input { width:100%; border:1.5px solid var(--line); border-radius:10px; padding:5px 10px; font-size:14px; font-family:inherit; }
+  .sugg { position:absolute; z-index:5; left:0; right:0; top:100%; background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.08); max-height:280px; overflow:auto; display:none; }
+  .sugg div { padding:6px 10px; font-size:14px; cursor:pointer; border-bottom:1px solid var(--soft); }
+  .sugg div:hover { background:var(--soft); }
+  .sugg small { color:var(--sub); }
+  .hint { position:absolute; right:10px; top:6px; font-size:12px; color:var(--sub); background:rgba(255,255,255,.85); padding:2px 8px; border-radius:8px; pointer-events:none; }
+  .panel { border:1px solid var(--line); border-radius:14px; padding:14px 16px; background:#fff; position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; }
+  .panel h3 { margin:0 0 4px; font-size:19px; line-height:1.4; }
+  .panel .k { font-size:12px; color:var(--sub); }
+  .panel .sec { margin-top:12px; font-size:13px; font-weight:700; color:var(--sub); }
+  .panel ul { margin:4px 0 0; padding-left:0; list-style:none; font-size:14px; }
+  .panel li { padding:3px 0; border-bottom:1px dashed var(--line); }
+  .panel li a { cursor:pointer; text-decoration:none; }
+  .badge { display:inline-block; font-size:11.5px; border-radius:99px; padding:0 8px; margin:2px 3px 0 0; border:1px solid var(--line); background:var(--soft); }
+  .badge.warn { background:#fff4e5; border-color:#f3c27a; color:#9a5b00; }
+  .badge.pass { background:#fff4e5; border-color:#f3c27a; color:#b45309; }
+  .badge.cand { background:#f1edff; border-color:#cbbdfd; color:#5b3fd6; }
+  table.mx { border-collapse:collapse; font-size:12.5px; margin-top:6px; }
+  .mxwrap { overflow:auto; }
+  table.mx th, table.mx td { border:1px solid var(--line); padding:4px 6px; text-align:center; white-space:nowrap; }
+  table.mx th { background:var(--soft); font-weight:600; }
+  table.mx td.c { cursor:pointer; }
+  table.mx td.c:hover { outline:2px solid #1f2224; }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--sub); margin:6px 0; }
+  .legend span::before { content:""; display:inline-block; width:22px; height:0; border-top:2px solid; vertical-align:middle; margin-right:6px; }
+  .legend .lp::before { border-color:var(--pass); }
+  .legend .lc::before { border-color:var(--cand); border-top-style:dashed; }
+  .legend .le::before { border-color:#9aa1ab; }
+  figure.frame { margin:12px 0; }
+  figure.frame img { width:100%; max-width:760px; display:block; margin:0 auto; border:1px solid var(--line); border-radius:12px; }
+  figure.frame figcaption { text-align:center; font-size:13px; color:var(--sub); margin-top:6px; }
+  footer { margin-top:60px; font-size:13px; color:var(--sub); border-top:1px solid var(--line); padding-top:14px; }
+  .loading { padding:60px; text-align:center; color:var(--sub); }
+</style>
+</head>
+<body>
+<main>
+  <nav id="labnav"></nav>
+  <div class="kicker">ONTOLOGY · LAYERS</div>
+  <h1>층별 온톨로지 보기</h1>
+  <p class="lead">연구실 온톨로지를 분야마다 층으로 쌓았습니다. 같은 층 안에서는 관점을 바꿔 넓게 돌고, 층을 바꾸려면 주제를 옮겨야 합니다. 그 통로가 지금 어디에 얼마나 있는지 봅니다.</p>
+
+  <div class="three">
+    <b>처음 오신 분께 3줄</b>
+    <ol>
+      <li><b style="display:inline">층</b> = 분야, <b style="display:inline">점</b> = 개념입니다. 점은 그 개념이 나온 해설 시리즈끼리 모여 있습니다.</li>
+      <li><b style="display:inline">색</b>은 그 개념을 어떤 관점(수식·기전·측정·절차·생물·제도·역사·현장)으로 설명했는지입니다. 규칙으로 자동으로 붙였습니다.</li>
+      <li><b style="display:inline">주황 선</b>은 여러 층에 함께 든 개념(확정된 통로), <b style="display:inline">보라 점선</b>은 이름이나 정의가 같은 분야 간 노드(통로 후보)입니다.</li>
+    </ol>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="bar" id="persbar"><span class="lbl">관점</span></div>
+  <div class="bar">
+    <span class="lbl">통로</span>
+    <button class="chip on" data-pass="shared"><i style="background:var(--pass)"></i>공유 개념</button>
+    <button class="chip" data-pass="same"><i style="background:var(--cand)"></i>같은 이름 후보</button>
+    <button class="chip" data-pass="sim"><i style="background:#b9a8fb"></i>정의 유사 후보</button>
+    <span class="lbl" style="margin-left:10px">색</span>
+    <button class="chip on" data-color="persp">관점</button>
+    <button class="chip" data-color="field">분야</button>
+  </div>
+
+  <div class="wrap">
+    <div class="stagebox">
+      <div class="stagehead">
+        <span class="title" id="vtitle">쌓은 층 전체</span>
+        <div class="search"><input id="q" placeholder="개념 찾기 (예: 경사하강법, 귀무가설)" autocomplete="off"><div class="sugg" id="sugg"></div></div>
+        <button class="btn" id="back" disabled>← 층 전체</button>
+        <button class="btn" id="open" disabled>이 층 펼치기</button>
+      </div>
+      <div id="cv" style="position:relative"><div class="loading" id="loading">온톨로지를 불러오는 중…</div><canvas id="c"></canvas><div class="hint" id="hint"></div></div>
+    </div>
+    <aside class="panel" id="panel">
+      <div class="k">고른 것</div>
+      <h3>층이나 점을 눌러 보세요</h3>
+      <p class="note">쌓은 층에서 층 이름을 누르면 그 층이 강조되고, '이 층 펼치기'로 들어가면 해설 시리즈별 덩어리와 관계선이 보입니다. 점을 누르면 정의·관점·통로·이웃 개념이 여기에 나옵니다.</p>
+    </aside>
+  </div>
+  <div class="legend"><span class="lp">공유 개념(확정 통로)</span><span class="lc">통로 후보</span><span class="le">층 안 관계</span></div>
+
+  <h2>층 사이 통로 표</h2>
+  <p class="note">위쪽 오른편은 두 층에 함께 든 공유 개념 수(확정), 아래쪽 왼편은 분야 간 통로 후보 수(같은 이름 + 정의 유사)입니다. 숫자를 누르면 그 두 층 사이 통로만 위 그림에 남깁니다.</p>
+  <div class="mxwrap"><table class="mx" id="mx"></table></div>
+
+  <h2>이 지도를 읽는 틀</h2>
+  <figure class="frame">
+    <img src="../assets/layers_frame.webp" alt="관점은 면을 넓히고 주제의 전환은 층을 바꾼다는 그림: 1층 위에서 같은 시각은 한 점에 수렴하고, 관점을 바꾸면 같은 층을 넓게 돌며, 주제의 전환으로 2층에 올라간다.">
+    <figcaption>같은 주제를 같은 시각으로만 보면 답은 상한에 수렴합니다. 관점을 바꾸면 같은 층이 넓어지고, 주제를 옮기면 층이 바뀝니다.</figcaption>
+  </figure>
+  <p class="note">구조 메모: 원본 개념 노드는 모두 <code>skos:Concept</code> 한 등급이라 분야 이름과 같은 개념이 일반 개념과 나란히 있었고, 관점 정보는 없었으며, 서로 다른 분야를 잇는 관계는 0개였습니다. 그래서 원본은 그대로 두고 <a href="../ontology/_layers.jsonld">ontology/_layers.jsonld</a>에 층(분야·토픽 노드), 관점(보기 = 개념 × 관점 × 출처, 자동), 통로(공유 개념 확정 · 후보)를 덧붙였습니다. 화면 데이터는 <a href="../feeds/layers.json">feeds/layers.json</a>입니다. 관점과 후보는 자동으로 만든 것이라 틀릴 수 있습니다.</p>
+
+  <footer>글 · 안상선 (<a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a>) · (주)M-Robo 대표 · 콘텐츠 라이선스 CC BY-NC 4.0</footer>
+</main>
+<script src="../assets/labkit.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = LabKit.esc;
+  LabKit.nav($("labnav"), "layers", "../");
+  LabKit.versionBox(document.querySelector("footer"), "layers");
+
+  var D, N, F, P, cv = $("c"), ctx = cv.getContext("2d"), dpr = Math.max(1, Math.min(2.5, window.devicePixelRatio || 1));
+  var st = { view: "stack", floor: -1, sel: -1, pers: -1, color: "persp", pass: { shared: true, same: false, sim: false }, pair: null,
+             zoom: 1, panX: 0, panY: 0, W: 0, H: 0 };
+  var posByFloor = [], nodeFloors = [], adj = [], candBy = [], screen = [];
+
+  fetch("../feeds/layers.json").then(function (r) { return r.json(); }).then(init).catch(function (e) {
+    $("loading").textContent = "데이터를 불러오지 못했습니다: " + e;
+  });
+
+  function init(d) {
+    D = d; N = d.nodes; F = d.fields; P = d.persp;
+    $("loading").remove();
+    N.forEach(function () { nodeFloors.push([]); adj.push([]); candBy.push([]); });
+    d.floors.forEach(function (fl, fi) {
+      var m = {};
+      fl.pts.forEach(function (p) { m[p[0]] = p; nodeFloors[p[0]].push(fi); });
+      posByFloor.push(m);
+    });
+    d.edges.forEach(function (e) { adj[e[0]].push([e[1], e[2], 1]); adj[e[1]].push([e[0], e[2], -1]); });
+    d.cand.forEach(function (c, i) { candBy[c[0]].push(i); candBy[c[1]].push(i); });
+    stats(); persBar(); matrix(); bind(); resize();
+  }
+
+  function fmt(n) { return n.toLocaleString("ko-KR"); }
+  function stats() {
+    var s = D.stats;
+    var items = [["층(분야)", F.length], ["개념", s.concepts], ["층 안 관계", s.relations], ["층 사이 관계", s.crossRelations, 1],
+      ["공유 개념(통로)", s.junction], ["통로 후보", s.sameLabel + s.similarDef], ["관점 태깅", Math.round(100 * s.tagged / s.concepts) + "%"],
+      ["분야·토픽 이름 개념", s.rankHint]];
+    $("stats").innerHTML = items.map(function (x) {
+      return '<div class="stat' + (x[2] ? " warn" : "") + '"><b>' + (typeof x[1] === "number" ? fmt(x[1]) : x[1]) + "</b><span>" + x[0] + "</span></div>";
+    }).join("");
+  }
+  function persBar() {
+    var untag = D.stats.concepts - D.stats.tagged;
+    var h = '<button class="chip on" data-p="-1">전체</button>';
+    P.forEach(function (p, i) { h += '<button class="chip" data-p="' + i + '" title="' + esc(p.desc) + '"><i style="background:' + p.color + '"></i>' + esc(p.ko) + "<small>" + fmt(p.n) + "</small></button>"; });
+    h += '<button class="chip" data-p="99"><i style="background:#c9ced6"></i>관점 미지정<small>' + fmt(untag) + "</small></button>";
+    $("persbar").insertAdjacentHTML("beforeend", h);
+  }
+  function matrix() {
+    var cc = {};
+    D.cand.forEach(function (c) {
+      N[c[0]][3].forEach(function (a) { N[c[1]][3].forEach(function (b) { if (a !== b) { var k = Math.min(a, b) + "," + Math.max(a, b); cc[k] = (cc[k] || 0) + 1; } }); });
+    });
+    var sh = {}; D.shared.forEach(function (s) { sh[s[0] + "," + s[1]] = s[2]; });
+    var max = 1; Object.keys(sh).forEach(function (k) { max = Math.max(max, sh[k]); });
+    var h = "<tr><th></th>" + F.map(function (f, i) { return "<th title='" + esc(f.name) + "'>" + (i + 1) + "</th>"; }).join("") + "</tr>";
+    F.forEach(function (f, i) {
+      h += "<tr><th style='text-align:left'>" + (i + 1) + ". " + esc(f.name) + "</th>";
+      F.forEach(function (g, j) {
+        if (i === j) { h += "<td style='background:#f6f7f9'>·</td>"; return; }
+        var a = Math.min(i, j), b = Math.max(i, j);
+        var v = i < j ? (sh[a + "," + b] || 0) : (cc[a + "," + b] || 0);
+        var bg = v ? (i < j ? "rgba(240,140,0," + (0.1 + 0.6 * v / max) + ")" : "rgba(122,90,248," + Math.min(0.55, 0.06 + v / 160) + ")") : "#fff";
+        h += "<td class='" + (v ? "c" : "") + "' data-a='" + a + "' data-b='" + b + "' style='background:" + bg + "'>" + (v || "") + "</td>";
+      });
+      h += "</tr>";
+    });
+    $("mx").innerHTML = h;
+  }
+
+  /* ---------- 좌표 ---------- */
+  var G = {};
+  function resize() {
+    var w = $("cv").clientWidth, h = Math.round(Math.max(460, Math.min(window.innerHeight * 0.78, w * 0.95)));
+    st.W = w; st.H = h;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); cv.style.height = h + "px";
+    var n = F.length, labelW = w < 600 ? 0 : 200;
+    var fw = (w - labelW - 30) * 0.70, sx = (w - labelW - 30) * 0.28;
+    var depth = Math.min(90, (h - 40) / (n + 1.6));
+    var gap = (h - 64 - depth) / (n - 1);
+    G = { L: labelW + 12, lab: labelW > 0, fw: fw, sx: sx, sy: depth, gap: gap, base: h - 38 };
+    draw();
+  }
+  function stackXY(fi, u, v) {
+    var k = st.floor >= 0 ? floorLift(fi) : 0;
+    return [G.L + u * G.fw + v * G.sx, G.base - fi * G.gap - v * G.sy - k];
+  }
+  function floorLift(fi) { return 0; }
+  function floorXY(u, v) {
+    var pad = 24, s = Math.min(st.W - 2 * pad, (st.H - 2 * pad) * 1.0) * st.zoom;
+    var ox = (st.W - s) / 2 + st.panX, oy = (st.H - s) / 2 + st.panY;
+    return [ox + u * s, oy + v * s, s];
+  }
+
+  /* ---------- 색 ---------- */
+  function nodeColor(i, fi) {
+    var n = N[i];
+    if (st.color === "field") return F[fi].color;
+    var m = n[4];
+    if (!m) return "#c3c8d0";
+    for (var k = 0; k < P.length; k++) if (m & (1 << k)) return P[k].color;
+    return "#c3c8d0";
+  }
+  function passFilter(i) {
+    if (st.pers < 0) return true;
+    if (st.pers === 99) return !N[i][4];
+    return !!(N[i][4] & (1 << st.pers));
+  }
+
+  /* ---------- 그리기 ---------- */
+  function draw() {
+    if (!D) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, st.W, st.H);
+    screen = [];
+    if (st.view === "stack") drawStack(); else drawFloor();
+  }
+  function drawStack() {
+    var n = F.length, labels = [];
+    $("hint").textContent = "층 이름이나 층 면을 누르면 강조 · 점을 누르면 자세히";
+    for (var fi = 0; fi < n; fi++) {
+      var a = stackXY(fi, 0, 0), b = stackXY(fi, 1, 0), c = stackXY(fi, 1, 1), d = stackXY(fi, 0, 1);
+      var dim = st.floor >= 0 && st.floor !== fi;
+      ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(c[0], c[1]); ctx.lineTo(d[0], d[1]); ctx.closePath();
+      ctx.fillStyle = hexA(F[fi].color, dim ? 0.03 : (st.floor === fi ? 0.16 : 0.07)); ctx.fill();
+      ctx.lineWidth = st.floor === fi ? 2 : 1; ctx.strokeStyle = hexA(F[fi].color, dim ? 0.25 : 0.8); ctx.stroke();
+      labels.push([fi, a, d, dim]);
+      screen.push({ floor: fi, poly: [a, b, c, d] });
+    }
+    // 통로
+    drawPassagesStack();
+    // 점
+    for (fi = 0; fi < n; fi++) {
+      var dimF = st.floor >= 0 && st.floor !== fi;
+      D.floors[fi].pts.forEach(function (p) {
+        var i = p[0], xy = stackXY(fi, p[1], p[2]), ok = passFilter(i);
+        ctx.fillStyle = ok ? hexA(nodeColor(i, fi), dimF ? 0.18 : 0.85) : "rgba(200,205,212," + (dimF ? 0.1 : 0.25) + ")";
+        var r = ok && st.pers >= 0 ? 1.9 : 1.4;
+        ctx.fillRect(xy[0] - r, xy[1] - r * 0.6, r * 2, r * 1.2);
+        screen.push({ i: i, fi: fi, x: xy[0], y: xy[1] });
+      });
+    }
+    labels.forEach(function (L) {
+      var fi = L[0], a = L[1], d = L[2], dim = L[3];
+        ctx.font = (st.floor === fi ? "700 " : "500 ") + (st.W < 600 ? 11 : 13) + "px Pretendard, sans-serif";
+        ctx.fillStyle = dim ? "#b7bcc5" : F[fi].color; ctx.textBaseline = "middle";
+        var cnt = Object.keys(posByFloor[fi]).length;
+        if (G.lab) { ctx.textAlign = "right"; ctx.fillText((fi + 1) + ". " + F[fi].name + "  " + fmt(cnt), G.L - 6, a[1] - 2); }
+        else {
+          var lt = (fi + 1) + ". " + F[fi].name + " " + fmt(cnt), lw = ctx.measureText(lt).width + 8;
+          ctx.fillStyle = "rgba(255,255,255,.92)"; ctx.fillRect(a[0], a[1] + 2, lw, 15);
+          ctx.fillStyle = dim ? "#b7bcc5" : F[fi].color; ctx.textAlign = "left"; ctx.fillText(lt, a[0] + 4, a[1] + 10);
+        }
+    });
+    if (st.sel >= 0) markSel(true);
+  }
+  function chainFloors(i) { return nodeFloors[i].slice().sort(function (a, b) { return a - b; }); }
+  function pairOK(fa, fb) { if (!st.pair) return true; return (fa === st.pair[0] && fb === st.pair[1]) || (fa === st.pair[1] && fb === st.pair[0]); }
+  function drawPassagesStack() {
+    ctx.lineWidth = 1;
+    if (st.pass.shared) {
+      ctx.strokeStyle = st.pair || st.floor >= 0 ? "rgba(240,140,0,.6)" : "rgba(240,140,0,.18)";
+      ctx.beginPath();
+      for (var i = 0; i < N.length; i++) {
+        var fs = chainFloors(i); if (fs.length < 2 || !passFilter(i)) continue;
+        for (var k = 0; k < fs.length - 1; k++) {
+          var fa = fs[k], fb = fs[k + 1];
+          if (st.pair) { if (fs.indexOf(st.pair[0]) < 0 || fs.indexOf(st.pair[1]) < 0) continue; fa = Math.min(st.pair[0], st.pair[1]); fb = Math.max(st.pair[0], st.pair[1]); if (k) continue; }
+          if (st.floor >= 0 && fa !== st.floor && fb !== st.floor) continue;
+          var p = posByFloor[fa][i], q = posByFloor[fb][i];
+          var A = stackXY(fa, p[1], p[2]), B = stackXY(fb, q[1], q[2]);
+          ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]);
+        }
+      }
+      ctx.stroke();
+    }
+    if (st.pass.same || st.pass.sim) {
+      ctx.setLineDash([3, 3]);
+      [0, 1].forEach(function (typ) {
+        if ((typ === 0 && !st.pass.same) || (typ === 1 && !st.pass.sim)) return;
+        ctx.strokeStyle = typ === 0 ? (st.pair ? "rgba(122,90,248,.8)" : "rgba(122,90,248,.35)") : (st.pair ? "rgba(150,125,250,.6)" : "rgba(150,125,250,.16)");
+        ctx.beginPath();
+        D.cand.forEach(function (c) {
+          if (c[2] !== typ || !(passFilter(c[0]) || passFilter(c[1]))) return;
+          var fa = N[c[0]][3][0], fb = N[c[1]][3][0];
+          if (!pairOK(fa, fb)) return;
+          if (st.floor >= 0 && fa !== st.floor && fb !== st.floor) return;
+          var p = posByFloor[fa][c[0]], q = posByFloor[fb][c[1]]; if (!p || !q) return;
+          var A = stackXY(fa, p[1], p[2]), B = stackXY(fb, q[1], q[2]);
+          ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]);
+        });
+        ctx.stroke();
+      });
+      ctx.setLineDash([]);
+    }
+  }
+  function drawFloor() {
+    var fi = st.floor, fl = D.floors[fi], s = floorXY(0, 0)[2];
+    $("hint").textContent = "끌어서 옮기기 · 휠/두 손가락으로 확대 · 점을 누르면 자세히";
+    // 덩어리
+    fl.clusters.forEach(function (c) {
+      var xy = floorXY(c[1], c[2]);
+      ctx.beginPath(); ctx.arc(xy[0], xy[1], c[3] * s, 0, 7);
+      ctx.fillStyle = hexA(F[fi].color, 0.05); ctx.fill();
+      ctx.strokeStyle = hexA(F[fi].color, 0.35); ctx.lineWidth = 1; ctx.stroke();
+    });
+    // 층 안 관계
+    var pm = posByFloor[fi];
+    ctx.strokeStyle = "rgba(120,128,140,.22)"; ctx.lineWidth = 0.8; ctx.beginPath();
+    D.edges.forEach(function (e) {
+      var p = pm[e[0]], q = pm[e[1]]; if (!p || !q) return;
+      if (st.pers >= 0 && !(passFilter(e[0]) || passFilter(e[1]))) return;
+      var A = floorXY(p[1], p[2]), B = floorXY(q[1], q[2]); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]);
+    });
+    ctx.stroke();
+    // 점
+    var r = Math.max(2.2, Math.min(6, s / 260));
+    fl.pts.forEach(function (p) {
+      var i = p[0], xy = floorXY(p[1], p[2]), ok = passFilter(i);
+      ctx.beginPath(); ctx.arc(xy[0], xy[1], r, 0, 7);
+      ctx.fillStyle = ok ? nodeColor(i, fi) : "rgba(200,205,212,.35)"; ctx.fill();
+      if (nodeFloors[i].length > 1 && st.pass.shared) { ctx.strokeStyle = "#f08c00"; ctx.lineWidth = 1.6; ctx.stroke(); }
+      else if (candBy[i].length && (st.pass.same || st.pass.sim) && candBy[i].some(function (ci) { var t = D.cand[ci][2]; return (t === 0 && st.pass.same) || (t === 1 && st.pass.sim); })) { ctx.strokeStyle = "#7a5af8"; ctx.lineWidth = 1.4; ctx.stroke(); }
+      screen.push({ i: i, fi: fi, x: xy[0], y: xy[1] });
+    });
+    // 덩어리 이름
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    var boxes = [];
+    fl.clusters.slice().sort(function (a, b) { return b[4] - a[4]; }).forEach(function (c) {
+      var xy = floorXY(c[1], c[2]), rr = c[3] * s; if (rr < 26) return;
+      var t = c[0].length > 22 ? c[0].slice(0, 21) + "…" : c[0];
+      ctx.font = "600 " + Math.max(11, Math.min(15, rr / 7)) + "px Pretendard, sans-serif";
+      var w = ctx.measureText(t).width + 12, y = xy[1] - rr - 2;
+      var bx = [xy[0] - w / 2, y - 9, xy[0] + w / 2, y + 9];
+      if (boxes.some(function (o) { return bx[0] < o[2] && bx[2] > o[0] && bx[1] < o[3] && bx[3] > o[1]; })) return;
+      boxes.push(bx);
+      ctx.fillStyle = "rgba(255,255,255,.9)"; ctx.fillRect(xy[0] - w / 2, y - 9, w, 18);
+      ctx.fillStyle = "#1d2330"; ctx.fillText(t, xy[0], y);
+    });
+    if (st.sel >= 0) markSel(false);
+  }
+  function markSel(stack) {
+    var i = st.sel;
+    ctx.lineWidth = 2.5; ctx.strokeStyle = "#111";
+    var pts = [];
+    nodeFloors[i].forEach(function (fi) {
+      var p = posByFloor[fi][i]; if (!p) return;
+      if (stack) pts.push(stackXY(fi, p[1], p[2]));
+      else if (fi === st.floor) pts.push(floorXY(p[1], p[2]));
+    });
+    if (stack) {
+      ctx.strokeStyle = "#f08c00"; ctx.lineWidth = 2.5; ctx.beginPath();
+      pts.forEach(function (p, k) { if (k) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); }); ctx.stroke();
+      candBy[i].forEach(function (ci) {
+        var c = D.cand[ci], j = c[0] === i ? c[1] : c[0], fb = N[j][3][0], q = posByFloor[fb][j]; if (!q) return;
+        var B = stackXY(fb, q[1], q[2]), A = pts[0];
+        ctx.setLineDash([4, 3]); ctx.strokeStyle = "#7a5af8"; ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.moveTo(A[0], A[1]); ctx.lineTo(B[0], B[1]); ctx.stroke(); ctx.setLineDash([]);
+        ring(B[0], B[1], 5, "#7a5af8");
+      });
+    }
+    pts.forEach(function (p) { ring(p[0], p[1], stack ? 7 : 10, "#111"); });
+  }
+  function ring(x, y, r, c) { ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke(); ctx.beginPath(); ctx.arc(x, y, r + 3, 0, 7); ctx.strokeStyle = "rgba(255,255,255,.9)"; ctx.lineWidth = 2; ctx.stroke(); }
+  function hexA(h, a) { var n = parseInt(h.slice(1), 16); return "rgba(" + (n >> 16 & 255) + "," + (n >> 8 & 255) + "," + (n & 255) + "," + a + ")"; }
+
+  /* ---------- 고르기 ---------- */
+  function inPoly(x, y, poly) {
+    var c = false;
+    for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      if (((poly[i][1] > y) !== (poly[j][1] > y)) && (x < (poly[j][0] - poly[i][0]) * (y - poly[i][1]) / (poly[j][1] - poly[i][1]) + poly[i][0])) c = !c;
+    }
+    return c;
+  }
+  function pick(x, y) {
+    var best = -1, bd = st.view === "stack" ? 36 : 120, fl = -1;
+    screen.forEach(function (s, k) {
+      if (s.i === undefined) return;
+      var d = (s.x - x) * (s.x - x) + (s.y - y) * (s.y - y);
+      if (d < bd) { bd = d; best = k; }
+    });
+    if (best >= 0) return { node: screen[best].i, floor: screen[best].fi };
+    if (st.view === "stack") {
+      for (var k = screen.length - 1; k >= 0; k--) if (screen[k].poly && inPoly(x, y, screen[k].poly)) { fl = screen[k].floor; break; }
+      if (fl < 0) { // 층 이름이나 층과 층 사이를 누르면 가장 가까운 층
+        var bd2 = G.gap * 0.6;
+        for (k = 0; k < F.length; k++) {
+          var m = stackXY(k, 0.5, 0.5), a0 = stackXY(k, 0, 0), dy = Math.min(Math.abs(y - m[1]), Math.abs(y - a0[1]));
+          if (dy < bd2) { bd2 = dy; fl = k; }
+        }
+      }
+      return { floor: fl };
+    }
+    return {};
+  }
+  function selectFloor(fi) {
+    st.floor = fi; st.sel = -1;
+    $("open").disabled = fi < 0;
+    if (fi >= 0) floorPanel(fi);
+    draw();
+  }
+  function openFloor(fi) {
+    st.view = "floor"; st.floor = fi; st.zoom = 1; st.panX = st.panY = 0;
+    $("vtitle").textContent = (fi + 1) + "층 · " + F[fi].name; $("back").disabled = false; $("open").disabled = true;
+    draw();
+  }
+  function backStack() {
+    st.view = "stack"; $("vtitle").textContent = "쌓은 층 전체"; $("back").disabled = true; $("open").disabled = st.floor < 0;
+    draw();
+  }
+  function selectNode(i, fi) {
+    st.sel = i;
+    if (st.view === "floor" && nodeFloors[i].indexOf(st.floor) < 0) openFloor(fi != null ? fi : nodeFloors[i][0]);
+    nodePanel(i); draw();
+  }
+  function goNode(i) {
+    var fi = nodeFloors[i][0];
+    if (st.view === "floor") { if (nodeFloors[i].indexOf(st.floor) < 0) openFloor(fi); centerOn(i); }
+    selectNode(i, fi);
+  }
+  function centerOn(i) {
+    var p = posByFloor[st.floor][i]; if (!p) return;
+    st.zoom = Math.max(st.zoom, 2.5);
+    var pad = 24, s = Math.min(st.W - 2 * pad, st.H - 2 * pad) * st.zoom;
+    st.panX = -(p[1] - 0.5) * s; st.panY = -(p[2] - 0.5) * s;
+  }
+
+  /* ---------- 패널 ---------- */
+  function floorPanel(fi) {
+    var fl = D.floors[fi], cnt = fl.pts.length, mask = new Array(P.length + 1).fill(0), jn = 0;
+    fl.pts.forEach(function (p) {
+      var m = N[p[0]][4]; if (!m) mask[P.length]++;
+      for (var k = 0; k < P.length; k++) if (m & (1 << k)) mask[k]++;
+      if (nodeFloors[p[0]].length > 1) jn++;
+    });
+    var other = {};
+    fl.pts.forEach(function (p) { nodeFloors[p[0]].forEach(function (g) { if (g !== fi) other[g] = (other[g] || 0) + 1; }); });
+    var h = '<div class="k">' + (fi + 1) + "층</div><h3>" + esc(F[fi].name) + "</h3>" +
+      '<div class="note">개념 ' + fmt(cnt) + "개 · 해설 시리즈 덩어리 " + fl.clusters.length + "개 · 다른 층과 함께 든 개념 " + fmt(jn) + "개</div>" +
+      '<div class="sec">이 층의 관점 분포</div>' + bars(mask, cnt) +
+      '<div class="sec">공유 개념으로 이어진 층</div><ul>' +
+      Object.keys(other).sort(function (a, b) { return other[b] - other[a]; }).map(function (g) { return "<li><a data-floor='" + g + "'>" + (+g + 1) + ". " + esc(F[g].name) + "</a> <span class='k'>" + other[g] + "개</span></li>"; }).join("") +
+      (Object.keys(other).length ? "" : "<li class='k'>없음</li>") + "</ul>" +
+      '<p style="margin-top:12px"><button class="btn" data-open="' + fi + '">이 층 펼치기 →</button></p>';
+    $("panel").innerHTML = h;
+  }
+  function bars(mask, cnt) {
+    return "<div>" + P.concat([{ ko: "관점 미지정", color: "#c3c8d0" }]).map(function (p, k) {
+      var v = mask[k], w = cnt ? Math.round(100 * v / cnt) : 0;
+      return "<div style='display:flex;align-items:center;gap:6px;font-size:13px;margin:2px 0'><span style='width:92px;flex:none'>" + esc(p.ko) + "</span><span style='flex:1;background:#f1f3f6;height:9px;border-radius:5px;overflow:hidden'><span style='display:block;height:100%;width:" + w + "%;background:" + p.color + "'></span></span><span class='k' style='width:44px;text-align:right'>" + w + "%</span></div>";
+    }).join("") + "</div>";
+  }
+  function nodePanel(i) {
+    var n = N[i], kinds = D.kinds, url = D.bases[n[6]] ? D.bases[n[6]] + "/" + n[7] : "";
+    var rk = ["", "분야 이름과 같음", "도메인 이름과 같음", "토픽 이름과 같음"][n[8]];
+    var h = '<div class="k">' + esc(kinds[n[1]]) + " · 개념</div><h3>" + esc(n[0]) + "</h3>";
+    if (rk) h += '<span class="badge warn" title="분야·도메인·토픽 이름과 같은 개념 노드입니다. _layers.jsonld에서 해당 층 노드와 exactMatch로 묶었습니다.">' + rk + " → 층 노드 후보</span>";
+    h += "<p style='margin:6px 0 0;font-size:14.5px'>" + esc(n[2] || "(정의 없음)") + "</p>";
+    h += '<div class="sec">관점</div><div>' + (n[4] ? P.filter(function (p, k) { return n[4] & (1 << k); }).map(function (p) { return '<span class="badge" style="border-color:' + p.color + ';color:' + p.color + '">' + esc(p.ko) + "</span>"; }).join("") : '<span class="badge">관점 미지정</span>') + "</div>";
+    h += '<div class="sec">층</div><div>' + n[3].map(function (f) { return '<span class="badge" style="cursor:pointer" data-floor="' + f + '">' + (f + 1) + ". " + esc(F[f].name) + "</span>"; }).join("") + "</div>";
+    if (n[3].length > 1) h += '<div class="note"><span class="badge pass">공유 개념</span> 이 개념은 ' + n[3].length + "개 층에 함께 있어 층 사이 통로 역할을 합니다.</div>";
+    if (candBy[i].length) {
+      h += '<div class="sec">통로 후보 (다른 분야)</div><ul>' + candBy[i].slice(0, 12).map(function (ci) {
+        var c = D.cand[ci], j = c[0] === i ? c[1] : c[0];
+        return "<li><span class='badge cand'>" + (c[2] === 0 ? "같은 이름" : "정의 유사 " + c[3]) + "</span><a data-node='" + j + "'>" + esc(N[j][0]) + "</a> <span class='k'>" + esc(F[N[j][3][0]].name) + "</span></li>";
+      }).join("") + "</ul>";
+    }
+    if (adj[i].length) {
+      h += '<div class="sec">이웃 개념 (층 안 관계)</div><ul>' + adj[i].slice(0, 14).map(function (a) {
+        var r = D.rels[a[1]];
+        return "<li><span class='k'>" + esc(a[2] > 0 ? r[1] : "← " + r[1]) + "</span> <a data-node='" + a[0] + "'>" + esc(N[a[0]][0]) + "</a></li>";
+      }).join("") + "</ul>";
+    }
+    if (n[5].length) h += '<div class="sec">토픽</div><div>' + n[5].map(function (t) { return '<span class="badge">' + esc(D.topics[t][1]) + "</span>"; }).join("") + "</div>";
+    if (url) h += '<p style="margin-top:12px;font-size:14px"><a href="' + esc(url) + '" target="_blank" rel="noopener">이 개념이 나온 해설 페이지 ↗</a></p>';
+    $("panel").innerHTML = h;
+  }
+
+  /* ---------- 이벤트 ---------- */
+  function bind() {
+    window.addEventListener("resize", resize);
+    $("persbar").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-p]"); if (!b) return;
+      st.pers = +b.dataset.p;
+      $("persbar").querySelectorAll(".chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      draw();
+    });
+    document.querySelectorAll("[data-pass]").forEach(function (b) {
+      b.addEventListener("click", function () { var k = b.dataset.pass; st.pass[k] = !st.pass[k]; b.classList.toggle("on", st.pass[k]); draw(); });
+    });
+    document.querySelectorAll("[data-color]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        st.color = b.dataset.color;
+        document.querySelectorAll("[data-color]").forEach(function (x) { x.classList.toggle("on", x === b); }); draw();
+      });
+    });
+    $("back").onclick = backStack;
+    $("open").onclick = function () { if (st.floor >= 0) openFloor(st.floor); };
+    $("panel").addEventListener("click", function (e) {
+      var t = e.target.closest("[data-node],[data-floor],[data-open]"); if (!t) return;
+      if (t.dataset.node) goNode(+t.dataset.node);
+      else if (t.dataset.open) openFloor(+t.dataset.open);
+      else { var f = +t.dataset.floor; if (st.view === "floor") { openFloor(f); if (st.sel >= 0 && posByFloor[f][st.sel]) { centerOn(st.sel); nodePanel(st.sel); draw(); } } else selectFloor(f); }
+    });
+    $("mx").addEventListener("click", function (e) {
+      var td = e.target.closest("td.c"); if (!td) return;
+      var a = +td.dataset.a, b = +td.dataset.b;
+      st.pair = st.pair && st.pair[0] === a && st.pair[1] === b ? null : [a, b];
+      if (st.pair && !st.pass.shared && !st.pass.same && !st.pass.sim) { st.pass.shared = true; document.querySelector("[data-pass=shared]").classList.add("on"); }
+      if (st.view !== "stack") backStack(); else draw();
+      $("vtitle").textContent = st.pair ? (a + 1) + "층 ↔ " + (b + 1) + "층 통로만" : "쌓은 층 전체";
+      window.scrollTo({ top: document.querySelector(".stagebox").getBoundingClientRect().top + window.scrollY - 10, behavior: "smooth" });
+    });
+    // 찾기
+    var q = $("q"), sg = $("sugg");
+    q.addEventListener("input", function () {
+      var v = q.value.trim().toLowerCase(); if (!v) { sg.style.display = "none"; return; }
+      var hits = [];
+      for (var i = 0; i < N.length && hits.length < 40; i++) { var t = N[i][0].toLowerCase(), k = t.indexOf(v); if (k >= 0) hits.push([k === 0 ? 0 : 1, t.length, i]); }
+      hits.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+      sg.innerHTML = hits.slice(0, 10).map(function (h) { var n = N[h[2]]; return "<div data-i='" + h[2] + "'>" + esc(n[0]) + " <small>" + n[3].map(function (f) { return esc(F[f].name); }).join(" · ") + "</small></div>"; }).join("") || "<div class='k'>찾은 개념이 없습니다</div>";
+      sg.style.display = "block";
+    });
+    sg.addEventListener("click", function (e) { var d = e.target.closest("[data-i]"); if (!d) return; sg.style.display = "none"; q.value = N[+d.dataset.i][0]; goNode(+d.dataset.i); });
+    document.addEventListener("click", function (e) { if (!e.target.closest(".search")) sg.style.display = "none"; });
+
+    // 캔버스: 누르기·끌기·확대
+    var ptrs = {}, drag = null, moved = false, pinch = null;
+    cv.addEventListener("pointerdown", function (e) {
+      cv.setPointerCapture(e.pointerId); ptrs[e.pointerId] = [e.offsetX, e.offsetY]; moved = false;
+      var ids = Object.keys(ptrs);
+      if (ids.length === 1) drag = { x: e.offsetX, y: e.offsetY, px: st.panX, py: st.panY };
+      if (ids.length === 2) { var a = ptrs[ids[0]], b = ptrs[ids[1]]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), z: st.zoom }; }
+    });
+    cv.addEventListener("pointermove", function (e) {
+      if (!ptrs[e.pointerId]) return;
+      ptrs[e.pointerId] = [e.offsetX, e.offsetY];
+      var ids = Object.keys(ptrs);
+      if (st.view !== "floor") { if (drag && Math.hypot(e.offsetX - drag.x, e.offsetY - drag.y) > 6) moved = true; return; }
+      if (ids.length === 2 && pinch) { var a = ptrs[ids[0]], b = ptrs[ids[1]]; zoomAt((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, pinch.z * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); moved = true; return; }
+      if (drag) { var dx = e.offsetX - drag.x, dy = e.offsetY - drag.y; if (Math.hypot(dx, dy) > 4) moved = true; st.panX = drag.px + dx; st.panY = drag.py + dy; draw(); }
+    });
+    function up(e) {
+      var wasTap = !moved && Object.keys(ptrs).length === 1;
+      delete ptrs[e.pointerId]; if (!Object.keys(ptrs).length) { drag = null; pinch = null; }
+      if (!wasTap) return;
+      var r = pick(e.offsetX, e.offsetY);
+      if (r.node != null) { if (st.view === "stack") { st.floor = r.floor; $("open").disabled = false; } selectNode(r.node, r.floor); }
+      else if (st.view === "stack") selectFloor(r.floor != null ? r.floor : -1);
+    }
+    cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", function (e) { delete ptrs[e.pointerId]; drag = pinch = null; });
+    cv.addEventListener("wheel", function (e) { if (st.view !== "floor") return; e.preventDefault(); zoomAt(e.offsetX, e.offsetY, st.zoom * Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
+    cv.addEventListener("dblclick", function (e) { if (st.view === "stack" && st.floor >= 0) openFloor(st.floor); });
+  }
+  function zoomAt(x, y, z) {
+    z = Math.max(0.6, Math.min(14, z));
+    var k = z / st.zoom, cx = st.W / 2 + st.panX, cy = st.H / 2 + st.panY;
+    st.panX += (x - cx) * (1 - k); st.panY += (y - cy) * (1 - k); st.zoom = z; draw();
+  }
+})();
+</script>
+</body>
+</html>

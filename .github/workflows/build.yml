@@ -70,6 +70,7 @@ jobs:
         run: |
           pip install --quiet pillow
           python scripts/build_feeds.py --src _src
+          python scripts/build_layers.py --src _src
 
       - name: 바뀐 것이 있으면 커밋
         if: steps.go.outputs.run == 'true'

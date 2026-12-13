@@ -17,10 +17,11 @@ ahnboat.xyz 공개 콘텐츠의 **최신 온톨로지(개념·정의·관계)를
 | `/check/` | 아이디어 검증하기 |
 | `/review/` | 결과물 평가하기 |
 | `/deck/` | 강의 PPT 지시서 만들기 (`deck/deckkit.js` 생성·점검 코드, `deck/examples/` 예시 지시서 2개) |
+| `/layers/` | 층별 온톨로지 보기 — 분야를 층으로 쌓은 지도, 층 사이 통로·관점 분포 (`feeds/layers.json`을 읽음) |
 | `assets/labkit.js` · `labkit.css` | 모든 도구가 함께 쓰는 코드: 위쪽 메뉴, 캐릭터 움직임, 관련 개념 찾기, 링크 대조 |
 | `rubrics/` | 결과물 평가 기준표(JSON) |
 
-**버전 표시**: 도구마다 버전과 바뀐 점을 `assets/labkit.js`의 `TOOLS[].log`에 적습니다. 도구를 고칠 때마다 `log` 맨 앞에 `["v1.5", "날짜", "바뀐 점"]` 한 줄을 더하면, 위쪽 메뉴 오른쪽 끝·첫 화면 도구 카드·바닥글의 '바뀐 점' 접기 상자·만든 지시문 끝 줄(`— 만든 도구: … v1.4 (날짜)`)이 함께 바뀝니다. 지시문 끝 줄이 있어서 AI 답이 어느 판의 지시문으로 나왔는지 나중에도 알 수 있습니다. 지금: 도구함 v1.4 · 아이디어 검증 v1.5 · 결과물 평가 v1.1 · 강의 PPT 지시서 v1.3.
+**버전 표시**: 도구마다 버전과 바뀐 점을 `assets/labkit.js`의 `TOOLS[].log`에 적습니다. 도구를 고칠 때마다 `log` 맨 앞에 `["v1.5", "날짜", "바뀐 점"]` 한 줄을 더하면, 위쪽 메뉴 오른쪽 끝·첫 화면 도구 카드·바닥글의 '바뀐 점' 접기 상자·만든 지시문 끝 줄(`— 만든 도구: … v1.4 (날짜)`)이 함께 바뀝니다. 지시문 끝 줄이 있어서 AI 답이 어느 판의 지시문으로 나왔는지 나중에도 알 수 있습니다. 지금: 도구함 v1.5 · 아이디어 검증 v1.5 · 결과물 평가 v1.1 · 층별 온톨로지 보기 v1.0 · 강의 PPT 지시서 v1.3.
 
 ## 첨부 규칙과 사람용 사용법 (모든 도구 공통, v1.4)
 
@@ -45,6 +46,21 @@ ahnboat.xyz 공개 콘텐츠의 **최신 온톨로지(개념·정의·관계)를
 - **⑤ AI에게 빈자리 채우기**: `[AI가 채움]`만 채우고 장 번호·구조는 건드리지 말라는 지시문(초안을 지시문 안에 넣거나 파일 첨부, 예시 지시서 주소 참고).
 - **⑥ 지시서 점검 도우미**: 아무 지시서 md나 붙여 넣으면 장 수 범위, 장 번호 연속, 결과 없는 프롬프트 장, 실습별 확인 장, 실습 묶음 배치가 같은지, 남은 빈자리, 요청문·발표자 노트·용어표, 민감 분야의 개인정보 장, 긴 제목을 봅니다.
 - 핵심 코드는 화면과 떨어진 `deck/deckkit.js`(`build`·`check`·`fromIdea`·`quick`·`fit`, Node에서도 `require` 가능)라서 예시로 시험할 수 있습니다.
+
+## 층·관점·통로 구조와 층별 온톨로지 보기 (`layers/`)
+
+원본 온톨로지는 모든 노드가 `skos:Concept` 한 등급이라 ① 분야와 개념이 같은 자리에 있고(예: '머신러닝'·'미시경제학'이 '극한'과 나란히 Concept), ② 그 개념을 어떤 시각으로 설명했는지(관점)가 없으며, ③ 서로 다른 분야의 개념을 잇는 관계가 0개입니다(8,885개 모두 같은 분야 안). `scripts/build_layers.py`는 원본을 고치지 않고 그 위에 세 가지를 덧붙입니다.
+
+| 축 | 그림의 뜻 | 만드는 것 |
+|---|---|---|
+| **층** | z축, 주제(분야) | `lab:Field`(분야 10)·`lab:Topic`(토픽) 노드, 개념의 `lab:inField`·`lab:inTopic`. 분야·도메인·토픽 이름과 같은 개념에 `lab:rankHint` + `skos:exactMatch` |
+| **관점** | x·y축, 같은 층 안의 시각 | `lab:Perspective` 8종(수식·계산 / 기전·인과 / 데이터·측정 / 절차·방법 / 생물·자연 대응 / 제도·경제 / 역사·맥락 / 현장 응용)과 `lab:View`(개념 × 관점 × 출처). 규칙(`RULES`)으로 자동 태깅하고 규칙 id를 `lab:evidence`에 남김 |
+| **통로** | 층을 바꾸는 길 | `lab:Passage`: 여러 분야에 함께 든 공유 개념(확정), 분야가 다른 같은 이름 노드(후보), 정의가 비슷한 분야 간 노드(후보, 드문 낱말 가중 유사도 0.30 이상, 노드당 3개까지) |
+
+- 결과: `ontology/_layers.jsonld`(기계용), `feeds/layers.json`(화면용, 층마다 해설 시리즈 덩어리로 배치한 좌표 포함)
+- 관점 규칙을 고치려면 `scripts/build_layers.py`의 `PERSPECTIVES`·`RULES`만 고칩니다. 앞으로 #kg에 관점을 직접 적게 되면 그 값을 규칙보다 먼저 쓰도록 바꾸면 됩니다.
+- **층별 온톨로지 보기**(`layers/`): 쌓은 층 전체(층 누르기 → 강조, 두 번 누르기/'이 층 펼치기' → 해설 시리즈 덩어리와 층 안 관계선), 관점 8종 필터와 '관점 미지정', 통로 켜고 끄기(공유 개념·같은 이름·정의 유사), 색(관점/분야), 개념 찾기, 층 사이 통로 표(숫자를 누르면 두 층 사이 통로만 남김). 점을 누르면 정의·관점·층·통로 후보·이웃 개념·출처 페이지가 나옵니다.
+- 읽는 틀 그림: `assets/layers_frame.webp` (같은 시각 → 수렴, 관점 바꾸기 → 같은 층을 넓게, 주제의 전환 → 층 바꾸기)
 
 ## 결과물 평가하기 (`review/`)
 
@@ -98,6 +114,8 @@ ahnboat.xyz에 끼워 넣는 '연구실 도구함' 배너입니다. 홈페이지
 | `llms.txt` | 생성 AI가 이 사이트를 읽는 법 |
 | `snapshot/concepts.jsonl` | 로컬 LLM·RAG·MCP용 전체 스냅샷. 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계·이웃 12개, 임베딩용 `text`). 줄마다 라이선스·출처 표기 포함 |
 | `snapshot/contents.jsonl` | 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id) |
+| `ontology/_layers.jsonld` | 층(분야·토픽 노드)·관점(자동 보기)·통로(공유 개념 확정·후보) — `scripts/build_layers.py`가 만든다 |
+| `feeds/layers.json` | 층별 온톨로지 보기(`layers/`) 화면용 압축 데이터 |
 | `snapshot/manifest.json` | 스냅샷 스키마 버전(지금 1.0)·기준일·파일 주소·크기·sha256. 받는 쪽은 이것만 보고 바뀌었는지 판단한다. 필드 추가는 1.x, 필드 삭제·의미 변경은 2.0 |
 | `config/field_slugs.json` | 분야 이름 → 피드 파일 이름. **한번 정한 이름은 바꾸지 않습니다**(피드 주소 고정). 분야 이름이 바뀌면 새 줄이 생기며, 예전 주소를 살리려면 새 이름에 예전 파일 이름을 손으로 적어 줍니다 |
 
@@ -119,6 +137,7 @@ uvx --from "git+https://github.com/adminmrobo/ahnboat_ontology_feed#subdirectory
 각 해설 저장소의 #kg(지식 색인)
    → ahnboat_lab_cover_status  scripts/build_ontology.py  → data/ontology.json   (하루 두 번)
    → 이 저장소                 scripts/build_feeds.py     → feeds/ · ontology/ · snapshot/ · llms.txt (하루 두 번)
+   → 이 저장소                 scripts/build_layers.py    → ontology/_layers.jsonld · feeds/layers.json (바로 이어서)
 ```
 
 온톨로지를 새로 모으지 않고, cover_status가 이미 만든 `data/ontology.json`(공개 카탈로그에 있는 콘텐츠만)을 받아 형식만 바꿉니다. 그래서 공개 범위와 분류는 cover_status의 관리실 설정을 그대로 따릅니다.
@@ -136,6 +155,7 @@ Settings → Pages → Build and deployment → Source: **Deploy from a branch**
 ```bash
 python3 scripts/build_feeds.py                          # GitHub에서 원본을 받아 만든다
 python3 scripts/build_feeds.py --src ../ahnboat_lab_cover_status   # 로컬 사본으로 만든다
+python3 scripts/build_layers.py --src ../ahnboat_lab_cover_status  # 층·관점·통로 (build_feeds 다음에)
 python3 -m http.server 8000                             # http://localhost:8000/
 ```
 
