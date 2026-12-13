@@ -85,12 +85,12 @@
   <nav id="labnav"></nav>
   <div class="kicker">ONTOLOGY · LAYERS</div>
   <h1>층별 온톨로지 보기</h1>
-  <p class="lead">연구실 온톨로지를 분야마다 층으로 쌓았습니다. 같은 층 안에서는 관점을 바꿔 넓게 돌고, 층을 바꾸려면 주제를 옮겨야 합니다. 그 통로가 지금 어디에 얼마나 있는지 봅니다.</p>
+  <p class="lead">연구실 온톨로지를 학술표준분류 중분류(컴퓨터학·통계학·수학·경제학 등)마다 층으로 쌓았습니다. 같은 층 안에서는 관점을 바꿔 넓게 돌고, 층을 바꾸려면 주제를 옮겨야 합니다. 그 통로가 지금 어디에 얼마나 있는지 봅니다.</p>
 
   <div class="three">
     <b>처음 오신 분께 3줄</b>
     <ol>
-      <li><b style="display:inline">층</b> = 분야, <b style="display:inline">점</b> = 개념입니다. 점은 그 개념이 나온 해설 시리즈끼리 모여 있습니다.</li>
+      <li><b style="display:inline">층</b> = 학술표준분류(교육부·한국연구재단) 중분류, <b style="display:inline">점</b> = 개념입니다. 점은 그 개념이 나온 해설 시리즈끼리 모여 있습니다.</li>
       <li><b style="display:inline">색</b>은 그 개념을 어떤 관점(수식·기전·측정·절차·생물·제도·역사·현장)으로 설명했는지입니다. 규칙으로 자동으로 붙였습니다.</li>
       <li><b style="display:inline">주황 선</b>은 여러 층에 함께 든 개념(확정된 통로), <b style="display:inline">보라 점선</b>은 이름이나 정의가 같은 분야 간 노드(통로 후보)입니다.</li>
     </ol>
@@ -136,7 +136,7 @@
     <img src="../assets/layers_frame.webp" alt="관점은 면을 넓히고 주제의 전환은 층을 바꾼다는 그림: 1층 위에서 같은 시각은 한 점에 수렴하고, 관점을 바꾸면 같은 층을 넓게 돌며, 주제의 전환으로 2층에 올라간다.">
     <figcaption>같은 주제를 같은 시각으로만 보면 답은 상한에 수렴합니다. 관점을 바꾸면 같은 층이 넓어지고, 주제를 옮기면 층이 바뀝니다.</figcaption>
   </figure>
-  <p class="note">구조 메모: 원본 개념 노드는 모두 <code>skos:Concept</code> 한 등급이라 분야 이름과 같은 개념이 일반 개념과 나란히 있었고, 관점 정보는 없었으며, 서로 다른 분야를 잇는 관계는 0개였습니다. 그래서 원본은 그대로 두고 <a href="../ontology/_layers.jsonld">ontology/_layers.jsonld</a>에 층(분야·토픽 노드), 관점(보기 = 개념 × 관점 × 출처, 자동), 통로(공유 개념 확정 · 후보)를 덧붙였습니다. 화면 데이터는 <a href="../feeds/layers.json">feeds/layers.json</a>입니다. 관점과 후보는 자동으로 만든 것이라 틀릴 수 있습니다.</p>
+  <p class="note">구조 메모: 원본 개념 노드는 모두 <code>skos:Concept</code> 한 등급이라 분야 이름과 같은 개념이 일반 개념과 나란히 있었고, 관점 정보는 없었습니다. 층은 홈페이지 랙(편의상 만든 묶음)이 아니라 교육부·한국연구재단 학술표준분류 중분류로 정하고, 개념은 지식 색인의 도메인 꼬리표로 놓았습니다(꼬리표가 없으면 같은 해설 시리즈·이웃 개념으로 추정). '층을 직접 잇는 관계'는 겹치는 층이 없는 두 개념을 잇는 관계, '층 구성이 다른 관계'는 두 끝점의 층 구성이 다른 관계입니다. 그래서 원본은 그대로 두고 <a href="../ontology/_layers.jsonld">ontology/_layers.jsonld</a>에 층(분야·토픽 노드), 관점(보기 = 개념 × 관점 × 출처, 자동), 통로(공유 개념 확정 · 후보)를 덧붙였습니다. 화면 데이터는 <a href="../feeds/layers.json">feeds/layers.json</a>입니다. 관점과 후보는 자동으로 만든 것이라 틀릴 수 있습니다.</p>
 
   <footer>글 · 안상선 (<a href="https://www.ahnboat.xyz">www.ahnboat.xyz</a>) · (주)M-Robo 대표 · 콘텐츠 라이선스 CC BY-NC 4.0</footer>
 </main>
@@ -175,9 +175,8 @@
   function fmt(n) { return n.toLocaleString("ko-KR"); }
   function stats() {
     var s = D.stats;
-    var items = [["층(분야)", F.length], ["개념", s.concepts], ["층 안 관계", s.relations], ["층 사이 관계", s.crossRelations, 1],
-      ["공유 개념(통로)", s.junction], ["통로 후보", s.sameLabel + s.similarDef], ["관점 태깅", Math.round(100 * s.tagged / s.concepts) + "%"],
-      ["분야·토픽 이름 개념", s.rankHint]];
+    var items = [["층(학술표준분류 중분류)", F.length], ["개념", s.concepts], ["층을 직접 잇는 관계", s.crossRelations], ["층 구성이 다른 관계", s.crossing],
+      ["공유 개념(통로)", s.junction], ["이어진 층 쌍", s.pairsLinked + "/" + s.pairsTotal], ["통로 후보", s.sameLabel + s.similarDef], ["관점 태깅", Math.round(100 * s.tagged / s.concepts) + "%"]];
     $("stats").innerHTML = items.map(function (x) {
       return '<div class="stat' + (x[2] ? " warn" : "") + '"><b>' + (typeof x[1] === "number" ? fmt(x[1]) : x[1]) + "</b><span>" + x[0] + "</span></div>";
     }).join("");
@@ -287,10 +286,10 @@
       var fi = L[0], a = L[1], d = L[2], dim = L[3];
         ctx.font = (st.floor === fi ? "700 " : "500 ") + (st.W < 600 ? 11 : 13) + "px Pretendard, sans-serif";
         ctx.fillStyle = dim ? "#b7bcc5" : F[fi].color; ctx.textBaseline = "middle";
-        var cnt = Object.keys(posByFloor[fi]).length;
-        if (G.lab) { ctx.textAlign = "right"; ctx.fillText((fi + 1) + ". " + F[fi].name + "  " + fmt(cnt), G.L - 6, a[1] - 2); }
+        var cnt = Object.keys(posByFloor[fi]).length, code = F[fi].code ? F[fi].code + " " : "";
+        if (G.lab) { ctx.textAlign = "right"; ctx.fillText(code + F[fi].name + "  " + fmt(cnt), G.L - 6, a[1] - 2); }
         else {
-          var lt = (fi + 1) + ". " + F[fi].name + " " + fmt(cnt), lw = ctx.measureText(lt).width + 8;
+          var lt = F[fi].name + " " + fmt(cnt), lw = ctx.measureText(lt).width + 8;
           ctx.fillStyle = "rgba(255,255,255,.92)"; ctx.fillRect(a[0], a[1] + 2, lw, 15);
           ctx.fillStyle = dim ? "#b7bcc5" : F[fi].color; ctx.textAlign = "left"; ctx.fillText(lt, a[0] + 4, a[1] + 10);
         }
@@ -444,7 +443,7 @@
   }
   function openFloor(fi) {
     st.view = "floor"; st.floor = fi; st.zoom = 1; st.panX = st.panY = 0;
-    $("vtitle").textContent = (fi + 1) + "층 · " + F[fi].name; $("back").disabled = false; $("open").disabled = true;
+    $("vtitle").textContent = (F[fi].code ? F[fi].code + " " : "") + F[fi].name; $("back").disabled = false; $("open").disabled = true;
     draw();
   }
   function backStack() {
@@ -478,11 +477,11 @@
     });
     var other = {};
     fl.pts.forEach(function (p) { nodeFloors[p[0]].forEach(function (g) { if (g !== fi) other[g] = (other[g] || 0) + 1; }); });
-    var h = '<div class="k">' + (fi + 1) + "층</div><h3>" + esc(F[fi].name) + "</h3>" +
+    var h = '<div class="k">' + esc(F[fi].major || "") + " · 학술표준분류 " + esc(F[fi].code || "") + "</div><h3>" + esc(F[fi].name) + "</h3>" +
       '<div class="note">개념 ' + fmt(cnt) + "개 · 해설 시리즈 덩어리 " + fl.clusters.length + "개 · 다른 층과 함께 든 개념 " + fmt(jn) + "개</div>" +
       '<div class="sec">이 층의 관점 분포</div>' + bars(mask, cnt) +
       '<div class="sec">공유 개념으로 이어진 층</div><ul>' +
-      Object.keys(other).sort(function (a, b) { return other[b] - other[a]; }).map(function (g) { return "<li><a data-floor='" + g + "'>" + (+g + 1) + ". " + esc(F[g].name) + "</a> <span class='k'>" + other[g] + "개</span></li>"; }).join("") +
+      Object.keys(other).sort(function (a, b) { return other[b] - other[a]; }).map(function (g) { return "<li><a data-floor='" + g + "'>" + esc(F[g].name) + "</a> <span class='k'>" + other[g] + "개</span></li>"; }).join("") +
       (Object.keys(other).length ? "" : "<li class='k'>없음</li>") + "</ul>" +
       '<p style="margin-top:12px"><button class="btn" data-open="' + fi + '">이 층 펼치기 →</button></p>';
     $("panel").innerHTML = h;
@@ -500,7 +499,9 @@
     if (rk) h += '<span class="badge warn" title="분야·도메인·토픽 이름과 같은 개념 노드입니다. _layers.jsonld에서 해당 층 노드와 exactMatch로 묶었습니다.">' + rk + " → 층 노드 후보</span>";
     h += "<p style='margin:6px 0 0;font-size:14.5px'>" + esc(n[2] || "(정의 없음)") + "</p>";
     h += '<div class="sec">관점</div><div>' + (n[4] ? P.filter(function (p, k) { return n[4] & (1 << k); }).map(function (p) { return '<span class="badge" style="border-color:' + p.color + ';color:' + p.color + '">' + esc(p.ko) + "</span>"; }).join("") : '<span class="badge">관점 미지정</span>') + "</div>";
-    h += '<div class="sec">층</div><div>' + n[3].map(function (f) { return '<span class="badge" style="cursor:pointer" data-floor="' + f + '">' + (f + 1) + ". " + esc(F[f].name) + "</span>"; }).join("") + "</div>";
+    h += '<div class="sec">층</div><div>' + n[3].map(function (f) { return '<span class="badge" style="cursor:pointer" data-floor="' + f + '">' + esc(F[f].name) + "</span>"; }).join("") + "</div>";
+    if (n[10]) h += '<div class="note">이 개념은 도메인 꼬리표가 없어 같은 해설 시리즈·이웃 개념으로 층을 추정했습니다.</div>';
+    if (n[9] && n[9].length && D.racks) h += '<div class="sec">홈페이지 랙 (참고)</div><div>' + n[9].map(function (r) { return '<span class="badge">' + esc(D.racks[r]) + "</span>"; }).join("") + "</div>";
     if (n[3].length > 1) h += '<div class="note"><span class="badge pass">공유 개념</span> 이 개념은 ' + n[3].length + "개 층에 함께 있어 층 사이 통로 역할을 합니다.</div>";
     if (candBy[i].length) {
       h += '<div class="sec">통로 후보 (다른 분야)</div><ul>' + candBy[i].slice(0, 12).map(function (ci) {
@@ -551,7 +552,7 @@
       st.pair = st.pair && st.pair[0] === a && st.pair[1] === b ? null : [a, b];
       if (st.pair && !st.pass.shared && !st.pass.same && !st.pass.sim) { st.pass.shared = true; document.querySelector("[data-pass=shared]").classList.add("on"); }
       if (st.view !== "stack") backStack(); else draw();
-      $("vtitle").textContent = st.pair ? (a + 1) + "층 ↔ " + (b + 1) + "층 통로만" : "쌓은 층 전체";
+      $("vtitle").textContent = st.pair ? F[a].name + " ↔ " + F[b].name + " 통로만" : "쌓은 층 전체";
       window.scrollTo({ top: document.querySelector(".stagebox").getBoundingClientRect().top + window.scrollY - 10, behavior: "smooth" });
     });
     // 찾기

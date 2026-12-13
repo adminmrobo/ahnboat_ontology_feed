@@ -1,10 +1,13 @@
 """층·관점·통로 구조 만들기 (build_feeds.py 다음에 돈다)
 
 지금 온톨로지는 모든 노드가 skos:Concept 한 등급이라, 분야(층)와 개념이 같은 자리에 있고
-'어떤 시각으로 본 설명인가'(관점)도 없으며, 서로 다른 분야를 잇는 관계도 없다.
+'어떤 시각으로 본 설명인가'(관점)도 없다.
+(관계는 해설 한 편 안에서만 적으므로 층을 '직접' 잇는 관계는 구조상 생기지 않고,
+층을 넘는 길은 여러 층에 함께 든 공유 개념을 거쳐서만 생긴다.)
 이 스크립트는 원본을 고치지 않고, 그 위에 세 가지를 덧붙인다.
 
-  ① 층    — 분야(lab:Field)·토픽(lab:Topic)을 별도 노드로 세우고 개념을 inField·inTopic으로 건다.
+  ① 층    — 학술표준분류 중분류(lab:Field, skos:notation=코드)·토픽(lab:Topic)을 별도 노드로 세우고
+             개념을 inField·inTopic으로 건다. 홈페이지 랙은 층이 아니라 참고 속성(lab:rack)이다.
              분야·도메인·토픽 이름과 같은 Concept 노드에는 rankHint와 skos:exactMatch를 붙인다.
   ② 관점  — 개념 하나를 어떤 시각으로 설명했는지(lab:Perspective)를 규칙으로 자동 태깅해
              '보기'(lab:View = 개념 × 관점 × 출처)로 남긴다. 규칙 id를 근거로 함께 적는다.
@@ -31,6 +34,41 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OWNER = "adminmrobo"
 SRC_REPO = "ahnboat_lab_cover_status"
 BASE = "https://adminmrobo.github.io/ahnboat_ontology_feed/"
+
+# ---------------------------------------------------------------- 층 = 학술표준분류 중분류
+# 층은 홈페이지 랙(편의상 만든 묶음)이 아니라 교육부·한국연구재단 학술표준분류(학술연구분야분류표)의
+# 중분류로 정한다. 근거: 「학술표준분류 해설서」(한국연구재단, 2024-11).
+# 개념은 지식 색인의 도메인 꼬리표로 중분류에 놓는다. 꼬리표가 없는 개념은 같은 해설 시리즈 → 관계 이웃 순으로
+# 가장 많이 겹치는 중분류에 놓고 lab:floorInferred로 표시한다. 랙은 참고 속성(lab:rack)으로만 남긴다.
+MAJORS = {"A": ("인문학", "#8a6d1f"), "B": ("사회과학", "#c76b00"), "C": ("자연과학", "#1f8a70"),
+          "D": ("공학", "#2f5bd3"), "E": ("의약학", "#c23b3b"), "F": ("농수해양학", "#5b8a1f"),
+          "G": ("예술체육학", "#b8457a"), "H": ("복합학", "#7a3fb8")}
+# (코드, 이름, 영문) — 연구실 콘텐츠에 실제로 나오는 중분류만 둔다. 회계학은 해설서 목차에 B010000으로 찍혀 있으나
+# 순서(경영학 B050000 다음)와 소분류 번호로 보아 B060000이다.
+NRF_FLOORS = [
+    ("A030000", "철학", "Philosophy"),
+    ("B030000", "경제학", "Economics"),
+    ("B050000", "경영학", "Business Management"),
+    ("B060000", "회계학", "Accounting"),
+    ("C020000", "수학", "Mathematics"),
+    ("C030000", "통계학", "Statistics"),
+    ("D130000", "컴퓨터학", "Computer Science"),
+    ("G030000", "미술", "Art"),
+    ("H070000", "뇌과학", "Brain Science"),
+]
+# 지식 색인 도메인 → 학술표준분류 중분류
+DOMAIN_TO_NRF = {
+    "ai": "D130000", "ml": "D130000", "dl": "D130000", "rl": "D130000", "genai": "D130000", "llm": "D130000",
+    "data": "D130000", "crime": "D130000",          # 정보보호는 컴퓨터학 소분류
+    "neuro": "H070000",
+    "stats": "C030000",
+    "math": "C020000", "geom": "C020000",
+    "logic": "A030000",                              # 논리학은 철학 소분류
+    "econ": "B030000",
+    "fin": "B050000", "biz": "B050000",              # 재무관리·금융기관경영·보험학은 경영학 소분류
+    "acct": "B060000",
+    "art": "G030000",
+}
 
 # ---------------------------------------------------------------- 관점 정의
 # 그림의 x·y축에 해당한다. 같은 층(분야) 안에서 같은 개념을 다른 방향으로 보는 시각.
@@ -160,9 +198,54 @@ def main(src):
 
     # ---------------- ① 층: 분야·도메인·토픽
     color = {f.get("cat"): f.get("color") for f in onto.get("fields", [])}
-    fields = [dict(name=f["name"], en=f.get("en", ""), slug=f["slug"], color=color.get(f["name"]) or "#5b6474")
-              for f in man["fields"]]
+    racks = [f["name"] for f in man["fields"]]
+    RK_IDX = {r: i for i, r in enumerate(racks)}
+    fields = [dict(name=n, en=e, code=code, slug=code.lower(), major=MAJORS[code[0]][0], color=MAJORS[code[0]][1])
+              for code, n, e in NRF_FLOORS]
+    CODE_NAME = {f["code"]: f["name"] for f in fields}
     F_IDX = {f["name"]: i for i, f in enumerate(fields)}
+    for c in C:
+        c["racks"] = list(c["fields"])
+        c["fields"] = sorted({CODE_NAME[DOMAIN_TO_NRF[d]] for d in c["domains"] if d in DOMAIN_TO_NRF}, key=lambda n: F_IDX[n])
+        c["inferred"] = False
+    byid0 = {c["id"]: c for c in C}
+    def vote(cands):
+        cnt = collections.Counter(cands)
+        return [cnt.most_common(1)[0][0]] if cnt else []
+    # 꼬리표 없는 개념: 같은 해설 시리즈의 다른 개념 → 관계 이웃 → 전체 다수
+    cont_of = collections.defaultdict(list)
+    for x in X:
+        for cid in x.get("concepts", []):
+            cont_of[cid].append(x)
+    for c in C:
+        if not c["fields"]:
+            v = vote([f for x in cont_of[c["id"]] for o in x.get("concepts", []) if o in byid0 for f in byid0[o]["fields"]])
+            if v:
+                c["fields"], c["inferred"] = v, True
+    nb = collections.defaultdict(list)
+    for c in C:
+        for r in c["relations"]:
+            if r["target"] in byid0:
+                nb[c["id"]].append(r["target"]); nb[r["target"]].append(c["id"])
+    for _ in range(3):
+        for c in C:
+            if not c["fields"]:
+                v = vote([f for n in nb[c["id"]] for f in byid0[n]["fields"]])
+                if v:
+                    c["fields"], c["inferred"] = v, True
+    tmem = collections.defaultdict(list); dmem = collections.defaultdict(list)
+    for c in C:
+        if c["fields"]:
+            for t in c["topics"]:
+                tmem[t].extend(c["fields"])
+            for dm in c["domains"]:
+                dmem[dm].extend(c["fields"])
+    for c in C:
+        if not c["fields"]:
+            v = vote([f for t in c["topics"] for f in tmem[t]]) or vote([f for dm in c["domains"] for f in dmem[dm]])
+            if not v:
+                v = vote([f for cc in C for f in cc["fields"]])
+            c["fields"], c["inferred"] = v, True
     domains = {d["code"]: d for d in onto.get("domains", [])}
     topic_label = {}
     def walk(o):
@@ -283,8 +366,9 @@ def main(src):
     graph = []
     for f in fields:
         graph.append({"@id": "lab:field/" + f["slug"], "@type": ["skos:ConceptScheme", "lab:Field"],
+                      "skos:notation": f["code"], "lab:major": f["major"],
                       "skos:prefLabel": [{"@value": f["name"], "@language": "ko"}, {"@value": f["en"], "@language": "en"}],
-                      "lab:color": f["color"], "lab:feed": BASE + "ontology/" + f["slug"] + ".jsonld"})
+                      "lab:color": f["color"], "dct:source": "교육부·한국연구재단 학술표준분류 중분류"})
     for d in domains.values():
         g = {"@id": "lab:domain/" + d["code"], "@type": ["skos:Concept", "lab:Domain"],
              "skos:prefLabel": [{"@value": d.get("ko", ""), "@language": "ko"}, {"@value": d.get("en", ""), "@language": "en"}]}
@@ -315,6 +399,10 @@ def main(src):
             g["skos:exactMatch"] = {"@id": target}
         if len(c["fields"]) > 1:
             g["lab:junction"] = True
+        if c["racks"]:
+            g["lab:rack"] = c["racks"]
+        if c["inferred"]:
+            g["lab:floorInferred"] = True
         graph.append(g)
         for p, rid in views.get(c["id"], []):
             graph.append({"@id": "lab:view/%s/%s" % (re.sub(r"^lab:|[^0-9A-Za-z가-힣_\-]+", lambda m: "" if m.group(0) == "lab:" else "-", c["id"]), p), "@type": "lab:View",
@@ -367,7 +455,8 @@ def main(src):
             d = d[:108] + "…"
         nodes.append([c["ko"], K_IDX[c["kind"]], d, [F_IDX[f] for f in c["fields"] if f in F_IDX], mask,
                       [TP_IDX[t] for t in c["topics"]], B_IDX[b], tail,
-                      {"field": 1, "domain": 2, "topic": 3}.get(rank_hint.get(c["id"], ("",))[0], 0)])
+                      {"field": 1, "domain": 2, "topic": 3}.get(rank_hint.get(c["id"], ("",))[0], 0),
+                      [RK_IDX[f] for f in c["racks"] if f in RK_IDX], 1 if c["inferred"] else 0])
     edges = [[N_IDX[c["id"]], N_IDX[r["target"]], R_IDX[r["rel"]]] for c in C for r in c["relations"] if r["target"] in N_IDX]
 
     # 층마다 콘텐츠(해설 시리즈) 덩어리로 배치
@@ -379,8 +468,6 @@ def main(src):
         taken = set()
         for x in X:
             ids = [N_IDX[i] for i in x.get("concepts", []) if i in N_IDX and N_IDX[i] in mset and N_IDX[i] not in taken]
-            if x.get("field") != f["name"]:
-                continue
             if ids:
                 title = re.split(r"\s[—·]\s", x["title"])[0]
                 groups.setdefault(title, []).extend(ids)
@@ -411,7 +498,9 @@ def main(src):
     pcount = collections.Counter(p for v in views.values() for p, _ in v)
     out = {
         "updated": updated, "schema": "layers-1.0",
-        "fields": fields,
+        "fields": fields, "racks": racks,
+        "classification": {"name": "학술표준분류(학술연구분야분류표) 중분류", "by": "교육부·한국연구재단",
+                           "source": "학술표준분류 해설서 (한국연구재단, 2024-11)"},
         "persp": [dict(id=p[0], ko=p[1], en=p[2], color=p[3], desc=p[4], n=pcount.get(p[0], 0)) for p in PERSPECTIVES],
         "kinds": kinds, "rels": [[r, rel_ko[r]] for r in relnames],
         "topics": [[t, topic_label.get(t, ("", ""))[0] or t.split("/")[-1]] for t in topics],
@@ -419,11 +508,18 @@ def main(src):
         "shared": [[F_IDX[a], F_IDX[b], n] for (a, b), n in sorted(shared_pairs.items())],
         "cand": cand_list,
         "stats": {"concepts": len(C), "relations": len(edges), "junction": junction,
+                  # 관계는 해설 한 편의 #kg 안에서만 적으므로 두 끝점은 늘 그 해설의 층을 함께 가진다.
+                  # 그래서 '층을 직접 잇는 관계'(끝점이 겹치는 층이 없음)는 구조상 0이고,
+                  # 실제로 층을 넘는 길은 끝점의 층 구성이 다른 관계(공유 개념을 거치는 관계)로 센다.
                   "crossRelations": sum(1 for a, b, _ in edges if not set(nodes[a][3]) & set(nodes[b][3])),
+                  "crossing": sum(1 for a, b, _ in edges if set(nodes[a][3]) != set(nodes[b][3])),
+                  "pairsLinked": len({tuple(sorted((fa, fb))) for a, b, _ in edges for fa in nodes[a][3] for fb in nodes[b][3] if fa != fb}),
+                  "pairsTotal": len(fields) * (len(fields) - 1) // 2,
                   "tagged": tagged, "rankHint": len(rank_hint),
                   "sameLabel": sum(1 for v in cand.values() if v[0] == "sameLabel"),
                   "similarDef": sum(1 for v in cand.values() if v[0] == "similarDef"),
-                  "topics": len(topics)},
+                  "topics": len(topics), "inferred": sum(1 for c in C if c["inferred"]),
+                  "untaggedDomain": sum(1 for c in C if not c["domains"])},
     }
     with open(os.path.join(ROOT, "feeds", "layers.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
