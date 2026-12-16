@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/lab-operations.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 연구실 운영",
- "dct:modified": "2026-12-14",
+ "dct:modified": "2026-12-16",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -885,6 +885,9 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/gallery-import"
+    },
+    {
+     "@id": "lab:concept/subtle-expression"
     }
    ]
   },
@@ -1369,6 +1372,117 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/identity-preservation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/subtle-expression",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섬세한 감정 표현",
+     "@language": "ko"
+    },
+    {
+     "@value": "Subtle emotional expression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 감정이라도 눈썹·눈·입·기호의 작은 차이로 세기와 결이 달라지는 표정을 모아 비교하는 묶음이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#grid"
+   }
+  },
+  {
+   "@id": "lab:concept/emotion-family",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감정 계열",
+     "@language": "ko"
+    },
+    {
+     "@value": "Emotion family",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기쁨·놀람·분노·슬픔·싫음·두려움 여섯 가지 기본 감정과 섬세·복합, 여러 감정 비교로 나눈 묶음이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#fams"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/subtle-expression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/intensity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감정 세기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Emotion intensity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 감정을 약하게·보통·세게로 나눈 정도이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#lvs"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/subtle-expression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/caption-grouping",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "설명 낱말로 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Caption-based grouping",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원래 편의 그림 설명에서 마지막 표정 낱말과 세기 낱말을 찾아 계열과 세기를 정하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fruitfly-lab-expressions/subtle.html#rules"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/emotion-family"
     }
    ]
   }
