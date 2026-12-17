@@ -7,10 +7,1151 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/machine-learning.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 머신러닝",
- "dct:modified": "2026-12-17",
+ "dct:modified": "2026-12-18",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/텐서",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "텐서",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f01_ai_model_overview.html"
+   }
+  },
+  {
+   "@id": "lab:concept/학습률",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습률",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f01_ai_model_overview.html"
+   }
+  },
+  {
+   "@id": "lab:concept/경사하강법",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경사하강법",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f01_ai_model_overview.html"
+   },
+   "lab:사용": [
+    {
+     "@id": "lab:concept/학습률"
+    }
+   ],
+   "lab:입력": [
+    {
+     "@id": "lab:concept/텐서"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/fish",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Fish Market 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f01_ai_model_overview.html"
+   }
+  },
+  {
+   "@id": "lab:concept/지도학습",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지도학습",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:concept/표준화",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준화",
+     "@language": "ko"
+    },
+    {
+     "@value": "standardization",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:concept/특성-공학",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특성 공학",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/parts2",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부품 2범주 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/parts3",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부품 3범주 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/newparts",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신규 부품 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/medins",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "의료 보험료 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/dmkt",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "쇼핑몰 소비액 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f02_supervised_classification_regression.html"
+   }
+  },
+  {
+   "@id": "lab:concept/혼동행렬",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   },
+   "lab:계산": [
+    {
+     "@id": "lab:concept/정밀도"
+    },
+    {
+     "@id": "lab:concept/재현율"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/정밀도",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   }
+  },
+  {
+   "@id": "lab:concept/재현율",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   }
+  },
+  {
+   "@id": "lab:concept/AUC",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AUC",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   },
+   "lab:요약": [
+    {
+     "@id": "lab:concept/재현율"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/RMSE",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RMSE",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   }
+  },
+  {
+   "@id": "lab:concept/규제",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규제",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   },
+   "lab:개선": [
+    {
+     "@id": "lab:concept/RMSE"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/bank",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "카드 고객 이탈 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f03_model_evaluation.html"
+   }
+  },
+  {
+   "@id": "lab:concept/교차검증",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교차검증",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f04_features_cross_validation.html"
+   },
+   "lab:평가": [
+    {
+     "@id": "lab:concept/특성-공학"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/차원의-저주",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "차원의 저주",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f04_features_cross_validation.html"
+   }
+  },
+  {
+   "@id": "lab:concept/시그모이드",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시그모이드",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f05_logistic_decision_tree.html"
+   }
+  },
+  {
+   "@id": "lab:concept/지니-불순도",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지니 불순도",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f05_logistic_decision_tree.html"
+   }
+  },
+  {
+   "@id": "lab:concept/하이퍼파라미터",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이퍼파라미터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f06_hyperparameter_ensemble_epoch.html"
+   }
+  },
+  {
+   "@id": "lab:concept/앙상블",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앙상블",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f06_hyperparameter_ensemble_epoch.html"
+   },
+   "lab:포함": [
+    {
+     "@id": "lab:concept/배치"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/에포크",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에포크",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f06_hyperparameter_ensemble_epoch.html"
+   },
+   "lab:함께 정함": [
+    {
+     "@id": "lab:concept/하이퍼파라미터"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/배치",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배치",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f06_hyperparameter_ensemble_epoch.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/fish10x",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Fish 증강판 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f06_hyperparameter_ensemble_epoch.html"
+   }
+  },
+  {
+   "@id": "lab:concept/클래스-불균형",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "클래스 불균형",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   },
+   "lab:대응": [
+    {
+     "@id": "lab:concept/클래스-가중치"
+    }
+   ],
+   "lab:왜곡": [
+    {
+     "@id": "lab:concept/특이도"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/특이도",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특이도",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   }
+  },
+  {
+   "@id": "lab:concept/클래스-가중치",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "클래스 가중치",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/travel",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "여행자 보험 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/claims",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보험 사기 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/bankrupt",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기업 부도 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f07_midterm_insurance_claim.html"
+   }
+  },
+  {
+   "@id": "lab:concept/배포",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배포",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f08_anomaly_case_assignment_help.html"
+   },
+   "lab:위험": [
+    {
+     "@id": "lab:concept/분포-이동"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/대리모델",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대리모델",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f08_anomaly_case_assignment_help.html"
+   },
+   "lab:측정": [
+    {
+     "@id": "lab:concept/충실도"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/충실도",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "충실도",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f08_anomaly_case_assignment_help.html"
+   }
+  },
+  {
+   "@id": "lab:concept/분포-이동",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분포 이동",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f08_anomaly_case_assignment_help.html"
+   }
+  },
+  {
+   "@id": "lab:concept/이상탐지",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이상탐지",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f09_phishing_site_detection.html"
+   },
+   "lab:발견": [
+    {
+     "@id": "lab:concept/라벨-충돌"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/정보-누수",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 누수",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f09_phishing_site_detection.html"
+   }
+  },
+  {
+   "@id": "lab:concept/SMOTE",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SMOTE",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f09_phishing_site_detection.html"
+   },
+   "lab:잘못 쓰면": [
+    {
+     "@id": "lab:concept/정보-누수"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/라벨-충돌",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라벨 충돌",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f09_phishing_site_detection.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/phish",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피싱 사이트 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f09_phishing_site_detection.html"
+   }
+  },
+  {
+   "@id": "lab:concept/비지도학습",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비지도학습",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f10_unsupervised_kmeans_pca.html"
+   },
+   "lab:포함": [
+    {
+     "@id": "lab:concept/PCA"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/실루엣-점수",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실루엣 점수",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f10_unsupervised_kmeans_pca.html"
+   }
+  },
+  {
+   "@id": "lab:concept/PCA",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PCA",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f10_unsupervised_kmeans_pca.html"
+   }
+  },
+  {
+   "@id": "lab:concept/강화학습",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f11_reinforcement_learning.html"
+   },
+   "lab:사용": [
+    {
+     "@id": "lab:concept/보상"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/탐험과-활용",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "탐험과 활용",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f11_reinforcement_learning.html"
+   }
+  },
+  {
+   "@id": "lab:concept/ε-탐욕",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ε-탐욕",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f11_reinforcement_learning.html"
+   },
+   "lab:조절": [
+    {
+     "@id": "lab:concept/탐험과-활용"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/보상",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보상",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f11_reinforcement_learning.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/env",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "꽃밭·격자 환경 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f11_reinforcement_learning.html"
+   }
+  },
+  {
+   "@id": "lab:concept/단변량-이상치",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단변량 이상치",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f12_review_phishing_unsupervised.html"
+   }
+  },
+  {
+   "@id": "lab:concept/데이터-점검",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 점검",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f12_review_phishing_unsupervised.html"
+   }
+  },
+  {
+   "@id": "lab:concept/선형-분리",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "선형 분리",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f13_supervised_unsupervised_perceptron.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/sentiment",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "금융 뉴스 감성 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f13_supervised_unsupervised_perceptron.html"
+   }
+  },
+  {
+   "@id": "lab:concept/시계열",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시계열",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   },
+   "lab:평가 방법": [
+    {
+     "@id": "lab:concept/시간-순서-분할"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/창(lookback)",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "창(lookback)",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:concept/기준선-예측",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준선 예측",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:concept/잊음-게이트",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잊음 게이트",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:concept/기울기-소실",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기 소실",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:concept/시간-순서-분할",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간 순서 분할",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/airline",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "항공 승객 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/portfolio",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주가 포트폴리오 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/floors/f14_lstm_sequence.html"
+   }
+  },
+  {
+   "@id": "lab:dataset/fishx10",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "증강 Fish (기말) 데이터",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/index.html"
+   }
+  },
+  {
+   "@id": "lab:concept/문턱값",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "문턱값",
+     "@language": "ko"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ml_project_lab/practice/index.html"
+   }
+  },
   {
    "@id": "lab:method/rule-based",
    "@type": [
