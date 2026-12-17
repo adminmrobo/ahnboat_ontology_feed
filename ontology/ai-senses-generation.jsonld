@@ -12,6 +12,822 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/cel-limit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "셀 채색의 제약",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cel painting constraint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "장마다 같은 색 → 두세 단계 그림자, 1990년대 말~2013 디지털 전환",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/digital-five"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/digital-five",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디지털 채색 효과 다섯",
+     "@language": "ko"
+    },
+    {
+     "@value": "Five digital painting effects",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그러데이션·경계 번짐·광택·가는 색선·배경 흐림",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/denoise"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/shade-levels"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/denoise",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡음 걷기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Denoising steps",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "남은 잡음 = 1 − 단계 ÷ 전체, 빛 → 윤곽 → 질감 순",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/realism-range"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/shade-levels"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/realism-range",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "셀과 사진 사이의 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Between cel and photo",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사실감 2 = 애니 얼굴 + 사진 같은 빛·질감",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/shade-levels"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/shade-levels",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림자 단계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shading levels",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "경계 수 = 단계 수 − 1, 실사풍 애니는 끊김 없음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/bounce-contact"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bounce-contact",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "반사광과 접촉 그림자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bounce light and contact shadow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아랫면은 바닥 빛, 닿은 곳은 가장 진하게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/warm-edge"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/warm-edge",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경계의 따뜻한 번짐",
+     "@language": "ko"
+    },
+    {
+     "@value": "Warm shadow edge",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 애니는 홍조, 실사풍 애니는 경계 번짐",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/penumbra"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/penumbra",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "광원 크기와 흐린 띠",
+     "@language": "ko"
+    },
+    {
+     "@value": "Light size and penumbra",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흐린 띠 폭 = 광원 지름 × 물체–바닥 ÷ 광원–물체",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/colored-line"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/light-texture-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/colored-line",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가는 색선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Thin colored lineart",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "굵은 검정 = 셀, 가는 갈색 = 실사풍 애니, 0 = 사진 쪽",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/aperture"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/aperture",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배경 흐림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Background blur",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "배경 흐림 ∝ 1 ÷ f값",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/rim"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/bg-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rim",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가장자리 빛",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rim light",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "뒤에서 오는 빛이 선 대신 테두리를 그린다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/pixel-step"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/pixel-step",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "픽셀 계단",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pixel staircase",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "화소 수 = (가로 ÷ k) × (세로 ÷ k)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/smooth-skin"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/smooth-skin",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "매끈한 광택 피부",
+     "@language": "ko"
+    },
+    {
+     "@value": "Smooth glossy skin",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모공을 넣으면 사진으로 넘어간다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/knit"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/light-texture-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/knit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "니트 짜임",
+     "@language": "ko"
+    },
+    {
+     "@value": "Knit texture",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "짜임마다 밝음과 그림자",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/hair"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hair",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "덩어리 머리와 가닥 머리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hair clumps and strands",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "덩어리 → 가닥, 물결 하이라이트",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/roughness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/roughness",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거칠기와 하이라이트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Roughness and highlights",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지수 = 220 + (10 − 220) × 거칠기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s4"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/style-word"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/style-word",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화풍 낱말",
+     "@language": "ko"
+    },
+    {
+     "@value": "Style keyword",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "낱말 하나가 손잡이 여러 개, photo 계열은 사진이 된다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s1"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/bg-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bg-words",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배경·구도 낱말",
+     "@language": "ko"
+    },
+    {
+     "@value": "Background and view keywords",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흐림 정도 + 또렷한 곳 + 보는 높이, 사진기 숫자 쓰지 않기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s2"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/light-texture-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/light-texture-words",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빛·질감 낱말",
+     "@language": "ko"
+    },
+    {
+     "@value": "Light and texture keywords",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "낱말 하나 = 손잡이 하나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s3"
+   },
+   "lab:motivates": [
+    {
+     "@id": "lab:method/no-photo-rule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/no-photo-rule",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사진 막기 줄과 일관성",
+     "@language": "ko"
+    },
+    {
+     "@value": "No-photo line and consistency",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 맞을 확률 = p ^ n, 기준 그림 후 한 장씩",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s4"
+   }
+  },
+  {
+   "@id": "lab:method/vram-swap",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "번갈아 올리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Model offloading",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "합계 약 24.9GB인 모델 네 묶음을 16GB 그래픽 메모리에 번갈아 올려 쓰는 방식",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/09_local.html#scene2"
+   }
+  },
+  {
+   "@id": "lab:concept/scan-style",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수채·잉크 스캔풍",
+     "@language": "ko"
+    },
+    {
+     "@value": "Watercolor-ink scan style",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "얼굴은 실사풍 애니, 화면은 종이에 수채·잉크로 칠해 스캔한 것처럼 보이는 화풍",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#make"
+   }
+  },
+  {
+   "@id": "lab:method/high-key",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이키",
+     "@language": "ko"
+    },
+    {
+     "@value": "High-key light",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "밝은 곳은 종이 흰색까지, 어둠은 검정 한곳에",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#s1"
+   }
+  },
+  {
+   "@id": "lab:method/left-lines",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "남은 밑선과 흩날리는 가닥",
+     "@language": "ko"
+    },
+    {
+     "@value": "Left sketch lines and flying strands",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "얼굴은 선 없음, 옷·머리 끝에만 선을 남긴다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#s2"
+   }
+  },
+  {
+   "@id": "lab:concept/paper-grain",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결은 종이에",
+     "@language": "ko"
+    },
+    {
+     "@value": "Grain on paper, not skin",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결을 피부가 아니라 종이·물감에 넣으면 사진이 되지 않는다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#s3"
+   }
+  },
+  {
+   "@id": "lab:concept/bloom-style",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈부신 빛 번짐풍",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dazzling bloom style",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "광원의 빛이 화면 전체로 번지고 역광이 윤곽을 감싸는 실사풍 애니",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#b1"
+   }
+  },
+  {
+   "@id": "lab:method/backlight-wrap",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역광 감싸기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Backlight wrap",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빛 쪽 윤곽은 빛에 녹이고 눈·입은 또렷하게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#b2"
+   }
+  },
+  {
+   "@id": "lab:method/big-highlight",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "큰 하이라이트와 빛 입자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Large highlights and particles",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "광택은 크게, 그림자는 옅게",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#b3"
+   }
+  },
+  {
+   "@id": "lab:concept/light-leak",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빛 샘",
+     "@language": "ko"
+    },
+    {
+     "@value": "Light leak",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사진에서 빌린 효과는 바탕과 앞쪽에만",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/drawing_lab_16/10_new_style.html#s4"
+   }
+  },
+  {
    "@id": "lab:concept/loss-function",
    "@type": [
     "skos:Concept",
@@ -3376,630 +4192,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/ai_series_03/index.html#side"
-   }
-  },
-  {
-   "@id": "lab:concept/cel-limit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "셀 채색의 제약",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cel painting constraint",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "장마다 같은 색 → 두세 단계 그림자, 1990년대 말~2013 디지털 전환",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/digital-five"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/digital-five",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디지털 채색 효과 다섯",
-     "@language": "ko"
-    },
-    {
-     "@value": "Five digital painting effects",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그러데이션·경계 번짐·광택·가는 색선·배경 흐림",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/denoise"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:method/shade-levels"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/denoise",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잡음 걷기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Denoising steps",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "남은 잡음 = 1 − 단계 ÷ 전체, 빛 → 윤곽 → 질감 순",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/realism-range"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:method/shade-levels"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/realism-range",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "셀과 사진 사이의 자리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Between cel and photo",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사실감 2 = 애니 얼굴 + 사진 같은 빛·질감",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/01_history.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/shade-levels"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/shade-levels",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그림자 단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Shading levels",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "경계 수 = 단계 수 − 1, 실사풍 애니는 끊김 없음",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/bounce-contact"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bounce-contact",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "반사광과 접촉 그림자",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bounce light and contact shadow",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아랫면은 바닥 빛, 닿은 곳은 가장 진하게",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/warm-edge"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/warm-edge",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경계의 따뜻한 번짐",
-     "@language": "ko"
-    },
-    {
-     "@value": "Warm shadow edge",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 애니는 홍조, 실사풍 애니는 경계 번짐",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/penumbra"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/penumbra",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "광원 크기와 흐린 띠",
-     "@language": "ko"
-    },
-    {
-     "@value": "Light size and penumbra",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "흐린 띠 폭 = 광원 지름 × 물체–바닥 ÷ 광원–물체",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/02_light.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/colored-line"
-    }
-   ],
-   "lab:usedIn": [
-    {
-     "@id": "lab:method/light-texture-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/colored-line",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가는 색선",
-     "@language": "ko"
-    },
-    {
-     "@value": "Thin colored lineart",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "굵은 검정 = 셀, 가는 갈색 = 실사풍 애니, 0 = 사진 쪽",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/aperture"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/aperture",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배경 흐림",
-     "@language": "ko"
-    },
-    {
-     "@value": "Background blur",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "배경 흐림 ∝ 1 ÷ f값",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/rim"
-    }
-   ],
-   "lab:usedIn": [
-    {
-     "@id": "lab:method/bg-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rim",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가장자리 빛",
-     "@language": "ko"
-    },
-    {
-     "@value": "Rim light",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "뒤에서 오는 빛이 선 대신 테두리를 그린다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/pixel-step"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/pixel-step",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "픽셀 계단",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pixel staircase",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "화소 수 = (가로 ÷ k) × (세로 ÷ k)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/03_contour.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/smooth-skin"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/smooth-skin",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "매끈한 광택 피부",
-     "@language": "ko"
-    },
-    {
-     "@value": "Smooth glossy skin",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모공을 넣으면 사진으로 넘어간다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/knit"
-    }
-   ],
-   "lab:usedIn": [
-    {
-     "@id": "lab:method/light-texture-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/knit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "니트 짜임",
-     "@language": "ko"
-    },
-    {
-     "@value": "Knit texture",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "짜임마다 밝음과 그림자",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/hair"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hair",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "덩어리 머리와 가닥 머리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hair clumps and strands",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "덩어리 → 가닥, 물결 하이라이트",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/roughness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/roughness",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거칠기와 하이라이트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Roughness and highlights",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지수 = 220 + (10 − 220) × 거칠기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/04_texture.html#s4"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/style-word"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/style-word",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화풍 낱말",
-     "@language": "ko"
-    },
-    {
-     "@value": "Style keyword",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "낱말 하나가 손잡이 여러 개, photo 계열은 사진이 된다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s1"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/bg-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/bg-words",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배경·구도 낱말",
-     "@language": "ko"
-    },
-    {
-     "@value": "Background and view keywords",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "흐림 정도 + 또렷한 곳 + 보는 높이, 사진기 숫자 쓰지 않기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s2"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/light-texture-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/light-texture-words",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "빛·질감 낱말",
-     "@language": "ko"
-    },
-    {
-     "@value": "Light and texture keywords",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "낱말 하나 = 손잡이 하나",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s3"
-   },
-   "lab:motivates": [
-    {
-     "@id": "lab:method/no-photo-rule"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/no-photo-rule",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사진 막기 줄과 일관성",
-     "@language": "ko"
-    },
-    {
-     "@value": "No-photo line and consistency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모두 맞을 확률 = p ^ n, 기준 그림 후 한 장씩",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/05_prompt.html#s4"
-   }
-  },
-  {
-   "@id": "lab:method/vram-swap",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "번갈아 올리기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Model offloading",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "합계 약 24.9GB인 모델 네 묶음을 16GB 그래픽 메모리에 번갈아 올려 쓰는 방식",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_16/09_local.html#scene2"
    }
   },
   {
