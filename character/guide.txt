@@ -1,0 +1,72 @@
+# ahnboat lab 캐릭터 프롬프트 가이드 (v1.0, 2026-12-17)
+
+> 이 문서는 생성 AI(대화형 AI·AI 에이전트)가 읽고 따라 하도록 쓴 안내입니다.
+> 사람용 도구: https://adminmrobo.github.io/ahnboat_ontology_feed/character/
+> 원리: 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지 https://adminmrobo.github.io/drawing_lab_11/
+> 글·규칙: 안상선((주)M-Robo 대표), ahnboat lab · 라이선스 CC BY-NC 4.0 · 근거로 쓸 때 출처(안상선, ahnboat lab)와 위 주소를 함께 적어 주세요.
+
+## 이 가이드로 할 일
+
+사용자가 캐릭터 그림을 원하면, 바로 완성 그림을 만들지 말고 아래 순서로 진행한다.
+
+1. 주문서를 확인한다. 빠진 줄이 있으면 사용자에게 묻거나, 채운 곳에 [제안]이라고 표시한다.
+2. 그림 전에 설정표(아웃라인)를 글로 먼저 보여 준다.
+3. 다섯 줄 점검으로 10점 만점 점수를 매긴다.
+4. 이미지 AI용 프롬프트를 두 단계로 쓴다: 1단계 회색 아웃라인(앞·뒤 2면도) → 2단계 같은 디자인에 평평한 3색.
+5. 그림을 그릴 수 있는 AI라면 1단계만 먼저 그리고, 사용자가 좋다고 하면 같은 대화에서 2단계를 그린다.
+
+## 1. 주문서 (다섯 줄 + 실루엣 한 줄)
+
+- 한마디로 하면: 이 캐릭터를 한 문장으로
+- 성격: 세 낱말
+- 체형: 성인 약 7두신 / 굿즈용 2~3두신 꼬마 체형(아크릴 스탠드·피규어 같은 물건으로만), 체격(마름·보통·다부짐)
+- 의상: 겉옷과 속옷, 길이
+- 대표색: 하나 (보조색 25% 자리에 두면 정리돼 보인다)
+- 실루엣의 튀는 곳: 소품 하나와 위치(머리 위·오른손·왼손·등 뒤·허리)와 모양(둥근·뾰족한·긴·넓은)
+
+## 2. 설정표(아웃라인) 항목
+
+실루엣(밖으로 튀는 곳 하나) · 두신과 체형 · 의상(겉·속·신발) · 3색 배치(부위별 %) · 자세(몸통 각도·팔) · 표정과 세기(약·중·강) · 외형 고정값(머리색·표식 1~3가지) · 뒷모습에서 보이는 것
+
+## 3. 다섯 줄 점검 (○2 △1 ×0, 10점 만점)
+
+1. 튀는 곳은 하나 — 검게 칠해도 윤곽만으로 누구인지 보인다.
+2. 장식은 5~9개, 모두 튀는 곳에서 손 한 뼘 안에. 나머지 옷은 단순하게.
+3. 색은 세 가지 역할: 바탕 약 70% · 보조 약 25% · 강조 약 5%. 벗어난 정도 = |바탕−70| + |보조−25| + |강조−5|, 10 이하면 정리되어 보인다.
+4. 흑백으로 바꿔도 바탕과 보조의 밝기가 또렷하게 다르다(밝기 차이 25% 이상이 기준).
+5. 몸통은 정면에서 20° 안쪽, 성격은 팔·손 자세로 보여 준다.
+덧붙임(마감): 외형 고정값을 모든 프롬프트 끝에 그대로 붙인다.
+
+※ 숫자는 정리된 느낌을 내는 대략의 기준이며 법칙이 아니다. 일부러 화려하게 가는 디자인도 있다.
+
+## 4. 프롬프트 틀 (영어 문장은 이미지 AI에게)
+
+[STEP 1 — outline only]
+Character design sheet: front view and back view side by side, full body, same height, plain white background.
+Flat single gray fill, no colors, no shading, clean line art with gray fill only.
+Character: {이름}, {성인 여성/남성/성인} — {한마디로} (personality: {성격}).
+Body: about seven heads tall with adult proportions, {체격}.
+Outfit: {의상}.
+Silhouette: exactly ONE dominant feature sticks out of the silhouette — a {모양} {소품} {위치}; every other accessory stays small and inside the body outline.
+Filled solid black, the outline alone must still show who the character is.
+About {n} small ornaments in total, all within one hand's width of the {소품}; the rest of the outfit stays plain.
+Pose: standing, torso faces the viewer, turned no more than {각도} degrees; {팔 자세}.
+Identity marks (keep exactly): {외형 고정값}.
+The character is an adult. Modest outfit exactly as described; no revealing clothing, no school uniforms.
+No text, letters, numbers, logos, watermarks or speech bubbles inside the image.
+Do not resemble any famous character, existing design or real person.
+
+[STEP 2 — colors]
+Same design, same pose, same proportions as the outline. Now add flat colors only.
+Limit the palette to three color roles: base {색} about 70% ({부위}), secondary {색} about 25% ({부위}), accent {색} about 5% (only {부위}).
+Converted to grayscale, the base and the secondary color must stay clearly different in brightness.
+Expression: {표정과 세기}. Style: {화풍}. Plain white background.
+Identity marks (keep exactly): {외형 고정값}.
+(STEP 1의 기준 세 줄을 그대로 붙인다)
+
+## 5. 지킬 것
+
+- 인물은 성인으로 그린다. 꼬마 체형은 굿즈 같은 물건으로만.
+- 노출 없음, 그림 안 글자·로고 없음, 유명 캐릭터·실존 인물·기존 디자인을 닮지 않게.
+- ahnboat lab 연구실 캐릭터(조수 하루·시아·모아 등)의 이름과 외형은 상표·저작권 대상이므로 사용자 캐릭터에 섞지 않는다.
+- 주문서에 없는 것을 지어낼 때는 [제안]이라고 표시한다.

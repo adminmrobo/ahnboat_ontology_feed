@@ -19,7 +19,8 @@
   /* 버전 표시: 도구를 고칠 때마다 log 맨 앞에 [버전, 날짜, 바뀐 점] 한 줄을 더한다. 맨 앞 줄이 지금 버전이다. */
   var TOOLS = [
     { id: "home",   href: "",        name: "연구실 도구함",   short: "도구함",
-      log: [["v1.5", "2026-12-13", "네 번째 도구 '층별 온톨로지 보기'(layers/) 추가, 온톨로지에 층·관점·통로 구조(ontology/_layers.jsonld) 덧붙임"],
+      log: [["v1.6", "2026-12-17", "다섯 번째 도구 '캐릭터 프롬프트 만들기'(character/) 추가, 모든 도구가 쓸 수 있는 퍼 가기 막대(LabKit.shareBar: 복사·휴대폰 공유·링크·AI에게 주소로 건네기와 퍼 간 횟수)"],
+            ["v1.5", "2026-12-13", "네 번째 도구 '층별 온톨로지 보기'(layers/) 추가, 온톨로지에 층·관점·통로 구조(ontology/_layers.jsonld) 덧붙임"],
             ["v1.4", "2026-11-27", "모든 도구 공통: 첨부 고르기(초록·개요, A4 2장 이내면 본문 전체), 지시문 머리말·첨부 확인 규칙, 사람용 사용법 카드, 생성 AI 이름 목록(ChatGPT·Claude·Gemini 등)"],
             ["v1.3", "2026-11-26", "세 번째 도구 '강의 PPT 지시서 만들기'(deck/) 추가"],
             ["v1.2", "2026-11-26", "비포·애프터 그림 반영: 오리지널 'AI 손님 일곱'이 가이드 매뉴얼(도구함)을 받고 달라지는 두 컷"],
@@ -46,7 +47,10 @@
       log: [["v1.3", "2026-11-27", "빈자리 채우기 지시문에 머리말·[첨부 확인] 규칙, 참고 자료 첨부(강의계획서 개요 등), 사람용 사용법 카드"],
             ["v1.2", "2026-11-26", "3~4줄 자동 생성: 맨 위 상자에 형식 없이 3~4줄만 쓰면 쓰는 동안 완성된 md 지시서가 바로 만들어지고 내려받기 — 빈자리([AI가 채움])는 연구실 기본값으로 채움"],
             ["v1.1", "2026-11-26", "빠른 만들기: 3~4줄(주제·대상과 장 수·실습과 질문·도구와 언어)만 쓰면 질문에 맞는 차트 추천, 주/보조 도구 역할 판별, 목표 장 수 맞추기까지 자동으로 지시서 생성"],
-            ["v1.0", "2026-11-26", "첫 판: 아이디어 → 강의 틀(차트 이어 묻기형·대시보드형) → 언어판 → 지시서 md 내려받기, AI 빈자리 채우기 지시문, 지시서 점검 도우미, 예시 2개"]] }
+            ["v1.0", "2026-11-26", "첫 판: 아이디어 → 강의 틀(차트 이어 묻기형·대시보드형) → 언어판 → 지시서 md 내려받기, AI 빈자리 채우기 지시문, 지시서 점검 도우미, 예시 2개"]] },
+    { id: "character", href: "character/", name: "캐릭터 프롬프트 만들기", short: "캐릭터 프롬프트", icon: "moa_sparkle",
+      desc: "주문서 다섯 줄을 쓰면 그림을 만들기 전에 픽셀 아웃라인(앞·뒤 2면도)을 먼저 보여 주고, 생성 AI에게 건넬 2단계 프롬프트(회색 아웃라인 → 색)를 만들어 줍니다. Meta AI·모두의 AI 등으로 바로 퍼 가고, 퍼 간 횟수가 보입니다.",
+      log: [["v1.0", "2026-12-17", "첫 판: 주문서(캐릭터 디자인편 1~5부) → 픽셀 아웃라인 미리 보기(회색·검은 실루엣·3색, 앞·뒤) → 다섯 줄 점검 10점 → 이미지 AI용 2단계 프롬프트(영어·한국어) → 글 AI용 설정표 요청문 → 퍼 가기(복사·휴대폰 공유·공유 링크·AI에게 가이드 주소로 건네기, 퍼 간 횟수), 예시 3벌, AI용 가이드 guide.txt"]] }
   ];
   TOOLS.forEach(function (t) { t.version = t.log[0][0]; t.date = t.log[0][1]; });
   function tool(id) { return TOOLS.filter(function (t) { return t.id === id; })[0]; }
@@ -324,6 +328,71 @@
     return { update: function (has) { li.innerHTML = has ? "첨부할 파일을 <b>먼저</b> 대화창에 첨부합니다. (지시문에 파일 이름이 적혀 있어요)" : "<s>파일 첨부</s> — 이번에는 첨부가 없거나 본문이 지시문 안에 들어 있어서 건너뜁니다."; } };
   }
 
+  /* ---------- 퍼 가기 막대 (v1.6 공통) ----------
+     복사·휴대폰 공유(카카오톡·WhatsApp 등으로)·공유 링크·AI에게 주소로 건네기를 한 줄에 두고, 누를 때마다 GoatCounter 이벤트로 셉니다.
+     합계는 GoatCounter의 공개 방문 수(visitor counter) 설정이 켜져 있을 때 https://ahnboat.goatcounter.com/counter/<이벤트>.json 에서 읽습니다.
+     읽지 못하면 이 브라우저에서 센 수만 보여 줍니다. 퍼 간 글 내용은 어디에도 보내지 않습니다(이벤트 이름만 셈). */
+  var GC = "https://ahnboat.goatcounter.com";
+  var SHARE_KINDS = { copy: "복사", share: "휴대폰 공유", link: "공유 링크", guide: "AI에게 주소로", open: "AI 열기" };
+  function shareEvent(tool, kind) { return "share-" + tool + "-" + kind; }
+  function countShare(tool, kind) {
+    var ev = shareEvent(tool, kind);
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: ev, title: "퍼 가기 · " + tool + " · " + (SHARE_KINDS[kind] || kind), event: true }); } catch (e) {}
+    try { var k = "ahnboat_" + ev; localStorage.setItem(k, String((+localStorage.getItem(k) || 0) + 1)); } catch (e) {}
+  }
+  function readShare(tool, kinds) {
+    return Promise.all(kinds.map(function (kd) {
+      return fetch(GC + "/counter/" + encodeURIComponent(shareEvent(tool, kd)) + ".json", { cache: "no-store" })
+        .then(function (r) { if (r.status === 404) return 0; if (!r.ok) throw new Error(r.status); return r.json().then(function (j) { return +String(j.count || "0").replace(/[^0-9]/g, "") || 0; }); });
+    })).then(function (arr) { var o = { total: 0, by: {} }; kinds.forEach(function (kd, i) { o.by[kd] = arr[i]; o.total += arr[i]; }); o.global = true; return o; })
+      .catch(function () {
+        var o = { total: 0, by: {}, global: false };
+        kinds.forEach(function (kd) { var n = 0; try { n = +localStorage.getItem("ahnboat_" + shareEvent(tool, kd)) || 0; } catch (e) {} o.by[kd] = n; o.total += n; });
+        return o;
+      });
+  }
+  function copyText(s) {
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(s);
+    return new Promise(function (ok, no) { try { var ta = document.createElement("textarea"); ta.value = s; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); ok(); } catch (e) { no(e); } });
+  }
+  /* opt: { tool, title, text(): 퍼 갈 글, link(): 공유 주소, guide(): AI에게 건넬 글, opens: [{name, url, note}] } */
+  function shareBar(el, opt) {
+    if (!el) return null;
+    var kinds = ["copy", "share", "link", "guide", "open"];
+    var canShare = !!(navigator.share);
+    el.className = (el.className ? el.className + " " : "") + "labshare";
+    el.innerHTML = '<div class="lab-hd"><b>퍼 가기</b><span class="note" data-n>퍼 간 횟수 세는 중…</span></div>' +
+      '<div class="lab-btns"><button type="button" data-k="copy">📋 복사</button>' +
+      '<button type="button" data-k="share"' + (canShare ? "" : " hidden") + '>📱 휴대폰으로 보내기 <small>카카오톡·WhatsApp…</small></button>' +
+      '<button type="button" data-k="link">🔗 공유 링크 복사</button>' +
+      (opt.guide ? '<button type="button" data-k="guide">🤖 AI에게 가이드 주소로 건네기</button>' : "") + "</div>" +
+      ((opt.opens || []).length ? '<div class="lab-opens">' + opt.opens.map(function (o, i) {
+        return o.url ? '<a href="' + esc(o.url) + '" target="_blank" rel="noopener" data-open="' + i + '">' + esc(o.name) + ' 열기 ↗</a>' : '<span title="' + esc(o.note || "") + '">' + esc(o.name) + "</span>";
+      }).join("") + '<span class="note">AI 이름을 누르면 글을 먼저 복사한 뒤 새 창으로 엽니다. 대화창에 붙여 넣으세요.</span></div>' : "") +
+      '<div class="lab-msg note" data-msg></div>';
+    var msg = el.querySelector("[data-msg]"), nEl = el.querySelector("[data-n]");
+    function say(s) { msg.textContent = s; clearTimeout(say.t); say.t = setTimeout(function () { msg.textContent = ""; }, 4000); }
+    function refresh() {
+      readShare(opt.tool, kinds).then(function (o) {
+        nEl.innerHTML = (o.global ? "지금까지 모두 <b>" + o.total.toLocaleString() + "</b>번 퍼 갔어요" : "이 브라우저에서 <b>" + o.total + "</b>번 퍼 갔어요") +
+          (function () { var parts = kinds.filter(function (k) { return o.by[k]; }).map(function (k) { return SHARE_KINDS[k] + " " + o.by[k]; }); return parts.length ? " <small>(" + parts.join(" · ") + ")</small>" : ""; })();
+      });
+    }
+    function bump(kind) { countShare(opt.tool, kind); setTimeout(refresh, 1500); }
+    el.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-k], a[data-open]"); if (!b) return;
+      if (b.dataset.open !== undefined) { copyText(opt.text()).then(function () { say("복사했어요. 열린 창의 대화창에 붙여 넣으세요."); }); bump("open"); return; }
+      var k = b.dataset.k;
+      if (k === "copy") copyText(opt.text()).then(function () { say("복사했어요. 쓰는 AI 대화창에 붙여 넣으세요."); bump("copy"); });
+      if (k === "link") copyText(opt.link()).then(function () { say("공유 링크를 복사했어요. 받은 사람은 같은 주문서로 열어 볼 수 있어요."); bump("link"); });
+      if (k === "guide") copyText(opt.guide()).then(function () { say("복사했어요. 웹을 읽을 수 있는 AI(에이전트)는 가이드 주소를 직접 읽고 따라 합니다."); bump("guide"); });
+      if (k === "share") navigator.share({ title: opt.title, text: opt.text(), url: opt.link() }).then(function () { bump("share"); }).catch(function () {});
+    });
+    refresh();
+    return { refresh: refresh };
+  }
+
   window.LabKit = { TOOLS: TOOLS, tool: tool, ver: ver, stamp: stamp, versionBox: versionBox, nav: nav, sprites: sprites, loadSX: loadSX, findConcepts: findConcepts, checkLinks: checkLinks, toks: toks, esc: esc,
-    AIS: AIS, KINDS: KINDS, attachUI: attachUI, promptHead: promptHead, attachBody: attachBody, howto: howto };
+    AIS: AIS, KINDS: KINDS, attachUI: attachUI, promptHead: promptHead, attachBody: attachBody, howto: howto,
+    shareBar: shareBar, countShare: countShare, readShare: readShare, copyText: copyText };
 })();

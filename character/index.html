@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캐릭터 프롬프트 만들기 — ahnboat lab 연구실 도구함</title>
+<meta name="description" content="주문서 다섯 줄을 쓰면 그림을 만들기 전에 픽셀 아웃라인(앞·뒤 2면도)을 먼저 보고, 생성 AI에게 건넬 2단계 프롬프트(회색 아웃라인 → 색)를 만들어 퍼 갈 수 있습니다. 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편의 원리로 만든 도구.">
+<meta property="og:title" content="캐릭터 프롬프트 만들기 — 그리기 전에 아웃라인부터">
+<meta property="og:description" content="주문서 → 픽셀 아웃라인 미리 보기 → 다섯 줄 점검 → 2단계 프롬프트 → Meta AI·모두의 AI 등으로 퍼 가기.">
+<meta property="og:image" content="https://adminmrobo.github.io/ahnboat_ontology_feed/assets/og.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="../assets/labkit.css">
+<style>
+  :root { --ink:#1d2330; --sub:#5b6474; --line:#e3e6ec; --soft:#f6f7f9; --accent:#2f5f9e;
+          --asst:#d9577f; --sia:#3f4654; --moa:#b07a3c; --robo:#3a8f6b; --fly:#b53a3a; --doc:#2f6f78; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:#fff; color:var(--ink); font:16px/1.8 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:28px 20px 80px; }
+  h1 { font-size:30px; line-height:1.35; margin:0 0 6px; }
+  h2 { font-size:21px; margin:72px 0 12px; padding-top:10px; border-top:1px solid var(--line); }
+  h3 { font-size:16px; margin:0 0 6px; }
+  .kicker { font-size:13px; letter-spacing:.08em; color:var(--accent); font-weight:700; }
+  .lead { color:var(--sub); margin:0 0 6px; }
+  .note { font-size:14px; color:var(--sub); }
+  a { color:var(--accent); }
+  .px { image-rendering:pixelated; image-rendering:crisp-edges; }
+  .three { border:2px solid var(--accent); border-radius:14px; padding:16px 22px; margin-top:22px; }
+  .three ol { margin:6px 0 4px; padding-left:20px; } .three li { margin:4px 0; }
+  .say { display:flex; gap:12px; align-items:flex-start; margin:12px 0; }
+  .say img { width:68px; height:68px; border-radius:12px; background:var(--soft); flex:none; }
+  .say .bub { background:var(--soft); border-radius:14px; padding:10px 16px; flex:1; font-size:15px; }
+  .say .bub b { display:block; font-size:13px; margin-bottom:2px; }
+  .say.r { flex-direction:row-reverse; }
+  .c-asst b { color:var(--asst); } .c-sia b { color:var(--sia); } .c-moa b { color:var(--moa); }
+  .presets { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:10px; }
+  .preset { border:2px solid #1f2224; border-radius:14px; padding:10px 14px; background:#fff; box-shadow:3px 3px 0 #1f2224; text-align:left; font:inherit; cursor:pointer; }
+  .preset b { display:block; font-size:15px; } .preset span { font-size:13px; color:var(--sub); line-height:1.5; display:block; }
+  .preset.on { background:#fffbea; }
+  fieldset { border:1px solid var(--line); border-radius:14px; padding:12px 16px 14px; margin:12px 0 0; }
+  legend { font-weight:700; padding:0 6px; font-size:15px; }
+  legend small { font-weight:400; color:var(--sub); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px 14px; }
+  .grid label { display:flex; flex-direction:column; gap:3px; font-size:13px; color:var(--sub); }
+  .grid label.wide { grid-column:1 / -1; }
+  input[type=text], input[type=number], select { font:inherit; font-size:15px; padding:7px 10px; border:1px solid var(--line); border-radius:8px; width:100%; background:#fff; color:var(--ink); }
+  input[type=range] { width:100%; }
+  input[type=color] { width:44px; height:34px; padding:0; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  .colorrow { display:grid; grid-template-columns:70px 52px 1fr 1fr 1fr 90px; gap:8px; align-items:center; margin-top:6px; font-size:14px; }
+  .colorrow b { font-size:13px; }
+  .colorrow .pct { font-weight:700; text-align:right; }
+  .colorhead { font-size:12px; color:var(--sub); }
+  .bar { display:flex; height:18px; border-radius:6px; overflow:hidden; border:1.5px solid #1f2224; margin-top:10px; }
+  .bar i { display:block; height:100%; }
+  .two { display:grid; grid-template-columns:minmax(300px,460px) 1fr; gap:18px; align-items:start; }
+  .viewer { border:2px solid #1f2224; border-radius:16px; padding:12px; background:#fff; box-shadow:4px 4px 0 #1f2224; }
+  .viewer canvas { width:100%; height:auto; display:block; image-rendering:pixelated; image-rendering:crisp-edges; background:#fff; }
+  .vlabels { display:flex; justify-content:space-around; font-size:13px; color:var(--sub); margin-top:2px; }
+  .modes { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px; }
+  .modes button, .tabs button { font:inherit; font-size:13px; border:1.5px solid #1f2224; background:#fff; border-radius:99px; padding:3px 12px; cursor:pointer; }
+  .modes button.on, .tabs button.on { background:#1f2224; color:#fff; }
+  .score { display:flex; gap:12px; align-items:center; padding:10px 14px; border-radius:12px; background:var(--soft); }
+  .score .big { font-size:30px; font-weight:800; line-height:1; }
+  table { width:100%; border-collapse:collapse; font-size:14px; margin-top:8px; }
+  th, td { text-align:left; padding:6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--sub); font-weight:600; }
+  td.m { font-size:18px; font-weight:800; width:34px; text-align:center; }
+  .m2 { color:#2f7d5b; } .m1 { color:#9a5b00; } .m0 { color:#b53a3a; }
+  .outl { list-style:none; padding:0; margin:8px 0 0; font-size:14px; }
+  .outl li { padding:3px 0; border-bottom:1px dashed var(--line); }
+  pre { white-space:pre-wrap; word-break:break-word; background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:14px; font:13px/1.7 ui-monospace,"D2Coding",Menlo,monospace; margin:0; max-height:420px; overflow:auto; }
+  .stepcards { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:8px; }
+  .stepcard { border:1px solid var(--line); border-radius:12px; padding:12px; }
+  .stepcard .top { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; }
+  button.small { font:inherit; font-size:13px; border:1px solid var(--line); background:#fff; border-radius:8px; padding:4px 10px; cursor:pointer; }
+  .tabs { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0; }
+  .where { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:10px; font-size:14px; }
+  .where > div { background:var(--soft); border-radius:12px; padding:10px 14px; }
+  .where > div > b:first-child { display:block; }
+  footer { margin-top:64px; font-size:13px; color:var(--sub); border-top:1px solid var(--line); padding-top:16px; }
+  @media (max-width:860px) { .two, .stepcards, .where, .presets { grid-template-columns:1fr; } .colorrow { grid-template-columns:60px 48px 1fr 1fr; } .colorrow .hidem { display:none; } }
+</style>
+<script data-goatcounter="https://ahnboat.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main>
+  <nav id="labnav"></nav>
+  <div class="kicker">AHNBOAT LAB · 연구실 도구함 · 캐릭터 프롬프트</div>
+  <h1>캐릭터 프롬프트 만들기 — 그리기 전에 아웃라인부터</h1>
+  <p class="lead">주문서 다섯 줄을 쓰면, AI에게 그림을 맡기기 <b>전에</b> 앞·뒤 2면도 아웃라인을 픽셀로 먼저 보여 줍니다. 마음에 들면 생성 AI에게 건넬 <b>2단계 프롬프트</b>(회색 아웃라인 → 색)를 복사해 퍼 가세요.</p>
+  <p class="note">원리: <a href="https://adminmrobo.github.io/drawing_lab_11/" target="_blank" rel="noopener">구조 먼저 그리기 연구실 11 · 캐릭터 디자인편 — 주문서에서 2면도까지</a> · AI용 가이드: <a href="guide.txt" target="_blank">guide.txt</a></p>
+
+  <div class="three">
+    <b>처음 오신 분께 — 세 줄 요약</b>
+    <ol>
+      <li><b>주문서</b>를 씁니다. 한마디로 하면·성격·체형·의상·대표색, 그리고 실루엣 밖으로 튀는 곳 하나.</li>
+      <li><b>아웃라인</b>을 먼저 봅니다. 회색 → 검은 실루엣 → 3색 순서로 눌러 보고, 다섯 줄 점검 점수를 올립니다.</li>
+      <li><b>프롬프트</b>를 퍼 갑니다. 이미지 AI에는 1단계(회색 아웃라인)부터, 글 AI에는 설정표 요청문부터 보냅니다.</li>
+    </ol>
+    <span class="note">그림 실력·코드는 필요 없어요. 이 페이지는 아무것도 서버로 보내지 않습니다(퍼 간 횟수만 셉니다).</span>
+  </div>
+
+  <div class="say c-asst"><img class="px" src="../assets/char/asst_spark.webp" alt=""><div class="bub"><b>조수 하루</b>AI에게 바로 "예쁜 기사 그려 줘" 하면 그릴 때마다 다른 사람이 나와요. 회색 아웃라인을 먼저 받고, 마음에 들면 그 위에 색을 얹는 게 연구실 방식이에요.</div></div>
+  <div class="say r c-sia"><img class="px" src="../assets/char/sia_explain.webp" alt=""><div class="bub"><b>시아</b>그래서 이 도구는 AI에게 보내기 전에 여기서 먼저 대략적인 모양을 보여 드려요. 공짜고, 몇 번이고 다시 해 볼 수 있어요.</div></div>
+
+  <h2 id="s1">① 주문서 — 예시로 시작하거나 직접 쓰기</h2>
+  <div class="presets" id="presets"></div>
+
+  <form id="f" autocomplete="off" onsubmit="return false">
+    <fieldset><legend>주문서 다섯 줄 <small>— 1부 주문서와 순서</small></legend>
+      <div class="grid">
+        <label>캐릭터 이름(없어도 됨)<input type="text" data-f="name" placeholder="별빛 견습 기사"></label>
+        <label class="wide">① 한마디로 하면<input type="text" data-f="one" placeholder="작은 마을을 지키는 견습 기사"></label>
+        <label class="wide">② 성격 세 낱말<input type="text" data-f="personality" placeholder="다정함, 성실함, 겁이 조금 많음"></label>
+        <label>③ 체형 — 인물<select data-f="subject"></select></label>
+        <label>③ 체형 — 두신<select data-f="heads"></select></label>
+        <label>③ 체형 — 체격<select data-f="frame"></select></label>
+        <label>④ 의상<select data-f="outfit"></select></label>
+        <label>⑤ 대표색<input type="text" data-f="rep" placeholder="하늘색"></label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>실루엣 — 튀는 곳은 하나 <small>— 2부 실루엣</small></legend>
+      <div class="grid">
+        <label>튀는 소품 이름<input type="text" data-f="item" placeholder="방패 (모양은 오른쪽에서)"></label>
+        <label>위치<select data-f="spot"></select></label>
+        <label>모양<select data-f="shape"></select></label>
+        <label>장식 개수 <span id="ornV"></span><input type="range" min="0" max="16" data-f="orn"></label>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>색 세 가지 — 70 · 25 · 5 <small>— 4부 색</small></legend>
+      <div class="colorrow colorhead"><span>역할</span><span>색</span><span>색 이름</span><span>영어 이름</span><span class="hidem">어디에</span><span>면적</span></div>
+      <div class="colorrow"><b>바탕</b><input type="color" data-f="base.hex"><input type="text" data-f="base.name"><input type="text" data-f="base.en"><input type="text" class="hidem" data-f="base.where"><span><input type="number" min="0" max="100" data-f="base.pct" style="width:70px">%</span></div>
+      <div class="colorrow"><b>보조</b><input type="color" data-f="sec.hex"><input type="text" data-f="sec.name"><input type="text" data-f="sec.en"><input type="text" class="hidem" data-f="sec.where"><span><input type="number" min="0" max="100" data-f="sec.pct" style="width:70px">%</span></div>
+      <div class="colorrow"><b>강조</b><input type="color" data-f="acc.hex"><input type="text" data-f="acc.name"><input type="text" data-f="acc.en"><input type="text" class="hidem" data-f="acc.where"><span class="pct" id="accPct"></span></div>
+      <div class="bar" id="bar"></div>
+      <p class="note" style="margin:6px 0 0">강조는 100 − 바탕 − 보조로 저절로 정해집니다. 대표색은 보조(25%) 자리에 두면 정리돼 보여요. ‘어디에’와 영어 이름은 프롬프트에 그대로 들어갑니다.</p>
+    </fieldset>
+
+    <details style="margin-top:12px"><summary class="note" style="cursor:pointer">영어 프롬프트용 영어 표현(선택) — 비우면 한국어 그대로 들어갑니다. 이미지 AI는 영어를 더 정확히 따릅니다.</summary>
+    <fieldset><legend>영어 표현</legend>
+      <div class="grid">
+        <label class="wide">한마디로 하면 (영어)<input type="text" data-f="oneEn" placeholder="an apprentice knight who guards a small village"></label>
+        <label>성격 (영어)<input type="text" data-f="personalityEn" placeholder="kind, diligent, a little timid"></label>
+        <label>튀는 소품 (영어)<input type="text" data-f="itemEn" placeholder="shield"></label>
+        <label class="wide">외형 고정값 (영어)<input type="text" data-f="marksEn" placeholder="short brown hair, one sky-blue hairpin"></label>
+      </div>
+    </fieldset></details>
+
+    <fieldset><legend>자세·표정·화풍·고정값 <small>— 5부 2면도와 자세</small></legend>
+      <div class="grid">
+        <label>몸통 각도 <span id="angV"></span><input type="range" min="0" max="45" data-f="angle"></label>
+        <label>팔·손<select data-f="arms"></select></label>
+        <label>표정<select data-f="expr"></select></label>
+        <label>표정 세기<select data-f="lv"><option value="1">약</option><option value="2">중</option><option value="3">강</option></select></label>
+        <label>화풍<select data-f="style"></select></label>
+        <label class="wide">외형 고정값(머리색·표식 1~3가지, 쉼표로)<input type="text" data-f="marks" placeholder="짧은 갈색 머리, 앞머리 한쪽에 하늘색 핀 하나"></label>
+      </div>
+    </fieldset>
+  </form>
+
+  <h2 id="s2">② 그리기 전에 아웃라인 미리 보기</h2>
+  <div class="two">
+    <div class="viewer">
+      <div class="modes" id="modes">
+        <button type="button" data-m="gray" class="on">회색(형태만)</button>
+        <button type="button" data-m="black">검은 실루엣</button>
+        <button type="button" data-m="color">3색</button>
+      </div>
+      <canvas id="cv" width="152" height="124" aria-label="캐릭터 아웃라인 미리 보기: 앞모습과 뒷모습"></canvas>
+      <div class="vlabels"><span>앞</span><span>뒤</span></div>
+      <p class="note" style="margin:6px 0 0">주문서의 숫자로 그린 <b>대략적인 틀</b>입니다. 얼굴·옷 무늬는 AI가 그립니다. 검은 실루엣에서도 튀는 곳이 보이면 합격.</p>
+    </div>
+    <div>
+      <div class="score"><span class="big" id="score">0</span><span>/ 10 · 다섯 줄 점검 <span class="note">(○2 △1 ×0 — 9부 런웨이 심사 방식)</span></span></div>
+      <table><thead><tr><th></th><th>점검</th><th>풀이</th></tr></thead><tbody id="checks"></tbody></table>
+      <p class="note" id="marksNote" style="margin:8px 0 0"></p>
+    </div>
+  </div>
+  <h3 style="margin-top:20px">설계 요약 — 글로 보는 아웃라인</h3>
+  <ul class="outl" id="outline"></ul>
+  <div class="say c-moa"><img class="px" src="../assets/char/moa_guide.webp" alt=""><div class="bub"><b>모아</b>점수가 낮아도 괜찮아요. 일부러 화려하게 가는 디자인도 있으니까요. 다만 AI에게 보내기 전에 한 번 보고 정하면, 다시 뽑는 횟수가 줄어요.</div></div>
+
+  <h2 id="s3">③ 프롬프트 — 아웃라인 먼저, 색은 그다음</h2>
+  <div class="tabs" id="lang"><button type="button" data-l="en" class="on">영어 (이미지 AI 권장)</button><button type="button" data-l="ko">한국어 (국내 AI용)</button></div>
+  <div class="stepcards">
+    <div class="stepcard"><div class="top"><b>1단계 · 회색 아웃라인</b><button class="small" type="button" data-copy="s1">복사</button></div><pre id="p1"></pre></div>
+    <div class="stepcard"><div class="top"><b>2단계 · 색 넣기</b><button class="small" type="button" data-copy="s2">복사</button></div><pre id="p2"></pre></div>
+  </div>
+  <p class="note">1단계 그림이 마음에 들 때까지 1단계만 다시 뽑고, 그다음 <b>같은 대화</b>에서 2단계를 보내세요. 대화를 새로 열면 AI가 1단계 그림을 잊습니다.</p>
+
+  <h3 style="margin-top:22px">글 AI용 — 그림 전에 설정표부터 받기</h3>
+  <p class="note" style="margin:0 0 6px">그림을 못 그리는 대화형 AI(또는 그림을 아끼고 싶을 때)에게는 이 요청문을 먼저 보내세요. 설정표와 점검표, 그리고 이미지 AI에 줄 영어 프롬프트 두 개를 받아 옵니다.</p>
+  <pre id="p3"></pre>
+  <div class="row2" style="margin-top:6px"><button class="small" type="button" data-copy="s3">설정표 요청문 복사</button></div>
+
+  <h2 id="s4">④ 퍼 가기 — Meta AI(Muse)·모두의 AI·그 밖의 AI로</h2>
+  <div class="tabs" id="what"><button type="button" data-w="s1" class="on">1단계 프롬프트를 퍼 가기</button><button type="button" data-w="s3">설정표 요청문을 퍼 가기</button></div>
+  <div id="share"></div>
+  <div class="where">
+    <div><b>Meta AI · Muse</b>meta.ai나 Meta AI 앱, WhatsApp의 Meta AI 대화에 붙여 넣습니다. 휴대폰에서는 ‘휴대폰으로 보내기’로 WhatsApp을 고르면 됩니다. 그림은 Meta AI의 이미지 생성(Muse Image)이 맡습니다.</div>
+    <div><b>모두의 AI</b>카카오톡의 <b>톡톡박사</b>, KT <b>이음큐브</b> 앱·웹, SKT <b>에이닷올</b>에 붙여 넣습니다. 휴대폰에서는 ‘휴대폰으로 보내기’로 카카오톡을 고르세요. 그림을 못 그리는 곳에는 설정표 요청문을 보내세요.</div>
+    <div><b>웹을 읽는 AI 에이전트</b>‘AI에게 가이드 주소로 건네기’는 가이드 주소와 주문서를 함께 건넵니다. 주소를 열 수 있는 에이전트는 가이드를 직접 읽고 같은 순서로 만듭니다.</div>
+  </div>
+  <p class="note">서비스마다 그림 생성 여부·이용 조건이 다르고 수시로 바뀝니다. 붙여 넣은 글은 그 AI 서비스로 보내지니, 공개해도 되는 내용만 쓰세요.</p>
+
+  <div class="say r c-asst"><img class="px" src="../assets/char/asst_proud.webp" alt=""><div class="bub"><b>조수 하루</b>퍼 간 횟수는 위 막대에 쌓여요. 어떤 버튼으로 퍼 갔는지만 세고, 쓰신 글은 어디에도 남지 않아요.</div></div>
+
+  <footer>
+    <p>원리와 규칙: 구조 먼저 그리기 연구실 11 · 캐릭터 디자인편(9부 런웨이 규칙 카드 v2.1). 원리 참고: さいとうなおき, Chapter 6 「オリジナルキャラの作り方」. 글·도구: 안상선((주)M-Robo 대표) · 콘텐츠 CC BY-NC 4.0 · 연구실 캐릭터 이름·그림은 무단 사용 금지(예시 3벌은 연구실 식구가 아닌 일반 예시).</p>
+  </footer>
+</main>
+<script src="../assets/labkit.js"></script>
+<script src="charkit.js"></script>
+<script>
+(function () {
+  "use strict";
+  var K = window.CharKit, esc = LabKit.esc;
+  LabKit.nav(document.getElementById("labnav"), "character", "../");
+  LabKit.versionBox(document.querySelector("footer"), "character");
+
+  /* ---------- 선택지 채우기 ---------- */
+  function opts(sel, map, lab) { sel.innerHTML = Object.keys(map).map(function (k) { return '<option value="' + k + '">' + esc(lab ? lab(map[k]) : map[k].ko) + "</option>"; }).join(""); }
+  var F = document.getElementById("f");
+  function q(k) { return F.querySelector('[data-f="' + k + '"]'); }
+  opts(q("subject"), K.SUBJECT); opts(q("heads"), K.HEADS, function (v) { return v.ko.replace(/\(.*\)/, "(굿즈 물건)"); });
+  opts(q("frame"), K.FRAME); opts(q("outfit"), K.OUTFIT); opts(q("spot"), K.SPOT); opts(q("shape"), K.SHAPE);
+  opts(q("arms"), K.ARMS); opts(q("expr"), K.EXPR); opts(q("style"), K.STYLE);
+
+  var order = K.norm(K.PRESETS.knight), mode = "gray", lang = "en", what = "s1";
+  var h = location.hash.match(/#o=([A-Za-z0-9_-]+)/);
+  if (h) { var got = K.decode(h[1]); if (got) order = got; }
+
+  function fill() {
+    F.querySelectorAll("[data-f]").forEach(function (el) {
+      var p = el.dataset.f.split("."), v = p.length > 1 ? order[p[0]][p[1]] : order[p[0]];
+      el.value = v == null ? "" : v;
+    });
+  }
+  function read() {
+    F.querySelectorAll("[data-f]").forEach(function (el) {
+      var p = el.dataset.f.split("."), v = el.value;
+      if (el.type === "range" || el.type === "number") v = +v;
+      if (p.length > 1) order[p[0]][p[1]] = v; else order[p[0]] = v;
+    });
+    order = K.norm(order);
+  }
+
+  /* ---------- 예시 ---------- */
+  var PZ = document.getElementById("presets");
+  PZ.innerHTML = Object.keys(K.PRESETS).map(function (k) { var p = K.PRESETS[k];
+    return '<button type="button" class="preset" data-p="' + k + '"><b>' + esc(p.name) + "</b><span>" + esc(p.one) + " · 튀는 곳: " + esc(p.item) + "</span></button>"; }).join("");
+  PZ.addEventListener("click", function (e) { var b = e.target.closest("[data-p]"); if (!b) return;
+    order = K.norm(K.PRESETS[b.dataset.p]); fill(); render();
+    PZ.querySelectorAll(".preset").forEach(function (x) { x.classList.toggle("on", x === b); }); });
+
+  /* ---------- 픽셀 아웃라인 그리기 ----------
+     부품마다 작은 캔버스에 그린 뒤 알파를 0/1로 잘라(번짐 없는 픽셀) 부품 번호 지도에 겹쳐 올리고,
+     부품 경계에 선을 넣어 16비트 설정화처럼 보이게 한다. */
+  var W = 72, H = 124, GAP = 8;
+  var P = { SHADOW: 1, BACKF: 2, LIMB: 3, BODY: 4, LAYER: 5, HEAD: 6, HAIR: 7, FEAT: 8, ORN: 9, EYE: 10 };
+  var scratch = document.createElement("canvas"); scratch.width = W; scratch.height = H;
+  var sx = scratch.getContext("2d");
+  function rng(seed) { return function () { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }; }
+
+  function figure(o, back) {
+    var ids = new Uint8Array(W * H);
+    function put(id, draw) {
+      sx.clearRect(0, 0, W, H); sx.fillStyle = "#000"; sx.beginPath(); draw(sx); sx.fill();
+      var d = sx.getImageData(0, 0, W, H).data;
+      for (var i = 0; i < W * H; i++) if (d[i * 4 + 3] >= 128) ids[i] = id;
+    }
+    var heads = +o.heads, feet = H - 6, figH = heads === 7 ? 98 : 74;
+    var hU = heads === 7 ? figH / 7 : figH / 2.6, top = feet - figH, cx = W / 2;
+    var fm = { slim: 0.88, normal: 1, sturdy: 1.18 }[o.frame] || 1;
+    var cosA = Math.cos(o.angle * Math.PI / 180);
+    var sw = (heads === 7 ? hU * 1.75 : hU * 1.0) * fm * (0.55 + 0.45 * cosA);
+    var shY = top + hU * (heads === 7 ? 1.15 : 1.02), L = feet - shY;
+    var waY = shY + L * 0.34, hipY = shY + L * (heads === 7 ? 0.45 : 0.42), knY = shY + L * 0.72;
+    var mir = back ? -1 : 1;                         // 뒤에서 보면 좌우가 바뀐다
+    function X(dx) { return cx + dx * mir; }
+    function rect(x0, y0, x1, y1) { return function (c) { c.rect(Math.min(x0, x1), y0, Math.abs(x1 - x0), y1 - y0); }; }
+    function poly(pts) { return function (c) { c.moveTo(pts[0][0], pts[0][1]); for (var i = 1; i < pts.length; i++) c.lineTo(pts[i][0], pts[i][1]); c.closePath(); }; }
+    function ell(x, y, rx, ry) { return function (c) { c.ellipse(x, y, Math.max(0.5, rx), Math.max(0.5, ry), 0, 0, Math.PI * 2); }; }
+
+    put(P.SHADOW, ell(cx, feet + 1.5, sw * 0.75, 2));
+
+    /* 튀는 곳의 자리 */
+    var hand = { right: -1, left: 1 }[o.spot];      // 캐릭터의 오른손 = 앞에서 볼 때 왼쪽
+    var fx, fy, big = heads === 7 ? hU * 0.95 : hU * 0.55;
+    if (o.spot === "head") { fx = cx; fy = top - big * 0.15; }
+    else if (hand) { fx = X(hand * (sw / 2 + big * 0.75)); fy = waY; }
+    else if (o.spot === "back") { fx = cx; fy = shY + L * 0.12; }
+    else if (o.spot === "waist") { fx = X(sw * 0.55); fy = hipY; }
+    function feature() {
+      if (o.spot === "none") return null;
+      var s = o.shape;
+      if (o.spot === "head") {
+        if (s === "round") return ell(fx, top + hU * 0.02, big * 0.95, big * 0.42);
+        if (s === "pointy") return poly([[fx - big * 0.55, top + hU * 0.3], [fx, top - big * 1.4], [fx + big * 0.55, top + hU * 0.3]]);
+        if (s === "long") return rect(fx - big * 0.28, top - big * 1.5, fx + big * 0.28, top + hU * 0.3);
+        return ell(fx, top + hU * 0.25, big * 1.45, big * 0.32);
+      }
+      if (o.spot === "back") {
+        if (s === "wide") return poly([[cx - sw * 0.95, shY - hU * 0.35], [cx + sw * 0.95, shY - hU * 0.35], [cx + sw * 0.6, waY], [cx - sw * 0.6, waY]]);
+        if (s === "round") return ell(cx, shY + hU * 0.2, big * 1.05, big * 1.05);
+        if (s === "long") return poly([[cx - sw * 0.9, shY - hU * 1.3], [cx - sw * 0.6, shY - hU * 1.5], [cx + sw * 0.9, hipY], [cx + sw * 0.6, hipY + 3]]);
+        return function (c) { poly([[cx - 2, shY + 2], [cx - sw * 1.2, shY - hU * 0.9], [cx - sw * 0.8, waY]])(c); poly([[cx + 2, shY + 2], [cx + sw * 1.2, shY - hU * 0.9], [cx + sw * 0.8, waY]])(c); };
+      }
+      if (s === "round") return ell(fx, fy, big * 0.9, big * 1.0);
+      if (s === "pointy") return poly([[fx - big * 0.45, fy + big * 0.6], [fx, fy - big * 1.6], [fx + big * 0.45, fy + big * 0.6]]);
+      if (s === "long") return rect(fx - 1.2, top - (heads === 7 ? hU * 0.6 : 2), fx + 1.2, feet);
+      return ell(fx, fy, big * 1.2, big * 0.5);
+    }
+    var feat = feature(), featBehind = o.spot === "back" && !back;
+    if (feat && featBehind) put(P.FEAT, feat);
+
+    /* 다리 */
+    var lw = Math.max(2, sw * 0.27), lg = Math.max(1, sw * 0.08);
+    put(P.LIMB, function (c) { rect(cx - lg - lw, hipY - 2, cx - lg, feet)(c); rect(cx + lg, hipY - 2, cx + lg + lw, feet)(c); });
+    /* 몸통과 의상 */
+    var body = poly([[cx - sw / 2, shY], [cx + sw / 2, shY], [cx + sw * 0.42, hipY], [cx - sw * 0.42, hipY]]);
+    put(P.BODY, body);
+    if (o.outfit === "robe") put(P.BODY, poly([[cx - sw / 2, shY], [cx + sw / 2, shY], [cx + sw * 0.68, feet - 1], [cx - sw * 0.68, feet - 1]]));
+    if (o.outfit === "dress") put(P.BODY, poly([[cx - sw * 0.42, waY], [cx + sw * 0.42, waY], [cx + sw * 0.74, knY], [cx - sw * 0.74, knY]]));
+    if (o.outfit === "pants") put(P.LAYER, poly([[cx - sw / 2, shY], [cx + sw / 2, shY], [cx + sw * 0.5, hipY + L * 0.06], [cx - sw * 0.5, hipY + L * 0.06]]));
+    if (o.outfit === "armor") { put(P.LAYER, rect(cx - sw * 0.42, waY - 1, cx + sw * 0.42, waY + 2)); put(P.LAYER, function (c) { ell(cx - sw / 2, shY + 1.5, sw * 0.2, sw * 0.16)(c); ell(cx + sw / 2, shY + 1.5, sw * 0.2, sw * 0.16)(c); }); }
+    if (o.outfit === "cape") {
+      if (back) put(P.LAYER, poly([[cx - sw * 0.55, shY - 1], [cx + sw * 0.55, shY - 1], [cx + sw * 0.82, knY + L * 0.08], [cx - sw * 0.82, knY + L * 0.08]]));
+      else put(P.LAYER, function (c) { poly([[cx - sw * 0.5, shY], [cx - sw * 0.62, shY], [cx - sw * 0.82, knY + L * 0.08], [cx - sw * 0.6, knY + L * 0.08]])(c); poly([[cx + sw * 0.5, shY], [cx + sw * 0.62, shY], [cx + sw * 0.82, knY + L * 0.08], [cx + sw * 0.6, knY + L * 0.08]])(c); });
+    }
+    /* 팔 */
+    var aw = Math.max(2, sw * 0.22), aL = L * 0.42;
+    var arms = back && o.arms === "cross" ? "down" : o.arms;
+    function armDown(side) { return rect(X(side * sw / 2), shY + 1, X(side * (sw / 2 + aw)), shY + aL); }
+    put(P.LIMB, function (c) {
+      var rS = -1, lS = 1;                                   // 캐릭터의 오른쪽 = -1
+      if (arms === "down") { armDown(rS)(c); armDown(lS)(c); }
+      if (arms === "cross") { armDown(rS)(c); armDown(lS)(c); }
+      if (arms === "hip") { armDown(rS)(c); poly([[X(sw / 2), shY + 1], [X(sw / 2 + aw * 2.2), shY + aL * 0.5], [X(sw * 0.42), waY + 2], [X(sw / 2 + aw * 1.2), shY + aL * 0.5]])(c); }
+      if (arms === "wave") { armDown(rS)(c); rect(X(sw / 2), shY - aL * 0.85, X(sw / 2 + aw), shY + 2)(c); }
+      if (arms === "hold") { poly([[X(-sw / 2), shY + 1], [X(-sw / 2 - aw), shY + 2], [X(-sw * 0.15), waY + 3], [X(-sw * 0.05), waY - 1]])(c); poly([[X(sw / 2), shY + 1], [X(sw / 2 + aw), shY + 2], [X(sw * 0.15), waY + 3], [X(sw * 0.05), waY - 1]])(c); }
+    });
+    if (arms === "cross") put(P.LAYER, rect(cx - sw * 0.5, shY + L * 0.17, cx + sw * 0.5, shY + L * 0.17 + aw * 1.3));
+    /* 머리 */
+    var hy = top + hU * 0.5, hrx = hU * (heads === 7 ? 0.42 : 0.5), hry = hU * 0.5;
+    put(P.HEAD, ell(cx + (back ? 0 : (o.angle / 45) * hrx * 0.25), hy, hrx, hry));
+    put(P.HAIR, back ? ell(cx, hy, hrx * 1.02, hry * 1.02) : function (c) { c.ellipse(cx, hy - hry * 0.12, hrx * 1.04, hry * 0.9, 0, Math.PI, Math.PI * 2); });
+    if (!back) put(P.EYE, function (c) { var ex = cx + (o.angle / 45) * hrx * 0.25, ey = hy + hry * 0.15, dx = hrx * 0.42;
+      c.rect(Math.round(ex - dx), Math.round(ey), 1.2, 1.6); c.rect(Math.round(ex + dx - 1), Math.round(ey), 1.2, 1.6); });
+    if (feat && !featBehind) put(P.FEAT, feat);
+    /* 장식: 튀는 곳에서 손 한 뼘 안 (없으면 몸 위에 흩어짐) */
+    var r = rng(17 + o.orn * 7), n = o.orn, rad = heads === 7 ? hU * 1.2 : hU * 0.7;
+    var ocx = feat ? (o.spot === "back" && !back ? cx : (fx === undefined ? cx : fx)) : cx, ocy = feat ? (fy === undefined ? waY : fy) : waY;
+    if (o.spot === "back" && !back) { ocy = shY + 2; }
+    put(P.ORN, function (c) {
+      for (var i = 0; i < n; i++) {
+        var a = r() * Math.PI * 2, d = feat ? rad * (0.35 + 0.65 * r()) : sw * 0.6 * r();
+        var x = feat ? ocx + Math.cos(a) * d : cx + (r() - 0.5) * sw * 1.1, y = feat ? ocy + Math.sin(a) * d : shY + r() * (feet - shY - 6);
+        c.rect(Math.round(x) - 1, Math.round(y) - 1, 2, 2);
+      }
+    });
+    return ids;
+  }
+
+  function hexRGB(h) { var n = parseInt(String(h).replace("#", ""), 16) || 0; return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+  function shade(rgb, k) { return rgb.map(function (v) { return Math.max(0, Math.min(255, Math.round(v * k))); }); }
+  function paint(o, ids, img, ox) {
+    var col = {}, line = [31, 34, 36], inner = [70, 74, 80];
+    if (mode === "gray") { [P.BACKF, P.LIMB, P.BODY, P.LAYER, P.HEAD, P.HAIR, P.FEAT, P.ORN, P.EYE].forEach(function (p) { col[p] = [168, 171, 174]; }); col[P.SHADOW] = [236, 236, 236]; col[P.EYE] = [70, 74, 80]; }
+    else if (mode === "black") { Object.keys(P).forEach(function (k) { col[P[k]] = [31, 34, 36]; }); col[P.SHADOW] = [255, 255, 255]; }
+    else {
+      var b = hexRGB(o.base.hex), s = hexRGB(o.sec.hex), a = hexRGB(o.acc.hex);
+      col[P.SHADOW] = [236, 236, 236]; col[P.BODY] = b; col[P.LIMB] = shade(b, 0.9); col[P.LAYER] = s; col[P.FEAT] = s;
+      col[P.HEAD] = [242, 214, 194]; col[P.HAIR] = [84, 70, 64]; col[P.ORN] = a; col[P.EYE] = a;
+    }
+    for (var y = 0; y < H; y++) for (var x = 0; x < W; x++) {
+      var id = ids[y * W + x], k = (y * (W * 2 + GAP) + x + ox) * 4, c;
+      if (!id) continue;
+      if (id === P.SHADOW) { c = col[id]; }
+      else {
+        var edge = false, inn = false;
+        [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(function (d) {
+          var xx = x + d[0], yy = y + d[1], j = (xx < 0 || yy < 0 || xx >= W || yy >= H) ? 0 : ids[yy * W + xx];
+          if (!j || j === P.SHADOW) edge = true; else if (j !== id && j > id && id !== P.EYE && j !== P.EYE) inn = true;
+        });
+        c = mode === "black" ? col[id] : (edge ? line : (inn ? (mode === "gray" ? inner : shade(col[id], 0.62)) : col[id]));
+      }
+      img.data[k] = c[0]; img.data[k + 1] = c[1]; img.data[k + 2] = c[2]; img.data[k + 3] = 255;
+    }
+  }
+  var cv = document.getElementById("cv"); cv.width = W * 2 + GAP; cv.height = H;
+  var cx2 = cv.getContext("2d");
+  function draw() {
+    var img = cx2.createImageData(cv.width, cv.height);
+    for (var i = 0; i < img.data.length; i += 4) { img.data[i] = img.data[i + 1] = img.data[i + 2] = 255; img.data[i + 3] = 255; }
+    paint(order, figure(order, false), img, 0);
+    paint(order, figure(order, true), img, W + GAP);
+    cx2.putImageData(img, 0, 0);
+  }
+
+  /* ---------- 화면 갱신 ---------- */
+  var cur = {};
+  function render() {
+    var a = K.accPct(order);
+    document.getElementById("ornV").textContent = order.orn + "개";
+    document.getElementById("angV").textContent = order.angle + "°";
+    document.getElementById("accPct").textContent = a + "%";
+    document.getElementById("bar").innerHTML = '<i style="width:' + order.base.pct + "%;background:" + esc(order.base.hex) + '" title="바탕"></i><i style="width:' + order.sec.pct + "%;background:" + esc(order.sec.hex) + '" title="보조"></i><i style="width:' + a + "%;background:" + esc(order.acc.hex) + '" title="강조"></i>';
+    draw();
+    var ck = K.check(order);
+    document.getElementById("score").textContent = ck.score;
+    document.getElementById("checks").innerHTML = ck.lines.map(function (l) {
+      return '<tr><td class="m m' + l.mark + '">' + K.SIGN[l.mark] + "</td><td><b>" + esc(l.name) + '</b><br><span class="note">' + esc(l.who) + "</span></td><td>" + esc(l.why) + "</td></tr>";
+    }).join("");
+    document.getElementById("marksNote").textContent = (ck.marks ? "✓ " : "ⓘ ") + ck.marksWhy;
+    document.getElementById("outline").innerHTML = K.outline(order).map(function (l) { return "<li>" + esc(l) + "</li>"; }).join("");
+    var pr = K.prompts(order, lang);
+    cur = { s1: pr.step1, s2: pr.step2, s3: K.sheetRequest(order) };
+    document.getElementById("p1").textContent = cur.s1;
+    document.getElementById("p2").textContent = cur.s2;
+    document.getElementById("p3").textContent = cur.s3;
+    try { history.replaceState(null, "", "#o=" + K.encode(order)); } catch (e) {}
+  }
+  F.addEventListener("input", function () { read(); render(); PZ.querySelectorAll(".preset").forEach(function (x) { x.classList.remove("on"); }); });
+  document.getElementById("modes").addEventListener("click", function (e) { var b = e.target.closest("[data-m]"); if (!b) return; mode = b.dataset.m;
+    this.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); }); draw(); });
+  document.getElementById("lang").addEventListener("click", function (e) { var b = e.target.closest("[data-l]"); if (!b) return; lang = b.dataset.l;
+    this.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); }); render(); });
+  document.getElementById("what").addEventListener("click", function (e) { var b = e.target.closest("[data-w]"); if (!b) return; what = b.dataset.w;
+    this.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); }); });
+  document.addEventListener("click", function (e) { var b = e.target.closest("[data-copy]"); if (!b) return;
+    LabKit.copyText(cur[b.dataset.copy]).then(function () { var t = b.textContent; b.textContent = "복사했어요"; setTimeout(function () { b.textContent = t; }, 1500); LabKit.countShare("character", "copy"); }); });
+
+  LabKit.shareBar(document.getElementById("share"), {
+    tool: "character", title: "ahnboat lab 캐릭터 프롬프트",
+    text: function () { return cur[what]; },
+    link: function () { return K.shareUrl(order); },
+    guide: function () { return K.guideMessage(order); },
+    opens: [{ name: "Meta AI", url: "https://www.meta.ai/" }, { name: "ChatGPT", url: "https://chatgpt.com/" }, { name: "Gemini", url: "https://gemini.google.com/" }, { name: "Claude", url: "https://claude.ai/new" }]
+  });
+
+  fill();
+  if (!h) PZ.querySelector('[data-p="knight"]').classList.add("on");
+  render();
+})();
+</script>
+</body>
+</html>
