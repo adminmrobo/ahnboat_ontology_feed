@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/machine-learning.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 머신러닝",
- "dct:modified": "2026-12-16",
+ "dct:modified": "2026-12-17",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -1243,6 +1243,43 @@
    ]
   },
   {
+   "@id": "lab:term/decision-boundary",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정 경계",
+     "@language": "ko"
+    },
+    {
+     "@value": "decision boundary",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분류 모델이 정상과 이상을 가르는 선. 변수가 하나면 기준값, 둘이면 평면 위의 선.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/svm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/decision-boundary"
+    },
+    {
+     "@id": "lab:concept/classifier-function"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/mean",
    "@type": [
     "skos:Concept",
@@ -1830,40 +1867,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/decision-boundary",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정 경계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision boundary",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 좌표 평면 위에서 모델이 종을 가르는 경계로, 여덟 모델의 경계를 나란히 비교해 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/svm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/classifier-function"
     }
    ]
   },
@@ -2676,6 +2679,141 @@
    ]
   },
   {
+   "@id": "lab:term/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "업무에서 더 중요한 평가 축의 점수를 몇 배로 셀지 정한 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w06_logistic_perceptron_svm.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/survey-weights"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/linear-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주어진 조건에 지나치게 맞춰져 새 상황에서 오히려 성능이 떨어지는 상태. 규칙이 과한 프롬프트에 빗대어 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cross-validation"
+    },
+    {
+     "@id": "lab:concept/decision-tree-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/false-positive",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 양성",
+     "@language": "ko"
+    },
+    {
+     "@value": "false positive",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w08_midterm_review.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/decision-boundary"
+    },
+    {
+     "@id": "lab:concept/midterm-guide"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/false-negative",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 음성",
+     "@language": "ko"
+    },
+    {
+     "@value": "false negative",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제로는 이상인데 정상이라고 판정한 경우. 놓침.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w08_midterm_review.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/decision-boundary"
+    },
+    {
+     "@id": "lab:concept/midterm-guide"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/confusion-matrix",
    "@type": [
     "skos:Concept",
@@ -2692,7 +2830,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "실제(있음/없음) × 판정(양성/음성) 네 칸 표.",
+    "@value": "실제(정상 · 불량) × 판정(정상 · 불량)의 네 자리 표. TN · FP · FN · TP.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -2710,36 +2848,60 @@
    ]
   },
   {
-   "@id": "lab:term/false-positive",
+   "@id": "lab:term/stratified-split",
    "@type": [
     "skos:Concept",
     "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "위양성",
+     "@value": "층화 분할",
      "@language": "ko"
     },
     {
-     "@value": "false positive",
+     "@value": "stratified split",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "실제로는 없는데 양성으로 나온 경우. 오경보.",
+    "@value": "각 조각이 같은 비율의 불량을 갖도록 나누는 방법.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w08_midterm_review.html#lv2"
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w04_fish_market_knn.html#lv3"
    },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/midterm-guide"
+     "@id": "lab:concept/sampling-bias"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/cross-validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교차검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "cross validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 여러 조각으로 나눠 번갈아 평가하고 평균내는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cross-validation"
     }
    ]
   },
@@ -3379,40 +3541,6 @@
    ]
   },
   {
-   "@id": "lab:term/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 신호에 곱하는 숫자. 클수록 그 입력을 더 중요하게 본다. 초파리로 치면 시냅스 전달 세기에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w06_logistic_perceptron_svm.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/survey-weights"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/linear-score"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/three-learning-types",
    "@type": [
     "skos:Concept",
@@ -4006,67 +4134,6 @@
    }
   },
   {
-   "@id": "lab:term/cross-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "교차검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "cross validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터를 여러 묶음으로 나눠 돌아가며 시험 보고 점수의 평균과 흔들림을 보는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터를 외워 학습 점수는 높지만 새 데이터에서 성능이 떨어지는 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w03_scores_and_cross_validation.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cross-validation"
-    },
-    {
-     "@id": "lab:concept/decision-tree-regression"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/threshold",
    "@type": [
     "skos:Concept",
@@ -4357,35 +4424,6 @@
    ],
    "skos:definition": {
     "@value": "표본이 한쪽으로 쏠려 전체를 대표하지 못하는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w04_fish_market_knn.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/sampling-bias"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/stratified-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "층화",
-     "@language": "ko"
-    },
-    {
-     "@value": "stratified split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "나눌 때 종류 비율을 전체와 같게 맞추는 방법 (stratify).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -5555,35 +5593,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/midterm-map"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/false-negative",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거짓 음성",
-     "@language": "ko"
-    },
-    {
-     "@value": "false negative",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 양성인데 음성으로 판정한 경우. 놓침.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w08_midterm_review.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/midterm-guide"
     }
    ]
   },
@@ -9016,6 +9025,35 @@
    ]
   },
   {
+   "@id": "lab:concept/kernel-trick",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "커널 트릭 (무어-아론샤인 · 머서)",
+     "@language": "ko"
+    },
+    {
+     "@value": "kernel trick",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "⟨Φ(x), Φ(y)⟩ = K(x, y)로 내적만 계산. 양의 준정부호 커널마다 RKHS 하나(무어-아론샤인). (x·y)²은 3차원, 가우스는 무한 차원.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/part4_kernel.html#ch16"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/svm"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/class-mean",
    "@type": [
     "skos:Concept",
@@ -9456,35 +9494,6 @@
    ]
   },
   {
-   "@id": "lab:concept/kernel-trick",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "커널 트릭",
-     "@language": "ko"
-    },
-    {
-     "@value": "Kernel trick",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "올라간 카드의 내적을 원래 카드로 바로 계산하는 요령",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/knn_svc_svm_lab/part4_kernel.html#ch16"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/svm"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/kernel-function",
    "@type": [
     "skos:Concept",
@@ -9709,6 +9718,9 @@
    "lab:topic": [
     {
      "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
     }
    ],
    "lab:partOf": [
@@ -17694,6 +17706,35 @@
    ]
   },
   {
+   "@id": "lab:concept/decision-boundary",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정 경계",
+     "@language": "ko"
+    },
+    {
+     "@value": "decision boundary",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결정 경계 한 줄 — 의사결정 나무의 첫 질문",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-4_logistic_regression.html#overview"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/dispersion",
    "@type": [
     "skos:Concept",
@@ -17901,35 +17942,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/pca"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-boundary",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "판단 경계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision boundary",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI의 점수가 0이 되는 선. 이 선의 어느 쪽에 있느냐로 답이 갈린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-4_logistic_regression.html#overview"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ai-safety"
     }
    ]
   },
@@ -19525,9 +19537,6 @@
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/prompting"
-    },
-    {
      "@id": "lab:topic/rag"
     }
    ],
@@ -19645,6 +19654,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
     }
    ],
    "lab:prerequisiteOf": [
@@ -20159,11 +20173,6 @@
      "@id": "lab:topic/prompting"
     }
    ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/reflexion"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/tool-use"
@@ -20309,111 +20318,6 @@
    ]
   },
   {
-   "@id": "lab:concept/context-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "컨텍스트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Context (engineering)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 한 번에 보는 모든 것(지시, 대화, 문서, 도구 결과)을 고르고 배치하는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/harness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/self-consistency",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기일관성",
-     "@language": "ko"
-    },
-    {
-     "@value": "self-consistency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 답을 만들어 가장 일관된 결론을 고르는 방법. 교재는 세 접근의 가격 통합으로 응용한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-9_reasoning_model.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/self-consistency"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/test-time-compute"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reflexion",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Reflexion",
-     "@language": "ko"
-    },
-    {
-     "@value": "Reflexion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실패를 글로 돌아보고 그 기록으로 다음 시도를 고치는 문헌의 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-3_loop_engineering.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/loop-engineering"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/bfs",
    "@type": [
     "skos:Concept",
@@ -20494,6 +20398,40 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/gpt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/context-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "새 토큰은 뒤로",
+     "@language": "ko"
+    },
+    {
+     "@value": "put novel tokens late",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바뀌는 값을 컨텍스트 뒤쪽에 둬서 적중을 늘린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/harness"
     }
    ]
   },
@@ -21770,6 +21708,39 @@
    ]
   },
   {
+   "@id": "lab:method/self-consistency",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자기 일관성(다수결)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Self-consistency",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-9_reasoning_model.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    },
+    {
+     "@id": "lab:topic/self-consistency"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/test-time-compute"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/reasoning-model",
    "@type": [
     "skos:Concept",
@@ -22180,6 +22151,36 @@
    ]
   },
   {
+   "@id": "lab:method/reflexion",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Reflexion(반성 메모)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reflexion",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-3_loop_engineering.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/loop-engineering"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/subagent",
    "@type": [
     "skos:Concept",
@@ -22532,7 +22533,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/autoencoder"
-    },
+    }
+   ],
+   "lab:derivedFrom": [
     {
      "@id": "lab:method/vae"
     }
@@ -23349,6 +23352,90 @@
    ]
   },
   {
+   "@id": "lab:method/vae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VAE(인코더·디코더)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Variational autoencoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 작업용 숫자로 줄이고 다시 그림으로 되돌리는 신경망. 이 서버의 WanVAE 644MB.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-13_vae.html#m1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vae"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/latent-space"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/gmm-senior"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/recognizable-ratio"
+    },
+    {
+     "@id": "lab:metric/evenness"
+    },
+    {
+     "@id": "lab:metric/nearest-train-distance"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gan"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/seed",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random seed",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음을 만드는 출발 번호. 같은 서버·같은 설정에서 같은 시드면 같은 그림(실측 931928598).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-0_job_posting.html#m5"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/two-line-bar"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/decoder",
    "@type": [
     "skos:Concept",
@@ -23912,35 +23999,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/loss-function"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/seed",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "씨앗",
-     "@language": "ko"
-    },
-    {
-     "@value": "Seed",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치를 처음 정하고 데이터를 섞는 난수의 시작값. 같은 씨앗이면 같은 결과가 나오고, 판정은 씨앗 다섯 개의 평균으로 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-0_job_posting.html#m5"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/two-line-bar"
     }
    ]
   },
@@ -25050,56 +25108,6 @@
    "lab:bioAnalogueOf": [
     {
      "@id": "lab:method/dae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/vae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "변분 오토인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Variational autoencoder (VAE)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글씨를 병목의 점이 아니라 작은 구름(평균과 흩어짐)으로 줄이고, 구름이 표준 정규분포를 닮도록 벌점(KL)을 주는 생성 모델. 표준 정규분포에서 뽑은 z를 디코더에 넣으면 새 글씨가 나온다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-13_vae.html#m1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vae"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/gmm-senior"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/recognizable-ratio"
-    },
-    {
-     "@id": "lab:metric/evenness"
-    },
-    {
-     "@id": "lab:metric/nearest-train-distance"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gan"
     }
    ]
   },

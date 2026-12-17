@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/statistics-data-basics.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 통계·데이터 기초",
- "dct:modified": "2026-12-16",
+ "dct:modified": "2026-12-17",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -513,6 +513,9 @@
    "lab:topic": [
     {
      "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
     }
    ],
    "lab:partOf": [
@@ -5234,6 +5237,40 @@
    ]
   },
   {
+   "@id": "lab:term/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "업무에서 더 중요한 평가 축의 점수를 몇 배로 셀지 정한 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_6_neural_irony.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/survey-weights"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neural-network"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/moving-average",
    "@type": [
     "skos:Concept",
@@ -6245,40 +6282,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/lstm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 신호에 곱하는 숫자. 클수록 그 입력을 더 중요하게 본다. 초파리로 치면 시냅스 전달 세기에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_6_neural_irony.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/survey-weights"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neural-network"
     }
    ]
   },
@@ -10355,6 +10358,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
     }
    ]
   },
@@ -15252,6 +15260,74 @@
    ]
   },
   {
+   "@id": "lab:term/false-positive",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 양성",
+     "@language": "ko"
+    },
+    {
+     "@value": "false positive",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/03_bayesian_thinking.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:theory/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제(정상 · 불량) × 판정(정상 · 불량)의 네 자리 표. TN · FP · FN · TP.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/03_bayesian_thinking.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:theory/bayes-theorem"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/01-duel-fly",
    "@type": [
     "skos:Concept",
@@ -16749,40 +16825,6 @@
    ]
   },
   {
-   "@id": "lab:term/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제(있음/없음) × 판정(양성/음성) 네 칸 표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/03_bayesian_thinking.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:theory/bayes-theorem"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/sensitivity",
    "@type": [
     "skos:Concept",
@@ -16824,40 +16866,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/false-positive",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "위양성",
-     "@language": "ko"
-    },
-    {
-     "@value": "false positive",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제로는 없는데 양성으로 나온 경우. 오경보.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/03_bayesian_thinking.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:theory/bayes-theorem"
     }
    ]
   },
@@ -20802,6 +20810,67 @@
    ]
   },
   {
+   "@id": "lab:concept/kpi-dashboard",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "KPI 대시보드",
+     "@language": "ko"
+    },
+    {
+     "@value": "KPI dashboard",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "현장 공유 KPI 화면 — 정상 · 주의 · 위험과 작업지시서 카드",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w09_midterm-review.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:term/dashboard",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대시보드",
+     "@language": "ko"
+    },
+    {
+     "@value": "dashboard",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 지표와 그래프를 한 화면에 모은 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w04_industry-fintech.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/primes"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/kpi-dashboard"
+    },
+    {
+     "@id": "lab:concept/dashboard-ethics"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/prompt-chaining",
    "@type": [
     "skos:Concept",
@@ -20856,40 +20925,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/zero-baseline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/dashboard",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대시보드",
-     "@language": "ko"
-    },
-    {
-     "@value": "dashboard",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "핵심 숫자 카드 · 흐름 · 비교 · 상세를 한 화면에 모아 질문에 답하는 화면.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w04_industry-fintech.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/primes"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dashboard-ethics"
     }
    ]
   },
@@ -22921,30 +22956,6 @@
      "@id": "lab:concept/kpi-dashboard"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/kpi-dashboard",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "KPI 대시보드 설계와 모형 점검",
-     "@language": "ko"
-    },
-    {
-     "@value": "KPI dashboard design and model checking",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질문→KPI→차트→프롬프트→검수 5단계로 가게 화면을 설계하고 AI가 만든 계산식을 손계산으로 점검하는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w09_midterm-review.html#lv4"
-   }
   },
   {
    "@id": "lab:term/cohort",

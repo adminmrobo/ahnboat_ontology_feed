@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/finance-fintech-blockchain.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 금융·핀테크·블록체인",
- "dct:modified": "2026-12-16",
+ "dct:modified": "2026-12-17",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -160,35 +160,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/break-even",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손익분기점",
-     "@language": "ko"
-    },
-    {
-     "@value": "break-even point",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "월 고정비를 메우는 데 필요한 최소 매출.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/valuation_without_revenue/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/break-even"
     }
    ]
   },
@@ -1698,6 +1669,31 @@
    ]
   },
   {
+   "@id": "lab:concept/break-even",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손익분기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Break-even analysis",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/valuation_without_revenue/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/break-even"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/confidence-interval",
    "@type": [
     "skos:Concept",
@@ -2809,6 +2805,9 @@
    "lab:topic": [
     {
      "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
     }
    ],
    "lab:motivates": [
@@ -15989,6 +15988,45 @@
    ]
   },
   {
+   "@id": "lab:concept/class-imbalance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라벨 불균형과 층화",
+     "@language": "ko"
+    },
+    {
+     "@value": "class imbalance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "적은 라벨이 겪는 일 — 400건을 나누면 E는 몇 건 남나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/labeling"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/moving-average",
    "@type": [
     "skos:Concept",
@@ -17235,45 +17273,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/13_robo_advisor.html#duel"
    }
-  },
-  {
-   "@id": "lab:concept/class-imbalance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "불균형 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Class imbalance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 한쪽이 매우 적은 데이터 (의심 7.6%)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/labeling"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/f1"
-    }
-   ]
   },
   {
    "@id": "lab:method/cross-validation",
@@ -23608,6 +23607,35 @@
    ]
   },
   {
+   "@id": "lab:term/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값들이 평균에서 보통 얼마나 떨어져 있는지 나타내는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/efficiency",
    "@type": [
     "skos:Concept",
@@ -24448,35 +24476,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#lab"
    }
-  },
-  {
-   "@id": "lab:term/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값들이 평균에서 얼마나 퍼져 있는지 나타내는 수. 분산의 제곱근.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ]
   },
   {
    "@id": "lab:term/normal-distribution",

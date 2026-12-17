@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/applied-ai.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 인공지능 응용",
- "dct:modified": "2026-12-16",
+ "dct:modified": "2026-12-17",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -40,11 +40,6 @@
     },
     {
      "@id": "lab:topic/system-prompts"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
     }
    ],
    "lab:prerequisiteOf": [
@@ -6424,20 +6419,7 @@
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/prompting"
-    },
-    {
      "@id": "lab:topic/rag"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
     }
    ],
    "lab:partOf": [
@@ -16214,16 +16196,6 @@
     {
      "@id": "lab:topic/prompting"
     }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/react"
-    }
    ]
   },
   {
@@ -16389,40 +16361,6 @@
    ]
   },
   {
-   "@id": "lab:concept/context-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "컨텍스트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Context (engineering)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 한 번에 보는 모든 것(지시, 대화, 문서, 도구 결과)을 고르고 배치하는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/smart_factory_world/cement/factory/index.html#chairT"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/harness"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/utilization",
    "@type": [
     "skos:Concept",
@@ -16441,6 +16379,40 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/smart_factory_world/cement/factory/index.html#verdict"
    }
+  },
+  {
+   "@id": "lab:concept/context-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "새 토큰은 뒤로",
+     "@language": "ko"
+    },
+    {
+     "@value": "put novel tokens late",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바뀌는 값을 컨텍스트 뒤쪽에 둬서 적중을 늘린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/smart_factory_world/cement/factory/index.html#chairT"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/harness"
+    }
+   ]
   },
   {
    "@id": "lab:term/group-split",
@@ -16904,6 +16876,9 @@
    "lab:topic": [
     {
      "@id": "lab:topic/lagrange-multipliers"
+    },
+    {
+     "@id": "lab:topic/optimal-control"
     }
    ],
    "lab:partOf": [
@@ -17672,6 +17647,79 @@
    ]
   },
   {
+   "@id": "lab:concept/decision-boundary",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정 경계",
+     "@language": "ko"
+    },
+    {
+     "@value": "decision boundary",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결정 경계 한 줄 — 의사결정 나무의 첫 질문",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#mount"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/adversarial-example"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/class-imbalance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라벨 불균형과 층화",
+     "@language": "ko"
+    },
+    {
+     "@value": "class imbalance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "적은 라벨이 겪는 일 — 400건을 나누면 E는 몇 건 남나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#data"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:dataset/uci-website-phishing"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
    "@id": "lab:distribution/binomial",
    "@type": [
     "skos:Concept",
@@ -17760,45 +17808,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:metric/dpmo"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/class-imbalance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "불균형 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Class imbalance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 한쪽이 매우 적은 데이터 (의심 7.6%)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#data"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:dataset/uci-website-phishing"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/f1"
     }
    ]
   },
@@ -18102,40 +18111,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/full-fine-tuning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-boundary",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "판단 경계",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision boundary",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI의 점수가 0이 되는 선. 이 선의 어느 쪽에 있느냐로 답이 갈린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#mount"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ai-safety"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/adversarial-example"
     }
    ]
   },
@@ -21243,517 +21218,6 @@
    ]
   },
   {
-   "@id": "lab:method/tokenization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토큰화",
-     "@language": "ko"
-    },
-    {
-     "@value": "tokenization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글을 분석 가능한 최소 단위(토큰)로 나누는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토큰",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분석의 최소 단위로 나눈 조각. 단어·형태소·글자·부분 단어 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/tokenization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decoder-only"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 (토큰)",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/context-window"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/react",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REACT (ReAct)",
-     "@language": "ko"
-    },
-    {
-     "@value": "ReAct",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "생각·행동·관찰을 반복하며 해법을 고치는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/reflexion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/camera-angle",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "앵글(앙각·부감)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Camera angle",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "카메라가 낮으면 지평선이 아래로·인물이 크게, 높으면 위로·작게",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   }
-  },
-  {
-   "@id": "lab:concept/five-step-startup",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "창업 분석 5단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "five-step startup analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아이디어 검증 → 시장 분석 → KPI 설계 → 손익 시뮬레이션 → 브랜딩 액션.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/conversion-funnel",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "고객 전환 퍼널",
-     "@language": "ko"
-    },
-    {
-     "@value": "conversion funnel",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "유입 → 상품 조회 → 장바구니 → 결제 진행 → 구매 완료 → 재구매의 여섯 단계.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cafe-seven-steps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/break-even",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손익분기점",
-     "@language": "ko"
-    },
-    {
-     "@value": "break-even point",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "월 고정비를 메우는 데 필요한 최소 매출.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/break-even"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rtp-ask-fc",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RTP-ASK-FC 8요소",
-     "@language": "ko"
-    },
-    {
-     "@value": "RTP-ASK-FC",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할·맥락·과업·목적·청중·스타일·형식·지식(제5장).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/rtpaskfc-6"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rtpaskfc-6",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "R·T·P·A·S·K·F·C 8뼈대",
-     "@language": "ko"
-    },
-    {
-     "@value": "eight prompt skeleton",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할·과업·정책·대상·스타일·지식·형식·제약(제6장).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/rtsc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/smart",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SMART 목표",
-     "@language": "ko"
-    },
-    {
-     "@value": "SMART goals",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구체적·측정 가능·달성 가능·연관성·시한.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/thinktree",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "생각트리",
-     "@language": "ko"
-    },
-    {
-     "@value": "ThinkTree",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "큰 목표를 하위 요인으로 잘게 나눠 전략을 그리는 기법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/character-six-elements",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "캐릭터 프롬프트 6요소",
-     "@language": "ko"
-    },
-    {
-     "@value": "six elements of a character prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주제·표현·구도·조명·배경·제약조건.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   }
-  },
-  {
-   "@id": "lab:method/rtsc",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "R-T-S-C 마스코트 프레임",
-     "@language": "ko"
-    },
-    {
-     "@value": "R-T-S-C mascot frame",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할·타깃·스타일·제약으로 마스코트를 설계.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   }
-  },
-  {
-   "@id": "lab:concept/json-schema",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "JSON 스키마",
-     "@language": "ko"
-    },
-    {
-     "@value": "JSON Schema",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 값이 들어가야 하는지 정한 규칙서. 불일치를 막는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/final/index.html#scr-title"
-   }
-  },
-  {
-   "@id": "lab:concept/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모장(문맥)",
-     "@language": "ko"
-    },
-    {
-     "@value": "context",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_Hannam_univ/index.html#kg"
-   }
-  },
-  {
    "@id": "lab:topic/data-leakage",
    "@type": [
     "skos:Concept",
@@ -24687,1854 +24151,6 @@
    }
   },
   {
-   "@id": "lab:concept/policy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정책 π",
-     "@language": "ko"
-    },
-    {
-     "@value": "Policy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어느 상태에서 무엇을 할지 정한 규칙.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:area/rl"
-    },
-    {
-     "@id": "lab:topic/mdp"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/output-format"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    },
-    {
-     "@id": "lab:concept/reinforcement-learning"
-    },
-    {
-     "@id": "lab:concept/state-action-reward"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/style-tone",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "말투",
-     "@language": "ko"
-    },
-    {
-     "@value": "Style and tone",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI 글에 많이 나타나는 여섯 가지 습관처럼 글의 어조와 표현 방식을 말합니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/system-prompts"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/output-format"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/role-prompting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역할 지정",
-     "@language": "ko"
-    },
-    {
-     "@value": "role prompting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할은 말투와 관점을 바꾼다 — 같은 내용, 다른 역할",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/policy"
-    },
-    {
-     "@id": "lab:concept/audience-persona"
-    },
-    {
-     "@id": "lab:concept/style-tone"
-    },
-    {
-     "@id": "lab:concept/knowledge-injection"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/prompt-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트 설계",
-     "@language": "ko"
-    },
-    {
-     "@value": "prompt engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI에게 줄 입력을 역할·맥락·목적 등으로 의도해서 짜는 일. 이 장에서는 사업 가설을 시험하는 도구로 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#why"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/hypothesis-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rtpaskfc",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "R·T·P·A·S·K·F·C 프레임워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "eight prompt elements",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할·과업·정책·대상·말투·지식·형식·제약. 교재가 제시한 프롬프트 설계의 여덟 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#map"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/one-line-prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한 줄 프롬프트",
-     "@language": "ko"
-    },
-    {
-     "@value": "one-line prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과업만 적은 짧은 지시. 빠진 조건은 모델이 흔한 가정으로 채운다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/role-prompting"
-    },
-    {
-     "@id": "lab:concept/task-goal"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/eight-bone-prompt"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/requirement-hit-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/task-goal",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과업·목표 (T)",
-     "@language": "ko"
-    },
-    {
-     "@value": "task and goal",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무엇을 위해 답하는지를 정하는 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/smart-goal"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/smart-goal",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SMART 목표",
-     "@language": "ko"
-    },
-    {
-     "@value": "SMART goal",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구체적·측정 가능·달성 가능·연관성·시한 다섯 기준을 갖춘 목표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/task-goal"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/daily-sales"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/audience-persona",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대상·페르소나 (A)",
-     "@language": "ko"
-    },
-    {
-     "@value": "audience persona",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "타깃 고객의 나이·동기·장애 요인·구매 결정 포인트를 정의한 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/output-format"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/knowledge-injection",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지식 주입 (K)",
-     "@language": "ko"
-    },
-    {
-     "@value": "knowledge injection",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "직접 조사한 사실과 데이터를 넣어 AI의 추측을 줄이는 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/output-format"
-    },
-    {
-     "@id": "lab:concept/constraints"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/output-format",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "형식 (F)",
-     "@language": "ko"
-    },
-    {
-     "@value": "output format",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표·항목·길이 등 출력 구조를 정하는 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv4"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/eight-bone-prompt"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/constraints",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제약 (C)",
-     "@language": "ko"
-    },
-    {
-     "@value": "constraints",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예산·시간·인력·규모의 한계를 숫자로 밝히는 요소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv4"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/eight-bone-prompt"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rtpaskfc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/eight-bone-prompt",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "8요소 프롬프트",
-     "@language": "ko"
-    },
-    {
-     "@value": "eight-element prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여덟 요소를 모두 채운 프롬프트.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#duel"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/multi-perspective"
-    },
-    {
-     "@id": "lab:method/self-consistency"
-    },
-    {
-     "@id": "lab:method/sampling-vote"
-    },
-    {
-     "@id": "lab:method/react"
-    },
-    {
-     "@id": "lab:method/expert-roleplay"
-    },
-    {
-     "@id": "lab:method/rag"
-    },
-    {
-     "@id": "lab:method/tree-of-thoughts"
-    },
-    {
-     "@id": "lab:method/min-max-staging"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/requirement-hit-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/multi-perspective",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다중 관점",
-     "@language": "ko"
-    },
-    {
-     "@value": "multi-perspective prompting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 문제를 여러 방식으로 접근하게 한 뒤 종합하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/self-consistency",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기일관성",
-     "@language": "ko"
-    },
-    {
-     "@value": "self-consistency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 답을 만들어 가장 일관된 결론을 고르는 방법. 교재는 세 접근의 가격 통합으로 응용한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/self-consistency"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/multi-perspective"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/sampling-vote",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "샘플링 투표",
-     "@language": "ko"
-    },
-    {
-     "@value": "sampling and self-scoring vote",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "후보를 여럿 만들고 평가 기준으로 AI가 스스로 채점해 1위를 고르는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/weighted-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/expert-roleplay",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전문가 역할극",
-     "@language": "ko"
-    },
-    {
-     "@value": "multi-expert role-play",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 전문가의 시각으로 조언을 받아 통합하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/multi-perspective"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/tree-of-thoughts",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "생각트리",
-     "@language": "ko"
-    },
-    {
-     "@value": "ThinkTree / tree of thoughts",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "큰 목표를 가지로 쪼개 전략을 찾는 방법. 문헌의 Tree of Thoughts와 이름이 닮았다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/least-to-most"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/min-max-staging",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최소-최대 접근",
-     "@language": "ko"
-    },
-    {
-     "@value": "minimum-to-maximum staging",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최소 필수(예산 50%) → 중간(30%) → 최대(20%) 순으로 단계 확장하는 교재의 접근.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/least-to-most"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/least-to-most",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Least-to-Most 프롬프팅",
-     "@language": "ko"
-    },
-    {
-     "@value": "least-to-most prompting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문제를 쉬운 하위 문제로 나눠 차례로 푸는 문헌의 기법. 교재의 최소-최대 접근과 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:method/reflexion",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Reflexion",
-     "@language": "ko"
-    },
-    {
-     "@value": "Reflexion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실패를 글로 돌아보고 그 기록으로 다음 시도를 고치는 문헌의 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/brand-identity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "브랜드 아이덴티티 8단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "brand identity process",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표·타깃·가치·톤앤매너·네이밍·비주얼·사운드·일관성 점검의 8단계.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/compliance"
-    },
-    {
-     "@id": "lab:method/sampling-vote"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compliance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "컴플라이언스",
-     "@language": "ko"
-    },
-    {
-     "@value": "compliance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "법규와 운영 정책을 지키는 일. 가격 투명성·알레르기 고지·친환경 운영 정책 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:metric/requirement-hit-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "요구 조건 적중률",
-     "@language": "ko"
-    },
-    {
-     "@value": "requirement hit rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "말하지 않은 요구 조건 중 답이 맞힌 비율. 이 페이지의 설명용 지표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#duel"
-   }
-  },
-  {
-   "@id": "lab:metric/daily-sales",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일 매출",
-     "@language": "ko"
-    },
-    {
-     "@value": "daily sales",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:metric/weighted-score",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중 총점",
-     "@language": "ko"
-    },
-    {
-     "@value": "weighted score",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch06/06_prompt_startup.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:term/context",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "맥락",
-     "@language": "ko"
-    },
-    {
-     "@value": "Context",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글을 얼마나 짧게 쓸지 정할 때 고려하는 상황이며, 이 해설의 대결에서 한쪽 입장의 기준입니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/long-context"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sensitivity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "민감도",
-     "@language": "ko"
-    },
-    {
-     "@value": "sensitivity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 있는 경우를 양성으로 잡아내는 비율. TP ÷ (TP+FN)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/checkout-conversion"
-    },
-    {
-     "@id": "lab:metric/repurchase-rate"
-    },
-    {
-     "@id": "lab:metric/aov"
-    },
-    {
-     "@id": "lab:metric/return-rate"
-    },
-    {
-     "@id": "lab:metric/ad-efficiency"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/fixed-variable-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "고정비·변동비",
-     "@language": "ko"
-    },
-    {
-     "@value": "fixed and variable costs",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "매출과 상관없이 나가는 돈(임대료 등)과 매출에 따라 늘어나는 돈(원재료 등).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/break-even"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/break-even"
-    },
-    {
-     "@id": "lab:method/straight-line-depreciation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/margin",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "여유 (margin)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Margin",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다른 종류가 같은 종류보다 얼마나 더 멀어야 벌점이 없는지 정하는 값 m.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hypothesis-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "아이디어 검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "idea validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "머릿속 사업 가설을 시장 반응으로 확인하는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/five-stage-flow"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/product-market-fit"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/parallel-testing",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "병렬 가벼운 검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "parallel lightweight testing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "콘셉트 하나를 오래 시험하는 대신 여러 개를 가볍게 동시에 던져 반응 좋은 것만 깊이 파는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/hypothesis-validation"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/decision-quality"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-quality",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "의사결정 품질",
-     "@language": "ko"
-    },
-    {
-     "@value": "decision quality",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판단 한 번에 들어가는 정보의 폭과, 왜 그렇게 결정했는지 남긴 근거의 양.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/mvp",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최소 기능 제품",
-     "@language": "ko"
-    },
-    {
-     "@value": "minimum viable product",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작게 만들어 빨리 배우기 위한 첫 제품. 문제 정의→가설→설계→학습을 돈다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/hypothesis-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/product-market-fit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제품-시장 적합도",
-     "@language": "ko"
-    },
-    {
-     "@value": "product-market fit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "만든 제품이 시장의 실제 수요와 맞아떨어지는 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:method/five-stage-flow",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "5단계 흐름",
-     "@language": "ko"
-    },
-    {
-     "@value": "five-stage flow",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아이디어 검증 → 시장 분석 → KPI 설계 → 손익 시뮬레이션 → 브랜딩 액션의 순서이자 출력 다섯 종류.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#big"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/checkout-conversion",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결제 전환율",
-     "@language": "ko"
-    },
-    {
-     "@value": "checkout conversion rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결제 단계에 들어온 손님 중 결제를 마친 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/ad-efficiency"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/repurchase-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재구매율",
-     "@language": "ko"
-    },
-    {
-     "@value": "repurchase rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "산 손님이 다시 와서 사는 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/ltv"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/aov",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "객단가",
-     "@language": "ko"
-    },
-    {
-     "@value": "average order value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주문 한 건(손님 한 명)이 쓰는 평균 금액.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    },
-    {
-     "@id": "lab:method/cafe-seven-steps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/return-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "반품률",
-     "@language": "ko"
-    },
-    {
-     "@value": "return rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판매 중 반품되는 비율. 마진에서 바로 빠진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/margin"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/ad-efficiency",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "광고비 효율",
-     "@language": "ko"
-    },
-    {
-     "@value": "advertising efficiency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "방문 한 명을 데려오는 데 드는 광고비.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conversion-funnel"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/ltv",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "고객 생애 가치",
-     "@language": "ko"
-    },
-    {
-     "@value": "customer lifetime value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 손님이 관계가 끝날 때까지 남기는 이익의 합.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:method/cafe-seven-steps",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "카페 7단계 분석",
-     "@language": "ko"
-    },
-    {
-     "@value": "cafe seven-step analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상권 조사→유동인구→유입률→좌석 회전율→시간대별 매출 예측→손익성 분석→최종 의사결정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/capture-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유입률",
-     "@language": "ko"
-    },
-    {
-     "@value": "capture rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞을 지나간 사람 중 가게에 들어오는 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cafe-seven-steps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/seat-turnover",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "좌석 회전율",
-     "@language": "ko"
-    },
-    {
-     "@value": "seat turnover",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "좌석 하나가 하루에 몇 번 새 손님으로 채워지는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cafe-seven-steps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/scenario-range",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시나리오 폭",
-     "@language": "ko"
-    },
-    {
-     "@value": "scenario range",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "숫자 하나 대신 보수·평균·낙관 여러 가정의 결과 범위로 판단하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   }
-  },
-  {
-   "@id": "lab:concept/go-redesign-stop",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "진행·재설계·중지",
-     "@language": "ko"
-    },
-    {
-     "@value": "go / redesign / stop",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "7단계 분석이 내는 세 가지 결론. 중지도 하나의 결과다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cafe-seven-steps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/rtp-ask-fc",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RTP-ASK-FC",
-     "@language": "ko"
-    },
-    {
-     "@value": "RTP-ASK-FC prompt frame",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "역할·과업·목적, 청중·스타일·지식, 형식·맥락 여덟 요소로 프롬프트를 채우는 틀.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/problem-decomposition"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/role",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역할(R)",
-     "@language": "ko"
-    },
-    {
-     "@value": "role",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "누가 말하는가",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/task",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과업(T)",
-     "@language": "ko"
-    },
-    {
-     "@value": "task",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무엇을 하는가 — 분석·비교·요약 같은 동사",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/purpose",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "목적(P)",
-     "@language": "ko"
-    },
-    {
-     "@value": "purpose",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "답을 어디에 쓰는가",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/audience",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "청중(A)",
-     "@language": "ko"
-    },
-    {
-     "@value": "audience",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "누가 읽는가",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/style",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "스타일(S)",
-     "@language": "ko"
-    },
-    {
-     "@value": "style",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 결·톤으로",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/format",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "형식(F)",
-     "@language": "ko"
-    },
-    {
-     "@value": "format",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표·단계·글 같은 모양",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/knowledge",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지식(K)",
-     "@language": "ko"
-    },
-    {
-     "@value": "knowledge",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "알고 있어야 할 사실·가정·피할 함정",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rtp-ask-fc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/problem-decomposition",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "문제 분해 7단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "problem decomposition",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문제 정의→정보 정리→변수 추출→질문 구조화→프롬프트 작성→AI 분석 결과 검토→의사결정 활용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv5"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/prompt-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/brand-asset-process",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "브랜딩 자산 5단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "brand asset process",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표 정의→아이디어 정리→비주얼·스타일 정리→콘텐츠 제작→검토·확정, 그리고 피드백 루프.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:concept/style-guide",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "브랜드 스타일 가이드",
-     "@language": "ko"
-    },
-    {
-     "@value": "brand style guide",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "로고·색·마스코트 쓰는 법을 정리해 모든 접점에서 같게 쓰도록 하는 문서.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Gen_AI_strategy_ch05/05_startup_prompt.html#lv5"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/brand-asset-process"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/discounted-return",
    "@type": [
     "skos:Concept",
@@ -26565,6 +24181,46 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/reinforcement-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/policy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정책 π",
+     "@language": "ko"
+    },
+    {
+     "@value": "Policy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어느 상태에서 무엇을 할지 정한 규칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Reinforcement-Learning-lab_project_01/ch6_rl.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:area/rl"
+    },
+    {
+     "@id": "lab:topic/mdp"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/reinforcement-learning"
+    },
+    {
+     "@id": "lab:concept/state-action-reward"
     }
    ]
   },
@@ -36842,11 +34498,6 @@
     {
      "@id": "lab:topic/normed-spaces"
     }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/margin"
-    }
    ]
   },
   {
@@ -40904,6 +38555,40 @@
     },
     {
      "@id": "lab:method/cvp-analysis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fixed-variable-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고정비·변동비",
+     "@language": "ko"
+    },
+    {
+     "@value": "fixed and variable costs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "매출과 상관없이 나가는 돈(임대료 등)과 매출에 따라 늘어나는 돈(원재료 등).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python-accounting-analytics/03_payables_prepaid.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/break-even"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/straight-line-depreciation"
     }
    ]
   },
