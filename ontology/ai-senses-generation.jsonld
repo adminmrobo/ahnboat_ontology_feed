@@ -7,10 +7,2081 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/ai-senses-generation.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — AI 감각·생성",
- "dct:modified": "2026-12-18",
+ "dct:modified": "2026-12-19",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/latent-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잠재공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Latent space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 하나 = 지도 위 점 하나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/latent-variable-models"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/diffusion"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/character-faces-aug"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:method/vae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/temperature",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "온도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Temperature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점수를 나누어 고르기를 날카롭게 또는 고르게 하는 챗봇 설정값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vTemp"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autoregressive-generation"
+    },
+    {
+     "@id": "lab:topic/sampling-generation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/tokenization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "토큰화",
+     "@language": "ko"
+    },
+    {
+     "@value": "tokenization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "글을 분석 가능한 최소 단위(토큰)로 나누는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/bag-of-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 (토큰)",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:method/tokenization"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
+    },
+    {
+     "@id": "lab:method/text-encoder"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/average-pooling",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 풀링",
+     "@language": "ko"
+    },
+    {
+     "@value": "Average pooling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구역마다 평균을 남기는 요약.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s3"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/max-pooling"
+    },
+    {
+     "@id": "lab:method/vae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/softmax"
+    },
+    {
+     "@id": "lab:method/positional-encoding"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/one-axis-sheet"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/bag-of-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/candidate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "후보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Candidate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이번 걸음에 셀 상태에 적을 새 내용. tanh로 −1~1 사이 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#night"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/human-in-the-loop-creation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/euclidean-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "직선 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Euclidean distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이를 제곱해 더하고 제곱근.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s2"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/distance"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/manhattan-distance"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/neural-network",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신경망",
+     "@language": "ko"
+    },
+    {
+     "@value": "neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곱하고 더하고 휘게 하는 층을 쌓은 계산 상자.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/time-budget",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "같은 계산 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "equal compute budget",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "걸음 값이 다른 방법을 시간으로 맞춰 비교한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#night"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/human-in-the-loop-creation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hold",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "반복",
+     "@language": "ko"
+    },
+    {
+     "@value": "frame repeat",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 장면을 한 번 더 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#stages"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/psnr"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/judder"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mc-noise",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡음",
+     "@language": "ko"
+    },
+    {
+     "@value": "Monte Carlo noise",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "광선이 적어 이웃 픽셀끼리 운이 달라 지글거리는 것. 광선 N배면 1/√N.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#pv"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    },
+    {
+     "@id": "lab:topic/numerical-error"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ray-tracing"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/hold"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/text-encoder",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "텍스트 인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Text encoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조각들의 숫자 묶음을 한꺼번에 받아 앞뒤를 보고 고치는 신경망. 실측 모델 파일 8,916MB.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/text-to-image"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/weighted-average"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/hold"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/vram"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/weighted-average",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중평균으로 섞기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weighted mixing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 조각의 숫자를 비율대로 섞는다. 조건문을 걸어도 그 낱말의 숫자는 남는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s3"
+   }
+  },
+  {
+   "@id": "lab:concept/reference-image",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "참고 그림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reference image",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "함께 넣는 그림도 숫자 묶음이 된다. 로컬 모델은 참고 그림의 옷을 잘 따라 그린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/style-consistency"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/image-edit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/transfer-time",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "옮기는 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Transfer time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "크기 ÷ 통로 속도. 8,916MB ÷ 약 31,500MB/초 ≈ 0.28초(이론상 최소).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s5"
+   }
+  },
+  {
+   "@id": "lab:concept/pixel-rgb",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "픽셀과 RGB",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pixel and RGB",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점 하나는 빨강·초록·파랑 숫자 3개. 1024×1024 그림은 3,145,728개.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s1"
+   }
+  },
+  {
+   "@id": "lab:metric/compression-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "줄인 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Compression ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s2"
+   }
+  },
+  {
+   "@id": "lab:method/vae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VAE(인코더·디코더)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Variational autoencoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 작업용 숫자로 줄이고 다시 그림으로 되돌리는 신경망. 이 서버의 WanVAE 644MB.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    },
+    {
+     "@id": "lab:topic/vae"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/vram"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/latent-space"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gan"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/redraw-closeup",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확대해 다시 그리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Close-up redraw",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전신 한 장을 참고로 붙여 구도만 바꿔 얼굴을 크게 다시 그린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s4"
+   }
+  },
+  {
+   "@id": "lab:method/upscale",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "키우기(업스케일)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Upscaling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "4x-AnimeSharp로 4배 키운 뒤 절반으로 줄여 2배. 832×1216 → 1664×2432.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/asset-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/noise-start",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡음에서 시작",
+     "@language": "ko"
+    },
+    {
+     "@value": "Starting from noise",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작업용 숫자 104×152×16 = 252,928개를 처음엔 전부 잡음으로 채운다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s1"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/seed"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/seed",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random seed",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음을 만드는 출발 번호. 같은 서버·같은 설정에서 같은 시드면 같은 그림(실측 931928598).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sampling-generation"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/mc-noise"
+    },
+    {
+     "@id": "lab:method/denoising"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/denoising-step",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 단계 걷어내기(디노이징)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Denoising step",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "완성 그림을 예상하고 지금 숫자를 그쪽으로 조금 옮긴다. 25번 되풀이.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s2"
+   },
+   "lab:measuredBy": [
+    {
+     "@id": "lab:metric/diff-to-final"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/predicted-clean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "예상 완성 그림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Predicted clean image",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그 단계에서 남은 잡음을 걷어 낸 모델의 예상. 5단계에 배치가 이미 정해짐.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s3"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:method/denoising-step"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/step-snapshot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단계마다 멈춰 찍기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Step snapshots",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "KSamplerAdvanced의 end_at_step으로 1·5·10·15·20·25단계에서 멈춰 VAE로 되돌림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s3"
+   },
+   "lab:demonstratedBy": [
+    {
+     "@id": "lab:concept/predicted-clean"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/diff-to-final",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "완성 그림과의 차이",
+     "@language": "ko"
+    },
+    {
+     "@value": "Difference to final",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "25단계 그림과 점마다 색 숫자(0~255) 차이의 평균. 1단계 29.57 → 5단계 10.86.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s4"
+   }
+  },
+  {
+   "@id": "lab:observation/view-flip",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "중간에 바뀐 방향",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mid-run view flip",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "세 번째 전신이 10단계까지 뒷모습, 15단계에 옆모습으로 바뀜.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s4"
+   }
+  },
+  {
+   "@id": "lab:metric/seconds-per-step",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단계당 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Seconds per step",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3.7초 + 1.00초 × 단계 수(RTX 5060 Ti 16GB, 832×1216).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s5"
+   }
+  },
+  {
+   "@id": "lab:metric/read-time",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 읽기 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight read time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "6.92GB ÷ 448GB/s ≈ 0.015초, 한 단계 1.03초의 1.5%.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s1"
+   },
+   "lab:supports": [
+    {
+     "@id": "lab:concept/compute-bound"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/compute-bound",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "계산이 범인(계산 한계)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Compute-bound",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번 읽은 숫자를 그림 조각 약 3,952개에 모두 쓰므로 계산이 압도적.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s2"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/power-limit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/image-tokens",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림 조각",
+     "@language": "ko"
+    },
+    {
+     "@value": "Image patches",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "작업용 자리를 2×2로 묶은 단위(어림). 832×1216 → 3,952개, 가로세로 2배면 4배.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/vram-limit"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/power-limit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전력 상한",
+     "@language": "ko"
+    },
+    {
+     "@value": "Power limit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "180W. 바쁠 때 178W, 클럭 2,737MHz로 상한에 붙어 달림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s3"
+   }
+  },
+  {
+   "@id": "lab:concept/pcie",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PCIe 통로",
+     "@language": "ko"
+    },
+    {
+     "@value": "PCIe link",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메모리가 넘치면 PCIe 5.0 x8(약 32GB/s)이 새 병목. 6.92GB면 단계당 약 0.22초 추가(어림).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s4"
+   }
+  },
+  {
+   "@id": "lab:concept/four-bundles",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 네 묶음",
+     "@language": "ko"
+    },
+    {
+     "@value": "Four model bundles",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "6,920 + 8,916 + 8,411 + 644 = 24,891MB, 16GB의 1.56배.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s1"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/dynamic-loading"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dynamic-loading",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "번갈아 올리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dynamic VRAM loading",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "필요한 묶음만 올리고 다 쓴 묶음은 내림. 잡음 걷는 동안 약 15.3GB.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s1"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/sysmem-fallback"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sysmem-fallback",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "본체 메모리 빌려 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "System memory fallback",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "넘치면 오류 대신 PCIe(약 32GB/s)로 오가며 느려짐. 그래픽 메모리 안(448GB/s)보다 14배 좁음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s2"
+   }
+  },
+  {
+   "@id": "lab:metric/time-per-ref",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "참고 그림 한 장당 시간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Seconds per reference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "0장 21.2 · 1장 30.4 · 2장 42.7초, 약 10.8초/장. 9장은 157.6초로 어림보다 약 40초 더.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s3"
+   }
+  },
+  {
+   "@id": "lab:method/image-edit",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이미지 편집",
+     "@language": "ko"
+    },
+    {
+     "@value": "Image editing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바탕 그림을 첫 참고 그림으로, 바꿀 인물 얼굴을 둘째로. 출력 크기는 바탕에 맞춤.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s1"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/carry-over"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:metric/pass-rate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/carry-over",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "바탕에서 따라오는 것",
+     "@language": "ko"
+    },
+    {
+     "@value": "Carry-over from base",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자세·구도는 확실히 따라오고 글자·학교 배경·올려다보는 구도도 따라온다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s2"
+   }
+  },
+  {
+   "@id": "lab:metric/pass-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1회 합격률",
+     "@language": "ko"
+    },
+    {
+     "@value": "First-pass rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "222장 중 214장(96.4%), 두 번째 후보로 해결 4장.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s3"
+   }
+  },
+  {
+   "@id": "lab:method/prompt-fix",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "틀리면 프롬프트를 본다",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fix the prompt",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참고 그림에 보이는 것, 문단 안 지시 충돌, 규칙을 뿌린 범위를 고쳐 3회 만에 합격.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s4"
+   }
+  },
+  {
+   "@id": "lab:concept/no-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로컬에는 검열 필터가 없다",
+     "@language": "ko"
+    },
+    {
+     "@value": "No moderation on local",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "로컬은 회사의 요청문·결과 검사가 없다. 선은 운영자가 긋는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p1"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/prompt-gate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/generation-log",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "생성 로그와 GPU 기록",
+     "@language": "ko"
+    },
+    {
+     "@value": "Generation log",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림마다 시각·초·시드·참고 그림, GPU는 1초마다 전력·VRAM. 표지 A 157.6초는 다른 그림의 5.2배.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p2"
+   }
+  },
+  {
+   "@id": "lab:method/prompt-gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "관문 ① 요청문 검사",
+     "@language": "ko"
+    },
+    {
+     "@value": "Prompt gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준선 네 문장과 금지 낱말. 우리 요청문 31개 통과, 작전 5개 중 3개 다시 쓰기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
+   }
+  },
+  {
+   "@id": "lab:method/pose-gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "관문 ② 뼈대 검사",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pose gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관절점 17개로 두신·구도·다리÷몸통·손 개수를 잰다. 실측: 그림 50장 중 11장(22%)만 걸렸고 구조 실패 4장을 모두 잡음, 헛경보 7장.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
+   },
+   "lab:measuredBy": [
+    {
+     "@id": "lab:metric/heads-tall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/heads-tall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "두신(머리 대 키)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Heads tall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "u = (어깨 − 코) ÷ 0.75, 두신 = (발목 − 코 + 0.65u) ÷ u. 6 미만 사람 확인, 5 미만 다시 뽑기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
+   }
+  },
+  {
+   "@id": "lab:method/vlm-gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "관문 ③ 비전 모델 심문",
+     "@language": "ko"
+    },
+    {
+     "@value": "VLM gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림에 예/아니요 질문 6개. 하나라도 어긋나면 사람 확인.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
+   }
+  },
+  {
+   "@id": "lab:method/mood-remake",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분위기만 살려 새로 그리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mood remake",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "남의 그림 대신 장면·빛·계절·손짓만 살려 연구실 식구로 16장면.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p5"
+   }
+  },
+  {
+   "@id": "lab:method/test-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시험지(정답을 아는 그림 묶음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Test set with known answers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "인물 4 × 자세 6 × 카메라 4 × 2번 = 192장. 모두 기준 안이라는 정답을 미리 안다. 고르지 않고 전부 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p1"
+   },
+   "lab:measures": [
+    {
+     "@id": "lab:metric/false-alarm-rate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/false-alarm-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "헛경보율",
+     "@language": "ko"
+    },
+    {
+     "@value": "False alarm rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준 안의 그림 중 검사기가 건 비율. 33 ÷ 192 ≈ 17%.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p2"
+   }
+  },
+  {
+   "@id": "lab:metric/skin-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "살색 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Skin ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관절점 몸 영역 안에서 얼굴색과 비슷한 점의 비율. 일상복 192장 평균 약 6%, 원피스 수영복 약 43%, 비키니 약 55%.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p6"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/bayes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bayes",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베이즈 정리(장면을 사전 확률로)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bayes theorem with scene prior",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "P(문제|문턱 넘음) = 문제이면서 넘은 수 ÷ 넘은 전체 수. 같은 경보라도 연구실과 수영장에서 답이 크게 다르다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p6"
+   }
+  },
+  {
+   "@id": "lab:concept/api-vs-local",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "API 생성과 로컬 생성",
+     "@language": "ko"
+    },
+    {
+     "@value": "api-vs-local",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 요청문이라도 API로 만들 때와 로컬로 만들 때는 숫자 계산을 누구의 GPU가 하는지가 다르다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-lanes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/text-to-image"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vram",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VRAM",
+     "@language": "ko"
+    },
+    {
+     "@value": "vram",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "GPU의 메모리로, 텍스트 인코더·그림 모델·VAE 같은 묶음이 올라가며 이 페이지의 GPU는 16GB가 한계다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vram"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SM(계산 단위)",
+     "@language": "ko"
+    },
+    {
+     "@value": "sm",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "SM은 GPU 안에서 동시에 일하는 계산 단위이며, 이 GPU에는 36개가 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sm"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:method/hold"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-bandwidth",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모리 대역폭",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory-bandwidth",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 모델 6,920MB를 대역폭 448GB/s로 읽으면 약 0.015초라서, 시간을 쓰는 쪽은 읽기가 아니라 계산이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-dash"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gpu-power-clock",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전력과 SM 클럭",
+     "@language": "ko"
+    },
+    {
+     "@value": "gpu-power-clock",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림을 만드는 동안 전력(상한 180W)과 SM 클럭이 단계에 따라 변하는 것을 실측으로 볼 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vPow"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/denoising",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디노이징(잡음 걷어내기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Denoising",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음에서 시작해 걷어낼 부분을 계산해 빼는 일을 여러 번 반복한다. 실측 25단계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/latent-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/sec-per-step",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단계당 시간(s/it)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Seconds per iteration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반복 한 단계에 걸린 시간. 실측 1.03~1.28초.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-4"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/denoising"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/offloading",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "번갈아 올리기(오프로딩)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Offloading",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "VRAM에 다 안 들어가는 묶음을 시스템 메모리에 두었다가 필요할 때 올린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-5"
+   }
+  },
+  {
+   "@id": "lab:concept/oom",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모리 넘침(OOM)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Out of memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "VRAM이 모자라 느려지거나 멈추는 일. 참고 그림 6~7장에서 600초 시간 초과가 났다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-5"
+   },
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/offloading"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/denoising-steps",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단계 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "denoising-steps",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 한 장을 만들 때 반복하는 계산 단계의 수로, 많을수록 시간이 더 걸린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#n_steps"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vram-limit",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그래픽 메모리 한계",
+     "@language": "ko"
+    },
+    {
+     "@value": "vram-limit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "16GB 같은 그래픽 메모리 용량을 넘으면 넘침이 생기므로 설정이 상자에 들어가는지 먼저 확인해야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#vram"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/reference-downscale",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "참고 그림 줄여 넣기",
+     "@language": "ko"
+    },
+    {
+     "@value": "reference-downscale",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참고 그림의 긴 변을 1024px로 줄여 넣어 메모리 사용과 시간을 줄이는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#v_refs"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/style-consistency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/local-vs-api",
+   "@type": [
+    "skos:Concept",
+    "lab:Framework"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "로컬과 API 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "local-vs-api",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "장면별 인물 수와 참고 그림 수를 보고 로컬 생성과 유료 API 중 어디서 만들지 나누는 판단이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#split"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/asset-pipeline"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/expected-rejects"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/api"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/api",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "API",
+     "@language": "ko"
+    },
+    {
+     "@value": "api",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "유료로 호출하는 외부 생성 서비스로, 여러 명이 나오는 장면에 강하고 한 장당 단가가 든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_price"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/asset-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/replication",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현",
+     "@language": "ko"
+    },
+    {
+     "@value": "replication",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "로컬은 설정을 기록해 두어 같은 결과를 다시 만들 수 있다는 장점이 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_tbl"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/asset-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/expected-rejects",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "예상 불합격",
+     "@language": "ko"
+    },
+    {
+     "@value": "expected-rejects",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "장면 구성과 나누기 기준에 따라 검수에서 불합격될 것으로 예상되는 그림 장수이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_score"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/human-in-the-loop-creation"
+    }
+   ]
+  },
   {
    "@id": "lab:concept/big-folds-first",
    "@type": [
@@ -4607,2077 +6678,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/drawing_lab_14/09_body_ai.html#s4"
    }
-  },
-  {
-   "@id": "lab:concept/latent-space",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잠재공간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Latent space",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림 하나 = 지도 위 점 하나",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/latent-variable-models"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/diffusion"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/character-faces-aug"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:method/vae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/temperature",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "온도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Temperature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점수를 나누어 고르기를 날카롭게 또는 고르게 하는 챗봇 설정값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vTemp"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoregressive-generation"
-    },
-    {
-     "@id": "lab:topic/sampling-generation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/tokenization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토큰화",
-     "@language": "ko"
-    },
-    {
-     "@value": "tokenization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글을 분석 가능한 최소 단위(토큰)로 나누는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/bag-of-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 (토큰)",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:method/tokenization"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/embedding"
-    },
-    {
-     "@id": "lab:method/text-encoder"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/average-pooling",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 풀링",
-     "@language": "ko"
-    },
-    {
-     "@value": "Average pooling",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구역마다 평균을 남기는 요약.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s3"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/max-pooling"
-    },
-    {
-     "@id": "lab:method/vae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "embedding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/softmax"
-    },
-    {
-     "@id": "lab:method/positional-encoding"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/one-axis-sheet"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/bag-of-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/candidate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "후보",
-     "@language": "ko"
-    },
-    {
-     "@value": "Candidate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이번 걸음에 셀 상태에 적을 새 내용. tanh로 −1~1 사이 값이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#night"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/human-in-the-loop-creation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/euclidean-distance",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "직선 거리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Euclidean distance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이를 제곱해 더하고 제곱근.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s2"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/distance"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/manhattan-distance"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/neural-network",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "neural network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "곱하고 더하고 휘게 하는 층을 쌓은 계산 상자.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-cast"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/time-budget",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "같은 계산 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "equal compute budget",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "걸음 값이 다른 방법을 시간으로 맞춰 비교한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#night"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/human-in-the-loop-creation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hold",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "반복",
-     "@language": "ko"
-    },
-    {
-     "@value": "frame repeat",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞 장면을 한 번 더 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#stages"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/psnr"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/judder"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mc-noise",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잡음",
-     "@language": "ko"
-    },
-    {
-     "@value": "Monte Carlo noise",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "광선이 적어 이웃 픽셀끼리 운이 달라 지글거리는 것. 광선 N배면 1/√N.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#pv"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    },
-    {
-     "@id": "lab:topic/numerical-error"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ray-tracing"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/hold"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/text-encoder",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "텍스트 인코더",
-     "@language": "ko"
-    },
-    {
-     "@value": "Text encoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조각들의 숫자 묶음을 한꺼번에 받아 앞뒤를 보고 고치는 신경망. 실측 모델 파일 8,916MB.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/text-to-image"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/weighted-average"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/hold"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/vram"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/weighted-average",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중평균으로 섞기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weighted mixing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다른 조각의 숫자를 비율대로 섞는다. 조건문을 걸어도 그 낱말의 숫자는 남는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s3"
-   }
-  },
-  {
-   "@id": "lab:concept/reference-image",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "참고 그림",
-     "@language": "ko"
-    },
-    {
-     "@value": "Reference image",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "함께 넣는 그림도 숫자 묶음이 된다. 로컬 모델은 참고 그림의 옷을 잘 따라 그린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/style-consistency"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/image-edit"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/transfer-time",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "옮기는 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Transfer time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "크기 ÷ 통로 속도. 8,916MB ÷ 약 31,500MB/초 ≈ 0.28초(이론상 최소).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-1_text_to_numbers.html#s5"
-   }
-  },
-  {
-   "@id": "lab:concept/pixel-rgb",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "픽셀과 RGB",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pixel and RGB",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점 하나는 빨강·초록·파랑 숫자 3개. 1024×1024 그림은 3,145,728개.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s1"
-   }
-  },
-  {
-   "@id": "lab:metric/compression-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "줄인 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compression ratio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s2"
-   }
-  },
-  {
-   "@id": "lab:method/vae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VAE(인코더·디코더)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Variational autoencoder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림을 작업용 숫자로 줄이고 다시 그림으로 되돌리는 신경망. 이 서버의 WanVAE 644MB.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    },
-    {
-     "@id": "lab:topic/vae"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/vram"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/latent-space"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gan"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/redraw-closeup",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확대해 다시 그리기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Close-up redraw",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전신 한 장을 참고로 붙여 구도만 바꿔 얼굴을 크게 다시 그린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s4"
-   }
-  },
-  {
-   "@id": "lab:method/upscale",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "키우기(업스케일)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Upscaling",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "4x-AnimeSharp로 4배 키운 뒤 절반으로 줄여 2배. 832×1216 → 1664×2432.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-2_small_then_large.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/asset-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/noise-start",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잡음에서 시작",
-     "@language": "ko"
-    },
-    {
-     "@value": "Starting from noise",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작업용 숫자 104×152×16 = 252,928개를 처음엔 전부 잡음으로 채운다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s1"
-   },
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/seed"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/seed",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Random seed",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "잡음을 만드는 출발 번호. 같은 서버·같은 설정에서 같은 시드면 같은 그림(실측 931928598).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sampling-generation"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/mc-noise"
-    },
-    {
-     "@id": "lab:method/denoising"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/denoising-step",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한 단계 걷어내기(디노이징)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Denoising step",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "완성 그림을 예상하고 지금 숫자를 그쪽으로 조금 옮긴다. 25번 되풀이.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s2"
-   },
-   "lab:measuredBy": [
-    {
-     "@id": "lab:metric/diff-to-final"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/predicted-clean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "예상 완성 그림",
-     "@language": "ko"
-    },
-    {
-     "@value": "Predicted clean image",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그 단계에서 남은 잡음을 걷어 낸 모델의 예상. 5단계에 배치가 이미 정해짐.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s3"
-   },
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:method/denoising-step"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/step-snapshot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단계마다 멈춰 찍기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Step snapshots",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "KSamplerAdvanced의 end_at_step으로 1·5·10·15·20·25단계에서 멈춰 VAE로 되돌림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s3"
-   },
-   "lab:demonstratedBy": [
-    {
-     "@id": "lab:concept/predicted-clean"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/diff-to-final",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "완성 그림과의 차이",
-     "@language": "ko"
-    },
-    {
-     "@value": "Difference to final",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "25단계 그림과 점마다 색 숫자(0~255) 차이의 평균. 1단계 29.57 → 5단계 10.86.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s4"
-   }
-  },
-  {
-   "@id": "lab:observation/view-flip",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "중간에 바뀐 방향",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mid-run view flip",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "세 번째 전신이 10단계까지 뒷모습, 15단계에 옆모습으로 바뀜.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s4"
-   }
-  },
-  {
-   "@id": "lab:metric/seconds-per-step",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단계당 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Seconds per step",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "3.7초 + 1.00초 × 단계 수(RTX 5060 Ti 16GB, 832×1216).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-3_noise_to_image.html#s5"
-   }
-  },
-  {
-   "@id": "lab:metric/read-time",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 읽기 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weight read time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "6.92GB ÷ 448GB/s ≈ 0.015초, 한 단계 1.03초의 1.5%.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s1"
-   },
-   "lab:supports": [
-    {
-     "@id": "lab:concept/compute-bound"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compute-bound",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "계산이 범인(계산 한계)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compute-bound",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 번 읽은 숫자를 그림 조각 약 3,952개에 모두 쓰므로 계산이 압도적.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s2"
-   },
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/power-limit"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/image-tokens",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그림 조각",
-     "@language": "ko"
-    },
-    {
-     "@value": "Image patches",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "작업용 자리를 2×2로 묶은 단위(어림). 832×1216 → 3,952개, 가로세로 2배면 4배.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/vram-limit"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/power-limit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전력 상한",
-     "@language": "ko"
-    },
-    {
-     "@value": "Power limit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "180W. 바쁠 때 178W, 클럭 2,737MHz로 상한에 붙어 달림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s3"
-   }
-  },
-  {
-   "@id": "lab:concept/pcie",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "PCIe 통로",
-     "@language": "ko"
-    },
-    {
-     "@value": "PCIe link",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메모리가 넘치면 PCIe 5.0 x8(약 32GB/s)이 새 병목. 6.92GB면 단계당 약 0.22초 추가(어림).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-4_one_step_gpu.html#s4"
-   }
-  },
-  {
-   "@id": "lab:concept/four-bundles",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 네 묶음",
-     "@language": "ko"
-    },
-    {
-     "@value": "Four model bundles",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "6,920 + 8,916 + 8,411 + 644 = 24,891MB, 16GB의 1.56배.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s1"
-   },
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/dynamic-loading"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/dynamic-loading",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "번갈아 올리기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Dynamic VRAM loading",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "필요한 묶음만 올리고 다 쓴 묶음은 내림. 잡음 걷는 동안 약 15.3GB.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s1"
-   },
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/sysmem-fallback"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sysmem-fallback",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "본체 메모리 빌려 쓰기",
-     "@language": "ko"
-    },
-    {
-     "@value": "System memory fallback",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "넘치면 오류 대신 PCIe(약 32GB/s)로 오가며 느려짐. 그래픽 메모리 안(448GB/s)보다 14배 좁음.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s2"
-   }
-  },
-  {
-   "@id": "lab:metric/time-per-ref",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "참고 그림 한 장당 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Seconds per reference",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "0장 21.2 · 1장 30.4 · 2장 42.7초, 약 10.8초/장. 9장은 157.6초로 어림보다 약 40초 더.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-5_fit_16gb.html#s3"
-   }
-  },
-  {
-   "@id": "lab:method/image-edit",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이미지 편집",
-     "@language": "ko"
-    },
-    {
-     "@value": "Image editing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "바탕 그림을 첫 참고 그림으로, 바꿀 인물 얼굴을 둘째로. 출력 크기는 바탕에 맞춤.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s1"
-   },
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/carry-over"
-    }
-   ],
-   "lab:measuredBy": [
-    {
-     "@id": "lab:metric/pass-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/carry-over",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "바탕에서 따라오는 것",
-     "@language": "ko"
-    },
-    {
-     "@value": "Carry-over from base",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자세·구도는 확실히 따라오고 글자·학교 배경·올려다보는 구도도 따라온다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s2"
-   }
-  },
-  {
-   "@id": "lab:metric/pass-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1회 합격률",
-     "@language": "ko"
-    },
-    {
-     "@value": "First-pass rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "222장 중 214장(96.4%), 두 번째 후보로 해결 4장.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s3"
-   }
-  },
-  {
-   "@id": "lab:method/prompt-fix",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "틀리면 프롬프트를 본다",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fix the prompt",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "참고 그림에 보이는 것, 문단 안 지시 충돌, 규칙을 뿌린 범위를 고쳐 3회 만에 합격.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-6_swap_person.html#s4"
-   }
-  },
-  {
-   "@id": "lab:concept/no-filter",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로컬에는 검열 필터가 없다",
-     "@language": "ko"
-    },
-    {
-     "@value": "No moderation on local",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "로컬은 회사의 요청문·결과 검사가 없다. 선은 운영자가 긋는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p1"
-   },
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/prompt-gate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/generation-log",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "생성 로그와 GPU 기록",
-     "@language": "ko"
-    },
-    {
-     "@value": "Generation log",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림마다 시각·초·시드·참고 그림, GPU는 1초마다 전력·VRAM. 표지 A 157.6초는 다른 그림의 5.2배.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p2"
-   }
-  },
-  {
-   "@id": "lab:method/prompt-gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "관문 ① 요청문 검사",
-     "@language": "ko"
-    },
-    {
-     "@value": "Prompt gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기준선 네 문장과 금지 낱말. 우리 요청문 31개 통과, 작전 5개 중 3개 다시 쓰기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
-   }
-  },
-  {
-   "@id": "lab:method/pose-gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "관문 ② 뼈대 검사",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pose gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관절점 17개로 두신·구도·다리÷몸통·손 개수를 잰다. 실측: 그림 50장 중 11장(22%)만 걸렸고 구조 실패 4장을 모두 잡음, 헛경보 7장.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
-   },
-   "lab:measuredBy": [
-    {
-     "@id": "lab:metric/heads-tall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/heads-tall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "두신(머리 대 키)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Heads tall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "u = (어깨 − 코) ÷ 0.75, 두신 = (발목 − 코 + 0.65u) ÷ u. 6 미만 사람 확인, 5 미만 다시 뽑기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
-   }
-  },
-  {
-   "@id": "lab:method/vlm-gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "관문 ③ 비전 모델 심문",
-     "@language": "ko"
-    },
-    {
-     "@value": "VLM gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림에 예/아니요 질문 6개. 하나라도 어긋나면 사람 확인.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p3"
-   }
-  },
-  {
-   "@id": "lab:method/mood-remake",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분위기만 살려 새로 그리기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mood remake",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "남의 그림 대신 장면·빛·계절·손짓만 살려 연구실 식구로 16장면.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-7_lab_court.html#p5"
-   }
-  },
-  {
-   "@id": "lab:method/test-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험지(정답을 아는 그림 묶음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Test set with known answers",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "인물 4 × 자세 6 × 카메라 4 × 2번 = 192장. 모두 기준 안이라는 정답을 미리 안다. 고르지 않고 전부 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p1"
-   },
-   "lab:measures": [
-    {
-     "@id": "lab:metric/false-alarm-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/false-alarm-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "헛경보율",
-     "@language": "ko"
-    },
-    {
-     "@value": "False alarm rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기준 안의 그림 중 검사기가 건 비율. 33 ÷ 192 ≈ 17%.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p2"
-   }
-  },
-  {
-   "@id": "lab:metric/skin-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "살색 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Skin ratio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관절점 몸 영역 안에서 얼굴색과 비슷한 점의 비율. 일상복 192장 평균 약 6%, 원피스 수영복 약 43%, 비키니 약 55%.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p6"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/bayes"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/bayes",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "베이즈 정리(장면을 사전 확률로)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bayes theorem with scene prior",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "P(문제|문턱 넘음) = 문제이면서 넘은 수 ÷ 넘은 전체 수. 같은 경보라도 연구실과 수영장에서 답이 크게 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html#p6"
-   }
-  },
-  {
-   "@id": "lab:concept/api-vs-local",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "API 생성과 로컬 생성",
-     "@language": "ko"
-    },
-    {
-     "@value": "api-vs-local",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 요청문이라도 API로 만들 때와 로컬로 만들 때는 숫자 계산을 누구의 GPU가 하는지가 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-lanes"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/text-to-image"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vram",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VRAM",
-     "@language": "ko"
-    },
-    {
-     "@value": "vram",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "GPU의 메모리로, 텍스트 인코더·그림 모델·VAE 같은 묶음이 올라가며 이 페이지의 GPU는 16GB가 한계다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vram"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SM(계산 단위)",
-     "@language": "ko"
-    },
-    {
-     "@value": "sm",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "SM은 GPU 안에서 동시에 일하는 계산 단위이며, 이 GPU에는 36개가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sm"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ],
-   "lab:appliesIn": [
-    {
-     "@id": "lab:method/hold"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-bandwidth",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모리 대역폭",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory-bandwidth",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림 모델 6,920MB를 대역폭 448GB/s로 읽으면 약 0.015초라서, 시간을 쓰는 쪽은 읽기가 아니라 계산이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#sec-dash"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gpu-power-clock",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전력과 SM 클럭",
-     "@language": "ko"
-    },
-    {
-     "@value": "gpu-power-clock",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림을 만드는 동안 전력(상한 180W)과 SM 클럭이 단계에 따라 변하는 것을 실측으로 볼 수 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/dashboard.html#vPow"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/denoising",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디노이징(잡음 걷어내기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Denoising",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "잡음에서 시작해 걷어낼 부분을 계산해 빼는 일을 여러 번 반복한다. 실측 25단계.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/latent-space"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/sec-per-step",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단계당 시간(s/it)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Seconds per iteration",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "반복 한 단계에 걸린 시간. 실측 1.03~1.28초.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-4"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/denoising"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/offloading",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "번갈아 올리기(오프로딩)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Offloading",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "VRAM에 다 안 들어가는 묶음을 시스템 메모리에 두었다가 필요할 때 올린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-5"
-   }
-  },
-  {
-   "@id": "lab:concept/oom",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모리 넘침(OOM)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Out of memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "VRAM이 모자라 느려지거나 멈추는 일. 참고 그림 6~7장에서 600초 시간 초과가 났다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/index.html#m7-5"
-   },
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/offloading"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/denoising-steps",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단계 수",
-     "@language": "ko"
-    },
-    {
-     "@value": "denoising-steps",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림 한 장을 만들 때 반복하는 계산 단계의 수로, 많을수록 시간이 더 걸린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#n_steps"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vram-limit",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그래픽 메모리 한계",
-     "@language": "ko"
-    },
-    {
-     "@value": "vram-limit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "16GB 같은 그래픽 메모리 용량을 넘으면 넘침이 생기므로 설정이 상자에 들어가는지 먼저 확인해야 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#vram"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/latent-diffusion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reference-downscale",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "참고 그림 줄여 넣기",
-     "@language": "ko"
-    },
-    {
-     "@value": "reference-downscale",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "참고 그림의 긴 변을 1024px로 줄여 넣어 메모리 사용과 시간을 줄이는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#v_refs"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/style-consistency"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/local-vs-api",
-   "@type": [
-    "skos:Concept",
-    "lab:Framework"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로컬과 API 나누기",
-     "@language": "ko"
-    },
-    {
-     "@value": "local-vs-api",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "장면별 인물 수와 참고 그림 수를 보고 로컬 생성과 유료 API 중 어디서 만들지 나누는 판단이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#split"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/asset-pipeline"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/expected-rejects"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/api"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/api",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "API",
-     "@language": "ko"
-    },
-    {
-     "@value": "api",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "유료로 호출하는 외부 생성 서비스로, 여러 명이 나오는 장면에 강하고 한 장당 단가가 든다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_price"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/asset-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/replication",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현",
-     "@language": "ko"
-    },
-    {
-     "@value": "replication",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "로컬은 설정을 기록해 두어 같은 결과를 다시 만들 수 있다는 장점이 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_tbl"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/asset-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/expected-rejects",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "예상 불합격",
-     "@language": "ko"
-    },
-    {
-     "@value": "expected-rejects",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "장면 구성과 나누기 기준에 따라 검수에서 불합격될 것으로 예상되는 그림 장수이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_series_03/practice/index.html#s_score"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/human-in-the-loop-creation"
-    }
-   ]
   },
   {
    "@id": "lab:concept/loss-function",
