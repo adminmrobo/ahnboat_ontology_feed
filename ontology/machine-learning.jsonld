@@ -1513,13 +1513,13 @@
      "@id": "lab:method/cnn-junior"
     },
     {
+     "@id": "lab:method/backpropagation"
+    },
+    {
      "@id": "lab:method/averaged-perceptron"
     },
     {
      "@id": "lab:method/cnn"
-    },
-    {
-     "@id": "lab:method/backpropagation"
     }
    ],
    "lab:evaluatedBy": [
@@ -1915,17 +1915,17 @@
      "@id": "lab:method/gbm-senior"
     }
    ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/concrete"
-    }
-   ],
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/accuracy"
     },
     {
      "@id": "lab:metric/r2"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/concrete"
     }
    ]
   },
@@ -2455,6 +2455,40 @@
    ]
   },
   {
+   "@id": "lab:term/baseline",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Baseline",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실험 결과가 나아졌는지 판단할 때 비교하는 기준 점수이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/index.html#crew"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/accuracy-trap"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/logit",
    "@type": [
     "skos:Concept",
@@ -2596,17 +2630,17 @@
      "@id": "lab:topic/sgd-minibatch"
     }
    ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/knob-interaction"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/hyperparameter"
-    },
-    {
-     "@id": "lab:method/early-stopping"
     }
    ],
    "lab:relatedTo": [
@@ -3008,40 +3042,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/baseline",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기준선",
-     "@language": "ko"
-    },
-    {
-     "@value": "Baseline",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실험 결과가 나아졌는지 판단할 때 비교하는 기준 점수이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/index.html#crew"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/accuracy-trap"
     }
    ]
   },
@@ -11577,6 +11577,45 @@
    ]
   },
   {
+   "@id": "lab:concept/validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "하이퍼파라미터를 고르기 위한 채점. 시험과 구분한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/cross-validation",
    "@type": [
     "skos:Concept",
@@ -12086,45 +12125,6 @@
     "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv4"
    },
    "lab:relatedTo": [
-    {
-     "@id": "lab:concept/test-set"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "하이퍼파라미터를 고르기 위한 채점. 시험과 구분한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ],
-   "lab:contrastsWith": [
     {
      "@id": "lab:concept/test-set"
     }
@@ -15173,6 +15173,9 @@
      "@id": "lab:topic/dashboards"
     },
     {
+     "@id": "lab:topic/dynamical-systems-stability"
+    },
+    {
      "@id": "lab:topic/knowledge-graph"
     },
     {
@@ -15248,6 +15251,55 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#ch15"
    }
+  },
+  {
+   "@id": "lab:concept/capacity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "생산 능력",
+     "@language": "ko"
+    },
+    {
+     "@value": "Capacity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 표현할 수 있는 관계의 범위",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#ch3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/capacity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
   },
   {
    "@id": "lab:term/relationship",
@@ -15630,50 +15682,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/bias-variance"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/capacity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 용량",
-     "@language": "ko"
-    },
-    {
-     "@value": "capacity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 표현할 수 있는 관계의 범위",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#ch3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/overfitting"
     }
    ]
   },
@@ -18293,6 +18301,31 @@
    ]
   },
   {
+   "@id": "lab:concept/deployment",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배포",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deployment",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-11_fair_rules.html#m4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/accuracy",
    "@type": [
     "skos:Concept",
@@ -18323,31 +18356,6 @@
    "lab:measuredBy": [
     {
      "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/deployment",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배포",
-     "@language": "ko"
-    },
-    {
-     "@value": "Deployment",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-11_fair_rules.html#m4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
     }
    ]
   },
@@ -19258,6 +19266,38 @@
    ]
   },
   {
+   "@id": "lab:concept/curvature-eigenvalue",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고유값(굽음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Curvature eigenvalue",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "헤시안을 어느 방향으로 봐도 변하지 않는 굽음 숫자.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-14_pca.html#scrInfo"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/eigenvalues"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/regression-tree",
    "@type": [
     "skos:Concept",
@@ -19354,38 +19394,6 @@
    "lab:motivates": [
     {
      "@id": "lab:method/ridge"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/curvature-eigenvalue",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "고유값(굽음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Curvature eigenvalue",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "헤시안을 어느 방향으로 봐도 변하지 않는 굽음 숫자.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-14_pca.html#scrInfo"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/eigenvalues"
     }
    ]
   },
@@ -21070,6 +21078,101 @@
    ]
   },
   {
+   "@id": "lab:concept/harness",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하네스",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent harness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/harness-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하네스 엔지니어링",
+     "@language": "ko"
+    },
+    {
+     "@value": "Harness engineering",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/harness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/self-consistency",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자기 일관성(다수결)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Self-consistency",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-9_reasoning_model.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    },
+    {
+     "@id": "lab:topic/self-consistency"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/test-time-compute"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/expert-system",
    "@type": [
     "skos:Concept",
@@ -21379,6 +21482,45 @@
     },
     {
      "@id": "lab:topic/word-embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/reward-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보상모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reward model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 답 중 사람이 무엇을 더 좋아할지 점수로 예측하는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-8_rlhf.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/ppo"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rlhf"
     }
    ]
   },
@@ -21778,38 +21920,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/human-role-shift"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/harness",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하네스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Agent harness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
-    },
-    {
-     "@id": "lab:topic/prompting"
     }
    ]
   },
@@ -22631,45 +22741,6 @@
    ]
   },
   {
-   "@id": "lab:method/reward-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Reward model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 답 중 사람이 무엇을 더 좋아할지 점수로 예측하는 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-8_rlhf.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/ppo"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rlhf"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/bradley-terry",
    "@type": [
     "skos:Concept",
@@ -22845,39 +22916,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/chain-of-thought"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/self-consistency",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기 일관성(다수결)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Self-consistency",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-9_reasoning_model.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    },
-    {
-     "@id": "lab:topic/self-consistency"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/test-time-compute"
     }
    ]
   },
@@ -23187,36 +23225,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/verifier"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/harness-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하네스 엔지니어링",
-     "@language": "ko"
-    },
-    {
-     "@value": "Harness engineering",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/2-2_context_harness.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/harness"
     }
    ]
   },
@@ -23713,14 +23721,14 @@
      "@id": "lab:topic/gan"
     }
    ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/minimax"
-    }
-   ],
    "lab:relatedTo": [
     {
      "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/minimax"
     }
    ],
    "lab:contrastsWith": [
@@ -24203,6 +24211,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-7_lstm.html#m1"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/human-in-the-loop-creation"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/lstm"
@@ -24245,17 +24258,17 @@
      "@id": "lab:method/rnn"
     }
    ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
    "lab:uses": [
     {
      "@id": "lab:concept/update-gate"
     },
     {
      "@id": "lab:concept/reset-gate"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/lstm"
     }
    ],
    "lab:contrastsWith": [
@@ -24517,6 +24530,9 @@
    },
    "lab:topic": [
     {
+     "@id": "lab:topic/latent-diffusion"
+    },
+    {
      "@id": "lab:topic/vae"
     }
    ],
@@ -24570,6 +24586,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-0_job_posting.html#m5"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sampling-generation"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/two-line-bar"
@@ -24767,6 +24788,74 @@
    ]
   },
   {
+   "@id": "lab:concept/momentum",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모멘텀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Momentum",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 걸음의 방향을 일부 이어 가며 내려가는 경사 하강법. 골짜기에서 덜 지그재그로 간다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-2_mlp.html#m4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/batch-norm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배치 정규화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Batch normalization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층마다 미니배치의 평균·분산으로 값을 맞추는 층. 원래 ResNet 블록 안에 있지만 이 편은 지름길의 효과만 보려고 뺐다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-3_resnet.html#m3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/normalization-layers"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/plain-deep-network"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/filter",
    "@type": [
     "skos:Concept",
@@ -24797,6 +24886,40 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/convolution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weights",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weights",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 하나가 출력에 얼마나 영향을 주는지 정하는 숫자. 학습으로 바뀐다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-0_job_posting.html#m3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/artificial-neuron"
     }
    ]
   },
@@ -25072,40 +25195,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/neural-network"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weights",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weights",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 하나가 출력에 얼마나 영향을 주는지 정하는 숫자. 학습으로 바뀐다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-0_job_posting.html#m3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/artificial-neuron"
     }
    ]
   },
@@ -27263,40 +27352,6 @@
    ]
   },
   {
-   "@id": "lab:concept/momentum",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모멘텀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Momentum",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞 걸음의 방향을 일부 이어 가며 내려가는 경사 하강법. 골짜기에서 덜 지그재그로 간다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-2_mlp.html#m4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/momentum-adam"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/adam"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/residual-block",
    "@type": [
     "skos:Concept",
@@ -27430,40 +27485,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-3_resnet.html#m4"
    },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/plain-deep-network"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/batch-norm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배치 정규화",
-     "@language": "ko"
-    },
-    {
-     "@value": "Batch normalization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "층마다 미니배치의 평균·분산으로 값을 맞추는 층. 원래 ResNet 블록 안에 있지만 이 편은 지름길의 효과만 보려고 뺐다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-3_resnet.html#m3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/normalization-layers"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/plain-deep-network"

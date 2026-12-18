@@ -12,6 +12,1151 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/practice-room",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실전 연습장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Practice room",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/dashboards"
+    },
+    {
+     "@id": "lab:topic/dynamical-systems-stability"
+    },
+    {
+     "@id": "lab:topic/knowledge-graph"
+    },
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/scorecard"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/constraint",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제약 조건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Constraint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 강도 ≥ 목표 강도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lagrange-multipliers"
+    },
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/kalman-gain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/moving-average",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이동평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "moving average",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "들쭉날쭉 속 추세 — 이동평균으로 고르기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:method/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/machine-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/measurement-noise",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "측정 잡음",
+     "@language": "ko"
+    },
+    {
+     "@value": "Measurement noise",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "측정값이 진짜 값 주변에서 매번 다르게 튀는 몫. z = x + v, v의 분산 R.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/moving-average"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/state-estimation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태 추정",
+     "@language": "ko"
+    },
+    {
+     "@value": "State estimation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직접 못 보는 진짜 상태를 흔들리는 측정으로 맞히는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/kalman-gain",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "칼만 이득",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kalman gain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "레이더 쪽으로 옮겨 갈 비율. K = P⁻ ÷ (P⁻ + R).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/gaussian-fusion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규분포 섞기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fusion of Gaussian estimates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 정규분포를 곱하면 다시 정규분포. 가운데 = 분산의 역수로 가중한 평균, 분산은 둘 중 작은 쪽보다 작아짐.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv2"
+   },
+   "lab:analogyOf": [
+    {
+     "@id": "lab:concept/kalman-gain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/kalman-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "칼만 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kalman filter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측(모델)과 갱신(측정을 K만큼 섞기)을 반복하며 추정값과 불확실성 P를 함께 계산하는 재귀 추정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/estimator-controller"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mpc"
+    },
+    {
+     "@id": "lab:concept/lqr"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/predict-update",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "예측–갱신 반복",
+     "@language": "ko"
+    },
+    {
+     "@value": "Predict–update recursion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "x̂⁻ = Ax̂ + Bu, P⁻ = APAᵀ + Q 다음 K·x̂·P 갱신 세 줄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/process-noise",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공정 잡음 Q",
+     "@language": "ko"
+    },
+    {
+     "@value": "Process noise covariance Q",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 틀릴 수 있는 정도. 0으로 적으면 자신만만하게 틀린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/error-covariance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오차 공분산 P",
+     "@language": "ko"
+    },
+    {
+     "@value": "Error covariance P",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "추정이 스스로 매긴 불확실성. 띠 안에 진짜가 드는 비율로 확인한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mpc",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 예측 제어",
+     "@language": "ko"
+    },
+    {
+     "@value": "Model predictive control",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델로 N걸음 앞까지 계산해 제약 안 최소 비용 계획을 고르고 첫 수만 실행한 뒤 다시 계산하는 제어.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/receding-horizon"
+    },
+    {
+     "@id": "lab:concept/estimator-controller"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/finite-horizon-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유한 구간 비용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Finite-horizon cost",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "N걸음 동안 (빗나간 거리² + λ × 페달²)을 더한 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/quadratic-programming",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이차 계획법",
+     "@language": "ko"
+    },
+    {
+     "@value": "Quadratic programming",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비용이 이차식, 제약이 일차식인 최적화.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/receding-horizon",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이동 구간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Receding horizon",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "내다보는 구간이 시간과 함께 밀려간다. 매 초 첫 수만 쓰고 다시 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feedback",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "되먹임",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feedback",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 측정을 다음 계산에 다시 넣는 것. 바람 같은 방해에 버티게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/offset-free-mpc",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "오프셋 없는 MPC",
+     "@language": "ko"
+    },
+    {
+     "@value": "Offset-free MPC",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델에 없는 일정한 방해를 추정기로 추정해 모델에 넣어, 목표에서 비켜 선 채 멈추는 남은 오차를 없애는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/soft-sensor",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소프트센서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Soft sensor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직접 못 재는 값(가마 안 온도 등)을 다른 측정값으로 계산해 주는 추정 장치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#export"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/state-estimation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/estimator-controller",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추정기 + 제어기 연결",
+     "@language": "ko"
+    },
+    {
+     "@value": "Estimator–controller loop",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "센서 → 칼만 필터 → MPC → 대상 → 센서로 도는 고리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/constant-velocity-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위치·속도 두 상태 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Constant-velocity model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상태 [위치, 속도], A = [[1,1],[0,1]]. 칼만 필터를 2×2 행렬로 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/separation-principle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분리 원리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Separation principle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "선형·정규분포 잡음·제약 없음이면 추정과 제어를 따로 최적으로 설계해 붙여도 전체가 최적(LQG).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lqr",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LQR",
+     "@language": "ko"
+    },
+    {
+     "@value": "Linear-quadratic regulator",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "제약 없는 선형 시스템의 이차 비용 최적 제어. 칼만 필터와 수식 구조가 쌍대.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mhe",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이동 구간 추정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Moving horizon estimation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 구간의 측정으로 최적화를 풀어 상태를 추정. 제약을 다룰 수 있는 추정판 MPC.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/data-assimilation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자료 동화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data assimilation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관측을 예보 계산에 섞는 일. 앙상블 칼만 필터를 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/projected-coordinate-descent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사영 좌표 하강",
+     "@language": "ko"
+    },
+    {
+     "@value": "Projected coordinate descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 변수씩 비용을 줄이고 울타리 밖이면 테두리로 되돌리는 계산. 이 페이지 MPC 계산기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/mpc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kalman-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "칼만 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kalman filter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음 섞인 측정값으로 현재 상태를 추정하는 필터를 가마, 드론, 태풍 현장에 적용해 운영해 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#pane_kiln"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/model-predictive-control"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:concept/kiln-scenario"
+    },
+    {
+     "@id": "lab:concept/drone-scenario"
+    },
+    {
+     "@id": "lab:concept/typhoon-scenario"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/model-predictive-control",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 예측 제어(MPC)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Model predictive control",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞으로의 움직임을 예측해 다음에 어디로 갈지 결정하는 제어 부품으로, 칼만 필터가 알려 준 현재 상태에서 출발한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#pane_drone"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:concept/drone-scenario"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fixed-site-constraints",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "현장 조건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Site constraints",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "초록 손잡이로 표시되는 현장 조건은 운영자가 바꿀 수 없는 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dynamical-systems-stability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/operator-decision-knobs",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운영자의 결정 손잡이",
+     "@language": "ko"
+    },
+    {
+     "@value": "Operator decision knobs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "파란 손잡이는 운영자가 직접 정하는 결정이며, 성적표와 그래프를 보며 조정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/fixed-site-constraints"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/kiln-scenario",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가마 현장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kiln scenario",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가마를 대상으로 칼만 필터와 MPC를 적용해 보는 첫 번째 연습 현장이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#pane_kiln"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dynamical-systems-stability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/drone-scenario",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "드론 현장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Drone scenario",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "드론을 대상으로 칼만 필터와 MPC를 적용해 보는 두 번째 연습 현장이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#pane_drone"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/typhoon-scenario",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "태풍 현장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Typhoon scenario",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "태풍을 대상으로 칼만 필터와 MPC를 적용해 보는 세 번째 연습 현장이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#pane_typhoon"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tradeoff",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "맞바꿈(트레이드오프)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Trade-off",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자는 설명용 모형이지만, 무엇을 맞바꾸는지는 실제 현장과 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/optimal-control"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/scorecard",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "성적표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scorecard",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "운영자가 성적표와 두 그래프를 보며 결정을 내리고 미션 통과 여부를 확인한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/practice/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/latent-space",
    "@type": [
     "skos:Concept",
@@ -74,6 +1219,9 @@
    "lab:topic": [
     {
      "@id": "lab:topic/autoregressive-generation"
+    },
+    {
+     "@id": "lab:topic/sampling-generation"
     }
    ],
    "lab:partOf": [
@@ -238,10 +1386,10 @@
      "@id": "lab:method/lstm"
     },
     {
-     "@id": "lab:method/transformer"
+     "@id": "lab:concept/attention"
     },
     {
-     "@id": "lab:concept/attention"
+     "@id": "lab:method/transformer"
     },
     {
      "@id": "lab:concept/embedding"
@@ -1137,6 +2285,9 @@
      "@id": "lab:concept/softmax"
     },
     {
+     "@id": "lab:concept/attention"
+    },
+    {
      "@id": "lab:method/positional-encoding"
     },
     {
@@ -1144,9 +2295,6 @@
     },
     {
      "@id": "lab:method/memorilla"
-    },
-    {
-     "@id": "lab:concept/attention"
     },
     {
      "@id": "lab:concept/vector-database"
@@ -1294,7 +2442,15 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/index.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/text-to-image"
+    }
+   ],
    "lab:partOf": [
+    {
+     "@id": "lab:concept/vram"
+    },
     {
      "@id": "lab:method/image-generation-pipeline"
     }
@@ -1351,20 +2507,93 @@
      "@language": "ko"
     },
     {
-     "@value": "Video memory",
+     "@value": "vram",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "GPU의 메모리. RTX 5060 Ti는 16GB이고 네 묶음 합계 약 24.9GB를 번갈아 올린다.",
+    "@value": "GPU의 메모리로, 텍스트 인코더·그림 모델·VAE 같은 묶음이 올라가며 이 페이지의 GPU는 16GB가 한계다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/index.html#lv3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/headroom"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SM(계산 단위)",
+     "@language": "ko"
+    },
+    {
+     "@value": "sm",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "SM은 GPU 안에서 동시에 일하는 계산 단위이며, 이 GPU에는 36개가 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/accelerator"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-bandwidth",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모리 대역폭",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory-bandwidth",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 모델 6,920MB를 대역폭 448GB/s로 읽으면 약 0.015초라서, 시간을 쓰는 쪽은 읽기가 아니라 계산이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/ops-byte-ratio"
     }
    ]
   },
@@ -1641,6 +2870,132 @@
    "lab:addressedBy": [
     {
      "@id": "lab:concept/data-instruction-separation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/silu",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SiLU",
+     "@language": "ko"
+    },
+    {
+     "@value": "SiLU",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "z·σ(z). 음수 쪽을 부드럽게 0 근처로 보내는 활성화 함수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_textbook_ch02_p1_p2/02_models.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/activation-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/toy-memory-box",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억 상자 (장난감 RNN)",
+     "@language": "ko"
+    },
+    {
+     "@value": "toy decaying memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "단계마다 기억에 λ를 곱하고 지금 기호를 더하는 장난감 모형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.html#lab"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/toy-highlighter"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/toy-recall-accuracy"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/toy-star-recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attention",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.html#r1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/attention-mechanism"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gpt"
+    },
+    {
+     "@id": "lab:method/scaled-dot-product-attention"
+    },
+    {
+     "@id": "lab:concept/quadratic-cost"
+    },
+    {
+     "@id": "lab:method/transformer"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -3265,54 +4620,6 @@
    }
   },
   {
-   "@id": "lab:concept/attention",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.html#r1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/attention-mechanism"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/scaled-dot-product-attention"
-    },
-    {
-     "@id": "lab:method/gpt"
-    },
-    {
-     "@id": "lab:concept/quadratic-cost"
-    },
-    {
-     "@id": "lab:method/transformer"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/scaled-dot-product-attention",
    "@type": [
     "skos:Concept",
@@ -3934,50 +5241,6 @@
    }
   },
   {
-   "@id": "lab:method/toy-memory-box",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억 상자 (장난감 RNN)",
-     "@language": "ko"
-    },
-    {
-     "@value": "toy decaying memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "단계마다 기억에 λ를 곱하고 지금 기호를 더하는 장난감 모형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_article_01/01_transformer.html#lab"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/toy-highlighter"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/toy-recall-accuracy"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/toy-star-recall"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/toy-highlighter",
    "@type": [
     "skos:Concept",
@@ -4392,40 +5655,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/linear-layer"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/silu",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SiLU",
-     "@language": "ko"
-    },
-    {
-     "@value": "SiLU",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "z·σ(z). 음수 쪽을 부드럽게 0 근처로 보내는 활성화 함수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_02_textbook_ch02_p1_p2/02_models.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/activation-function"
     }
    ]
   },
@@ -6371,35 +7600,6 @@
    ]
   },
   {
-   "@id": "lab:concept/memory-bandwidth",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모리 대역폭",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory bandwidth",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "GPU가 초당 옮길 수 있는 바이트 수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_03_textbook_ch02_p3_to_end/index.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/ops-byte-ratio"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/ops-byte-ratio",
    "@type": [
     "skos:Concept",
@@ -7231,35 +8431,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/index.html#lv1"
    }
-  },
-  {
-   "@id": "lab:concept/sm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SM (계산 공방)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Streaming Multiprocessor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "GPU 안의 작업장. SM마다 여러 코어(CUDA · 텐서 · SFU)와 L1 캐시가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/inference_engineering_study/week_04_textbook_ch03/index.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/accelerator"
-    }
-   ]
   },
   {
    "@id": "lab:concept/tensor-core",
@@ -13296,814 +14467,323 @@
    ]
   },
   {
-   "@id": "lab:concept/constraint",
+   "@id": "lab:metric/compression-ratio",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Metric"
    ],
    "skos:prefLabel": [
     {
-     "@value": "제약 조건",
+     "@value": "줄인 비율",
      "@language": "ko"
     },
     {
-     "@value": "Constraint",
+     "@value": "Compression ratio",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "예측 강도 ≥ 목표 강도.",
+    "@value": "192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lagrange-multipliers"
-    },
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/mpc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분산",
-     "@language": "ko"
-    },
-    {
-     "@value": "variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/kalman-gain"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/moving-average",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이동평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "moving average",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "들쭉날쭉 속 추세 — 이동평균으로 고르기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    }
   },
   {
-   "@id": "lab:method/reinforcement-learning",
+   "@id": "lab:concept/tokenization",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "강화학습",
+     "@value": "토큰화",
      "@language": "ko"
     },
     {
-     "@value": "reinforcement learning",
+     "@value": "tokenization",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@value": "토큰화 — 글자는 그대로 계산식에 들어가지 못한다",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
+     "@id": "lab:topic/tokenization"
     }
    ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mpc"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/machine-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/measurement-noise",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "측정 잡음",
-     "@language": "ko"
-    },
-    {
-     "@value": "Measurement noise",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "측정값이 진짜 값 주변에서 매번 다르게 튀는 몫. z = x + v, v의 분산 R.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
-   },
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:concept/moving-average"
+     "@id": "lab:concept/embedding"
+    },
+    {
+     "@id": "lab:concept/bag-of-words"
     }
    ]
   },
   {
-   "@id": "lab:concept/state-estimation",
+   "@id": "lab:concept/merge-rule",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "상태 추정",
+     "@value": "합치기 규칙",
      "@language": "ko"
     },
     {
-     "@value": "State estimation",
+     "@value": "Merge rule",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "직접 못 보는 진짜 상태를 흔들리는 측정으로 맞히는 일.",
+    "@value": "가장 많이 붙어 있는 짝을 고르고, 횟수가 같으면 글에서 먼저 나온 짝을 고른다. 첫 합치기는 i+n(9번).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/kalman-gain",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "칼만 이득",
-     "@language": "ko"
-    },
-    {
-     "@value": "Kalman gain",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "레이더 쪽으로 옮겨 갈 비율. K = P⁻ ÷ (P⁻ + R).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gaussian-fusion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규분포 섞기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fusion of Gaussian estimates",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 정규분포를 곱하면 다시 정규분포. 가운데 = 분산의 역수로 가중한 평균, 분산은 둘 중 작은 쪽보다 작아짐.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv2"
-   },
-   "lab:analogyOf": [
-    {
-     "@id": "lab:concept/kalman-gain"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/kalman-filter",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "칼만 필터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Kalman filter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측(모델)과 갱신(측정을 K만큼 섞기)을 반복하며 추정값과 불확실성 P를 함께 계산하는 재귀 추정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/estimator-controller"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mpc"
-    },
-    {
-     "@id": "lab:concept/lqr"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/predict-update",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "예측–갱신 반복",
-     "@language": "ko"
-    },
-    {
-     "@value": "Predict–update recursion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "x̂⁻ = Ax̂ + Bu, P⁻ = APAᵀ + Q 다음 K·x̂·P 갱신 세 줄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/process-noise",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공정 잡음 Q",
-     "@language": "ko"
-    },
-    {
-     "@value": "Process noise covariance Q",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 틀릴 수 있는 정도. 0으로 적으면 자신만만하게 틀린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/error-covariance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오차 공분산 P",
-     "@language": "ko"
-    },
-    {
-     "@value": "Error covariance P",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "추정이 스스로 매긴 불확실성. 띠 안에 진짜가 드는 비율로 확인한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mpc",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 예측 제어",
-     "@language": "ko"
-    },
-    {
-     "@value": "Model predictive control",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델로 N걸음 앞까지 계산해 제약 안 최소 비용 계획을 고르고 첫 수만 실행한 뒤 다시 계산하는 제어.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/optimal-control"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/receding-horizon"
-    },
-    {
-     "@id": "lab:concept/estimator-controller"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/finite-horizon-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유한 구간 비용",
-     "@language": "ko"
-    },
-    {
-     "@value": "Finite-horizon cost",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "N걸음 동안 (빗나간 거리² + λ × 페달²)을 더한 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/mpc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/quadratic-programming",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이차 계획법",
-     "@language": "ko"
-    },
-    {
-     "@value": "Quadratic programming",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "비용이 이차식, 제약이 일차식인 최적화.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/optimal-control"
+     "@id": "lab:topic/tokenization"
     }
    ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/mpc"
+     "@id": "lab:method/bpe"
     }
    ]
   },
   {
-   "@id": "lab:concept/receding-horizon",
+   "@id": "lab:concept/subword",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "이동 구간",
+     "@value": "낱말 조각 (서브워드)",
      "@language": "ko"
     },
     {
-     "@value": "Receding horizon",
+     "@value": "Subword unit",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "내다보는 구간이 시간과 함께 밀려간다. 매 초 첫 수만 쓰고 다시 계산.",
+    "@value": "글자와 낱말 사이 크기의 조각. 처음 보는 morning도 m·o·r·n·ing으로 자를 수 있다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/optimal-control"
+     "@id": "lab:topic/tokenization"
     }
    ]
   },
   {
-   "@id": "lab:concept/feedback",
+   "@id": "lab:concept/vocabulary",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "되먹임",
+     "@value": "사전과 번호",
      "@language": "ko"
     },
     {
-     "@value": "Feedback",
+     "@value": "Vocabulary and token ids",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "새 측정을 다음 계산에 다시 넣는 것. 바람 같은 방해에 버티게 한다.",
+    "@value": "글자 21 + 합친 조각 30 = 51개. 번호는 만든 순서(in 21번, haru 43번).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/optimal-control"
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/token-embedding"
     }
    ]
   },
   {
-   "@id": "lab:concept/offset-free-mpc",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "오프셋 없는 MPC",
-     "@language": "ko"
-    },
-    {
-     "@value": "Offset-free MPC",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델에 없는 일정한 방해를 추정기로 추정해 모델에 넣어, 목표에서 비켜 선 채 멈추는 남은 오차를 없애는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/mpc"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/soft-sensor",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "소프트센서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Soft sensor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "직접 못 재는 값(가마 안 온도 등)을 다른 측정값으로 계산해 주는 추정 장치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#export"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/state-estimation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/estimator-controller",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추정기 + 제어기 연결",
-     "@language": "ko"
-    },
-    {
-     "@value": "Estimator–controller loop",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "센서 → 칼만 필터 → MPC → 대상 → 센서로 도는 고리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/constant-velocity-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "위치·속도 두 상태 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Constant-velocity model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상태 [위치, 속도], A = [[1,1],[0,1]]. 칼만 필터를 2×2 행렬로 계산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/separation-principle",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분리 원리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Separation principle",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "선형·정규분포 잡음·제약 없음이면 추정과 제어를 따로 최적으로 설계해 붙여도 전체가 최적(LQG).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lqr",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LQR",
-     "@language": "ko"
-    },
-    {
-     "@value": "Linear-quadratic regulator",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "제약 없는 선형 시스템의 이차 비용 최적 제어. 칼만 필터와 수식 구조가 쌍대.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/optimal-control"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mhe",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이동 구간 추정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Moving horizon estimation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 구간의 측정으로 최적화를 풀어 상태를 추정. 제약을 다룰 수 있는 추정판 MPC.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mpc"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/data-assimilation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자료 동화",
-     "@language": "ko"
-    },
-    {
-     "@value": "Data assimilation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관측을 예보 계산에 섞는 일. 앙상블 칼만 필터를 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#sum"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/kalman-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/projected-coordinate-descent",
+   "@id": "lab:concept/word-level-tokenization",
    "@type": [
     "skos:Concept",
     "lab:Method"
    ],
    "skos:prefLabel": [
     {
-     "@value": "사영 좌표 하강",
+     "@value": "낱말 단위로 자르기",
      "@language": "ko"
     },
     {
-     "@value": "Projected coordinate descent",
+     "@value": "Word-level tokenization",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "한 변수씩 비용을 줄이고 울타리 밖이면 테두리로 되돌리는 계산. 이 페이지 MPC 계산기.",
+    "@value": "낱말 사전으로 자르면 19가지. 철자가 틀린 figurnes는 사전에 없다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/kalman_mpc_lab/index.html#lv5"
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/char-level-tokenization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 글자씩 자르기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Character-level tokenization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "글자 수 그대로 177토큰. 줄이 길어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/bpe"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/utf8-bytes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "UTF-8 바이트 (한글)",
+     "@language": "ko"
+    },
+    {
+     "@value": "UTF-8 bytes for Hangul",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한글 13글자 '하루가 피규어를 정리해요'는 UTF-8로 35바이트(한 글자 3바이트).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/bpe"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/token-embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 → 숫자 → 벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Token to id to vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "토큰 번호를 벡터로 바꾼다. 페이지는 함께 나온 횟수(PPMI)를 SVD로 3차원으로 줄인 좌표를 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ppmi-svd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PPMI + SVD로 줄인 좌표",
+     "@language": "ko"
+    },
+    {
+     "@value": "PPMI with SVD",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞뒤 두 토큰 안에 함께 나온 횟수로 만든 행렬을 SVD로 3차원으로 줄였다(첫 축은 건너뜀).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/matrix-decompositions"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/mpc"
+     "@id": "lab:concept/token-embedding"
     }
    ]
   },
@@ -14678,6 +15358,45 @@
    ]
   },
   {
+   "@id": "lab:concept/context-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모장(문맥)",
+     "@language": "ko"
+    },
+    {
+     "@value": "context",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/context-language-model"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/sliding-window"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/quadratic-cost"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/cell-state",
    "@type": [
     "skos:Concept",
@@ -14916,45 +15635,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모장(문맥)",
-     "@language": "ko"
-    },
-    {
-     "@value": "context",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/context-language-model"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/sliding-window"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/quadratic-cost"
     }
    ]
   },
@@ -17120,6 +17800,11 @@
      "@id": "lab:method/bert"
     }
    ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/rebuild-from-scratch"
@@ -17134,11 +17819,6 @@
     },
     {
      "@id": "lab:dataset/nsmc"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
     }
    ],
    "lab:broader": [
@@ -17298,6 +17978,35 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/trainable-params"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rag",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RAG",
+     "@language": "ko"
+    },
+    {
+     "@value": "Retrieval-augmented generation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "찾아온 자료를 붙여 LLM이 답하게 하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_applied_lab/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rag"
     }
    ]
   },
@@ -19979,35 +20688,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/llm_applied_lab/A4_agent_lab.html#big"
    }
-  },
-  {
-   "@id": "lab:concept/rag",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RAG",
-     "@language": "ko"
-    },
-    {
-     "@value": "Retrieval-augmented generation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "찾아온 자료를 붙여 LLM이 답하게 하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_applied_lab/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rag"
-    }
-   ]
   },
   {
    "@id": "lab:method/backpropagation",
@@ -28546,327 +29226,6 @@
    ]
   },
   {
-   "@id": "lab:metric/compression-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "줄인 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compression ratio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   }
-  },
-  {
-   "@id": "lab:concept/tokenization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토큰화",
-     "@language": "ko"
-    },
-    {
-     "@value": "tokenization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "토큰화 — 글자는 그대로 계산식에 들어가지 못한다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/embedding"
-    },
-    {
-     "@id": "lab:concept/bag-of-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/merge-rule",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "합치기 규칙",
-     "@language": "ko"
-    },
-    {
-     "@value": "Merge rule",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가장 많이 붙어 있는 짝을 고르고, 횟수가 같으면 글에서 먼저 나온 짝을 고른다. 첫 합치기는 i+n(9번).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/bpe"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/subword",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낱말 조각 (서브워드)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Subword unit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글자와 낱말 사이 크기의 조각. 처음 보는 morning도 m·o·r·n·ing으로 자를 수 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vocabulary",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사전과 번호",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vocabulary and token ids",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글자 21 + 합친 조각 30 = 51개. 번호는 만든 순서(in 21번, haru 43번).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/token-embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/word-level-tokenization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낱말 단위로 자르기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Word-level tokenization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "낱말 사전으로 자르면 19가지. 철자가 틀린 figurnes는 사전에 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/char-level-tokenization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한 글자씩 자르기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Character-level tokenization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글자 수 그대로 177토큰. 줄이 길어진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/bpe"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/utf8-bytes",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "UTF-8 바이트 (한글)",
-     "@language": "ko"
-    },
-    {
-     "@value": "UTF-8 bytes for Hangul",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한글 13글자 '하루가 피규어를 정리해요'는 UTF-8로 35바이트(한 글자 3바이트).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/bpe"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/token-embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 → 숫자 → 벡터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Token to id to vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "토큰 번호를 벡터로 바꾼다. 페이지는 함께 나온 횟수(PPMI)를 SVD로 3차원으로 줄인 좌표를 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/ppmi-svd",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "PPMI + SVD로 줄인 좌표",
-     "@language": "ko"
-    },
-    {
-     "@value": "PPMI with SVD",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞뒤 두 토큰 안에 함께 나온 횟수로 만든 행렬을 SVD로 3차원으로 줄였다(첫 축은 건너뜀).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/matrix-decompositions"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/token-embedding"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/inference-engine",
    "@type": [
     "skos:Concept",
@@ -31019,6 +31378,38 @@
    ]
   },
   {
+   "@id": "lab:concept/harness",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하네스",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent harness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Recursive-Self-Improvement/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/recursive-self-improvement",
    "@type": [
     "skos:Concept",
@@ -31165,38 +31556,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/verification-hierarchy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/harness",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하네스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Agent harness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정된 모델을 둘러싼 프롬프트·스킬·도구 규칙·메모리 묶음",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Recursive-Self-Improvement/index.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/deployment"
-    },
-    {
-     "@id": "lab:topic/prompting"
     }
    ]
   },
@@ -33975,6 +34334,35 @@
    ]
   },
   {
+   "@id": "lab:concept/memorization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외우기",
+     "@language": "ko"
+    },
+    {
+     "@value": "memorization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공통 구조로 묶지 않고 사실을 하나하나 저장하는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/rule-based-context-management",
    "@type": [
     "skos:Concept",
@@ -34437,35 +34825,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/property-induction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memorization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "외우기",
-     "@language": "ko"
-    },
-    {
-     "@value": "memorization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공통 구조로 묶지 않고 사실을 하나하나 저장하는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/iclr2027_top3_lab_review/index.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/generalization"
     }
    ]
   },

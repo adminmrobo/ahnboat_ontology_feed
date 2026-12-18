@@ -12,6 +12,4701 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/base-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기저율",
+     "@language": "ko"
+    },
+    {
+     "@value": "base rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "증거를 보기 전, 모집단에서 그 사건이 일어나는 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bayes-theorem"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    },
+    {
+     "@id": "lab:theory/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:method/dropout"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:method/l2-regularization"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/loss-curve"
+    },
+    {
+     "@id": "lab:concept/variance"
+    },
+    {
+     "@id": "lab:concept/train-vs-validation-gap"
+    },
+    {
+     "@id": "lab:concept/test-set-reuse"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/distribution-shift",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배운 범위 밖",
+     "@language": "ko"
+    },
+    {
+     "@value": "distribution shift",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시험 입력이 학습 때 본 범위를 벗어나는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distribution-shift"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/sampling-bias"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confidence-interval",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신뢰구간",
+     "@language": "ko"
+    },
+    {
+     "@value": "confidence interval",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 방법으로 반복하면 그중 약 95%가 참값을 포함하는 구간(빈도주의). \"이 구간에 참값이 있을 확률 95%\"로 읽지 않음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confidence-interval"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/diagnostic-uncertainty"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sample-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 크기",
+     "@language": "ko"
+    },
+    {
+     "@value": "sample size",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sample-size"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ab-test"
+    },
+    {
+     "@id": "lab:concept/standard-error"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:metric/power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standard-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sampling-distribution-mean"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sample-size"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/t-interval"
+    },
+    {
+     "@id": "lab:method/confidence-interval"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confidence-interval"
+    },
+    {
+     "@id": "lab:concept/sampling-distribution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/null-hypothesis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "귀무가설",
+     "@language": "ko"
+    },
+    {
+     "@value": "null hypothesis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없다는 기본 가정. 검정은 이것을 버릴 증거가 있는지 묻는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/null-alternative"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hypothesis-test"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/p-value"
+    },
+    {
+     "@id": "lab:metric/p-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/p-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "p값",
+     "@language": "ko"
+    },
+    {
+     "@value": "p-value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "귀무가설이 참이라고 할 때, 관측된 결과만큼 또는 더 극단적인 결과가 나올 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/p-value"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hypothesis-test"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/significance-level"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:metric/t-statistic"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type1-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제1종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "type I error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없는데 있다고 판정하는 잘못. 확률은 유의수준 α로 통제한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/type2-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type2-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제2종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "type II error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 있는데 없다고 판정하는 잘못. 1에서 검정력을 뺀 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/power",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검정력",
+     "@language": "ko"
+    },
+    {
+     "@value": "statistical power",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참 효과가 있을 때 그것을 유의하다고 판정할 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/statistical-power"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/type2-error"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/effect-size"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/multiple-comparisons",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다중 비교",
+     "@language": "ko"
+    },
+    {
+     "@value": "multiple comparisons",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 자료에 검정을 여러 번 하면 거짓 양성이 쌓여, 한 번용으로 설계한 유의수준이 지켜지지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/multiple-comparisons"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/bonferroni"
+    },
+    {
+     "@id": "lab:method/preregistration"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/test-set-reuse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bonferroni",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "본페로니 보정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bonferroni correction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "검정 횟수 k로 유의수준을 나눠 기준을 좁히는 가장 단순한 다중 비교 보정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/multiple-comparisons"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/replication",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복제 포트폴리오",
+     "@language": "ko"
+    },
+    {
+     "@value": "replicating portfolio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거래되는 자산으로 같은 상태별 지급을 만드는 조합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/multiple-comparisons"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/significance-level",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유의수준과 별 표기",
+     "@language": "ko"
+    },
+    {
+     "@value": "significance level",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "***는 1%, **는 5%, *는 10% 수준에서 유의하다는 원문 표기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/confidence-interval"
+    },
+    {
+     "@id": "lab:concept/type1-error"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/false-discovery-rate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sampling-bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 쏠림과 층화 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "sampling bias and stratified split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순서대로 자르면 정확도 0.0 — 표본 쏠림과 비율 맞춰 나누기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   }
+  },
+  {
+   "@id": "lab:metric/t-statistic",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t 검정통계량",
+     "@language": "ko"
+    },
+    {
+     "@value": "t statistic",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 차이를 표준오차로 나눈 값. 차이가 우연한 흔들림의 몇 배인지를 나타낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/standard-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/two-sample-t-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "두 집단 t 검정",
+     "@language": "ko"
+    },
+    {
+     "@value": "two-sample t test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 집단 평균 차이를 표준오차로 나눈 t로 귀무가설을 검정하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   },
+   "lab:assumes": [
+    {
+     "@id": "lab:concept/null-hypothesis"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:metric/t-statistic"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/p-uniform-under-null",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "귀무가설 아래 p값의 고른 분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "uniform p-values under the null",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "효과가 없는 세계에서 연속형 검정의 p값은 0과 1 사이에 고르게 흩어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
+   },
+   "lab:supports": [
+    {
+     "@id": "lab:concept/significance-level"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/false-discovery-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 발견 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "false discovery rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "‘유의’로 나온 결과 가운데 실제로는 효과가 없던 것의 비율. 기저율·검정력·α로 정해진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/power"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/base-rate"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/significance-level"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/effect-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "효과 크기",
+     "@language": "ko"
+    },
+    {
+     "@value": "effect size",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 차이를 표준편차로 나눈 값(Cohen's d). p와 달리 표본 크기에 따라 커지지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv5"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/replication"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/p-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/threshold-dichotomy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "0.05 문턱 이분법",
+     "@language": "ko"
+    },
+    {
+     "@value": "dichotomization at 0.05",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "p가 0.05 아래면 성공, 위면 실패로 나누는 습관. 0.049와 0.051은 거의 같은 증거다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:concept/dance-of-p",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "p값의 춤",
+     "@language": "ko"
+    },
+    {
+     "@value": "dance of the p-values",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 실험을 되풀이할 때 p값이 크게 흔들리는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
+   }
+  },
+  {
+   "@id": "lab:method/preregistration",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사전 등록",
+     "@language": "ko"
+    },
+    {
+     "@value": "preregistration",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실험 전에 주 평가 지표와 분석 방법을 적어 두어, 나중에 좋은 결과만 고르는 일을 막는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
+   }
+  },
+  {
+   "@id": "lab:method/null-world-simulation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "귀무가설 세계 모의실험",
+     "@language": "ko"
+    },
+    {
+     "@value": "simulation under the null",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "효과가 0인 세계에서 실험을 수없이 되풀이해 검정통계량의 분포를 직접 만드는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:method/train-val-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "훈련·검증·테스트 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "train/validation/test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델을 배우는 데이터, 고르는 데이터, 마지막에 한 번 채점하는 데이터를 나누는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/test-set-reuse",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "테스트 세트 재사용",
+     "@language": "ko"
+    },
+    {
+     "@value": "test set reuse",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 테스트 세트로 여러 모델을 고르면 고른 모델의 점수가 실제 실력보다 부풀려지는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/multiple-comparisons"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/train-val-test"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/population-sample",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모집단과 표본",
+     "@language": "ko"
+    },
+    {
+     "@value": "population and sample",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "알고 싶은 전체(모집단)와 실제로 관측한 일부(표본). 통계적 추론은 표본에서 모집단으로 건너간다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   }
+  },
+  {
+   "@id": "lab:method/s09-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SUM",
+     "@language": "ko"
+    },
+    {
+     "@value": "SUM",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범위의 숫자를 더하거나 평균을 구해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-02"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-19",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "CLEAN",
+     "@language": "ko"
+    },
+    {
+     "@value": "CLEAN",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "인쇄할 수 없는 ASCII 제어문자를 제거해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-20"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-25",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MATCH",
+     "@language": "ko"
+    },
+    {
+     "@value": "MATCH",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "찾는 값이 범위에서 몇 번째인지 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-25"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-26"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SPLIT",
+     "@language": "ko"
+    },
+    {
+     "@value": "SPLIT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구분기호로 문자열을 여러 셀에 나눠요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-02"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SUM",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IF",
+     "@language": "ko"
+    },
+    {
+     "@value": "IF",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건이 맞으면 한 값, 아니면 다른 값을 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-02"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-03"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IF",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-02"
+   }
+  },
+  {
+   "@id": "lab:method/s09-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IFS",
+     "@language": "ko"
+    },
+    {
+     "@value": "IFS",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "위에서부터 처음 참이 된 조건의 값을 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-03"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-04"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IFS",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-03"
+   }
+  },
+  {
+   "@id": "lab:method/s09-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "OR",
+     "@language": "ko"
+    },
+    {
+     "@value": "OR",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 조건 중 하나라도 참이면 TRUE예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-04"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-05"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · OR",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-04"
+   }
+  },
+  {
+   "@id": "lab:method/s09-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SUMIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "SUMIF",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건에 맞는 행의 값만 더해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-05"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-06"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SUMIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-05"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AVERAGEIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "AVERAGEIF",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건을 만족하는 숫자들의 평균을 구해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-06"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-07"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · AVERAGEIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-06"
+   }
+  },
+  {
+   "@id": "lab:method/s09-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MAXIFS",
+     "@language": "ko"
+    },
+    {
+     "@value": "MAXIFS",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 조건으로 범위를 좁힌 뒤 최댓값·최솟값을 구해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-07"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-08"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · MAXIFS",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-07"
+   }
+  },
+  {
+   "@id": "lab:method/s09-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "COUNTIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "COUNTIF",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건에 맞는 셀 또는 행의 수를 세어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-08"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-09"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · COUNTIF",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-08"
+   }
+  },
+  {
+   "@id": "lab:method/s09-09",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "COUNT",
+     "@language": "ko"
+    },
+    {
+     "@value": "COUNT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "COUNT는 숫자만, COUNTA는 비어 있지 않은 셀을 세어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-09"
+   }
+  },
+  {
+   "@id": "lab:dataset/s09-09",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · COUNT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-09"
+   }
+  },
+  {
+   "@id": "lab:method/s09-10",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LARGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "LARGE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정렬했을 때 n번째로 큰 값·작은 값을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-10"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-11"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-10",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · LARGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-10"
+   }
+  },
+  {
+   "@id": "lab:method/s09-11",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RAND",
+     "@language": "ko"
+    },
+    {
+     "@value": "RAND",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RAND는 0 이상 1 미만의 난수, RANDBETWEEN은 양 끝을 포함하는 정수 난수예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-11"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-12"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-11",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · RAND",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-11"
+   }
+  },
+  {
+   "@id": "lab:method/s09-12",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ROUND",
+     "@language": "ko"
+    },
+    {
+     "@value": "ROUND",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자릿수에 맞춰 반올림·0에서 멀리·0쪽으로 정리해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-12"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-13"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-12",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · ROUND",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-12"
+   }
+  },
+  {
+   "@id": "lab:method/s09-13",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SUBTOTAL",
+     "@language": "ko"
+    },
+    {
+     "@value": "SUBTOTAL",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "필터로 제외한 행을 빼고 집계해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-13"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-14"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-13",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SUBTOTAL",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-13"
+   }
+  },
+  {
+   "@id": "lab:method/s09-14",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LEFT",
+     "@language": "ko"
+    },
+    {
+     "@value": "LEFT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문자열의 왼쪽·오른쪽·중간에서 필요한 글자를 잘라요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-14"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-15"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-14",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · LEFT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-14"
+   }
+  },
+  {
+   "@id": "lab:method/s09-15",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FIND",
+     "@language": "ko"
+    },
+    {
+     "@value": "FIND",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "찾는 문자열의 시작 위치를 숫자로 알려줘요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-15"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-16"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-15",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · FIND",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-15"
+   }
+  },
+  {
+   "@id": "lab:method/s09-16",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TEXTJOIN",
+     "@language": "ko"
+    },
+    {
+     "@value": "TEXTJOIN",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 셀의 문자를 구분기호와 함께 하나로 합쳐요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-16"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-17"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-16",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · TEXTJOIN",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-16"
+   }
+  },
+  {
+   "@id": "lab:method/s09-17",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PROPER",
+     "@language": "ko"
+    },
+    {
+     "@value": "PROPER",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "영문 대소문자를 통일해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-17"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-18"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-17",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · PROPER",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-17"
+   }
+  },
+  {
+   "@id": "lab:method/s09-18",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TRIM",
+     "@language": "ko"
+    },
+    {
+     "@value": "TRIM",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞뒤 공백을 지우고 단어 사이 연속 공백을 하나로 줄여요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-18"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-18",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · TRIM",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-18"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-19",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · CLEAN",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-20",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ROW",
+     "@language": "ko"
+    },
+    {
+     "@value": "ROW",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀의 실제 행 번호를 반환해 연속 순번을 만들어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-20"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-21"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-20",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · ROW",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-20"
+   }
+  },
+  {
+   "@id": "lab:method/s09-21",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ISODD",
+     "@language": "ko"
+    },
+    {
+     "@value": "ISODD",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정수가 홀수인지 짝수인지 판단해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-21"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-22"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-21",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · ISODD",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-21"
+   }
+  },
+  {
+   "@id": "lab:method/s09-22",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VLOOKUP",
+     "@language": "ko"
+    },
+    {
+     "@value": "VLOOKUP",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범위의 첫 열에서 키를 찾아 같은 행의 값을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-22"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-23"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-22",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · VLOOKUP",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-22"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-23",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "HLOOKUP",
+     "@language": "ko"
+    },
+    {
+     "@value": "HLOOKUP",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범위의 첫 행에서 키를 찾아 아래 행의 값을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-23"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-24"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-23",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · HLOOKUP",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-23"
+   }
+  },
+  {
+   "@id": "lab:method/s09-24",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "INDEX",
+     "@language": "ko"
+    },
+    {
+     "@value": "INDEX",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "범위 안에서 지정한 행·열이 만나는 셀 값을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-24"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-25"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-24",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · INDEX",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-24"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-25",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · MATCH",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-25"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/joins"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-26",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "OFFSET",
+     "@language": "ko"
+    },
+    {
+     "@value": "OFFSET",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준 셀에서 이동한 위치의 참조 범위를 만들어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-26"
+   }
+  },
+  {
+   "@id": "lab:dataset/s09-26",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · OFFSET",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-26"
+   }
+  },
+  {
+   "@id": "lab:method/s09-27",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TODAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "TODAY",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "TODAY는 오늘 날짜, NOW는 현재 날짜와 시간을 계산해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-27"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-28"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-27",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · TODAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-27"
+   }
+  },
+  {
+   "@id": "lab:method/s09-28",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "WEEKDAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "WEEKDAY",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "날짜에서 연·월·일과 요일 번호를 추출해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-28"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-29"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-28",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · WEEKDAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-28"
+   }
+  },
+  {
+   "@id": "lab:method/s09-29",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "EDATE",
+     "@language": "ko"
+    },
+    {
+     "@value": "EDATE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "달력의 개월 수를 이동해 날짜를 구해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-29"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-30"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-29",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · EDATE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-29"
+   }
+  },
+  {
+   "@id": "lab:method/s09-30",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "WORKDAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "WORKDAY",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주말과 지정한 휴일을 건너뛰어 영업일을 계산해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-30"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-31"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-30",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · WORKDAY",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-30"
+   }
+  },
+  {
+   "@id": "lab:method/s09-31",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IFERROR",
+     "@language": "ko"
+    },
+    {
+     "@value": "IFERROR",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계산이 오류이면 대체값을 표시해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-31"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-32"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-31",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IFERROR",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-31"
+   }
+  },
+  {
+   "@id": "lab:method/s09-32",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FILTER",
+     "@language": "ko"
+    },
+    {
+     "@value": "FILTER",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건에 맞는 행이나 열을 새 위치에 펼쳐요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-32"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-33"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-32",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · FILTER",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-32"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-33",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SORT",
+     "@language": "ko"
+    },
+    {
+     "@value": "SORT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지정한 열을 기준으로 행 전체를 정렬해 새 표로 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-33"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s09-34"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-33",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SORT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-33"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s09-34",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "UNIQUE",
+     "@language": "ko"
+    },
+    {
+     "@value": "UNIQUE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "중복된 행을 제외하고 고유한 값이나 행을 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-34"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s09-34",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · UNIQUE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-34"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s08-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상대·절대·혼합 참조",
+     "@language": "ko"
+    },
+    {
+     "@value": "Relative, absolute, mixed references",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "복사할 때 바뀌는 참조와 고정하는 참조를 구분해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s08-02"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s08-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 상대·절대·혼합 참조",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s08-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "범위 이름 지정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Named ranges",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자주 쓰는 범위에 의미 있는 이름을 붙여요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-02"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s08-03"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s08-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 범위 이름 지정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-02"
+   }
+  },
+  {
+   "@id": "lab:method/s08-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배열",
+     "@language": "ko"
+    },
+    {
+     "@value": "Arrays",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "중괄호 배열로 값과 범위를 가로·세로로 연결해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-03"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s08-04"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s08-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 배열",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-03"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s08-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ARRAYFORMULA",
+     "@language": "ko"
+    },
+    {
+     "@value": "ARRAYFORMULA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 수식으로 여러 행을 한꺼번에 계산해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-04"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s08-05"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s08-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · ARRAYFORMULA",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-04"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/spreadsheets-automation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s08-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "범위 채우기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fill range",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 셀을 선택해 같은 값이나 수식을 한 번에 채워요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-05"
+   }
+  },
+  {
+   "@id": "lab:dataset/s08-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 범위 채우기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-05"
+   }
+  },
+  {
+   "@id": "lab:method/s07-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 항목끼리 묶어 대량의 데이터를 요약해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-02"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s07-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table filter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "피벗 편집기의 필터로 집계에 포함할 행을 제한해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-02"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-03"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-02"
+   }
+  },
+  {
+   "@id": "lab:method/s07-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 정렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table sorting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "집계 결과를 이름순 또는 합계 크기순으로 정렬해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-03"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-04"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 정렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-03"
+   }
+  },
+  {
+   "@id": "lab:method/s07-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 원본",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table source data",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "집계 숫자를 만든 원본 행을 별도 시트에서 확인해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-04"
+   }
+  },
+  {
+   "@id": "lab:dataset/s07-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 원본",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-04"
+   }
+  },
+  {
+   "@id": "lab:method/s07-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table values",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 원본을 합계·개수·평균이나 비중으로 읽어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-05"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-06"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-05"
+   }
+  },
+  {
+   "@id": "lab:method/s07-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 그룹",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table grouping",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "날짜나 숫자를 더 큰 구간으로 묶어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-06"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-07"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 그룹",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-06"
+   }
+  },
+  {
+   "@id": "lab:method/s07-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피봇 테이블 복사",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pivot table copy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기존 피벗을 복사해 다른 질문에 맞는 요약표를 만들어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-07"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s07-08"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 피봇 테이블 복사",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-07"
+   }
+  },
+  {
+   "@id": "lab:method/s07-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "슬라이서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Slicer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 데이터 범위를 쓰는 피벗·차트를 슬라이서로 함께 필터링해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-08"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s07-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · 슬라이서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-08"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SPLIT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "REGEXEXTRACT",
+     "@language": "ko"
+    },
+    {
+     "@value": "REGEXEXTRACT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정규식 패턴과 처음 일치하는 문자열을 추출해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-02"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-03"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-02",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · REGEXEXTRACT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-02"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "REGEXREPLACE",
+     "@language": "ko"
+    },
+    {
+     "@value": "REGEXREPLACE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정규식과 일치하는 부분을 바꿔요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-03"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-04"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-03",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · REGEXREPLACE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-03"
+   }
+  },
+  {
+   "@id": "lab:method/s10-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "REGEXMATCH",
+     "@language": "ko"
+    },
+    {
+     "@value": "REGEXMATCH",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문자열이 정규식과 일치하는지 TRUE/FALSE로 확인해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-04"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-05"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-04",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · REGEXMATCH",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-04"
+   }
+  },
+  {
+   "@id": "lab:method/s10-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMAGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMAGE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공개 이미지 URL의 그림을 셀 안에 표시해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-05"
+   }
+  },
+  {
+   "@id": "lab:dataset/s10-05",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMAGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-05"
+   }
+  },
+  {
+   "@id": "lab:method/s10-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SPARKLINE",
+     "@language": "ko"
+    },
+    {
+     "@value": "SPARKLINE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 셀 안에 작은 차트를 만들어요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-06"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/chart-selection"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-07"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-06",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · SPARKLINE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-06"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/chart-selection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMPORTRANGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMPORTRANGE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 스프레드시트의 지정 범위를 연결해 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-07"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-08"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-07",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMPORTRANGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-07"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMPORTHTML",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMPORTHTML",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공개 HTML의 표 또는 목록을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-08"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-09"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-08",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMPORTHTML",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-08"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-09",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMPORTXML",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMPORTXML",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "XPath로 공개 HTML/XML의 특정 요소를 골라 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-09"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-10"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-09",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMPORTXML",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-09"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-10",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMPORTXML_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMPORTXML_2",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이미지 요소의 src 속성 등에서 이미지 주소를 추출해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-10"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-11"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-10",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMPORTXML_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-10"
+   }
+  },
+  {
+   "@id": "lab:method/s10-11",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IMPORTFEED",
+     "@language": "ko"
+    },
+    {
+     "@value": "IMPORTFEED",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RSS/Atom 피드의 제목·주소·날짜 같은 항목을 가져와요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-11"
+   }
+  },
+  {
+   "@id": "lab:dataset/s10-11",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · IMPORTFEED",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-11"
+   }
+  },
+  {
+   "@id": "lab:method/s10-12",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QUERY",
+     "@language": "ko"
+    },
+    {
+     "@value": "QUERY",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조회·조건·집계·정렬을 하나의 문장으로 표현해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-13"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-12",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · QUERY",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-13",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QUERY_1",
+     "@language": "ko"
+    },
+    {
+     "@value": "QUERY_1",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "is null로 값이 없는 행을 조회해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-13"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-14"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-13",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · QUERY_1",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-13"
+   }
+  },
+  {
+   "@id": "lab:method/s10-14",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QUERY_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "QUERY_2",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 조건을 적용한 다음 원하는 순서로 정렬해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-14"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-15"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-14",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · QUERY_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-14"
+   }
+  },
+  {
+   "@id": "lab:method/s10-15",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QUERY_3",
+     "@language": "ko"
+    },
+    {
+     "@value": "QUERY_3",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "팀별 합계를 먼저 구하고 합계끼리 나눠 수금률을 계산해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-15"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-16"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-15",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · QUERY_3",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-15"
+   }
+  },
+  {
+   "@id": "lab:method/s10-16",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "QUERY_4",
+     "@language": "ko"
+    },
+    {
+     "@value": "QUERY_4",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 기간의 표를 세로로 합친 뒤 직원별 미수금을 찾아요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-16"
+   }
+  },
+  {
+   "@id": "lab:dataset/s10-16",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · QUERY_4",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-16"
+   }
+  },
+  {
+   "@id": "lab:method/s10-17",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GOOGLEFINANCE",
+     "@language": "ko"
+    },
+    {
+     "@value": "GOOGLEFINANCE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Google Finance에서 종목·환율의 속성값을 요청해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-18"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-17",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · GOOGLEFINANCE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/s10-18",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GOOGLEFINANCE_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "GOOGLEFINANCE_2",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기간을 지정하면 머리글과 여러 행을 포함한 과거 데이터 배열을 받아요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-18"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-19"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-18",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · GOOGLEFINANCE_2",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-18"
+   }
+  },
+  {
+   "@id": "lab:method/s10-19",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GOOGLETRANSLATE",
+     "@language": "ko"
+    },
+    {
+     "@value": "GOOGLETRANSLATE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문장을 지정한 언어로 자동 번역해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-19"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/s10-20"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/s10-19",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · GOOGLETRANSLATE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-19"
+   }
+  },
+  {
+   "@id": "lab:method/s10-20",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "DETECTLANGUAGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "DETECTLANGUAGE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문자열의 언어를 감지해 언어 코드를 반환해요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-20"
+   }
+  },
+  {
+   "@id": "lab:dataset/s10-20",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추가 예제 · DETECTLANGUAGE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Examples",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-20"
+   }
+  },
+  {
    "@id": "lab:concept/conditional-probability",
    "@type": [
     "skos:Concept",
@@ -54,43 +4749,6 @@
     },
     {
      "@id": "lab:concept/bayes"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/base-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기저율",
-     "@language": "ko"
-    },
-    {
-     "@value": "base rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "증거를 보기 전, 모집단에서 그 사건이 일어나는 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/2-2_bayes_theorem.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bayes-theorem"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/bayes-theorem"
-    },
-    {
-     "@id": "lab:theory/bayes-theorem"
     }
    ]
   },
@@ -540,6 +5198,40 @@
    ]
   },
   {
+   "@id": "lab:concept/mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/statistics_note/ch04/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/central-tendency"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/data-types",
    "@type": [
     "skos:Concept",
@@ -594,40 +5286,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/sampling-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/central-tendency"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
     }
    ]
   },
@@ -936,40 +5594,6 @@
    ]
   },
   {
-   "@id": "lab:concept/confidence-interval",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신뢰구간",
-     "@language": "ko"
-    },
-    {
-     "@value": "confidence interval",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 방법으로 반복하면 그중 약 95%가 참값을 포함하는 구간(빈도주의). \"이 구간에 참값이 있을 확률 95%\"로 읽지 않음.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-10_mock_exam.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confidence-interval"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/diagnostic-uncertainty"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/power",
    "@type": [
     "skos:Concept",
@@ -1034,56 +5658,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/bayesian-ab-rollout"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/standard-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-1b_ci_practice.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sampling-distribution-mean"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/sample-size"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/t-interval"
-    },
-    {
-     "@id": "lab:method/confidence-interval"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confidence-interval"
-    },
-    {
-     "@id": "lab:concept/sampling-distribution"
     }
    ]
   },
@@ -1272,48 +5846,6 @@
    ]
   },
   {
-   "@id": "lab:concept/null-hypothesis",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설",
-     "@language": "ko"
-    },
-    {
-     "@value": "null hypothesis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없다는 기본 가정. 검정은 이것을 버릴 증거가 있는지 묻는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-1_hypothesis_testing.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/null-alternative"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hypothesis-test"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/p-value"
-    },
-    {
-     "@id": "lab:metric/p-value"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/t-interval",
    "@type": [
     "skos:Concept",
@@ -1357,48 +5889,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/standard-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/multiple-comparisons",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다중 비교",
-     "@language": "ko"
-    },
-    {
-     "@value": "multiple comparisons",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 자료에 검정을 여러 번 하면 거짓 양성이 쌓여, 한 번용으로 설계한 유의수준이 지켜지지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch05/3-6_mock_exam.html#scr-title"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/multiple-comparisons"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/bonferroni"
-    },
-    {
-     "@id": "lab:method/preregistration"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/test-set-reuse"
     }
    ]
   },
@@ -3450,48 +7940,6 @@
    ]
   },
   {
-   "@id": "lab:concept/sample-size",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 크기",
-     "@language": "ko"
-    },
-    {
-     "@value": "sample size",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sample-size"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ab-test"
-    },
-    {
-     "@id": "lab:concept/standard-error"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:metric/power"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/norm",
    "@type": [
     "skos:Concept",
@@ -3940,40 +8388,6 @@
    ]
   },
   {
-   "@id": "lab:method/s09-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SUM",
-     "@language": "ko"
-    },
-    {
-     "@value": "SUM",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범위의 숫자를 더하거나 평균을 구해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-02"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/hidden-state",
    "@type": [
     "skos:Concept",
@@ -4049,81 +8463,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_index.html#ch3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:method/dropout"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    },
-    {
-     "@id": "lab:method/l2-regularization"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/underfitting"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/loss-curve"
-    },
-    {
-     "@id": "lab:concept/variance"
-    },
-    {
-     "@id": "lab:concept/train-vs-validation-gap"
-    },
-    {
-     "@id": "lab:concept/test-set-reuse"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
     }
    ]
   },
@@ -5271,6 +9610,55 @@
    ]
   },
   {
+   "@id": "lab:concept/capacity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "생산 능력",
+     "@language": "ko"
+    },
+    {
+     "@value": "Capacity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 표현할 수 있는 관계의 범위",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_3_baseline_first.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/capacity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/moving-average",
    "@type": [
     "skos:Concept",
@@ -6377,50 +10765,6 @@
     }
    ],
    "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/capacity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 용량",
-     "@language": "ko"
-    },
-    {
-     "@value": "capacity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 표현할 수 있는 관계의 범위",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_3_baseline_first.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:hasLimitation": [
     {
      "@id": "lab:concept/overfitting"
     }
@@ -8784,653 +13128,6 @@
    }
   },
   {
-   "@id": "lab:concept/distribution-shift",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배운 범위 밖",
-     "@language": "ko"
-    },
-    {
-     "@value": "distribution shift",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시험 입력이 학습 때 본 범위를 벗어나는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distribution-shift"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/sampling-bias"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/p-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "p값",
-     "@language": "ko"
-    },
-    {
-     "@value": "p-value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "귀무가설이 참이라고 할 때, 관측된 결과만큼 또는 더 극단적인 결과가 나올 확률.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/p-value"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hypothesis-test"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/significance-level"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:metric/t-statistic"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type1-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제1종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "type I error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없는데 있다고 판정하는 잘못. 확률은 유의수준 α로 통제한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/type2-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type2-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제2종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "type II error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 있는데 없다고 판정하는 잘못. 1에서 검정력을 뺀 값이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/power",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검정력",
-     "@language": "ko"
-    },
-    {
-     "@value": "statistical power",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "참 효과가 있을 때 그것을 유의하다고 판정할 확률.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/statistical-power"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/type2-error"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/effect-size"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/bonferroni",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "본페로니 보정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bonferroni correction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "검정 횟수 k로 유의수준을 나눠 기준을 좁히는 가장 단순한 다중 비교 보정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/multiple-comparisons"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/replication",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "복제 포트폴리오",
-     "@language": "ko"
-    },
-    {
-     "@value": "replicating portfolio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거래되는 자산으로 같은 상태별 지급을 만드는 조합.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/multiple-comparisons"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/significance-level",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유의수준과 별 표기",
-     "@language": "ko"
-    },
-    {
-     "@value": "significance level",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "***는 1%, **는 5%, *는 10% 수준에서 유의하다는 원문 표기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/confidence-interval"
-    },
-    {
-     "@id": "lab:concept/type1-error"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/false-discovery-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sampling-bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 쏠림과 층화 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "sampling bias and stratified split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순서대로 자르면 정확도 0.0 — 표본 쏠림과 비율 맞춰 나누기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   }
-  },
-  {
-   "@id": "lab:metric/t-statistic",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t 검정통계량",
-     "@language": "ko"
-    },
-    {
-     "@value": "t statistic",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 차이를 표준오차로 나눈 값. 차이가 우연한 흔들림의 몇 배인지를 나타낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
-   },
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/standard-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/two-sample-t-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "두 집단 t 검정",
-     "@language": "ko"
-    },
-    {
-     "@value": "two-sample t test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 집단 평균 차이를 표준오차로 나눈 t로 귀무가설을 검정하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
-   },
-   "lab:assumes": [
-    {
-     "@id": "lab:concept/null-hypothesis"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:metric/t-statistic"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/p-uniform-under-null",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설 아래 p값의 고른 분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "uniform p-values under the null",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "효과가 없는 세계에서 연속형 검정의 p값은 0과 1 사이에 고르게 흩어진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv2"
-   },
-   "lab:supports": [
-    {
-     "@id": "lab:concept/significance-level"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/false-discovery-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거짓 발견 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "false discovery rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "‘유의’로 나온 결과 가운데 실제로는 효과가 없던 것의 비율. 기저율·검정력·α로 정해진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/power"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/base-rate"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/significance-level"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/effect-size",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "효과 크기",
-     "@language": "ko"
-    },
-    {
-     "@value": "effect size",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 차이를 표준편차로 나눈 값(Cohen's d). p와 달리 표본 크기에 따라 커지지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv5"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/replication"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/p-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/threshold-dichotomy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "0.05 문턱 이분법",
-     "@language": "ko"
-    },
-    {
-     "@value": "dichotomization at 0.05",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "p가 0.05 아래면 성공, 위면 실패로 나누는 습관. 0.049와 0.051은 거의 같은 증거다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:concept/dance-of-p",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "p값의 춤",
-     "@language": "ko"
-    },
-    {
-     "@value": "dance of the p-values",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 실험을 되풀이할 때 p값이 크게 흔들리는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
-   }
-  },
-  {
-   "@id": "lab:method/preregistration",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사전 등록",
-     "@language": "ko"
-    },
-    {
-     "@value": "preregistration",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실험 전에 주 평가 지표와 분석 방법을 적어 두어, 나중에 좋은 결과만 고르는 일을 막는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv6"
-   }
-  },
-  {
-   "@id": "lab:method/null-world-simulation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설 세계 모의실험",
-     "@language": "ko"
-    },
-    {
-     "@value": "simulation under the null",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "효과가 0인 세계에서 실험을 수없이 되풀이해 검정통계량의 분포를 직접 만드는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:method/train-val-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "훈련·검증·테스트 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "train/validation/test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델을 배우는 데이터, 고르는 데이터, 마지막에 한 번 채점하는 데이터를 나누는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/test-set-reuse",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "테스트 세트 재사용",
-     "@language": "ko"
-    },
-    {
-     "@value": "test set reuse",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 테스트 세트로 여러 모델을 고르면 고른 모델의 점수가 실제 실력보다 부풀려지는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/multiple-comparisons"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/train-val-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/population-sample",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모집단과 표본",
-     "@language": "ko"
-    },
-    {
-     "@value": "population and sample",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "알고 싶은 전체(모집단)와 실제로 관측한 일부(표본). 통계적 추론은 표본에서 모집단으로 건너간다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   }
-  },
-  {
    "@id": "lab:concept/practice-room",
    "@type": [
     "skos:Concept",
@@ -9459,6 +13156,9 @@
     },
     {
      "@id": "lab:topic/dashboards"
+    },
+    {
+     "@id": "lab:topic/dynamical-systems-stability"
     },
     {
      "@id": "lab:topic/knowledge-graph"
@@ -9502,6 +13202,9 @@
     "@id": "https://adminmrobo.github.io/numpy_basic_lab/practice/index.html#scene"
    },
    "lab:topic": [
+    {
+     "@id": "lab:topic/latent-diffusion"
+    },
     {
      "@id": "lab:topic/numerical-error"
     },
@@ -10363,6 +14066,35 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/api",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "API",
+     "@language": "ko"
+    },
+    {
+     "@value": "api",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "유료로 호출하는 외부 생성 서비스로, 여러 명이 나오는 장면에 강하고 한 장당 단가가 든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#fastapi"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/asset-pipeline"
     }
    ]
   },
@@ -11614,30 +15346,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/python_library_lab/index.html#pytest"
-   }
-  },
-  {
-   "@id": "lab:concept/api",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "API",
-     "@language": "ko"
-    },
-    {
-     "@value": "API",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "프로그램끼리 정해진 주소로 요청하고 답을 주고받는 창구.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#fastapi"
    }
   },
   {
@@ -34198,3698 +37906,6 @@
      "@id": "lab:topic/rule-vs-learning"
     }
    ]
-  },
-  {
-   "@id": "lab:method/s09-19",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "CLEAN",
-     "@language": "ko"
-    },
-    {
-     "@value": "CLEAN",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "인쇄할 수 없는 ASCII 제어문자를 제거해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-19"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-20"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-25",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MATCH",
-     "@language": "ko"
-    },
-    {
-     "@value": "MATCH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "찾는 값이 범위에서 몇 번째인지 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-25"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-26"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SPLIT",
-     "@language": "ko"
-    },
-    {
-     "@value": "SPLIT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구분기호로 문자열을 여러 셀에 나눠요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-02"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SUM",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IF",
-     "@language": "ko"
-    },
-    {
-     "@value": "IF",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건이 맞으면 한 값, 아니면 다른 값을 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-02"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-03"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IF",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-02"
-   }
-  },
-  {
-   "@id": "lab:method/s09-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IFS",
-     "@language": "ko"
-    },
-    {
-     "@value": "IFS",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "위에서부터 처음 참이 된 조건의 값을 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-03"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-04"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IFS",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-03"
-   }
-  },
-  {
-   "@id": "lab:method/s09-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "OR",
-     "@language": "ko"
-    },
-    {
-     "@value": "OR",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 조건 중 하나라도 참이면 TRUE예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-04"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-05"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · OR",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-04"
-   }
-  },
-  {
-   "@id": "lab:method/s09-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SUMIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "SUMIF",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건에 맞는 행의 값만 더해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-05"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-06"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SUMIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-05"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "AVERAGEIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "AVERAGEIF",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건을 만족하는 숫자들의 평균을 구해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-06"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-07"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · AVERAGEIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-06"
-   }
-  },
-  {
-   "@id": "lab:method/s09-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MAXIFS",
-     "@language": "ko"
-    },
-    {
-     "@value": "MAXIFS",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 조건으로 범위를 좁힌 뒤 최댓값·최솟값을 구해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-07"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-08"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · MAXIFS",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-07"
-   }
-  },
-  {
-   "@id": "lab:method/s09-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "COUNTIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "COUNTIF",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건에 맞는 셀 또는 행의 수를 세어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-08"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-09"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · COUNTIF",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-08"
-   }
-  },
-  {
-   "@id": "lab:method/s09-09",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "COUNT",
-     "@language": "ko"
-    },
-    {
-     "@value": "COUNT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "COUNT는 숫자만, COUNTA는 비어 있지 않은 셀을 세어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-09"
-   }
-  },
-  {
-   "@id": "lab:dataset/s09-09",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · COUNT",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-09"
-   }
-  },
-  {
-   "@id": "lab:method/s09-10",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LARGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "LARGE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정렬했을 때 n번째로 큰 값·작은 값을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-10"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-11"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-10",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · LARGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-10"
-   }
-  },
-  {
-   "@id": "lab:method/s09-11",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RAND",
-     "@language": "ko"
-    },
-    {
-     "@value": "RAND",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "RAND는 0 이상 1 미만의 난수, RANDBETWEEN은 양 끝을 포함하는 정수 난수예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-11"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-12"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-11",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · RAND",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-11"
-   }
-  },
-  {
-   "@id": "lab:method/s09-12",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ROUND",
-     "@language": "ko"
-    },
-    {
-     "@value": "ROUND",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자릿수에 맞춰 반올림·0에서 멀리·0쪽으로 정리해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-12"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-13"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-12",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · ROUND",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-12"
-   }
-  },
-  {
-   "@id": "lab:method/s09-13",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SUBTOTAL",
-     "@language": "ko"
-    },
-    {
-     "@value": "SUBTOTAL",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "필터로 제외한 행을 빼고 집계해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-13"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-14"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-13",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SUBTOTAL",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-13"
-   }
-  },
-  {
-   "@id": "lab:method/s09-14",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LEFT",
-     "@language": "ko"
-    },
-    {
-     "@value": "LEFT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문자열의 왼쪽·오른쪽·중간에서 필요한 글자를 잘라요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-14"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-15"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-14",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · LEFT",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-14"
-   }
-  },
-  {
-   "@id": "lab:method/s09-15",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "FIND",
-     "@language": "ko"
-    },
-    {
-     "@value": "FIND",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "찾는 문자열의 시작 위치를 숫자로 알려줘요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-15"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-16"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-15",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · FIND",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-15"
-   }
-  },
-  {
-   "@id": "lab:method/s09-16",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "TEXTJOIN",
-     "@language": "ko"
-    },
-    {
-     "@value": "TEXTJOIN",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 셀의 문자를 구분기호와 함께 하나로 합쳐요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-16"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-17"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-16",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · TEXTJOIN",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-16"
-   }
-  },
-  {
-   "@id": "lab:method/s09-17",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "PROPER",
-     "@language": "ko"
-    },
-    {
-     "@value": "PROPER",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "영문 대소문자를 통일해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-17"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-18"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-17",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · PROPER",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-17"
-   }
-  },
-  {
-   "@id": "lab:method/s09-18",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "TRIM",
-     "@language": "ko"
-    },
-    {
-     "@value": "TRIM",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞뒤 공백을 지우고 단어 사이 연속 공백을 하나로 줄여요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-18"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-18",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · TRIM",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-18"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-19",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · CLEAN",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-19"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-20",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ROW",
-     "@language": "ko"
-    },
-    {
-     "@value": "ROW",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀의 실제 행 번호를 반환해 연속 순번을 만들어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-20"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-21"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-20",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · ROW",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-20"
-   }
-  },
-  {
-   "@id": "lab:method/s09-21",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ISODD",
-     "@language": "ko"
-    },
-    {
-     "@value": "ISODD",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정수가 홀수인지 짝수인지 판단해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-21"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-22"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-21",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · ISODD",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-21"
-   }
-  },
-  {
-   "@id": "lab:method/s09-22",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VLOOKUP",
-     "@language": "ko"
-    },
-    {
-     "@value": "VLOOKUP",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범위의 첫 열에서 키를 찾아 같은 행의 값을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-22"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-23"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-22",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · VLOOKUP",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-22"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-23",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "HLOOKUP",
-     "@language": "ko"
-    },
-    {
-     "@value": "HLOOKUP",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범위의 첫 행에서 키를 찾아 아래 행의 값을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-23"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-24"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-23",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · HLOOKUP",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-23"
-   }
-  },
-  {
-   "@id": "lab:method/s09-24",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "INDEX",
-     "@language": "ko"
-    },
-    {
-     "@value": "INDEX",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "범위 안에서 지정한 행·열이 만나는 셀 값을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-24"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-25"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-24",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · INDEX",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-24"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-25",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · MATCH",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-25"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/joins"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-26",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "OFFSET",
-     "@language": "ko"
-    },
-    {
-     "@value": "OFFSET",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기준 셀에서 이동한 위치의 참조 범위를 만들어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-26"
-   }
-  },
-  {
-   "@id": "lab:dataset/s09-26",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · OFFSET",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-26"
-   }
-  },
-  {
-   "@id": "lab:method/s09-27",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "TODAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "TODAY",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "TODAY는 오늘 날짜, NOW는 현재 날짜와 시간을 계산해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-27"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-28"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-27",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · TODAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-27"
-   }
-  },
-  {
-   "@id": "lab:method/s09-28",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "WEEKDAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "WEEKDAY",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "날짜에서 연·월·일과 요일 번호를 추출해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-28"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-29"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-28",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · WEEKDAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-28"
-   }
-  },
-  {
-   "@id": "lab:method/s09-29",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "EDATE",
-     "@language": "ko"
-    },
-    {
-     "@value": "EDATE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "달력의 개월 수를 이동해 날짜를 구해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-29"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-30"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-29",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · EDATE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-29"
-   }
-  },
-  {
-   "@id": "lab:method/s09-30",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "WORKDAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "WORKDAY",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주말과 지정한 휴일을 건너뛰어 영업일을 계산해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-30"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-31"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-30",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · WORKDAY",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-30"
-   }
-  },
-  {
-   "@id": "lab:method/s09-31",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IFERROR",
-     "@language": "ko"
-    },
-    {
-     "@value": "IFERROR",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계산이 오류이면 대체값을 표시해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-31"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-32"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-31",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IFERROR",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-31"
-   }
-  },
-  {
-   "@id": "lab:method/s09-32",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "FILTER",
-     "@language": "ko"
-    },
-    {
-     "@value": "FILTER",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조건에 맞는 행이나 열을 새 위치에 펼쳐요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-32"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-33"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-32",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · FILTER",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-32"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-33",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SORT",
-     "@language": "ko"
-    },
-    {
-     "@value": "SORT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지정한 열을 기준으로 행 전체를 정렬해 새 표로 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-33"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s09-34"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-33",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SORT",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-33"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s09-34",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "UNIQUE",
-     "@language": "ko"
-    },
-    {
-     "@value": "UNIQUE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "중복된 행을 제외하고 고유한 값이나 행을 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-34"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s09-34",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · UNIQUE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s09-34"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s08-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상대·절대·혼합 참조",
-     "@language": "ko"
-    },
-    {
-     "@value": "Relative, absolute, mixed references",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "복사할 때 바뀌는 참조와 고정하는 참조를 구분해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s08-02"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s08-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 상대·절대·혼합 참조",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s08-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "범위 이름 지정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Named ranges",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자주 쓰는 범위에 의미 있는 이름을 붙여요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-02"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s08-03"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s08-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 범위 이름 지정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-02"
-   }
-  },
-  {
-   "@id": "lab:method/s08-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배열",
-     "@language": "ko"
-    },
-    {
-     "@value": "Arrays",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "중괄호 배열로 값과 범위를 가로·세로로 연결해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-03"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s08-04"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s08-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 배열",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-03"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s08-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ARRAYFORMULA",
-     "@language": "ko"
-    },
-    {
-     "@value": "ARRAYFORMULA",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 수식으로 여러 행을 한꺼번에 계산해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-04"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s08-05"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s08-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · ARRAYFORMULA",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-04"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/spreadsheets-automation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s08-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "범위 채우기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fill range",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 셀을 선택해 같은 값이나 수식을 한 번에 채워요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-05"
-   }
-  },
-  {
-   "@id": "lab:dataset/s08-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 범위 채우기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s08-05"
-   }
-  },
-  {
-   "@id": "lab:method/s07-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 항목끼리 묶어 대량의 데이터를 요약해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-02"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s07-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 필터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table filter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "피벗 편집기의 필터로 집계에 포함할 행을 제한해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-02"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-03"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 필터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-02"
-   }
-  },
-  {
-   "@id": "lab:method/s07-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 정렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table sorting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "집계 결과를 이름순 또는 합계 크기순으로 정렬해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-03"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-04"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 정렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-03"
-   }
-  },
-  {
-   "@id": "lab:method/s07-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 원본",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table source data",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "집계 숫자를 만든 원본 행을 별도 시트에서 확인해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-04"
-   }
-  },
-  {
-   "@id": "lab:dataset/s07-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 원본",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-04"
-   }
-  },
-  {
-   "@id": "lab:method/s07-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table values",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 원본을 합계·개수·평균이나 비중으로 읽어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-05"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-06"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-05"
-   }
-  },
-  {
-   "@id": "lab:method/s07-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 그룹",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table grouping",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "날짜나 숫자를 더 큰 구간으로 묶어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-06"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-07"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 그룹",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-06"
-   }
-  },
-  {
-   "@id": "lab:method/s07-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피봇 테이블 복사",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pivot table copy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기존 피벗을 복사해 다른 질문에 맞는 요약표를 만들어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-07"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s07-08"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 피봇 테이블 복사",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-07"
-   }
-  },
-  {
-   "@id": "lab:method/s07-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "슬라이서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Slicer",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 데이터 범위를 쓰는 피벗·차트를 슬라이서로 함께 필터링해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-08"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s07-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · 슬라이서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s07-08"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SPLIT",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REGEXEXTRACT",
-     "@language": "ko"
-    },
-    {
-     "@value": "REGEXEXTRACT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정규식 패턴과 처음 일치하는 문자열을 추출해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-02"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-03"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-02",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · REGEXEXTRACT",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-02"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REGEXREPLACE",
-     "@language": "ko"
-    },
-    {
-     "@value": "REGEXREPLACE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정규식과 일치하는 부분을 바꿔요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-03"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-04"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-03",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · REGEXREPLACE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-03"
-   }
-  },
-  {
-   "@id": "lab:method/s10-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "REGEXMATCH",
-     "@language": "ko"
-    },
-    {
-     "@value": "REGEXMATCH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문자열이 정규식과 일치하는지 TRUE/FALSE로 확인해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-04"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-05"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-04",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · REGEXMATCH",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-04"
-   }
-  },
-  {
-   "@id": "lab:method/s10-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMAGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMAGE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공개 이미지 URL의 그림을 셀 안에 표시해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-05"
-   }
-  },
-  {
-   "@id": "lab:dataset/s10-05",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMAGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-05"
-   }
-  },
-  {
-   "@id": "lab:method/s10-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SPARKLINE",
-     "@language": "ko"
-    },
-    {
-     "@value": "SPARKLINE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 셀 안에 작은 차트를 만들어요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-06"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/chart-selection"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-07"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-06",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · SPARKLINE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-06"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/chart-selection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMPORTRANGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMPORTRANGE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다른 스프레드시트의 지정 범위를 연결해 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-07"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-08"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-07",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMPORTRANGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-07"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMPORTHTML",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMPORTHTML",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "공개 HTML의 표 또는 목록을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-08"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-09"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-08",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMPORTHTML",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-08"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-09",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMPORTXML",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMPORTXML",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "XPath로 공개 HTML/XML의 특정 요소를 골라 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-09"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-10"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-09",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMPORTXML",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-09"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-10",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMPORTXML_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMPORTXML_2",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이미지 요소의 src 속성 등에서 이미지 주소를 추출해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-10"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-11"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-10",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMPORTXML_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-10"
-   }
-  },
-  {
-   "@id": "lab:method/s10-11",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "IMPORTFEED",
-     "@language": "ko"
-    },
-    {
-     "@value": "IMPORTFEED",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "RSS/Atom 피드의 제목·주소·날짜 같은 항목을 가져와요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-11"
-   }
-  },
-  {
-   "@id": "lab:dataset/s10-11",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · IMPORTFEED",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-11"
-   }
-  },
-  {
-   "@id": "lab:method/s10-12",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QUERY",
-     "@language": "ko"
-    },
-    {
-     "@value": "QUERY",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조회·조건·집계·정렬을 하나의 문장으로 표현해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-12"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-13"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-12",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · QUERY",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-12"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-13",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QUERY_1",
-     "@language": "ko"
-    },
-    {
-     "@value": "QUERY_1",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "is null로 값이 없는 행을 조회해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-13"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-14"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-13",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · QUERY_1",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-13"
-   }
-  },
-  {
-   "@id": "lab:method/s10-14",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QUERY_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "QUERY_2",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 조건을 적용한 다음 원하는 순서로 정렬해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-14"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-15"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-14",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · QUERY_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-14"
-   }
-  },
-  {
-   "@id": "lab:method/s10-15",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QUERY_3",
-     "@language": "ko"
-    },
-    {
-     "@value": "QUERY_3",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "팀별 합계를 먼저 구하고 합계끼리 나눠 수금률을 계산해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-15"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-16"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-15",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · QUERY_3",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-15"
-   }
-  },
-  {
-   "@id": "lab:method/s10-16",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "QUERY_4",
-     "@language": "ko"
-    },
-    {
-     "@value": "QUERY_4",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 기간의 표를 세로로 합친 뒤 직원별 미수금을 찾아요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-16"
-   }
-  },
-  {
-   "@id": "lab:dataset/s10-16",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · QUERY_4",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-16"
-   }
-  },
-  {
-   "@id": "lab:method/s10-17",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "GOOGLEFINANCE",
-     "@language": "ko"
-    },
-    {
-     "@value": "GOOGLEFINANCE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Google Finance에서 종목·환율의 속성값을 요청해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-17"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-18"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-17",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · GOOGLEFINANCE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-17"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/s10-18",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "GOOGLEFINANCE_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "GOOGLEFINANCE_2",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기간을 지정하면 머리글과 여러 행을 포함한 과거 데이터 배열을 받아요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-18"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-19"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-18",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · GOOGLEFINANCE_2",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-18"
-   }
-  },
-  {
-   "@id": "lab:method/s10-19",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "GOOGLETRANSLATE",
-     "@language": "ko"
-    },
-    {
-     "@value": "GOOGLETRANSLATE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문장을 지정한 언어로 자동 번역해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-19"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/s10-20"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/s10-19",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · GOOGLETRANSLATE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-19"
-   }
-  },
-  {
-   "@id": "lab:method/s10-20",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "DETECTLANGUAGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "DETECTLANGUAGE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문자열의 언어를 감지해 언어 코드를 반환해요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-20"
-   }
-  },
-  {
-   "@id": "lab:dataset/s10-20",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추가 예제 · DETECTLANGUAGE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Examples",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "독립적으로 구성한 설명용 데이터 3개예요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/google-sheets-lab/index.html#s10-20"
-   }
   },
   {
    "@id": "lab:concept/gradient",
