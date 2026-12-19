@@ -7,10 +7,1633 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/machine-learning.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 머신러닝",
- "dct:modified": "2026-12-19",
+ "dct:modified": "2026-12-20",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/learning-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 나무의 예측을 반영하는 배수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch14"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/learning-rate-schedule"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:concept/batch-size"
+    },
+    {
+     "@id": "lab:method/lr-range-search"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/coefficient-dynamics"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    },
+    {
+     "@id": "lab:concept/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/data-leakage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 누수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data leakage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 시점에 알 수 없는 정보가 입력에 들어간 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/test-set"
+    },
+    {
+     "@id": "lab:method/grid-search"
+    },
+    {
+     "@id": "lab:concept/test-data"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:concept/group-split"
+    },
+    {
+     "@id": "lab:concept/time-series-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/linear-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일차함수 예측식(단순 선형 회귀)",
+     "@language": "ko"
+    },
+    {
+     "@value": "simple linear regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/polynomial-regression"
+    },
+    {
+     "@id": "lab:method/lasso"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/polynomial-features"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    },
+    {
+     "@id": "lab:dataset/fish-market-x10"
+    },
+    {
+     "@id": "lab:dataset/perch"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/closed-form"
+    },
+    {
+     "@id": "lab:method/feature-engineering"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/ridge"
+    },
+    {
+     "@id": "lab:method/mlp"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standardization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준화",
+     "@language": "ko"
+    },
+    {
+     "@value": "standardization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비교 전에 상관없는 차이(단위·자리·크기)를 없앤다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch22"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
+     "@id": "lab:topic/high-dim-geometry"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/learning-rate"
+    },
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:method/knn"
+    },
+    {
+     "@id": "lab:concept/collinear-valley"
+    },
+    {
+     "@id": "lab:concept/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/sgd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SGD (확률적 경사하강법)",
+     "@language": "ko"
+    },
+    {
+     "@value": "stochastic gradient descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일부(배치)로 기울기를 계산해 자주 고치는 경사하강법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/engine-vs-model"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/early-stopping",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조기 종료",
+     "@language": "ko"
+    },
+    {
+     "@value": "Early stopping",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "검증 손실이 다시 오르기 전에 학습을 멈추는 방법",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/early-stopping"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/parameter",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파라미터",
+     "@language": "ko"
+    },
+    {
+     "@value": "parameter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습으로 정해지는 값(계수·가중치). ①층위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch15"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/discrete-distributions"
+    },
+    {
+     "@id": "lab:topic/unbiasedness"
+    },
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/optimization-layers"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gradient-descent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경사하강법",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gradient descent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch14"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/perceptron"
+    },
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/backpropagation"
+    },
+    {
+     "@id": "lab:concept/engine-vs-model"
+    },
+    {
+     "@id": "lab:concept/batch"
+    },
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ],
+   "lab:hasPart": [
+    {
+     "@id": "lab:concept/learning-rate"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/mse"
+    },
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-test-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습/시험 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train-test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch0"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    },
+    {
+     "@id": "lab:concept/train-optimum"
+    },
+    {
+     "@id": "lab:concept/choose-k"
+    },
+    {
+     "@id": "lab:concept/overfitting"
+    },
+    {
+     "@id": "lab:concept/data-leakage"
+    },
+    {
+     "@id": "lab:metric/accuracy"
+    },
+    {
+     "@id": "lab:concept/accuracy-trap"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/optimization-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/epoch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에포크",
+     "@language": "ko"
+    },
+    {
+     "@value": "epoch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 데이터 전체를 한 번 다 보기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/knob-interaction"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/mse",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "MSE",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean squared error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 제곱 오차. 큰 오차에 민감.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch0"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/train-optimum"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/cost-matrix-lifetime"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hyperparameter",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이퍼파라미터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hyperparameter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch15"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/seed"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/optimization-layers"
+    },
+    {
+     "@id": "lab:method/sgd"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/grid-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/random-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "random_state (시작 번호)",
+     "@language": "ko"
+    },
+    {
+     "@value": "random seed (random_state)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무작위 섞기의 시작 번호. 같은 번호면 같은 결과가 다시 나온다. 재현성 도구이지 튜닝 대상이 아니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:concept/split-variability"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/shuffling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/fish-market-x10",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "물고기 데이터 (159마리 10배 확장)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fish market data (x10)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "물고기 159마리를 10배로 늘린 1,590행 표. 정리 뒤 1,554행을 훈련 1,241 / 테스트 313으로 나눔.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch0"
+   }
+  },
+  {
+   "@id": "lab:concept/group-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "묶음째로 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Group-aware split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 원래 물고기에서 늘린 행을 한 묶음으로 보고 묶음째로 훈련·테스트에 나눠 넣는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch0"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    },
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/normal-equation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규방정식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Normal equation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수가 여러 개일 때 훈련 데이터로 계수를 한 번에 구하는 계산식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch7"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    },
+    {
+     "@id": "lab:topic/regression-analysis"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/linear-regression"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/ridge"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-optimum",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "훈련 데이터 기준의 최적",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training-set optimum",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "회귀 모델이 찾은 계수는 훈련 데이터의 cost가 가장 작은 값이며, 테스트 데이터에서는 최선이 다를 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/calibration-scaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/calibration-scaling",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "calibration (계수 배율 점검)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coefficient scaling check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수 5개를 같은 비율 δ로 바꿔 넣고 cost를 재 보는 점검.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/u-shaped-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/calibration-methods",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "calibration 방법들",
+     "@language": "ko"
+    },
+    {
+     "@value": "Calibration designs",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체 비율 21번, 하나씩 105번, 묶음별 441번, 모든 조합 약 400만 번.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/u-shaped-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "U자 cost 곡선",
+     "@language": "ko"
+    },
+    {
+     "@value": "U-shaped cost curve",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "cost(δ) = A·δ² + B·δ + C 로 아래로 볼록한 곡선. 훈련 바닥 0%, 테스트 바닥 약 −2.1%.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/validation-data",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation data",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 데이터에서 떼어 내 설정·계수를 고르는 데 쓰는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/calibration-scaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/learning-vs-checking",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습과 점검의 구분",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training vs. checking",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습은 훈련 데이터로 계수를 정하는 일, 점검은 정해진 계수를 바꿔 넣어 비교만 하는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/calibration-scaling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/closed-form",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "계산식으로 풀리는 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Closed-form solvable model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수를 한 번에 구하는 식이 있는 모델(무게 = w × 길이, w = 97 ÷ 14 = 6.93).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch8"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/linear-vs-nonlinear"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/power-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/power-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지수 모델 (무게 = 길이^w)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Power model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "w가 지수 자리에 있어 계산식이 없고, 숫자를 넣어 가며 찾아야 하는 모델. 물고기 3마리에서 w ≈ 2.97.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch8"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/linear-vs-nonlinear"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/linear-vs-nonlinear",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "선형·비선형 (이 책의 분류)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Linear vs. nonlinear",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이 책은 그래프 모양으로 나누고, 통계학 교재는 계수가 들어간 자리로 나눈다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch9"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-transform",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "변수 바꾸기 (특성공학)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feature transformation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이³을 새 값 z로 놓으면 무게 = w × z가 되어 계산식으로 풀린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch9"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/linear-vs-nonlinear"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/slope",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Slope (derivative)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "n을 아주 조금 늘렸을 때 cost가 늘어나는지 줄어드는지와 그 크기. 바닥에서는 0.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch10"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/zero-slope-minimum"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/cost-bowl"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/zero-slope-minimum",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미분해서 0이면 바닥",
+     "@language": "ko"
+    },
+    {
+     "@value": "Zero slope at the minimum",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아래로 볼록한 cost 곡선에서 기울기가 0인 곳이 바닥이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch11"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/grid-search-n",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "n을 일정 간격으로 넣어 보기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Grid search over n",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "0.01씩 n을 바꿔 cost를 모두 재 보는 방법. 횟수가 많고 간격만큼 답이 거칠다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch13"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/batch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Batch (mini-batch)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "n을 한 번 고칠 때 함께 보는 데이터 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch17"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/shuffling"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/compute-memory-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "계산량과 메모리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Compute and memory cost",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "ResNet-50은 사진 1장에 곱셈 약 40억 번, 128장에 중간값 약 13 GB가 필요해 나눠 계산한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch18"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/residual-connections"
+    },
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/batch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/shuffling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섞기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Shuffling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "에포크마다 순서를 섞어 묶음. 경로는 달라도 같은 답 근처에 도착한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/time-series-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간순 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Time-ordered split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순서가 있는 데이터는 앞은 훈련, 뒤는 테스트로 나눈다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-leakage"
+    },
+    {
+     "@id": "lab:topic/time-series"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/k-fold"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ensemble-relation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앙상블과의 관계",
+     "@language": "ko"
+    },
+    {
+     "@value": "Relation to ensembles",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "경사하강법은 모델 하나의 파라미터를, 앙상블은 여러 모델의 합치기를 다룬다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch19"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bagging"
+    },
+    {
+     "@id": "lab:topic/boosting"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cost-bowl",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "계수 두 개의 cost 그릇",
+     "@language": "ko"
+    },
+    {
+     "@value": "Two-parameter cost surface",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수가 두 개면 cost는 바닥이 하나인 그릇 모양이고, 바닥에서 두 방향 기울기가 모두 0이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch21"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/standardization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/collinear-valley",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거의 같은 두 값이 만드는 골짜기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Collinearity valley",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상관 0.99인 두 값을 쓰면 바닥이 길고 평평한 골짜기가 되어 도착이 늦고(639에포크) 개별 계수가 불안정하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch23"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lr-range-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기본 학습률 찾기 (2배씩 키우기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Learning-rate search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "배치마다 '고친 뒤 cost ÷ 고치기 전 cost'가 작아지면 학습률을 2배로, 커지면 직전 학습률을 기본 학습률로 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch25"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/learning-rate-schedule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lr-scheduling-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습률 조절 (2에포크마다 0.5배)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ratio-based LR scheduling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2에포크마다 비율 평균이 직전보다 커지면 학습률을 절반으로 줄인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch25"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/learning-rate-schedule"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lr-range-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/loss-reduction-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손실감소비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Loss reduction ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고친 뒤 cost ÷ 고치기 전 cost. 작을수록 많이 줄었다는 뜻.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch25"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lr-range-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cost-matrix-lifetime",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 매트릭스 수명 예측",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost-matrix lifetime prediction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본 메모리로 회차별 cost 범위표를 만들고, 대상의 cost가 드는 회차로 남은 수명을 읽으며 범위 밖이면 가장 가까운 회차로 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch26"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
   {
    "@id": "lab:concept/loss-function",
    "@type": [
@@ -125,60 +1748,6 @@
     },
     {
      "@id": "lab:concept/regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/learning-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Learning rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 나무의 예측을 반영하는 배수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_model_lab_01/part4_learn.html#ch16"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/learning-rate-schedule"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:concept/batch-size"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:concept/coefficient-dynamics"
-    },
-    {
-     "@id": "lab:concept/hyperparameter"
-    },
-    {
-     "@id": "lab:concept/gradient-descent"
     }
    ]
   },
@@ -4386,51 +5955,6 @@
    ]
   },
   {
-   "@id": "lab:concept/parameter",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파라미터",
-     "@language": "ko"
-    },
-    {
-     "@value": "parameter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습으로 정해지는 값(계수·가중치). ①층위.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/1_classification_models.html#m9"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/discrete-distributions"
-    },
-    {
-     "@id": "lab:topic/unbiasedness"
-    },
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/optimization-layers"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/rule-based",
    "@type": [
     "skos:Concept",
@@ -4506,72 +6030,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/parameter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gradient-descent",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경사하강법",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/2_improve_performance.html#p2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/perceptron"
-    },
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/backpropagation"
-    },
-    {
-     "@id": "lab:concept/engine-vs-model"
-    },
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ],
-   "lab:hasPart": [
-    {
-     "@id": "lab:concept/learning-rate"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/mse"
-    },
-    {
-     "@id": "lab:concept/gradient"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/adam"
     }
    ]
   },
@@ -4791,53 +6249,6 @@
     },
     {
      "@id": "lab:topic/probability-statistics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/epoch",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에포크",
-     "@language": "ko"
-    },
-    {
-     "@value": "epoch",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "훈련 데이터 전체를 한 번 다 보기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/2_improve_performance.html#p2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sgd-minibatch"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/knob-interaction"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
     }
    ]
   },
@@ -6220,57 +7631,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/prompt-code-verify"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/train-test-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습/시험 나누기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train-test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w02_classification_and_regression.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    },
-    {
-     "@id": "lab:concept/choose-k"
-    },
-    {
-     "@id": "lab:concept/overfitting"
-    },
-    {
-     "@id": "lab:concept/data-leakage"
-    },
-    {
-     "@id": "lab:concept/accuracy-trap"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/optimization-layers"
     }
    ]
   },
@@ -12858,56 +14218,6 @@
    ]
   },
   {
-   "@id": "lab:concept/data-leakage",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "데이터 누수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Data leakage",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 시점에 알 수 없는 정보가 입력에 들어간 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-leakage"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/accuracy"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/test-set"
-    },
-    {
-     "@id": "lab:method/grid-search"
-    },
-    {
-     "@id": "lab:concept/test-data"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/grid-search",
    "@type": [
     "skos:Concept",
@@ -12938,75 +14248,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/linear-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일차함수 예측식(단순 선형 회귀)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simple linear regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/linear-regression"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/polynomial-regression"
-    },
-    {
-     "@id": "lab:method/lasso"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:method/polynomial-features"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    },
-    {
-     "@id": "lab:dataset/perch"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/ridge"
-    },
-    {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/feature-engineering"
     }
    ]
   },
@@ -13113,140 +14354,6 @@
    "lab:evaluatedOn": [
     {
      "@id": "lab:dataset/fish-market"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/standardization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준화",
-     "@language": "ko"
-    },
-    {
-     "@value": "standardization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "비교 전에 상관없는 차이(단위·자리·크기)를 없앤다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/high-dim-geometry"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/learning-rate"
-    },
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:method/knn"
-    },
-    {
-     "@id": "lab:concept/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/sgd",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SGD (확률적 경사하강법)",
-     "@language": "ko"
-    },
-    {
-     "@value": "stochastic gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "일부(배치)로 기울기를 계산해 자주 고치는 경사하강법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/02_loss_and_gradient.html#lv5"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/accuracy"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/engine-vs-model"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/early-stopping",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조기 종료",
-     "@language": "ko"
-    },
-    {
-     "@value": "Early stopping",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "검증 손실이 다시 오르기 전에 학습을 멈추는 방법",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/03_rate_batch_epoch.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/early-stopping"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mse"
     }
    ]
   },
@@ -13552,35 +14659,6 @@
    ]
   },
   {
-   "@id": "lab:metric/mse",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MSE",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean squared error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 제곱 오차. 큰 오차에 민감.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/02_loss_and_gradient.html#lv1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/batch-size",
    "@type": [
     "skos:Concept",
@@ -13616,61 +14694,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/hyperparameter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hyperparameter",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하이퍼파라미터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hyperparameter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/seed"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/parameter"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/optimization-layers"
-    },
-    {
-     "@id": "lab:method/sgd"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:method/grid-search"
     }
    ]
   },
@@ -13821,38 +14844,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/train-test-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/random-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "random_state (시작 번호)",
-     "@language": "ko"
-    },
-    {
-     "@value": "random seed (random_state)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무작위 섞기의 시작 번호. 같은 번호면 같은 결과가 다시 나온다. 재현성 도구이지 튜닝 대상이 아니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/train-test-split"
-    },
-    {
-     "@id": "lab:concept/split-variability"
     }
    ]
   },
@@ -15978,35 +16969,6 @@
     "@id": "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#ch14"
    },
    "lab:broader": [
-    {
-     "@id": "lab:concept/k-fold"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/time-series-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시간 순서 나누기",
-     "@language": "ko"
-    },
-    {
-     "@value": "TimeSeriesSplit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거로 훈련, 그 뒤 구간으로 검증",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Over_fitting_lab/part3_haru.html#ch14"
-   },
-   "lab:contrastsWith": [
     {
      "@id": "lab:concept/k-fold"
     }
@@ -18971,6 +19933,11 @@
     {
      "@id": "lab:topic/maximum-likelihood"
     }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
    ]
   },
   {
@@ -19360,40 +20327,6 @@
     },
     {
      "@id": "lab:topic/weight-decay"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/normal-equation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규방정식",
-     "@language": "ko"
-    },
-    {
-     "@value": "Normal equation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "β = (XᵀX)⁻¹Xᵀy. 선형회귀를 한 번에",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_model_hiring_committee/5-2_linear_regression.html#series"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/regression-analysis"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/ridge"
     }
    ]
   },
@@ -20200,30 +21133,6 @@
      "@id": "lab:topic/anomaly-detection"
     }
    ]
-  },
-  {
-   "@id": "lab:dataset/fish-market-x10",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어시장 물고기 1,554마리 (증강)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fish Market augmented (1,554 fish)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Kaggle Fish Market 159마리를 종별 평균·분산을 지키며 늘린 데이터",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/unsupervised_fish_lab/index.html#data"
-   }
   },
   {
    "@id": "lab:term/transformer",

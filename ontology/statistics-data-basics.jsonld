@@ -7,10 +7,1166 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/statistics-data-basics.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 통계·데이터 기초",
- "dct:modified": "2026-12-19",
+ "dct:modified": "2026-12-20",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/conditional-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조건부확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "conditional probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "B가 일어났다는 조건 아래에서 A가 일어날 확률. P(A|B) = P(A∩B)/P(B).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/conditional-probability"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    },
+    {
+     "@id": "lab:concept/independence"
+    },
+    {
+     "@id": "lab:method/bayes-theorem"
+    },
+    {
+     "@id": "lab:concept/bayes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bayes-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베이즈 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bayes' theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "P(A|B)를 P(B|A), P(A), P(B)로 뒤집어 계산하는 식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bayes-theorem"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/likelihood-ratio"
+    },
+    {
+     "@id": "lab:concept/adversarial-example"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/naive-bayes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/prior",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사전확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "prior probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 증거를 보기 전의 확률 판단.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/posterior"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/posterior",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사후확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "posterior probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "증거를 반영해 고친 확률 판단.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/prior"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/absorbing-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "흡수 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "absorbing state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번 들어가면 나오지 않는 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#matrix"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/customer-lifetime-value"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/stationary-distribution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/transition-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전이확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "transition probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 단계에 한 상태에서 다른 상태로 옮겨 갈 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/transition-matrix"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/conditional-probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/markov-property",
+   "@type": [
+    "skos:Concept",
+    "lab:Assumption"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "마르코프 가정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Markov property",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다음 상태는 지금 상태와 행동만 보고 정해진다는 가정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/markov-chain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Accuracy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "맞힌 비율. 불균형 데이터에서 속기 쉽다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/likelihood",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가능도",
+     "@language": "ko"
+    },
+    {
+     "@value": "likelihood",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가설이 참일 때 이 증거가 나올 확률. 예: 감염자가 양성일 확률 90%",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/maximum-likelihood"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:theory/bayes-theorem"
+    },
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/likelihood-ratio"
+    },
+    {
+     "@id": "lab:method/bayes-theorem"
+    },
+    {
+     "@id": "lab:concept/posterior"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/transition-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전이 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "transition matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행 = 지금 상태, 열 = 다음 상태인 확률표. 각 행의 합은 1.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/markov-chain"
+    },
+    {
+     "@id": "lab:method/markov-1st"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/transition-matrix-power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stationary-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정상분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "stationary distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전이 행렬을 곱해도 변하지 않는 장기 상태 비율. π = πP.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#matrix"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/markov-chain"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/frequency-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/markov-1st",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1차 모형",
+     "@language": "ko"
+    },
+    {
+     "@value": "first-order Markov model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지금 상태 하나로 다음을 예측. 2차는 직전 상태까지 함께 봄.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/markov-chain"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/markov-2nd"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/markov-property"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/likelihood"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-test-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습/시험 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train-test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/mae"
+    },
+    {
+     "@id": "lab:concept/overfitting"
+    },
+    {
+     "@id": "lab:concept/data-leakage"
+    },
+    {
+     "@id": "lab:metric/accuracy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/kalman-gain",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "칼만 이득",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kalman gain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "레이더 쪽으로 옮겨 갈 비율. K = P⁻ ÷ (P⁻ + R).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#kalman"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/kalman-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kalman-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "칼만 필터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Kalman filter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "잡음 섞인 측정값으로 현재 상태를 추정하는 필터를 가마, 드론, 태풍 현장에 적용해 운영해 본다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#kalman"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/state-space-model"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/markov-1st"
+    },
+    {
+     "@id": "lab:method/hmm"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/state",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 '지금'으로 보는 정보. 1차에서는 행동 하나, 2차에서는 행동 두 개의 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/markov-property"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/order",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "차수",
+     "@language": "ko"
+    },
+    {
+     "@value": "order",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다음을 예측할 때 되돌아보는 과거 행동의 개수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/state-explosion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/state-pair-trick",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태 묶기",
+     "@language": "ko"
+    },
+    {
+     "@value": "state augmentation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직전 행동 여러 개를 하나의 상태로 묶으면 고차 모델도 다시 마르코프 성질을 만족한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv3"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/markov-property"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/state-explosion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태 폭발",
+     "@language": "ko"
+    },
+    {
+     "@value": "state explosion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동이 a가지일 때 k차 모델의 표는 a의 k승 줄로 늘어난다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv4"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/data-sparsity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/data-sparsity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빈자리 문제",
+     "@language": "ko"
+    },
+    {
+     "@value": "data sparsity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표의 자리가 많을수록 기록이 한 번도 없는 자리가 생겨 확률을 믿을 수 없게 되는 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:concept/backoff",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "물러서기",
+     "@language": "ko"
+    },
+    {
+     "@value": "backoff",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빈자리를 만나면 더 짧은 기억(낮은 차수)의 확률로 대신 예측하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:concept/n-gram-lm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "n-그램 언어 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "n-gram language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞 단어 몇 개로 다음 단어를 고르는 마르코프 모델. 다음 토큰 예측의 오래된 형태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv3"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/order"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/pagerank",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "페이지랭크",
+     "@language": "ko"
+    },
+    {
+     "@value": "PageRank",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "링크를 무작위로 따라가는 사람이 오래 머무는 비율로 웹 페이지의 중요도를 매기는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#why"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/markov-property"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/frequency-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "빈도 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "frequency model (0th order)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가장 자주 나온 행동을 늘 다음 행동으로 예측한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/markov-1st"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/markov-2nd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "2차 마르코프 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "second-order Markov chain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직전 행동과 지금 행동, 두 개를 함께 보고 다음 행동의 확률을 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/markov-3rd"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/order"
+    }
+   ],
+   "lab:explainedIn": [
+    {
+     "@id": "lab:concept/state-pair-trick"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/toy-log"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/markov-3rd",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3차 마르코프 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "third-order Markov chain",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "직전 세 행동을 보고 다음 행동의 확률을 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/order"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/coverage"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/bayesian-shrinkage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/coverage",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표 채움 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "table coverage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표의 줄 가운데 학습 기록이 한 번이라도 있는 줄의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:dataset/toy-log",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "장난감 플레이 기록",
+     "@language": "ko"
+    },
+    {
+     "@value": "toy play log",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "공격·방어·회피·스킬 네 행동으로 만든 설명용 기록. 실제 게임 데이터가 아니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#big"
+   }
+  },
+  {
+   "@id": "lab:concept/dirichlet-prior",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "디리클레 사전",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dirichlet prior",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "확률 표의 자리마다 가상의 횟수를 미리 넣어 두는 사전 믿음. ②의 +0.5 가산 평활이 이 경우다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/prior"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/transition-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bayesian-shrinkage",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3차 + 베이즈 사전",
+     "@language": "ko"
+    },
+    {
+     "@value": "third-order chain with Bayesian shrinkage",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3차 자리의 확률을 2차 표 쪽으로 끌어당기는 사전 믿음을 두고 기록으로 고친다. 빈자리는 2차 값이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#bayes"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/prior"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/backoff"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hmm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "숨은 마르코프 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "hidden Markov model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보이는 행동 뒤에 보이지 않는 상태가 있고, 그 상태가 마르코프 체인처럼 바뀐다고 보는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#practice"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/markov-property"
+    },
+    {
+     "@id": "lab:concept/state-space-model"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/frequency-model"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/initial-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "초기 분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "initial distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처음에 각 상태에 있을 확률을 한 줄로 쓴 것. π₀.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#matrix"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/transition-matrix-power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/transition-matrix-power",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "n수 뒤 확률 (Pⁿ)",
+     "@language": "ko"
+    },
+    {
+     "@value": "n-step transition probabilities",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표를 n번 곱한 Pⁿ. 두 수 뒤 확률은 가능한 길마다 곱해 모두 더한 값과 같다. πₙ = π₀Pⁿ.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#matrix"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/stationary-distribution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/state-space-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태 공간 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "state-space model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숨은 상태가 시간에 따라 바뀌고, 그 상태에서 관측이 나온다고 보는 모델의 묶음. HMM과 칼만 필터가 여기에 든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/markov_player/markov_player.html#kalman"
+   }
+  },
   {
    "@id": "lab:concept/base-rate",
    "@type": [
@@ -4707,97 +5863,6 @@
    }
   },
   {
-   "@id": "lab:concept/conditional-probability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조건부확률",
-     "@language": "ko"
-    },
-    {
-     "@value": "conditional probability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "B가 일어났다는 조건 아래에서 A가 일어날 확률. P(A|B) = P(A∩B)/P(B).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/conditional-probability"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/bayes-theorem"
-    },
-    {
-     "@id": "lab:concept/independence"
-    },
-    {
-     "@id": "lab:method/bayes-theorem"
-    },
-    {
-     "@id": "lab:concept/bayes"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bayes-theorem",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "베이즈 정리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bayes' theorem",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "P(A|B)를 P(B|A), P(A), P(B)로 뒤집어 계산하는 식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/index.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bayes-theorem"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/likelihood-ratio"
-    },
-    {
-     "@id": "lab:concept/adversarial-example"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/naive-bayes"
-    }
-   ]
-  },
-  {
    "@id": "lab:dist/binomial",
    "@type": [
     "skos:Concept",
@@ -5015,6 +6080,9 @@
    },
    "lab:topic": [
     {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
      "@id": "lab:topic/high-dim-geometry"
     }
    ],
@@ -5181,6 +6249,14 @@
      "@id": "lab:concept/dispersion"
     }
    ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/kalman-gain"
+    },
+    {
+     "@id": "lab:concept/random-walk"
+    }
+   ],
    "lab:usedIn": [
     {
      "@id": "lab:method/standardize"
@@ -5189,11 +6265,6 @@
    "lab:motivates": [
     {
      "@id": "lab:concept/covariance"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/random-walk"
     }
    ]
   },
@@ -8494,6 +9565,11 @@
      "@id": "lab:topic/data-leakage"
     }
    ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/data-dictionary"
@@ -8833,17 +9909,20 @@
      "@id": "lab:method/cnn"
     }
    ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
    "lab:evaluatedOn": [
     {
      "@id": "lab:dataset/sales record-b"
     },
     {
      "@id": "lab:dataset/xor-sales record-c"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
     }
    ]
   },
@@ -9960,6 +11039,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_4_capacity_and_search.html#talk"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:broader": [
     {
      "@id": "lab:concept/loss-function"
@@ -10641,35 +11728,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/l2-regularization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hmm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "은닉 마르코프 모델(HMM)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hidden Markov Model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "잠재된 시장 국면 상태(은닉층)와 방출 관측치를 모델링하는 2중 확률 모형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_1_hidden_state.html#big"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm"
     }
    ]
   },
@@ -14099,46 +15157,6 @@
    ]
   },
   {
-   "@id": "lab:concept/train-test-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습/시험 나누기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train-test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_library_lab/index.html#sklearn_split"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/mae"
-    },
-    {
-     "@id": "lab:concept/overfitting"
-    },
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/data",
    "@type": [
     "skos:Concept",
@@ -15493,48 +16511,6 @@
     },
     {
      "@id": "lab:concept/probability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/likelihood",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가능도",
-     "@language": "ko"
-    },
-    {
-     "@value": "likelihood",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가설이 참일 때 이 증거가 나올 확률. 예: 감염자가 양성일 확률 90%",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/likelihood_vs_probability/court.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/maximum-likelihood"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:theory/bayes-theorem"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/likelihood-ratio"
-    },
-    {
-     "@id": "lab:method/bayes-theorem"
     }
    ]
   },
@@ -18515,6 +19491,11 @@
      "@id": "lab:topic/bayes-theorem"
     }
    ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/posterior"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/sequential-bayesian-update"
@@ -18631,69 +19612,6 @@
     },
     {
      "@id": "lab:concept/diagnostic-uncertainty"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/absorbing-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "흡수 상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "absorbing state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 번 들어가면 나오지 않는 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/customer-lifetime-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/markov-property",
-   "@type": [
-    "skos:Concept",
-    "lab:Assumption"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "마르코프 가정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Markov property",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다음 상태는 지금 상태와 행동만 보고 정해진다는 가정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mdp"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/markov-chain"
     }
    ]
   },
@@ -21626,93 +22544,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv3"
    }
-  },
-  {
-   "@id": "lab:concept/transition-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전이 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "transition matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "행 = 지금 상태, 열 = 다음 상태인 확률표. 각 행의 합은 1.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/markov-chain"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stationary-distribution",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정상분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "stationary distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전이 행렬을 곱해도 변하지 않는 장기 상태 비율. π = πP.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/markov-chain"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/markov-1st",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1차 모형",
-     "@language": "ko"
-    },
-    {
-     "@value": "first-order Markov model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지금 상태 하나로 다음을 예측. 2차는 직전 상태까지 함께 봄.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/markov-chain"
-    }
-   ]
   },
   {
    "@id": "lab:term/damping-factor",

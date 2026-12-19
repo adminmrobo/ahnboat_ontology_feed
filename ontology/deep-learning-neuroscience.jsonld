@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/deep-learning-neuroscience.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 딥러닝·뇌과학",
- "dct:modified": "2026-12-19",
+ "dct:modified": "2026-12-20",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -316,6 +316,9 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/backpropagation"
+    },
+    {
+     "@id": "lab:concept/batch"
     },
     {
      "@id": "lab:method/ridge-regression"
@@ -6719,6 +6722,40 @@
    ]
   },
   {
+   "@id": "lab:concept/batch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Batch (mini-batch)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "n을 한 번 고칠 때 함께 보는 데이터 묶음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_tensor/01_what_is_tensor.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/epoch"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/coordinate-transform",
    "@type": [
     "skos:Concept",
@@ -7153,30 +7190,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/what_is_tensor/01_what_is_tensor.html#lv4"
-   }
-  },
-  {
-   "@id": "lab:concept/batch",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배치(묶음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "batch",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 모양의 데이터 여러 개를 맨 앞 축으로 쌓은 묶음.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_tensor/01_what_is_tensor.html#lv5"
    }
   },
   {
@@ -14293,6 +14306,9 @@
    },
    "lab:topic": [
     {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
      "@id": "lab:topic/high-dim-geometry"
     }
    ],
@@ -14538,6 +14554,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/3_cost_function.html#m3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:broader": [
     {
      "@id": "lab:concept/loss-function"
@@ -16010,6 +16034,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/AI_Model_Review/3-2_building_blocks.html#opt"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ],
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/accuracy"

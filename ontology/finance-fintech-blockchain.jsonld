@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/finance-fintech-blockchain.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 금융·핀테크·블록체인",
- "dct:modified": "2026-12-19",
+ "dct:modified": "2026-12-20",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -3960,6 +3960,35 @@
    ]
   },
   {
+   "@id": "lab:term/significance-level",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유의수준",
+     "@language": "ko"
+    },
+    {
+     "@value": "Significance level",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "효과가 없을 때 잘못 '효과 있다'고 말할 위험을 얼마까지 받아들일지 정한 값. 보통 α = 0.05.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ljung-box-test"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/kalman-filter",
    "@type": [
     "skos:Concept",
@@ -3985,6 +4014,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/time-series"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/hmm"
     }
    ],
    "lab:partOf": [
@@ -5716,35 +5750,6 @@
    ],
    "skos:definition": {
     "@value": "'차이·관계가 없다'는 기본 가정. 데이터가 이것과 너무 안 맞으면 기각한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/significance-level",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유의수준",
-     "@language": "ko"
-    },
-    {
-     "@value": "significance level",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "귀무가설이 맞는데도 잘못 기각할 확률의 상한. 1%면 100번에 1번 이하.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -18314,6 +18319,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:metric/regression-metrics"
@@ -22715,6 +22728,9 @@
     },
     {
      "@id": "lab:concept/data-leakage"
+    },
+    {
+     "@id": "lab:metric/accuracy"
     }
    ]
   },
@@ -23489,6 +23505,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#prompt"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/train-test-split"
@@ -25639,6 +25660,40 @@
    ]
   },
   {
+   "@id": "lab:method/hmm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "숨은 마르코프 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "hidden Markov model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보이는 행동 뒤에 보이지 않는 상태가 있고, 그 상태가 마르코프 체인처럼 바뀐다고 보는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#sec-diag"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/viterbi-path"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
    "@id": "lab:metric/rmse-limitation",
    "@type": [
     "skos:Concept",
@@ -25690,40 +25745,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#sec-metric"
    }
-  },
-  {
-   "@id": "lab:method/hmm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "은닉 마르코프 모델(HMM)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hidden Markov Model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "잠재된 시장 국면 상태(은닉층)와 방출 관측치를 모델링하는 2중 확률 모형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#sec-diag"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/viterbi-path"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ]
   },
   {
    "@id": "lab:method/viterbi-path",
