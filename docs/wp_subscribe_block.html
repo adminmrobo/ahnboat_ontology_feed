@@ -1,0 +1,19 @@
+<!-- ahnboat.xyz 홈: 새 콘텐츠 알림 구독 상자 (워드프레스 '사용자 정의 HTML' 블록에 그대로 붙여 넣기)
+     바로가기 주소: ahnboat.xyz/#subscribe
+     높이는 홈 블록에 이미 있는 맞춤 코드(iframe.ahnboat-embed + 'ahnboat-catalog-height' 메시지)가 맞춘다.
+     맞춤 코드가 없는 페이지에 붙일 때는 아래 <script>도 함께 넣는다(두 번 넣어도 한 번만 돈다). -->
+<div id="subscribe" style="max-width:1760px;margin:0 auto;">
+  <iframe class="ahnboat-embed" title="새 콘텐츠 알림 구독"
+    src="https://adminmrobo.github.io/ahnboat_ontology_feed/subscribe/?embed=1"
+    style="width:100%;height:1400px;border:0;display:block;background:#fff;" loading="lazy"></iframe>
+</div>
+<script>
+(function(){
+  if(window.__ahnboatFit)return;window.__ahnboatFit=1;
+  window.addEventListener('message',function(e){
+    var d=e.data;if(e.origin!=='https://adminmrobo.github.io'||!d||d.type!=='ahnboat-catalog-height')return;
+    var h=Number(d.height);if(!(h>0))return;
+    document.querySelectorAll('iframe.ahnboat-embed').forEach(function(f){if(f.contentWindow===e.source)f.style.height=h+'px';});
+  });
+})();
+</script>

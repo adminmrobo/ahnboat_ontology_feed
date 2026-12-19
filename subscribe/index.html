@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>새 콘텐츠 알림 구독 · ahnboat lab</title>
+<meta name="description" content="ahnboat.xyz에 새로 올라온 콘텐츠를 고른 분야만 골라 매주 한 번 메일로 받아 보세요. 하루·시아·모아가 돌아가며 보내 드려요.">
+<meta property="og:title" content="새 콘텐츠 알림 구독 · ahnboat lab">
+<meta property="og:description" content="고른 분야의 새 콘텐츠를 매주 한 번, 하루·시아·모아가 돌아가며 메일로 보내 드려요.">
+<link rel="alternate" type="application/rss+xml" title="ahnboat lab 주간 소식" href="../newsletter/issues.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css">
+<style>
+  :root{--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--soft:#f8fafc;--ok:#2f7d5b;--warn:#b45309;--bad:#b91c1c}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font:15px/1.65 "IBM Plex Sans KR",system-ui,sans-serif}
+  .wrap{max-width:1100px;margin:0 auto;padding:28px 16px 40px}
+  body.embed .wrap{max-width:1760px;padding:16px}
+  .px{font-family:"Galmuri11","IBM Plex Mono",monospace;letter-spacing:.02em}
+  .kicker{font:700 12px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--sub)}
+  h1{font-size:28px;line-height:1.3;margin:8px 0 14px}
+  h2{font-size:19px;margin:0 0 4px}
+  .lead{color:var(--sub);margin:0 0 14px}
+  .first{border:2px solid var(--ink);border-radius:10px;padding:12px 16px;margin:0 0 22px;background:#fff}
+  .first b{display:block;font-size:13px;margin-bottom:4px}
+  .first ol{margin:0;padding-left:20px}
+  img.pix{image-rendering:pixelated;display:block}
+  /* 하루·시아·모아 */
+  .crew{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 26px}
+  .mate{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px}
+  .mate img{width:72px;height:72px;flex:none}
+  .mate .who{font-weight:700}
+  .mate .role{font-size:12px;color:var(--sub)}
+  .mate .say{font-size:14px;margin-top:4px}
+  .mate.next{border:2px solid var(--ink)}
+  .mate.next .who::after{content:" · 다음 호";font:700 11px "IBM Plex Mono",monospace;color:var(--ok)}
+  /* 단계 */
+  .step{margin:0 0 26px}
+  .step-h{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+  .num{font:700 13px "IBM Plex Mono",monospace;background:var(--ink);color:#fff;border-radius:6px;padding:2px 8px}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+  button,.btn{font:inherit;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;text-decoration:none;display:inline-block}
+  button.main{background:var(--ink);color:#fff;font-weight:700;padding:10px 20px}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .picked{font-size:14px;color:var(--sub)}
+  .racks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+  .rack{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:12px 14px;background:#fff}
+  .rack.on{box-shadow:0 0 0 2px var(--c) inset}
+  .rack-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+  .rack-no{font:700 11px "IBM Plex Mono",monospace;color:var(--c)}
+  .rack-name{font-weight:700;font-size:16px}
+  .rack-n{font-size:12px;color:var(--sub);white-space:nowrap}
+  .rack-desc{font-size:13px;color:var(--sub);margin:4px 0 8px}
+  .all{display:flex;gap:6px;align-items:center;font-size:14px;font-weight:500;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px;cursor:pointer;user-select:none;background:#fff}
+  .chip input{margin:0;accent-color:var(--c)}
+  .chip.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 10%,#fff)}
+  .chip.locked{opacity:.6;cursor:default}
+  .chip small{color:var(--sub)}
+  /* 신청 */
+  .form{display:grid;gap:12px;max-width:640px}
+  input[type=email]{font:inherit;width:100%;padding:10px 12px;border:1.5px solid var(--ink);border-radius:8px}
+  .consent{font-size:14px}
+  details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--soft);font-size:13px}
+  details table{border-collapse:collapse;width:100%;margin-top:6px}
+  details td{border-top:1px solid var(--line);padding:5px 6px;vertical-align:top}
+  details td:first-child{white-space:nowrap;font-weight:700;width:96px}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .msg{display:none;gap:12px;align-items:center;border:2px solid var(--ink);border-radius:10px;padding:12px 14px;margin:0 0 20px}
+  .msg.show{display:flex}
+  .msg img{width:64px;height:64px;flex:none}
+  .msg.ok{border-color:var(--ok)} .msg.bad{border-color:var(--bad)} .msg.wait{border-color:var(--warn)}
+  .manage-only{display:none} body.manage .manage-only{display:block} body.manage .sub-only{display:none}
+  /* RSS */
+  .rss{display:flex;flex-wrap:wrap;gap:8px}
+  .rss a{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--ink);text-decoration:none}
+  .rss a:hover{border-color:var(--ink)}
+  footer{margin-top:28px;font-size:12px;color:var(--sub);border-top:1px solid var(--line);padding-top:12px}
+  body.embed footer{display:none}
+  a{color:inherit}
+  @media (max-width:760px){.crew{grid-template-columns:1fr}h1{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">AHNBOAT LAB · WEEKLY NEWSLETTER</div>
+  <h1 class="sub-only">새 콘텐츠를 메일로 받아 보세요</h1>
+  <h1 class="manage-only">구독 설정 바꾸기</h1>
+
+  <div class="msg" id="msg" role="status" aria-live="polite"><img class="pix" id="msgImg" alt=""><div id="msgText"></div></div>
+
+  <div class="first sub-only">
+    <b>처음 오신 분께</b>
+    <ol>
+      <li>아래에서 궁금한 분야만 고르고 이메일을 적으면 확인 메일이 가요. 버튼을 한 번 누르면 구독이 시작돼요.</li>
+      <li><span id="sendDay">매주 토요일 아침</span>, 그 주에 새로 공개된 콘텐츠 중 고른 분야 것만 모아 한 통으로 보내 드려요. 새 글이 없는 주에는 보내지 않아요.</li>
+      <li>메일마다 아래에 '설정 바꾸기'와 '수신거부' 링크가 있어요. 수신거부를 누르면 이메일 기록은 바로 지워져요.</li>
+    </ol>
+  </div>
+  <p class="manage-only lead" id="manageLead">구독 중인 주소의 분야를 바꾸거나 구독을 끊을 수 있어요.</p>
+
+  <div class="crew" id="crew"></div>
+
+  <section class="step">
+    <div class="step-h"><span class="num">1</span><h2>받고 싶은 분야 고르기</h2></div>
+    <p class="lead">랙 이름 옆 '전체'를 고르면 앞으로 그 랙에 새로 생기는 중분류까지 받아요. 중분류만 몇 개 골라도 돼요. 연구실 운영 랙은 구독 대상이 아니에요.</p>
+    <div class="tools">
+      <button type="button" id="pickAll">모든 분야 고르기</button>
+      <button type="button" id="pickNone">모두 지우기</button>
+      <span class="picked" id="picked">아직 고른 분야가 없어요.</span>
+    </div>
+    <div class="racks" id="racks"><p class="lead">분야 표를 불러오는 중이에요…</p></div>
+  </section>
+
+  <section class="step sub-only">
+    <div class="step-h"><span class="num">2</span><h2>이메일 적고 신청하기</h2></div>
+    <form class="form" id="form" novalidate>
+      <label for="email">이메일</label>
+      <input type="email" id="email" autocomplete="email" placeholder="you@example.com" required>
+      <div class="hp" aria-hidden="true"><label>비워 두세요 <input type="text" id="hp" tabindex="-1" autocomplete="off"></label></div>
+      <label class="consent"><input type="checkbox" id="consent"> 개인정보 수집·이용에 동의해요 (필수)</label>
+      <details>
+        <summary>개인정보 수집·이용 안내</summary>
+        <table>
+          <tr><td>모으는 것</td><td>이메일 주소, 고른 분야, 신청·확인 시각</td></tr>
+          <tr><td>쓰는 곳</td><td>ahnboat.xyz 새 콘텐츠 알림 메일 발송(주 1회)과 구독 확인 메일. 다른 곳에 주거나 팔지 않아요.</td></tr>
+          <tr><td>보관 기간</td><td>수신거부할 때까지. 수신거부하면 바로 지워요. 확인 버튼을 누르지 않은 신청은 7일 뒤 지워요.</td></tr>
+          <tr><td>맡기는 곳</td><td>저장: Supabase(데이터베이스), 발송: Resend(메일 발송 서비스)</td></tr>
+          <tr><td>동의 거부</td><td>동의하지 않아도 돼요. 그때는 메일 대신 아래 RSS로 받아 보실 수 있어요.</td></tr>
+          <tr><td>운영</td><td>ahnboat lab · (주)M-Robo · 안상선</td></tr>
+        </table>
+      </details>
+      <div><button class="main" type="submit" id="submit">확인 메일 받기</button></div>
+    </form>
+  </section>
+
+  <section class="step manage-only">
+    <div class="step-h"><span class="num">2</span><h2>저장하거나 구독 끊기</h2></div>
+    <div class="tools">
+      <button class="main" type="button" id="save">고른 분야 저장</button>
+      <a class="btn" id="unsub" href="#">구독 끊기(기록 삭제)</a>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="step-h"><span class="num">+</span><h2>메일 대신 RSS로 받기</h2></div>
+    <p class="lead">RSS 리더(Feedly·Inoreader 등)를 쓰시면 이메일 없이도 받을 수 있어요. 주간 소식 RSS에는 지난 호가 쌓이고, 분야별 RSS에는 그 랙의 최신 콘텐츠가 실려요.</p>
+    <div class="rss" id="rss"><a href="../newsletter/issues.xml">📮 주간 소식 RSS</a><a href="../newsletter/">지난 호 모아 보기</a><a href="../feeds/all.xml">전체 분야 RSS</a></div>
+  </section>
+
+  <footer>CC BY-NC 4.0 · ahnboat lab · (주)M-Robo · 안상선 · <a href="https://ahnboat.xyz/">ahnboat.xyz</a></footer>
+</div>
+
+<script src="config.js"></script>
+<script>
+(function(){
+  var CFG = window.NEWSLETTER || {};
+  var FN = (CFG.FUNCTION_URL || "").trim();
+  var ASSET = "../assets/char/";
+  var qs = new URLSearchParams(location.search);
+  var TOKEN = qs.get("token") || "";
+  if (qs.get("embed") === "1") document.body.classList.add("embed");
+  if (TOKEN && /^[0-9a-f-]{36}$/i.test(TOKEN)) document.body.classList.add("manage"); else TOKEN = "";
+  if (CFG.SEND_DAY) document.getElementById("sendDay").textContent = CFG.SEND_DAY;
+
+  var CREW = [
+    {id:"haru", name:"조수 하루", role:"이번 주 새 콘텐츠를 세어 정리해요", img:"asst_smile.webp",
+     say:"고르신 분야에서 몇 편이 새로 나왔는지 정확히 세어 드려요."},
+    {id:"sia", name:"인턴 시아", role:"어느 것부터 볼지 순서를 정해요", img:"sia_guide.webp",
+     say:"처음 보시는 분도 따라오기 쉬운 순서로 놓아 드릴게요."},
+    {id:"moa", name:"인턴 모아", role:"읽고 남길 한 줄을 모아요", img:"moa_tea.webp",
+     say:"차 한 잔 하면서 읽기 좋은 것부터 골라 올게요."}
+  ];
+  function say(kind, who, text){
+    var m = document.getElementById("msg"), c = CREW.filter(function(x){return x.id===who;})[0] || CREW[0];
+    m.className = "msg show " + kind;
+    document.getElementById("msgImg").src = ASSET + c.img;
+    document.getElementById("msgImg").alt = c.name;
+    document.getElementById("msgText").innerHTML = "<b>" + c.name + "</b><br>" + text;
+    m.scrollIntoView({behavior:"smooth", block:"nearest"}); post();
+  }
+
+  // 다음 호를 보낼 캐릭터 표시 (newsletter/state.json의 마지막 회차 기준)
+  function drawCrew(next){
+    document.getElementById("crew").innerHTML = CREW.map(function(c, i){
+      return '<div class="mate' + (c.id===next?' next':'') + '"><img class="pix" src="' + ASSET + c.img + '" alt="' + c.name + '">' +
+        '<div><div class="who">' + c.name + '</div><div class="role">' + (i+1) + '·' + (i+4) + '·' + (i+7) + '호 … · ' + c.role + '</div>' +
+        '<div class="say">' + c.say + '</div></div></div>';
+    }).join("");
+  }
+  drawCrew("");
+  fetch("../newsletter/state.json", {cache:"no-store"}).then(function(r){return r.json();}).then(function(s){
+    drawCrew(["haru","sia","moa"][((s.last_issue||0)) % 3]); post();
+  }).catch(function(){});
+
+  // 분야 표
+  var TOPICS = null, sel = {racks:{}, mids:{}};
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function label(n){return String(n).replace(/_/g," ");}
+  function render(){
+    var box = document.getElementById("racks");
+    box.innerHTML = TOPICS.racks.map(function(r){
+      var all = !!sel.racks[r.id];
+      return '<div class="rack' + (all||r.mids.some(function(m){return sel.mids[m.id];})?' on':'') + '" style="--c:' + esc(r.color) + '">' +
+        '<div class="rack-top"><div><div class="rack-no">RACK ' + String(r.rack).padStart(2,"0") + (r.en?' · ' + esc(r.en):'') + '</div>' +
+        '<div class="rack-name">' + esc(r.name) + '</div></div><div class="rack-n">공개 ' + r.count + '편</div></div>' +
+        '<div class="rack-desc">' + esc(r.desc) + '</div>' +
+        '<label class="all"><input type="checkbox" data-rack="' + r.id + '"' + (all?' checked':'') + '> 이 랙 전체</label>' +
+        '<div class="chips">' + r.mids.map(function(m){
+          var on = all || !!sel.mids[m.id];
+          return '<label class="chip' + (on?' on':'') + (all?' locked':'') + '" title="' + esc(m.desc) + '"><input type="checkbox" data-mid="' + m.id + '"' +
+            (on?' checked':'') + (all?' disabled':'') + '>' + esc(label(m.name)) + ' <small>' + m.count + '</small></label>';
+        }).join("") + '</div></div>';
+    }).join("");
+    var nr = Object.keys(sel.racks).length, nm = Object.keys(sel.mids).filter(function(id){
+      return !TOPICS.racks.some(function(r){return sel.racks[r.id] && r.mids.some(function(m){return m.id===id;});});
+    }).length;
+    document.getElementById("picked").textContent = (nr||nm) ? ("고른 분야: " + (nr?"랙 " + nr + "개 전체":"") + (nr&&nm?" + ":"") + (nm?"중분류 " + nm + "개":"")) : "아직 고른 분야가 없어요.";
+    post();
+  }
+  document.getElementById("racks").addEventListener("change", function(e){
+    var t = e.target;
+    if (t.dataset.rack){ if (t.checked) sel.racks[t.dataset.rack]=1; else delete sel.racks[t.dataset.rack]; }
+    if (t.dataset.mid){ if (t.checked) sel.mids[t.dataset.mid]=1; else delete sel.mids[t.dataset.mid]; }
+    render();
+  });
+  document.getElementById("pickAll").onclick = function(){ TOPICS.racks.forEach(function(r){sel.racks[r.id]=1;}); render(); };
+  document.getElementById("pickNone").onclick = function(){ sel = {racks:{}, mids:{}}; render(); };
+  function payload(){
+    var racks = Object.keys(sel.racks);
+    var mids = Object.keys(sel.mids).filter(function(id){ return racks.indexOf(id.split("-")[0]) < 0; });
+    return {racks:racks, mids:mids};
+  }
+
+  fetch("topics.json", {cache:"no-store"}).then(function(r){return r.json();}).then(function(t){
+    TOPICS = t; render(); if (TOKEN) loadManage();
+  }).catch(function(){ document.getElementById("racks").innerHTML = '<p class="lead">분야 표를 불러오지 못했어요. 잠시 뒤 새로 고쳐 주세요.</p>'; });
+
+  // 분야별 RSS 링크
+  fetch("../feeds/index.json", {cache:"no-store"}).then(function(r){return r.json();}).then(function(ix){
+    var box = document.getElementById("rss");
+    ix.fields.filter(function(f){return f.rack !== 10;}).forEach(function(f){
+      var a = document.createElement("a"); a.href = f.feed; a.textContent = f.name + " RSS"; box.appendChild(a);
+    }); post();
+  }).catch(function(){});
+
+  // 준비 중 / 완료 안내
+  if (!FN) {
+    document.getElementById("submit").disabled = true;
+    document.getElementById("save").disabled = true;
+    say("wait", "haru", "메일 발송 준비를 마무리하는 중이에요. 열리면 바로 신청하실 수 있어요. 그동안은 아래 RSS로 받아 보세요.");
+  }
+  var done = qs.get("done");
+  if (done === "confirmed") say("ok", "haru", "구독이 시작됐어요! 이번 주 토요일부터 고르신 분야의 새 콘텐츠를 보내 드려요. 아래에서 분야를 더 고르거나 바꿀 수도 있어요.");
+  if (done === "unsubscribed") say("ok", "moa", "구독을 끊고 이메일 기록을 지웠어요. 그동안 읽어 주셔서 고마워요. 다시 받고 싶으시면 언제든 새로 신청해 주세요.");
+  if (done === "invalid") say("bad", "sia", "링크가 오래됐거나 이미 처리된 것 같아요. 다시 신청하시면 새 확인 메일을 보내 드려요.");
+
+  // 신청
+  document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = document.getElementById("email").value.trim(), p = payload();
+    if (!p.racks.length && !p.mids.length) return say("bad", "sia", "먼저 위에서 받고 싶은 분야를 하나 이상 골라 주세요.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return say("bad", "sia", "이메일 주소를 다시 한 번 확인해 주세요.");
+    if (!document.getElementById("consent").checked) return say("bad", "sia", "개인정보 수집·이용에 동의하셔야 메일을 보내 드릴 수 있어요. 동의가 어려우시면 아래 RSS를 써 주세요.");
+    var b = document.getElementById("submit"); b.disabled = true; b.textContent = "보내는 중…";
+    fetch(FN, {method:"POST", headers:{"content-type":"application/json"},
+      body: JSON.stringify({action:"subscribe", email:email, racks:p.racks, mids:p.mids, consent:true, hp:document.getElementById("hp").value})
+    }).then(function(r){return r.json();}).then(function(j){
+      if (j.ok) say("ok", "haru", "확인 메일을 보냈어요: <b>" + esc(email) + "</b><br> 메일 속 버튼을 한 번 누르면 구독이 시작돼요. 안 보이면 스팸함도 봐 주세요.");
+      else say("bad", "sia", "신청을 마치지 못했어요. 잠시 뒤 다시 해 주세요. (" + esc(j.error||"오류") + ")");
+    }).catch(function(){ say("bad", "sia", "서버와 연결하지 못했어요. 잠시 뒤 다시 해 주세요."); })
+      .then(function(){ b.disabled = false; b.textContent = "확인 메일 받기"; });
+  });
+
+  // 설정 바꾸기
+  function loadManage(){
+    document.getElementById("unsub").href = FN ? FN + "?action=unsubscribe&token=" + TOKEN : "#";
+    if (!FN) return;
+    fetch(FN + "?action=get&token=" + TOKEN).then(function(r){return r.json();}).then(function(j){
+      if (!j.ok) return say("bad", "sia", "이 링크로는 구독 정보를 찾지 못했어요. 이미 수신거부하셨을 수 있어요.");
+      sel = {racks:{}, mids:{}};
+      (j.racks||[]).forEach(function(id){sel.racks[id]=1;}); (j.mids||[]).forEach(function(id){sel.mids[id]=1;});
+      document.getElementById("manageLead").textContent = j.email + " 주소의 구독 설정이에요." + (j.status === "pending" ? " 아직 확인 메일의 버튼을 누르지 않으셨어요." : "");
+      render();
+    });
+  }
+  document.getElementById("save").onclick = function(){
+    var p = payload();
+    if (!p.racks.length && !p.mids.length) return say("bad", "sia", "분야를 하나 이상 골라 주세요. 모두 그만 받으시려면 '구독 끊기'를 눌러 주세요.");
+    fetch(FN, {method:"POST", headers:{"content-type":"application/json"},
+      body: JSON.stringify({action:"update", token:TOKEN, racks:p.racks, mids:p.mids})
+    }).then(function(r){return r.json();}).then(function(j){
+      say(j.ok?"ok":"bad", j.ok?"moa":"sia", j.ok ? "고른 분야를 저장했어요. 다음 호부터 바뀐 분야로 보내 드려요." : "저장하지 못했어요. 잠시 뒤 다시 해 주세요.");
+    }).catch(function(){ say("bad", "sia", "서버와 연결하지 못했어요."); });
+  };
+  document.getElementById("unsub").addEventListener("click", function(e){
+    if (!FN) { e.preventDefault(); return; }
+    if (!confirm("구독을 끊고 이메일 기록을 지울까요?")) e.preventDefault();
+  });
+
+  // ahnboat.xyz에 끼워 넣었을 때 높이 맞추기 (홈 블록의 iframe.ahnboat-embed와 같은 약속)
+  function post(){ if (window.parent !== window) { try { window.parent.postMessage({type:"ahnboat-catalog-height", height:Math.ceil(document.body.getBoundingClientRect().height), nav:false}, "*"); } catch(e){} } }
+  window.addEventListener("load", post); window.addEventListener("resize", post);
+})();
+</script>
+</body>
+</html>

@@ -5,6 +5,15 @@ ahnboat.xyz 공개 콘텐츠의 **최신 온톨로지(개념·정의·관계)를
 - 연구실 도구함: https://adminmrobo.github.io/ahnboat_ontology_feed/ (아이디어 검증 `check/` · 결과물 평가 `review/` · 강의 PPT 지시서 `deck/`)
 - AI 도구용 안내: https://adminmrobo.github.io/ahnboat_ontology_feed/llms.txt
 
+## 새 콘텐츠 알림 구독 (`subscribe/` · `newsletter/`)
+
+새로 공개된 콘텐츠를 고른 분야(랙 1~9와 중분류)만 매주 토요일 아침 메일로 보낸다. 보내는 사람은 회차마다 조수 하루 → 인턴 시아 → 인턴 모아 순서로 돌아간다. 메일을 원하지 않는 분은 `newsletter/issues.xml`(주간 소식 RSS)이나 분야별 RSS로 받는다.
+
+- 구독 페이지: https://adminmrobo.github.io/ahnboat_ontology_feed/subscribe/ (홈 끼워 넣기 `docs/wp_subscribe_block.html`)
+- 지난 호: https://adminmrobo.github.io/ahnboat_ontology_feed/newsletter/
+- 설치·운영: [`newsletter/README.md`](newsletter/README.md) (Resend 발송 · Supabase 구독자 저장 · GitHub Actions 주 1회)
+- 웹진 확대 기획: [`newsletter/WEBZINE_PLAN.md`](newsletter/WEBZINE_PLAN.md)
+
 ## 왜 RSS인가
 
 질문마다 답을 돌려주는 API와 달리, 여기서 필요한 것은 **지금 이 분야의 최신 온톨로지 한 벌**입니다. 그래서 서버 없이 GitHub Pages에 정적 파일로 두고, 원본이 바뀔 때마다 최신판으로 덮어씁니다. 사용자는 뉴스 주제를 고르듯 분야를 하나 이상 고르거나 전체를 고릅니다.
