@@ -7,7 +7,7 @@ ahnboat.xyz 공개 콘텐츠의 **최신 온톨로지(개념·정의·관계)를
 
 ## 새 콘텐츠 알림 구독 (`subscribe/` · `newsletter/`)
 
-새로 공개된 콘텐츠를 고른 분야(랙 1~9와 중분류)만 매주 토요일 아침 메일로 보낸다. 보내는 사람은 회차마다 조수 하루 → 인턴 시아 → 인턴 모아 순서로 돌아간다. 메일을 원하지 않는 분은 `newsletter/issues.xml`(주간 소식 RSS)이나 분야별 RSS로 받는다.
+새로 공개된 콘텐츠를 관심 주제(랙 1~9 중 고른 것)만 매주 토요일 아침 메일로 보낸다. 보내는 사람은 회차마다 조수 하루 → 인턴 시아 → 인턴 모아 순서로 돌아간다. 메일을 원하지 않는 분은 `newsletter/issues.xml`(주간 소식 RSS)이나 분야별 RSS로 받는다.
 
 - 구독 페이지: https://adminmrobo.github.io/ahnboat_ontology_feed/subscribe/ (홈 끼워 넣기 `docs/wp_subscribe_block.html`)
 - 지난 호: https://adminmrobo.github.io/ahnboat_ontology_feed/newsletter/
