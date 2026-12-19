@@ -877,6 +877,35 @@ p26 = 출하 준비 · 운영 관제실 — 7장 운영 (인퍼런스 스터디 
 - 비동기 추론 → 대기열 : 관련
 - 양방향 스트리밍 통신 → 운영 (프로덕션) : ~의 일부
 
+## 2장 후반 발표 · 병목을 찾아라
+주소: https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/
+분야: LLM·추론 엔지니어링 · 학문 분야: 인공지능(공통), LLM·추론 엔지니어링 · 페이지 3쪽 · 개념 20개 · 관계 8개
+사이트: https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 병목을 찾아라 · 쉬운 가이드 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html
+p2 = 춤춰 GPU 시뮬레이터 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/gpu_dance_simulator.html
+p3 = 병목을 찾아라 발표 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- LLM (용어) — 수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성. [p1#gPick]
+- 대시보드 (개념) — 정의 없음 [p1#pIntro]
+- 손실 (개념) — 그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균. [p1#gMap]
+- 기울기 (개념) — 변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다. [p1#dsMsg]
+- 경사하강 (용어) — 손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법. [p1#dsMsg]
+- 영상 생성 (개념) — 정의 없음 [p1#pIntro]
+- (이 피드 위쪽에 이미 정의된 개념) 잠재공간, 인내(숙성 후 현금화), 조각 (토큰), 프롬프트, 병목, 순전파, 행렬곱, 프리필, 디코드, KV 캐시, 번개 어텐션 (FlashAttention), 디노이저, 디노이징 단계, PagedAttention
+
+[관계] A → B, C : 관계
+- 프롬프트 → LLM : 관련
+- 손실 → 기울기 : 먼저 알아야 함
+- 병목 → 잠재공간 : 먼저 알아야 함
+- 순전파 → 디노이징 단계 : ~의 일부
+- 프리필 → 디코드 : 먼저 알아야 함
+- 프리필 → KV 캐시 : 관련
+- 디노이저 → 잠재공간 : 관련
+- 디노이징 단계 → 디노이저 : ~의 일부
+
 ## 주판봇의 초파리 추적 대작전 ③ — 지금은 어디, 다음은 어디로
 주소: https://adminmrobo.github.io/kalman_mpc_lab/
 분야: LLM·추론 엔지니어링 · 학문 분야: 수학(해석·대수), 머신러닝 · 페이지 2쪽 · 개념 36개 · 관계 30개
@@ -983,35 +1012,6 @@ p1 = 하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE) �
 - 한 글자씩 자르기 → 바이트 쌍 인코딩 : 먼저 알아야 함
 - UTF-8 바이트 (한글) → 바이트 쌍 인코딩 : 먼저 알아야 함
 - PPMI + SVD로 줄인 좌표 → 조각 → 숫자 → 벡터 : ~의 일부
-
-## 2장 후반 발표 · 병목을 찾아라
-주소: https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/
-분야: LLM·추론 엔지니어링 · 학문 분야: 인공지능(공통), LLM·추론 엔지니어링 · 페이지 3쪽 · 개념 20개 · 관계 8개
-사이트: https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 병목을 찾아라 · 쉬운 가이드 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/easy_guide.html
-p2 = 춤춰 GPU 시뮬레이터 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/gpu_dance_simulator.html
-p3 = 병목을 찾아라 발표 — https://adminmrobo.github.io/inference_engineering_study_week_02_textbook_ch02_p3_to_end_slide/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- LLM (용어) — 수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성. [p1#gPick]
-- 대시보드 (개념) — 정의 없음 [p1#pIntro]
-- 손실 (개념) — 그린 그림과 정답이 얼마나 다른지 나타내는 숫자. 이 페이지에서는 픽셀 차이의 제곱 평균. [p1#gMap]
-- 기울기 (개념) — 변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다. [p1#dsMsg]
-- 경사하강 (용어) — 손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법. [p1#dsMsg]
-- 영상 생성 (개념) — 정의 없음 [p1#pIntro]
-- (이 피드 위쪽에 이미 정의된 개념) 잠재공간, 인내(숙성 후 현금화), 조각 (토큰), 프롬프트, 병목, 순전파, 행렬곱, 프리필, 디코드, KV 캐시, 번개 어텐션 (FlashAttention), 디노이저, 디노이징 단계, PagedAttention
-
-[관계] A → B, C : 관계
-- 프롬프트 → LLM : 관련
-- 손실 → 기울기 : 먼저 알아야 함
-- 병목 → 잠재공간 : 먼저 알아야 함
-- 순전파 → 디노이징 단계 : ~의 일부
-- 프리필 → 디코드 : 먼저 알아야 함
-- 프리필 → KV 캐시 : 관련
-- 디노이저 → 잠재공간 : 관련
-- 디노이징 단계 → 디노이저 : ~의 일부
 
 ## 기억 3부작 · LLM은 어디까지 기억할 수 있을까
 주소: https://adminmrobo.github.io/llm_memory_trilogy/
