@@ -12,6 +12,537 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/tangency-condition"
+    },
+    {
+     "@id": "lab:concept/laplacian"
+    },
+    {
+     "@id": "lab:concept/lagrange-multiplier"
+    },
+    {
+     "@id": "lab:concept/divergence"
+    },
+    {
+     "@id": "lab:concept/gradient-invariance"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/del-operator"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:concept/scalar-field"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#lineup"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vector-spaces"
+    }
+   ],
+   "lab:hasPart": [
+    {
+     "@id": "lab:concept/norm"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/dot-product"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#room-6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dispersion"
+    },
+    {
+     "@id": "lab:concept/portfolio-variance"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/standardize"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/covariance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/volatility",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "변동성",
+     "@language": "ko"
+    },
+    {
+     "@value": "volatility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#room-4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/volatility-models"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attitude",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자세",
+     "@language": "ko"
+    },
+    {
+     "@value": "Attitude (orientation)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "물체가 어느 쪽을 보고 얼마나 기울었는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#lineup"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/norm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길이(노름)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Norm",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "‖w‖ = √(w₁² + w₂²)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#room-0"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/normed-spaces"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/lp-norm"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/function-inner-product"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cylindrical",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원통좌표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cylindrical coordinates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "극좌표 + 높이 (ρ, φ, z).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#lineup"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/spherical"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/orthogonality",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "직각(직교)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Orthogonality",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "겹침 점수 0.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#room-1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/inner-product-orthogonality"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/function-inner-product"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/curl",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "회전",
+     "@language": "ko"
+    },
+    {
+     "@value": "Curl",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/divergence-curl"
+    },
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/laplacian"
+    },
+    {
+     "@id": "lab:concept/stokes-theorem"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/del-operator"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:concept/vector-field"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scale-factor",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배율(스케일 인자)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scale factor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "좌표 1만큼이 실제 거리 몇인가. 원통 (1, r, 1), 구면 (1, r, r sin θ).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#summary"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/gradient-invariance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/laplacian",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라플라시안",
+     "@language": "ko"
+    },
+    {
+     "@value": "Laplacian",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2차 편미분의 합 = 헤시안 고유값의 합 = ∇·∇f.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/divergence-curl"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/divergence"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/hessian"
+    },
+    {
+     "@id": "lab:concept/del-operator"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:concept/scalar-field"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/coordinate-systems"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/gradient-term",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그래디언트",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient term",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "높이 지도에서 가장 가파르게 오르는 방향과 가파름을 나타내는 화살표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/judgment",
    "@type": [
     "skos:Concept",
@@ -3243,35 +3774,6 @@
     },
     {
      "@id": "lab:topic/probability-statistics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/attitude",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자세",
-     "@language": "ko"
-    },
-    {
-     "@value": "Attitude (orientation)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "물체가 어느 쪽을 보고 얼마나 기울었는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/covariant_chase_lab/part2/index.html#why"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
     }
    ]
   },
@@ -9178,73 +9680,6 @@
    ]
   },
   {
-   "@id": "lab:concept/gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/lagrange_multiplier_lab/index.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/gradient"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/tangency-condition"
-    },
-    {
-     "@id": "lab:concept/laplacian"
-    },
-    {
-     "@id": "lab:concept/lagrange-multiplier"
-    },
-    {
-     "@id": "lab:concept/divergence"
-    },
-    {
-     "@id": "lab:concept/gradient-invariance"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/del-operator"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:concept/scalar-field"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/gradient-descent",
    "@type": [
     "skos:Concept",
@@ -9894,118 +10329,6 @@
     },
     {
      "@id": "lab:concept/scalar-and-vector-fields"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "벡터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/functional_analysis_lab/index.html#idea"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vector-spaces"
-    }
-   ],
-   "lab:hasPart": [
-    {
-     "@id": "lab:concept/norm"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/dot-product"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/matrix"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/functional_analysis_lab/index.html#slide01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/norm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길이(노름)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Norm",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "‖w‖ = √(w₁² + w₂²)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/functional_analysis_lab/01_norm_banach.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/normed-spaces"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/lp-norm"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/function-inner-product"
     }
    ]
   },
@@ -22558,40 +22881,6 @@
    ]
   },
   {
-   "@id": "lab:concept/orthogonality",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "직각(직교)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Orthogonality",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "겹침 점수 0.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/hilbert_space_lab/h1_arrow_rooms.html#r3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/inner-product-orthogonality"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/function-inner-product"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/cauchy-sequence",
    "@type": [
     "skos:Concept",
@@ -26967,59 +27256,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/curl",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "회전",
-     "@language": "ko"
-    },
-    {
-     "@value": "Curl",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/stokes_theorem_lab/part1.html#ch01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/divergence-curl"
-    },
-    {
-     "@id": "lab:topic/vectors-geometry"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/laplacian"
-    },
-    {
-     "@id": "lab:concept/stokes-theorem"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/del-operator"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:concept/vector-field"
     }
    ]
   },
@@ -34976,40 +35212,6 @@
    ]
   },
   {
-   "@id": "lab:concept/cylindrical",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원통좌표",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cylindrical coordinates",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "극좌표 + 높이 (ρ, φ, z).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/hello_space_lab/04_space.html#s43"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/coordinates"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/spherical"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/spherical",
    "@type": [
     "skos:Concept",
@@ -35807,56 +36009,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/pca"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분산",
-     "@language": "ko"
-    },
-    {
-     "@value": "variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/05_general_equilibrium.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dispersion"
-    },
-    {
-     "@id": "lab:concept/portfolio-variance"
-    }
-   ],
-   "lab:usedIn": [
-    {
-     "@id": "lab:method/standardize"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/covariance"
     }
    ]
   },
@@ -44821,158 +44973,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/momentum-adam"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/volatility",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "변동성",
-     "@language": "ko"
-    },
-    {
-     "@value": "volatility",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#room-4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-models"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/scale-factor",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "배율(스케일 인자)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Scale factor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "좌표 1만큼이 실제 거리 몇인가. 원통 (1, r, 1), 구면 (1, r, r sin θ).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#summary"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/gradient-invariance"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/laplacian",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "라플라시안",
-     "@language": "ko"
-    },
-    {
-     "@value": "Laplacian",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "2차 편미분의 합 = 헤시안 고유값의 합 = ∇·∇f.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/divergence-curl"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/divergence"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/hessian"
-    },
-    {
-     "@id": "lab:concept/del-operator"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:concept/scalar-field"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/coordinate-systems"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/gradient-term",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그래디언트",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient term",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "높이 지도에서 가장 가파르게 오르는 방향과 가파름을 나타내는 화살표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#cast"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/gradient"
     }
    ]
   },
