@@ -7,10 +7,44 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/statistics-data-basics.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 통계·데이터 기초",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#cmgrid"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/specificity"
+    }
+   ]
+  },
   {
    "@id": "lab:concept/pdf",
    "@type": [
@@ -86,40 +120,6 @@
     },
     {
      "@id": "lab:concept/normalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/trap_errors.html#cmgrid"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/specificity"
     }
    ]
   },
@@ -2597,6 +2597,30 @@
    ]
   },
   {
+   "@id": "lab:concept/sampling-bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 편향",
+     "@language": "ko"
+    },
+    {
+     "@value": "sampling bias",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본이 전체를 대표하지 못해 생기는 치우침. 박람회 방문자 설문 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
+   }
+  },
+  {
    "@id": "lab:concept/significance-level",
    "@type": [
     "skos:Concept",
@@ -2632,30 +2656,6 @@
      "@id": "lab:metric/false-discovery-rate"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/sampling-bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 쏠림과 층화 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "sampling bias and stratified split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순서대로 자르면 정확도 0.0 — 표본 쏠림과 비율 맞춰 나누기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_p_value_lab/index.html#lv7"
-   }
   },
   {
    "@id": "lab:metric/t-statistic",
@@ -9328,6 +9328,50 @@
    ]
   },
   {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 빗나감",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|실제 − 예측|의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/1_2_split.html#talk"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/mse"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/sigmoid",
    "@type": [
     "skos:Concept",
@@ -9700,50 +9744,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/feature-engineering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 절대 오차(MAE)",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "|실제 − 예측|의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/1_2_split.html#talk"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/mse"
     }
    ]
   },
@@ -19616,6 +19616,35 @@
    ]
   },
   {
+   "@id": "lab:method/scenario-analysis",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가격 시나리오 분석",
+     "@language": "ko"
+    },
+    {
+     "@value": "Price scenario analysis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보수·기준·낙관의 세 경우로 미래를 범위로 표현.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/13_capstone.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/decision-report"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/sentiment-analysis",
    "@type": [
     "skos:Concept",
@@ -24275,35 +24304,6 @@
    ],
    "skos:definition": {
     "@value": "발생 확률과 영향도로 위험을 배치해 대응 순서를 정하는 표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/13_capstone.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/decision-report"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/scenario-analysis",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시나리오",
-     "@language": "ko"
-    },
-    {
-     "@value": "scenario analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "보수·기준·낙관의 세 경우로 미래를 범위로 표현.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -36109,6 +36109,77 @@
    }
   },
   {
+   "@id": "lab:concept/jaccard",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자카드 유사도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Jaccard similarity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|A∩B| ÷ |A∪B|",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/03_same_despite_looks.html#s6"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/sentence-embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/euclid-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "두 점 사이 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Euclidean distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "√((x₁−x₂)²+(y₁−y₂)²)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/01_why_numbers.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    },
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/contrastive-margin"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/token",
    "@type": [
     "skos:Concept",
@@ -36757,43 +36828,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/euclid-distance",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "두 점 사이 거리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Euclidean distance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "피타고라스 정리로 재는 두 숫자 줄 사이 거리",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/01_why_numbers.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distance-angle"
-    },
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/contrastive-margin"
     }
    ]
   },
@@ -37521,40 +37555,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/embedding-space"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/jaccard",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "글자 겹침 비율 (자카드)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Jaccard overlap",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "교집합 ÷ 합집합",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/03_same_despite_looks.html#s6"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/sentence-embedding"
     }
    ]
   },

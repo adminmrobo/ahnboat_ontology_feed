@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/deep-learning-neuroscience.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 딥러닝·뇌과학",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -14155,6 +14155,35 @@
    ]
   },
   {
+   "@id": "lab:concept/cost-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 함수 C = E + L + T",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#top"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/normalization",
    "@type": [
     "skos:Concept",
@@ -14465,35 +14494,6 @@
    "lab:motivates": [
     {
      "@id": "lab:concept/distributions"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/cost-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용함수(로그 손실)",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost function (log loss)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#top"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
     }
    ]
   },
@@ -16326,6 +16326,80 @@
    ]
   },
   {
+   "@id": "lab:concept/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문항마다 다르게 주는 무게.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/threshold-unit"
+    },
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html#lab"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/validation-accuracy"
+    },
+    {
+     "@id": "lab:metric/performance-index"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/train-validation-split",
    "@type": [
     "skos:Concept",
@@ -17057,43 +17131,6 @@
    ]
   },
   {
-   "@id": "lab:concept/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이 입력을 얼마나 크게 들을지 정하는 값. 시냅스의 강도에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/threshold-unit"
-    },
-    {
-     "@id": "lab:concept/parameter"
-    }
-   ]
-  },
-  {
    "@id": "lab:dataset/band-toy",
    "@type": [
     "skos:Concept",
@@ -17322,43 +17359,6 @@
     },
     {
      "@id": "lab:method/connectome-lif-readout"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html#lab"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/validation-accuracy"
-    },
-    {
-     "@id": "lab:metric/performance-index"
     }
    ]
   },

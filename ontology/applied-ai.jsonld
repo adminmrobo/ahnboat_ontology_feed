@@ -7,10 +7,137 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/applied-ai.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 인공지능 응용",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch4_score.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/recall"
+    },
+    {
+     "@id": "lab:metric/precision-recall"
+    },
+    {
+     "@id": "lab:metric/roc-auc"
+    },
+    {
+     "@id": "lab:concept/specificity"
+    },
+    {
+     "@id": "lab:concept/multimodal-fusion"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/validation-accuracy"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/churn-demo"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 부도 기업 중 모델이 찾아낸 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch1_why.html#p12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/balanced-accuracy"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/class-imbalance"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/balanced-accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "균형 정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Balanced accuracy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "재현율과 특이도의 평균",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch4_score.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ]
+  },
   {
    "@id": "lab:concept/correlation",
    "@type": [
@@ -173,62 +300,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/logistic-regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch4_score.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:metric/validation-accuracy"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/churn-demo"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/precision-recall"
-    },
-    {
-     "@id": "lab:metric/roc-auc"
-    },
-    {
-     "@id": "lab:concept/recall"
-    },
-    {
-     "@id": "lab:concept/specificity"
-    },
-    {
-     "@id": "lab:concept/multimodal-fusion"
     }
    ]
   },
@@ -591,48 +662,6 @@
    "lab:measuredBy": [
     {
      "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 부도 기업 중 모델이 찾아낸 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch1_why.html#p12"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/class-imbalance"
-    },
-    {
-     "@id": "lab:concept/train-validation-split"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/balanced-accuracy"
     }
    ]
   },
@@ -1048,35 +1077,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/precision-recall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/balanced-accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "균형 정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Balanced accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "재현율과 특이도의 평균",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch4_score.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
     }
    ]
   },
@@ -9062,6 +9062,127 @@
    ]
   },
   {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 빗나감",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|실제 − 예측|의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/mse-loss"
+    },
+    {
+     "@id": "lab:metric/rmse"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/knn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "근접 이웃 분류(KNN)",
+     "@language": "ko"
+    },
+    {
+     "@value": "K-nearest neighbors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/loo-accuracy"
+    },
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/rule-vs-ml"
+    },
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/supervised"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/svm"
+    },
+    {
+     "@id": "lab:method/decision-tree"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/language-model",
    "@type": [
     "skos:Concept",
@@ -9502,56 +9623,6 @@
    ]
   },
   {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 절대 오차(MAE)",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "|실제 − 예측|의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch02/2-2_error_meter.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/mse-loss"
-    },
-    {
-     "@id": "lab:metric/rmse"
-    },
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/loss-function"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/reinforcement-learning",
    "@type": [
     "skos:Concept",
@@ -9806,74 +9877,6 @@
     },
     {
      "@id": "lab:method/cnn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/knn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "k-NN",
-     "@language": "ko"
-    },
-    {
-     "@value": "k-nearest neighbors",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/appendix_glossary.html#gt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rule-vs-ml"
-    },
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/supervised"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/loo-accuracy"
-    },
-    {
-     "@id": "lab:concept/cross-entropy-loss"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/svm"
-    },
-    {
-     "@id": "lab:method/decision-tree"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/logistic-regression"
     }
    ]
   },
@@ -19182,6 +19185,90 @@
    ]
   },
   {
+   "@id": "lab:concept/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문항마다 다르게 주는 무게.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/random-forest",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "랜덤포레스트(첨부 코드)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random forest",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#atlas"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/random-forest"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/chrono-gap-split"
+    },
+    {
+     "@id": "lab:method/naive-bayes"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/classification",
    "@type": [
     "skos:Concept",
@@ -19415,53 +19502,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/random-forest",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "랜덤포레스트 소프트센서",
-     "@language": "ko"
-    },
-    {
-     "@value": "random forest soft sensor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#atlas"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/random-forest"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/chrono-gap-split"
-    },
-    {
-     "@id": "lab:method/naive-bayes"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/lstm"
     }
    ]
   },
@@ -19819,40 +19859,6 @@
     },
     {
      "@id": "lab:topic/generalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이 입력을 얼마나 크게 들을지 정하는 값. 시냅스의 강도에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/classifier.html#w1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/parameter"
     }
    ]
   },
@@ -32193,6 +32199,35 @@
    ]
   },
   {
+   "@id": "lab:concept/cost-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 함수 C = E + L + T",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_science_for_business/week10_regression_2.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/svm",
    "@type": [
     "skos:Concept",
@@ -35821,35 +35856,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/data_science_for_business/week10_regression_2.html#lv2"
    }
-  },
-  {
-   "@id": "lab:concept/cost-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용함수(로그 손실)",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost function (log loss)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week10_regression_2.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ]
   },
   {
    "@id": "lab:concept/gini-split",
@@ -41742,6 +41748,40 @@
    ]
   },
   {
+   "@id": "lab:concept/expected-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기댓값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expected value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "확률 × 크기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_game_lab/blackjack/index.html#c4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/expected-value-recursion"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/blackjack-hit-stand",
    "@type": [
     "skos:Concept",
@@ -41820,40 +41860,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/expected-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/expected-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기댓값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expected value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결과마다 몫 × 확률을 더한 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_game_lab/blackjack/index.html#c4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/expected-value-recursion"
     }
    ]
   },

@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/ai-senses-generation.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — AI 감각·생성",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -17851,6 +17851,60 @@
    ]
   },
   {
+   "@id": "lab:method/knn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "근접 이웃 분류(KNN)",
+     "@language": "ko"
+    },
+    {
+     "@value": "K-nearest neighbors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/index.html#img-cover_index"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/svm"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/language-model",
    "@type": [
     "skos:Concept",
@@ -18495,60 +18549,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/test-accuracy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/knn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "k-NN",
-     "@language": "ko"
-    },
-    {
-     "@value": "k-nearest neighbors",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_classify/02_supervised/index.html#img-cover_index"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/svm"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/cross-entropy-loss"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/supervised-learning"
     }
    ]
   },

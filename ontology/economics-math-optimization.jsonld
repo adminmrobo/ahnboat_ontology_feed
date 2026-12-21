@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/economics-math-optimization.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 경제·수학·최적화",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -12780,11 +12780,11 @@
    ],
    "skos:prefLabel": [
     {
-     "@value": "랜덤포레스트 소프트센서",
+     "@value": "랜덤포레스트(첨부 코드)",
      "@language": "ko"
     },
     {
-     "@value": "random forest soft sensor",
+     "@value": "Random forest",
      "@language": "en"
     }
    ],
@@ -34223,6 +34223,10 @@
      "@language": "en"
     }
    ],
+   "skos:definition": {
+    "@value": "퍼센트로 나타낸 두 값의 차이. 25%→27.6%는 2.6%p.",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fof-money-meridian-/reports/R01_mtong-arrears-40s.html#gl-pp"
    },
@@ -35971,6 +35975,94 @@
    ]
   },
   {
+   "@id": "lab:concept/diversification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산 투자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diversification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 종목에 나눠 담으면 흩어짐이 σ ÷ √n으로 준다(서로 따로 움직일 때).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/20_asset_markets.html#lv3"
+   }
+  },
+  {
+   "@id": "lab:concept/cost-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 함수 C = E + L + T",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/02_producer_choice.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-minimization"
+    },
+    {
+     "@id": "lab:method/logistic-regression"
+    },
+    {
+     "@id": "lab:concept/cost-function-properties"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cost-minimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운용비용 최소화 알고리즘",
+     "@language": "ko"
+    },
+    {
+     "@value": "Operating cost minimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최적 재액화량 x* = min(g ÷ p, B)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/02_producer_choice.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/shutdown-condition"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/correlation",
    "@type": [
     "skos:Concept",
@@ -36185,41 +36277,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/micro_economics/v2/13_competitive_markets.html#duel"
    }
-  },
-  {
-   "@id": "lab:concept/cost-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용함수(로그 손실)",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost function (log loss)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/02_producer_choice.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    },
-    {
-     "@id": "lab:method/cost-minimization"
-    },
-    {
-     "@id": "lab:concept/cost-function-properties"
-    }
-   ]
   },
   {
    "@id": "lab:concept/covariance",
@@ -37101,35 +37158,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/marginal-product"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/cost-minimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용최소화",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost minimization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정해진 산출을 가장 적은 비용으로 만드는 투입 묶음을 고르는 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/02_producer_choice.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/shutdown-condition"
     }
    ]
   },
@@ -42560,30 +42588,6 @@
    ]
   },
   {
-   "@id": "lab:concept/diversification",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분산투자",
-     "@language": "ko"
-    },
-    {
-     "@value": "diversification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상관이 낮은 자산을 섞어 위험을 줄이는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/v2/20_asset_markets.html#lv3"
-   }
-  },
-  {
    "@id": "lab:method/20-duel-fly",
    "@type": [
     "skos:Concept",
@@ -44977,6 +44981,40 @@
    ]
   },
   {
+   "@id": "lab:concept/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 부도 기업 중 모델이 찾아낸 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/optimization_3d_map/first_step_0.html#s03"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/train-validation-split"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/artificial-neuron",
    "@type": [
     "skos:Concept",
@@ -45534,40 +45572,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 부도 기업 중 모델이 찾아낸 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/optimization_3d_map/first_step_0.html#s03"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/train-validation-split"
     }
    ]
   },
@@ -47941,7 +47945,7 @@
    "@id": "lab:concept/euclid-distance",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
@@ -47954,7 +47958,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "피타고라스 정리로 재는 두 숫자 줄 사이 거리",
+    "@value": "√((x₁−x₂)²+(y₁−y₂)²)",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {

@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/machine-learning.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 머신러닝",
- "dct:modified": "2026-12-20",
+ "dct:modified": "2026-12-21",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -5069,6 +5069,106 @@
    }
   },
   {
+   "@id": "lab:concept/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문항마다 다르게 주는 무게.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/2_improve_performance.html#s1-cm"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/knn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "근접 이웃 분류(KNN)",
+     "@language": "ko"
+    },
+    {
+     "@value": "K-nearest neighbors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/1_classification_models.html#m2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:concept/cross-entropy-loss"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/rule-vs-ml"
+    },
+    {
+     "@id": "lab:method/voting"
+    },
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/svm"
+    },
+    {
+     "@id": "lab:method/decision-tree"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/rule-based",
    "@type": [
     "skos:Concept",
@@ -5863,69 +5963,6 @@
    ]
   },
   {
-   "@id": "lab:method/knn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "k-NN",
-     "@language": "ko"
-    },
-    {
-     "@value": "k-nearest neighbors",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/1_classification_models.html#m2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/rule-vs-ml"
-    },
-    {
-     "@id": "lab:method/voting"
-    },
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/svm"
-    },
-    {
-     "@id": "lab:method/decision-tree"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/cross-entropy-loss"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/inductive",
    "@type": [
     "skos:Concept",
@@ -5996,40 +6033,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/rule-journey"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이 입력을 얼마나 크게 들을지 정하는 값. 시냅스의 강도에 해당한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Fish_Market_Data_Machine_Learning/2_improve_performance.html#s1-cm"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/parameter"
     }
    ]
   },
@@ -8022,6 +8025,35 @@
    ]
   },
   {
+   "@id": "lab:concept/sampling-bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 편향",
+     "@language": "ko"
+    },
+    {
+     "@value": "sampling bias",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본이 전체를 대표하지 못해 생기는 치우침. 박람회 방문자 설문 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w04_fish_market_knn.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/feature-scaling"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/z-score",
    "@type": [
     "skos:Concept",
@@ -8855,35 +8887,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sampling-bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 쏠림과 층화 분할",
-     "@language": "ko"
-    },
-    {
-     "@value": "sampling bias and stratified split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순서대로 자르면 정확도 0.0 — 표본 쏠림과 비율 맞춰 나누기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w04_fish_market_knn.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/feature-scaling"
     }
    ]
   },
@@ -14189,6 +14192,55 @@
    ]
   },
   {
+   "@id": "lab:method/random-forest",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "랜덤포레스트(첨부 코드)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random forest",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/05_many_shooters.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/random-forest"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/bagging"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/naive-bayes"
+    }
+   ]
+  },
+  {
    "@id": "lab:metric/rmse",
    "@type": [
     "skos:Concept",
@@ -14248,50 +14300,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/random-forest",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "랜덤포레스트 소프트센서",
-     "@language": "ko"
-    },
-    {
-     "@value": "random forest soft sensor",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판단나무 여러 그루의 평균으로 품질지표를 추정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/05_many_shooters.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/random-forest"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/bagging"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/naive-bayes"
     }
    ]
   },
@@ -19018,6 +19026,40 @@
    ]
   },
   {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-12_supervised_metrics.html#m1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/precision-recall"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/tsne",
    "@type": [
     "skos:Concept",
@@ -19167,40 +19209,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/test-set"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ML_00_Algorithm-family-build_03/4-12_supervised_metrics.html#m1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/precision-recall"
     }
    ]
   },
