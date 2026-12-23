@@ -7,10 +7,945 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/applied-ai.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 인공지능 응용",
- "dct:modified": "2026-12-23",
+ "dct:modified": "2026-12-24",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
+  {
+   "@id": "lab:concept/base-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기저율",
+     "@language": "ko"
+    },
+    {
+     "@value": "base rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "증거를 보기 전, 모집단에서 그 사건이 일어나는 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bayes-theorem"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/subgroup-trap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:distribution/t",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "t-distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본이 작아 흩어짐을 표본으로 어림할 때 쓰는, 정규분포보다 꼬리가 두꺼운 분포. 자유도가 커지면 정규분포에 가까워짐.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/t-chi2-f"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sample-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본 크기",
+     "@language": "ko"
+    },
+    {
+     "@value": "sample size",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sample-size"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ab-test"
+    },
+    {
+     "@id": "lab:concept/standard-error"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:metric/power"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standard-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sampling-distribution-mean"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sample-size"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/t-interval"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/clinical-phases",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임상시험 단계",
+     "@language": "ko"
+    },
+    {
+     "@value": "clinical trial phases",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전임상·1상·2상·3상·허가 후 4상으로 나뉘어, 단계마다 다른 질문에 답하는 개발 과정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clinical-trial-phases"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/hypothesis-test"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/stage-product"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stage-product",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단계 통과율의 곱",
+     "@language": "ko"
+    },
+    {
+     "@value": "product of stage success rates",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체 성공 확률은 각 단계 통과율을 모두 곱한 값이므로, 가장 낮은 단계가 전체를 좌우한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clinical-trial-phases"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hypothesis-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "통계적 가설검정",
+     "@language": "ko"
+    },
+    {
+     "@value": "statistical hypothesis test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없다는 가정을 세우고, 그 가정 아래에서 관측 결과가 얼마나 드문지를 계산해 가정을 버릴지 정하는 절차.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/null-alternative"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/t-interval"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/p-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/null-hypothesis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "귀무가설",
+     "@language": "ko"
+    },
+    {
+     "@value": "null hypothesis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없다는 기본 가정. 검정은 이것을 버릴 증거가 있는지 묻는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/null-alternative"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hypothesis-test"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/p-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/p-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "p값",
+     "@language": "ko"
+    },
+    {
+     "@value": "p-value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "귀무가설이 참이라고 할 때, 관측된 결과만큼 또는 더 극단적인 결과가 나올 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/p-value"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hypothesis-test"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type1-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제1종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "type I error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없는데 있다고 판정하는 잘못. 확률은 유의수준 α로 통제한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/type2-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/type2-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제2종 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "type II error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 있는데 없다고 판정하는 잘못. 1에서 검정력을 뺀 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/power",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검정력",
+     "@language": "ko"
+    },
+    {
+     "@value": "statistical power",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참 효과가 있을 때 그것을 유의하다고 판정할 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/statistical-power"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/type2-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/t-interval",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t 분포 신뢰구간",
+     "@language": "ko"
+    },
+    {
+     "@value": "t confidence interval",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모분산을 모르고 표본이 작을 때, 표본표준편차와 t 분포 기준값으로 모평균의 구간을 만드는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confidence-interval"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/multiple-comparisons"
+    }
+   ],
+   "lab:assumes": [
+    {
+     "@id": "lab:assumption/normality"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:distribution/t"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/standard-error"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/degrees-of-freedom",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자유도",
+     "@language": "ko"
+    },
+    {
+     "@value": "degrees of freedom",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본표준편차를 계산할 때 평균을 이미 썼으므로 자유롭게 움직이는 값이 하나 줄어 n−1이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:distribution/t"
+    }
+   ]
+  },
+  {
+   "@id": "lab:assumption/normality",
+   "@type": [
+    "skos:Concept",
+    "lab:Assumption"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규성 가정",
+     "@language": "ko"
+    },
+    {
+     "@value": "normality assumption",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모집단이 정규분포를 따른다는 가정. 작은 표본의 t 구간은 이 가정에 기댄다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:distribution/t"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ci-misreading",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신뢰구간의 흔한 오독",
+     "@language": "ko"
+    },
+    {
+     "@value": "common CI misinterpretation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "‘이 구간에 모수가 있을 확률 95%’는 틀린 해석이다. 같은 방법을 반복할 때 약 95%가 모수를 포함한다는 뜻이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ci-interpretation"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/t-interval"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/multiple-comparisons",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다중 비교",
+     "@language": "ko"
+    },
+    {
+     "@value": "multiple comparisons",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 자료에 검정을 여러 번 하면 거짓 양성이 쌓여, 한 번용으로 설계한 유의수준이 지켜지지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/multiple-comparisons"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/prepandemic-validation"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/bonferroni"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/bonferroni",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "본페로니 보정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bonferroni correction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "검정 횟수 k로 유의수준을 나눠 기준을 좁히는 가장 단순한 다중 비교 보정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/multiple-comparisons"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/subgroup-trap",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하위집단 함정",
+     "@language": "ko"
+    },
+    {
+     "@value": "subgroup analysis trap",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 하위집단을 들여다본 뒤 가장 좋은 결과만 보고하면 우연한 발견을 결론으로 삼게 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/multiple-comparisons"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/multiple-comparisons"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/unsupervised-clustering",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비지도 군집화",
+     "@language": "ko"
+    },
+    {
+     "@value": "unsupervised clustering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답표 없이 자료 사이의 거리만으로 무리를 묶는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clustering"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/self-supervised-plm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/self-supervised-plm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자기지도 단백질 언어모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "self-supervised protein language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서열의 일부를 가리고 복원하는 과제로 라벨 없이 학습해, 있을 수 있는 서열의 분포를 배우는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/three-factor-escape-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/combinatorial-explosion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조합 폭발",
+     "@language": "ko"
+    },
+    {
+     "@value": "combinatorial explosion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리 수와 동시 변이 수가 늘면 가능한 조합이 기하급수로 늘어 전수 실험이 불가능해진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:raises": [
+    {
+     "@id": "lab:method/unsupervised-clustering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/prepandemic-validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사전 정보 봉인 검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "pre-pandemic held-out validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "특정 시점 이후의 정보를 차단한 상태로 모델을 돌려, 그 이후 실제로 나타난 결과를 얼마나 앞서 지목하는지 채점하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
+   }
+  },
+  {
+   "@id": "lab:method/three-factor-escape-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세 요소 결합 회피 점수",
+     "@language": "ko"
+    },
+    {
+     "@value": "three-factor escape score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변이가 기능을 유지할 확률, 항체가 닿는 자리일 확률, 결합을 깨뜨릴 확률을 결합해 회피 가능성을 점수화하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/semantic-change-only"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/recall-at-top"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/semantic-change-only",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "의미 변화만 쓰는 점수",
+     "@language": "ko"
+    },
+    {
+     "@value": "semantic-change-only score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서열 표현의 변화량만으로 면역 회피를 짚으려는 접근.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/recall-at-top"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/recall-at-top",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상위 비율 적중률",
+     "@language": "ko"
+    },
+    {
+     "@value": "recall at top k%",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점수 상위 몇 퍼센트 안에 실제 대상이 몇 개 들어왔는지의 비율. 무작위로 고르면 그 비율 자체가 기준선이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
+   },
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:method/prepandemic-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/surveillance-bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감시 자료 편향",
+     "@language": "ko"
+    },
+    {
+     "@value": "surveillance data bias",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서열 제출량이 지역·시기마다 달라, 자료가 적은 곳의 변화는 늦게 보인다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
+   }
+  },
+  {
+   "@id": "lab:method/masked-token-recovery",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가린 자리 복원",
+     "@language": "ko"
+    },
+    {
+     "@value": "masked token recovery",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서열의 한 자리를 가리고 그 자리를 맞히게 하는 과제. 정답이 가려진 글자 자신이므로 사람이 라벨을 달지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:method/self-supervised-plm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/three-factor-escape-score"
+    }
+   ]
+  },
   {
    "@id": "lab:concept/confusion-matrix",
    "@type": [
@@ -20357,35 +21292,6 @@
    ]
   },
   {
-   "@id": "lab:concept/combinatorial-explosion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조합 폭발",
-     "@language": "ko"
-    },
-    {
-     "@value": "combinatorial explosion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리 수와 동시 변이 수가 늘면 가능한 조합이 기하급수로 늘어 전수 실험이 불가능해진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/solar.html#grid"
-   },
-   "lab:raises": [
-    {
-     "@id": "lab:method/unsupervised-clustering"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/thermal-runaway",
    "@type": [
     "skos:Concept",
@@ -33267,87 +34173,6 @@
    ]
   },
   {
-   "@id": "lab:concept/sample-size",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표본 크기",
-     "@language": "ko"
-    },
-    {
-     "@value": "sample size",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체(모집단) 가운데 실제로 관측한 일부. 표본이 작으면 우연한 차이가 크게 보인다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week01_business_data_science.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sample-size"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ab-test"
-    },
-    {
-     "@id": "lab:concept/standard-error"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:metric/power"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/standard-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week01_business_data_science.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sampling-distribution-mean"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/sample-size"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/t-interval"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/data-storytelling",
    "@type": [
     "skos:Concept",
@@ -36797,831 +37622,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/decision-tree"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/base-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기저율",
-     "@language": "ko"
-    },
-    {
-     "@value": "base rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "증거를 보기 전, 모집단에서 그 사건이 일어나는 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bayes-theorem"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/bayes-theorem"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/subgroup-trap"
-    }
-   ]
-  },
-  {
-   "@id": "lab:distribution/t",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "t-distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표본이 작아 흩어짐을 표본으로 어림할 때 쓰는, 정규분포보다 꼬리가 두꺼운 분포. 자유도가 커지면 정규분포에 가까워짐.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/t-chi2-f"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/clinical-phases",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임상시험 단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "clinical trial phases",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전임상·1상·2상·3상·허가 후 4상으로 나뉘어, 단계마다 다른 질문에 답하는 개발 과정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clinical-trial-phases"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/hypothesis-test"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/stage-product"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stage-product",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단계 통과율의 곱",
-     "@language": "ko"
-    },
-    {
-     "@value": "product of stage success rates",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체 성공 확률은 각 단계 통과율을 모두 곱한 값이므로, 가장 낮은 단계가 전체를 좌우한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clinical-trial-phases"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hypothesis-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "통계적 가설검정",
-     "@language": "ko"
-    },
-    {
-     "@value": "statistical hypothesis test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없다는 가정을 세우고, 그 가정 아래에서 관측 결과가 얼마나 드문지를 계산해 가정을 버릴지 정하는 절차.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/null-alternative"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/t-interval"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/p-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/null-hypothesis",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설",
-     "@language": "ko"
-    },
-    {
-     "@value": "null hypothesis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없다는 기본 가정. 검정은 이것을 버릴 증거가 있는지 묻는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/null-alternative"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hypothesis-test"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/p-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/p-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "p값",
-     "@language": "ko"
-    },
-    {
-     "@value": "p-value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "귀무가설이 참이라고 할 때, 관측된 결과만큼 또는 더 극단적인 결과가 나올 확률.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/p-value"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hypothesis-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type1-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제1종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "type I error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 없는데 있다고 판정하는 잘못. 확률은 유의수준 α로 통제한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/type2-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/type2-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제2종 오류",
-     "@language": "ko"
-    },
-    {
-     "@value": "type II error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "차이가 있는데 없다고 판정하는 잘못. 1에서 검정력을 뺀 값이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/power",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검정력",
-     "@language": "ko"
-    },
-    {
-     "@value": "statistical power",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "참 효과가 있을 때 그것을 유의하다고 판정할 확률.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv2a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/statistical-power"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/type2-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/t-interval",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t 분포 신뢰구간",
-     "@language": "ko"
-    },
-    {
-     "@value": "t confidence interval",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모분산을 모르고 표본이 작을 때, 표본표준편차와 t 분포 기준값으로 모평균의 구간을 만드는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confidence-interval"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/multiple-comparisons"
-    }
-   ],
-   "lab:assumes": [
-    {
-     "@id": "lab:assumption/normality"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:distribution/t"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/standard-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/degrees-of-freedom",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자유도",
-     "@language": "ko"
-    },
-    {
-     "@value": "degrees of freedom",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "표본표준편차를 계산할 때 평균을 이미 썼으므로 자유롭게 움직이는 값이 하나 줄어 n−1이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:distribution/t"
-    }
-   ]
-  },
-  {
-   "@id": "lab:assumption/normality",
-   "@type": [
-    "skos:Concept",
-    "lab:Assumption"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규성 가정",
-     "@language": "ko"
-    },
-    {
-     "@value": "normality assumption",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모집단이 정규분포를 따른다는 가정. 작은 표본의 t 구간은 이 가정에 기댄다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:distribution/t"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/ci-misreading",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신뢰구간의 흔한 오독",
-     "@language": "ko"
-    },
-    {
-     "@value": "common CI misinterpretation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "‘이 구간에 모수가 있을 확률 95%’는 틀린 해석이다. 같은 방법을 반복할 때 약 95%가 모수를 포함한다는 뜻이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ci-interpretation"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/t-interval"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/multiple-comparisons",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다중 비교",
-     "@language": "ko"
-    },
-    {
-     "@value": "multiple comparisons",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 자료에 검정을 여러 번 하면 거짓 양성이 쌓여, 한 번용으로 설계한 유의수준이 지켜지지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/multiple-comparisons"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/prepandemic-validation"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/bonferroni"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/bonferroni",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "본페로니 보정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bonferroni correction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "검정 횟수 k로 유의수준을 나눠 기준을 좁히는 가장 단순한 다중 비교 보정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/multiple-comparisons"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/subgroup-trap",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하위집단 함정",
-     "@language": "ko"
-    },
-    {
-     "@value": "subgroup analysis trap",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 하위집단을 들여다본 뒤 가장 좋은 결과만 보고하면 우연한 발견을 결론으로 삼게 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/multiple-comparisons"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/multiple-comparisons"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/unsupervised-clustering",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비지도 군집화",
-     "@language": "ko"
-    },
-    {
-     "@value": "unsupervised clustering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답표 없이 자료 사이의 거리만으로 무리를 묶는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clustering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/self-supervised-plm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/self-supervised-plm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기지도 단백질 언어모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "self-supervised protein language model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "서열의 일부를 가리고 복원하는 과제로 라벨 없이 학습해, 있을 수 있는 서열의 분포를 배우는 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/three-factor-escape-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/prepandemic-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사전 정보 봉인 검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "pre-pandemic held-out validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "특정 시점 이후의 정보를 차단한 상태로 모델을 돌려, 그 이후 실제로 나타난 결과를 얼마나 앞서 지목하는지 채점하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
-   }
-  },
-  {
-   "@id": "lab:method/three-factor-escape-score",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "세 요소 결합 회피 점수",
-     "@language": "ko"
-    },
-    {
-     "@value": "three-factor escape score",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변이가 기능을 유지할 확률, 항체가 닿는 자리일 확률, 결합을 깨뜨릴 확률을 결합해 회피 가능성을 점수화하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/semantic-change-only"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/recall-at-top"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/semantic-change-only",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "의미 변화만 쓰는 점수",
-     "@language": "ko"
-    },
-    {
-     "@value": "semantic-change-only score",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "서열 표현의 변화량만으로 면역 회피를 짚으려는 접근.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/recall-at-top"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/recall-at-top",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상위 비율 적중률",
-     "@language": "ko"
-    },
-    {
-     "@value": "recall at top k%",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점수 상위 몇 퍼센트 안에 실제 대상이 몇 개 들어왔는지의 비율. 무작위로 고르면 그 비율 자체가 기준선이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
-   },
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:method/prepandemic-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/surveillance-bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "감시 자료 편향",
-     "@language": "ko"
-    },
-    {
-     "@value": "surveillance data bias",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "서열 제출량이 지역·시기마다 달라, 자료가 적은 곳의 변화는 늦게 보인다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv5a"
-   }
-  },
-  {
-   "@id": "lab:method/masked-token-recovery",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가린 자리 복원",
-     "@language": "ko"
-    },
-    {
-     "@value": "masked token recovery",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "서열의 한 자리를 가리고 그 자리를 맞히게 하는 과제. 정답이 가려진 글자 자신이므로 사람이 라벨을 달지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv4a"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:method/self-supervised-plm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/three-factor-escape-score"
     }
    ]
   },
