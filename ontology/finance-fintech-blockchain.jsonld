@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/finance-fintech-blockchain.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 금융·핀테크·블록체인",
- "dct:modified": "2026-12-24",
+ "dct:modified": "2026-12-25",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -948,11 +948,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
     }
    ]
   },
@@ -2690,50 +2685,6 @@
    ]
   },
   {
-   "@id": "lab:concept/winner-loser-reversal",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "승자·패자 역전",
-     "@language": "ko"
-    },
-    {
-     "@value": "winner-loser reversal",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 성과가 나빴던 패자 묶음이 이후 승자 묶음보다 높은 성과를 내는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#q1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/heuristics-biases"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/contagion"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/weak-form-efficiency"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/spurious-regression",
    "@type": [
     "skos:Concept",
@@ -3166,6 +3117,35 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/information-efficiency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/winner-loser-reversal",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "승자-패자 수익률 역전",
+     "@language": "ko"
+    },
+    {
+     "@value": "winner-loser reversal",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 성과가 나빴던 포트폴리오가 이후 더 높은 성과를 보이는 현상(De Bondt·Thaler 1985).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#q1"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/efficient-market-hypothesis"
     }
    ]
   },
@@ -3846,7 +3826,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv2"
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv1"
    },
    "lab:topic": [
     {
@@ -3937,82 +3917,6 @@
    ]
   },
   {
-   "@id": "lab:concept/random-walk",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임의보행",
-     "@language": "ko"
-    },
-    {
-     "@value": "random walk",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다음 값 = 지금 값 + 예측할 수 없는 충격. 주가가 이에 가까움.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ar-model"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/winner-loser-reversal"
-    },
-    {
-     "@id": "lab:method/text-mining"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/significance-level",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유의수준",
-     "@language": "ko"
-    },
-    {
-     "@value": "Significance level",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "효과가 없을 때 잘못 '효과 있다'고 말할 위험을 얼마까지 받아들일지 정한 값. 보통 α = 0.05.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/kalman-filter",
    "@type": [
     "skos:Concept",
@@ -4086,38 +3990,14 @@
    ]
   },
   {
-   "@id": "lab:concept/mean-reversion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평소로 돌아가기",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean reversion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간이 지나면 값이 평소 수준 쪽으로 돌아오는 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#lv2"
-   }
-  },
-  {
    "@id": "lab:concept/risk-premium",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "위험 프리미엄",
+     "@value": "위험프리미엄",
      "@language": "ko"
     },
     {
@@ -4126,7 +4006,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "흔들리는 보수를 받아들이게 하려고 더 줘야 하는 금액.",
+    "@value": "E[W] − CE.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -4485,14 +4365,6 @@
      "@id": "lab:concept/stylized-facts"
     }
    ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    },
-    {
-     "@id": "lab:method/lm-test"
-    }
-   ],
    "lab:relatedTo": [
     {
      "@id": "lab:concept/observed-volatility"
@@ -4582,9 +4454,6 @@
      "@id": "lab:concept/volatility-clustering"
     },
     {
-     "@id": "lab:concept/conditional-variance"
-    },
-    {
      "@id": "lab:concept/toyoda-bias"
     }
    ],
@@ -4620,9 +4489,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/kurtosis"
-    },
-    {
-     "@id": "lab:method/value-at-risk"
     }
    ]
   },
@@ -4796,1111 +4662,6 @@
    }
   },
   {
-   "@id": "lab:concept/weak-form-efficiency",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약형 효율성",
-     "@language": "ko"
-    },
-    {
-     "@value": "weak-form efficiency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 주가 정보만으로는 초과이익을 낼 수 없다는 형태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/random-walk"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/information-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정보집합 Iₜ",
-     "@language": "ko"
-    },
-    {
-     "@value": "information set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "t기에 이용할 수 있는 정보의 묶음. 무엇을 넣느냐에 따라 약형·준강형·강형이 나뉜다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/random-walk"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/semi-strong-form",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "준강형 효율성",
-     "@language": "ko"
-    },
-    {
-     "@value": "semi strong form",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 가격뿐 아니라 공개된 모든 정보가 발표 즉시 가격에 반영된다는 형태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/strong-form",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강형 효율성",
-     "@language": "ko"
-    },
-    {
-     "@value": "strong form",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "내부 정보까지 이미 가격에 반영되어 있다는 가장 강한 형태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/market-timing",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "마켓타이밍",
-     "@language": "ko"
-    },
-    {
-     "@value": "market timing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "단기 가격 변동 유형에 근거해 사고팔 시점을 고르는 전략.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/weak-form-efficiency"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/overreaction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과잉반응",
-     "@language": "ko"
-    },
-    {
-     "@value": "overreaction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "투자자가 새 정보에 지나치게 반응해 가격이 내재가치를 넘어섰다가 되돌아오는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/heuristics-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/winner-loser-reversal"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/contagion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전염효과",
-     "@language": "ko"
-    },
-    {
-     "@value": "contagion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 나라 금융시장의 교란이 다른 나라 시장으로 퍼지는 현상. 펀더멘털 전염과 순수 전염으로 나뉜다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-decomposition"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/co-movement",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "동조화",
-     "@language": "ko"
-    },
-    {
-     "@value": "co movement",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "서로 다른 시장(해외·국내, 선물·현물)이 함께 움직이는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/systematic-idiosyncratic"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/contagion"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:term/pearson-correlation"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/diversification"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/pure-contagion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "순수 전염효과",
-     "@language": "ko"
-    },
-    {
-     "@value": "pure contagion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "경제적 연결이 아니라 시장 정서 변화·공황·군중행동으로 퍼지는 전염.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-decomposition"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/contagion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/contrarian",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역발상 투자 (패자 묶음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "contrarian portfolio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 많이 떨어진 종목 묶음을 사는 전략.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#duel"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/momentum"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/next-car"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/sim-stocks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/momentum",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추세 추종 (승자 묶음)",
-     "@language": "ko"
-    },
-    {
-     "@value": "momentum portfolio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 많이 오른 종목 묶음을 사는 전략.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/momentum-adam"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/next-car"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/next-car",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검정 기간 누적 초과수익",
-     "@language": "ko"
-    },
-    {
-     "@value": "cumulative abnormal return",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "묶음을 만든 뒤 다음 기간 동안 시장 평균 대비 누적 수익.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#duel"
-   }
-  },
-  {
-   "@id": "lab:dataset/sim-stocks",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모의 종목 50개 (설명용)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simulated stocks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가치는 임의보행, 가격은 과잉반응 성분을 더한 가짜 월별 주가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv3"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/winner-loser-reversal"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/value-at-risk",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VaR (위험가치)",
-     "@language": "ko"
-    },
-    {
-     "@value": "value at risk",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정한 확률(예: 95%)로 하루 손실이 이 금액을 넘지 않는다는 한도. 정규분포에서는 1.645σ.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/risk-measurement"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/constant-variance"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/var-exceedance"
-    },
-    {
-     "@id": "lab:method/var-backtest"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/confidence-level",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신뢰수준",
-     "@language": "ko"
-    },
-    {
-     "@value": "confidence level",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "VaR에서 '이 확률로는 손실이 한도를 넘지 않는다'의 확률. 95%, 99%를 흔히 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/value-at-risk"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sqrt-time",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제곱근 시간 규칙",
-     "@language": "ko"
-    },
-    {
-     "@value": "sqrt time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "하루 수익률이 서로 독립이면 Δt일 표준편차는 하루 표준편차 × √Δt.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/value-at-risk"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/constant-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상수 분산 (전체 표본)",
-     "@language": "ko"
-    },
-    {
-     "@value": "constant variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "긴 기간 전체로 분산 하나를 계산해 모든 날에 똑같이 쓰는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/simple-moving-average"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/forecast-rmse"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/historical-volatility",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역사적 변동성 모형",
-     "@language": "ko"
-    },
-    {
-     "@value": "historical volatility",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 수익률로 변동성 예측치를 구하는 모형. 이동평균·지수가중·자기회귀 변동성 등이 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-models"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/forecast-rmse"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/simple-moving-average",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단순이동평균 (SMA)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simple moving average",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 m일 수익률 제곱을 똑같은 무게(1/m)로 평균해 분산을 어림한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/trend-seasonality"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/ewma"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/historical-volatility"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ewma",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지수가중이동평균 (EWMA)",
-     "@language": "ko"
-    },
-    {
-     "@value": "ewma",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 날에 더 큰 무게를 주고, 오래된 날의 무게는 λ배씩 줄여 가며 분산을 어림한다. RiskMetrics가 λ=0.94를 썼다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-models"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/riskmetrics"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/historical-volatility"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/constant-variance"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/forecast-rmse"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/simulated-market"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/igarch"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/lambda",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "λ (람다)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lambda",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "EWMA에서 어제까지의 어림값을 얼마나 남길지 정하는 값. 0.94면 하루마다 무게가 6%씩 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ewma"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/riskmetrics",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "리스크메트릭스 (RiskMetrics)",
-     "@language": "ko"
-    },
-    {
-     "@value": "riskmetrics",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "J.P. Morgan이 쓰던 위험관리 방식. 어제 추정치와 어제 수익률로 오늘 분산을 갱신하는 EWMA의 일종.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/risk-measurement"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/ewma"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/var-exceedance",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VaR 초과율",
-     "@language": "ko"
-    },
-    {
-     "@value": "VaR exceedance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "손실이 VaR 한도를 넘은 날의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:metric/forecast-rmse",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "변동성 예측 오차 (RMSE)",
-     "@language": "ko"
-    },
-    {
-     "@value": "forecast RMSE",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측 σ와 모의 시장의 진짜 σ 차이의 제곱평균제곱근.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#duel"
-   }
-  },
-  {
-   "@id": "lab:concept/conditional-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조건부 분산 hₜ",
-     "@language": "ko"
-    },
-    {
-     "@value": "conditional variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어제(t−1)까지의 정보가 주어졌을 때 오늘 수익률의 분산. 날마다 바뀐다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-models"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/garch-m"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/unconditional-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "무조건부 분산",
-     "@language": "ko"
-    },
-    {
-     "@value": "unconditional variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보를 하나도 쓰지 않은 전체 평균 분산. 모든 날에 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/conditional-variance"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/mean-reversion"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ljung-box-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Ljung-Box Q 검정",
-     "@language": "ko"
-    },
-    {
-     "@value": "ljung box test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 시차의 자기상관을 한꺼번에 묶어 '모두 0인가'를 검정한다. Q가 카이제곱 임계값보다 크면 독립이라는 가설을 버린다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lm-test"
-    },
-    {
-     "@id": "lab:concept/nonlinear-dependence"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/thesis-q"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/misclass"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/null-hypothesis",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설",
-     "@language": "ko"
-    },
-    {
-     "@value": "null hypothesis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "'차이·관계가 없다'는 기본 가정. 데이터가 이것과 너무 안 맞으면 기각한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lm-test",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "라그랑주 승수(LM) 검정",
-     "@language": "ko"
-    },
-    {
-     "@value": "lm test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "잔차 제곱을 그 시차들에 회귀해 모든 계수가 0인지 검정한다. T·R²가 χ²(q)를 따른다. Engle(1982).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/maximum-likelihood"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/r-squared",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정계수 R²",
-     "@language": "ko"
-    },
-    {
-     "@value": "r squared",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "회귀식이 종속변수의 출렁임을 얼마나 설명하는지(0~1).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lm-test"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/maximum-likelihood",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최우추정 (ML)",
-     "@language": "ko"
-    },
-    {
-     "@value": "maximum likelihood",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관측된 자료가 나올 확률(우도)을 가장 크게 만드는 모수를 고르는 추정법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/maximum-likelihood"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/moment-estimator"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/abs-error"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/simulated-arch"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/garch"
-    },
-    {
-     "@id": "lab:method/garch-m"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/log-likelihood",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로그우도",
-     "@language": "ko"
-    },
-    {
-     "@value": "log likelihood",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "우도에 로그를 씌운 값. 곱이 합으로 바뀌어 계산이 쉽다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/maximum-likelihood"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/arch",
    "@type": [
     "skos:Concept",
@@ -5921,16 +4682,11 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv4"
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#lv1"
    },
    "lab:topic": [
     {
      "@id": "lab:topic/volatility-models"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:method/maximum-likelihood"
     }
    ],
    "lab:prerequisiteOf": [
@@ -5938,83 +4694,6 @@
      "@id": "lab:method/garch"
     }
    ]
-  },
-  {
-   "@id": "lab:method/moment-estimator",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "적률 추정 (u² 자기상관)",
-     "@language": "ko"
-    },
-    {
-     "@value": "moment estimator",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "ARCH(1)에서 u²의 1시차 자기상관이 α₁과 같다는 성질로 α₁을 어림하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#duel"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/abs-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/abs-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "α₁ 추정 오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "추정한 α₁과 모의 시장의 진짜 α₁의 차이(절대값)의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#duel"
-   }
-  },
-  {
-   "@id": "lab:dataset/simulated-arch",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모의 ARCH(1) 표본 (설명용)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simulated ARCH(1)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "진짜 α₀, α₁을 알고 만든 가짜 수익률.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv4"
-   }
   },
   {
    "@id": "lab:method/garch",
@@ -6111,6 +4790,30 @@
    ]
   },
   {
+   "@id": "lab:concept/mean-reversion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean reversion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분산이 충격 뒤 장기 평균 수준으로 돌아가려는 성질. GARCH의 ω가 그 닻이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#lv2"
+   }
+  },
+  {
    "@id": "lab:term/omega",
    "@type": [
     "skos:Concept",
@@ -6136,6 +4839,35 @@
    "lab:partOf": [
     {
      "@id": "lab:method/garch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/unconditional-variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "무조건부 분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "unconditional variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보를 하나도 쓰지 않은 전체 평균 분산. 모든 날에 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/mean-reversion"
     }
    ]
   },
@@ -6206,6 +4938,121 @@
      "@id": "lab:dataset/t51"
     }
    ]
+  },
+  {
+   "@id": "lab:method/maximum-likelihood",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최우추정 (ML)",
+     "@language": "ko"
+    },
+    {
+     "@value": "maximum likelihood",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관측된 자료가 나올 확률(우도)을 가장 크게 만드는 모수를 고르는 추정법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/maximum-likelihood"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/garch"
+    },
+    {
+     "@id": "lab:method/garch-m"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ewma",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지수가중이동평균 (EWMA)",
+     "@language": "ko"
+    },
+    {
+     "@value": "ewma",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 날에 더 큰 무게를 주고, 오래된 날의 무게는 λ배씩 줄여 가며 분산을 어림한다. RiskMetrics가 λ=0.94를 썼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/volatility-models"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/igarch"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/forecast-rmse"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/riskmetrics"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/simulated-market"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/historical-volatility"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/forecast-rmse",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "변동성 예측 오차 (RMSE)",
+     "@language": "ko"
+    },
+    {
+     "@value": "forecast RMSE",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측 σ와 진짜 σ의 차이의 제곱평균제곱근.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#duel"
+   }
   },
   {
    "@id": "lab:concept/financial-leverage",
@@ -7003,6 +5850,69 @@
    }
   },
   {
+   "@id": "lab:method/value-at-risk",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VaR (위험가치)",
+     "@language": "ko"
+    },
+    {
+     "@value": "value at risk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정한 확률(예: 95%)로 하루 손실이 이 금액을 넘지 않는다는 한도. 정규분포에서는 1.645σ.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/risk-measurement"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:method/var-backtest"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/riskmetrics",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "리스크메트릭스 (RiskMetrics)",
+     "@language": "ko"
+    },
+    {
+     "@value": "riskmetrics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "J.P. Morgan이 쓰던 위험관리 방식. 어제 추정치와 어제 수익률로 오늘 분산을 갱신하는 EWMA의 일종.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/risk-measurement"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/volatility-decomposition",
    "@type": [
     "skos:Concept",
@@ -7176,6 +6086,40 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-1_literature-map.html#lv3"
    }
+  },
+  {
+   "@id": "lab:method/historical-volatility",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역사적 변동성 모형",
+     "@language": "ko"
+    },
+    {
+     "@value": "historical volatility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 수익률로 변동성 예측치를 구하는 모형. 이동평균·지수가중·자기회귀 변동성 등이 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-1_literature-map.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/volatility-models"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/forecast-rmse"
+    }
+   ]
   },
   {
    "@id": "lab:concept/variance-premium",
@@ -8228,6 +7172,45 @@
    }
   },
   {
+   "@id": "lab:method/ljung-box-test",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Ljung-Box Q 검정",
+     "@language": "ko"
+    },
+    {
+     "@value": "ljung box test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 시차의 자기상관을 한꺼번에 묶어 '모두 0인가'를 검정한다. Q가 카이제곱 임계값보다 크면 독립이라는 가설을 버린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/nonlinear-dependence"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/thesis-q"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/misclass"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/nonlinear-dependence",
    "@type": [
     "skos:Concept",
@@ -8253,6 +7236,45 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/volatility-clustering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/co-movement",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "동조화",
+     "@language": "ko"
+    },
+    {
+     "@value": "co movement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서로 다른 시장(해외·국내, 선물·현물)이 함께 움직이는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/systematic-idiosyncratic"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:term/pearson-correlation"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/diversification"
     }
    ]
   },
@@ -8423,6 +7445,40 @@
    "lab:topic": [
     {
      "@id": "lab:topic/stock-market"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/conditional-variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조건부 분산 hₜ",
+     "@language": "ko"
+    },
+    {
+     "@value": "conditional variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어제(t−1)까지의 정보가 주어졌을 때 오늘 수익률의 분산. 날마다 바뀐다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch3/3-1_garch-m-risk-premium.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/volatility-models"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/garch-m"
     }
    ]
   },
@@ -11095,21 +10151,6 @@
      "@id": "lab:topic/blockchain-consensus"
     }
    ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/block-linking"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/one-tx-per-block"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/storage-bytes"
-    }
-   ],
    "lab:relatedTo": [
     {
      "@id": "lab:concept/hash-function"
@@ -13176,151 +12217,6 @@
    ]
   },
   {
-   "@id": "lab:method/block-linking",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "블록 잇기 (이전 블록 정보 담기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "linking blocks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "각 블록이 이전 블록의 정보를 담아 순서를 만들고, 앞 블록이 바뀌면 뒤가 어긋나게 하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/blockchain"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/storage-bytes",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "총 저장량 (바이트)",
-     "@language": "ko"
-    },
-    {
-     "@value": "total storage bytes",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "머리글과 거래를 합친 기록의 크기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#duel"
-   }
-  },
-  {
-   "@id": "lab:method/one-tx-per-block",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거래마다 블록 하나",
-     "@language": "ko"
-    },
-    {
-     "@value": "one transaction per block",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거래를 묶지 않고 한 건마다 블록을 만드는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#duel"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/storage-bytes"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/block-header",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "블록 헤더",
-     "@language": "ko"
-    },
-    {
-     "@value": "block header",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "블록의 요약 정보(이전 블록 해시, 시각, 논스 등). 비트코인 백서 기준 거래 없이 약 80바이트.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/blockchain-consensus"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/block"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/timestamp",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "타임스탬프",
-     "@language": "ko"
-    },
-    {
-     "@value": "timestamp",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터가 그 시각에 존재했음을 보이는 기록. 백서는 각 타임스탬프가 이전 타임스탬프를 해시에 포함해 사슬을 이룬다고 설명한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#lv2"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/block-linking"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/determinism",
    "@type": [
     "skos:Concept",
@@ -15012,92 +13908,6 @@
    ]
   },
   {
-   "@id": "lab:method/rnn",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RNN",
-     "@language": "ko"
-    },
-    {
-     "@value": "recurrent neural network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lstm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSTM",
-     "@language": "ko"
-    },
-    {
-     "@value": "long short-term memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:specialCaseOf": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/accuracy-ratio"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/residual",
    "@type": [
     "skos:Concept",
@@ -15820,40 +14630,6 @@
    ]
   },
   {
-   "@id": "lab:concept/activation-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성화 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Activation function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/sigmoid",
    "@type": [
     "skos:Concept",
@@ -15888,6 +14664,53 @@
    ]
   },
   {
+   "@id": "lab:method/lstm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LSTM",
+     "@language": "ko"
+    },
+    {
+     "@value": "long short-term memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/accuracy-ratio"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/regularization",
    "@type": [
     "skos:Concept",
@@ -15918,6 +14741,45 @@
    "lab:partOf": [
     {
      "@id": "lab:method/model-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RNN",
+     "@language": "ko"
+    },
+    {
+     "@value": "recurrent neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -17828,35 +16690,6 @@
    ]
   },
   {
-   "@id": "lab:concept/kernel",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "커널(선형·RBF)과 gamma",
-     "@language": "ko"
-    },
-    {
-     "@value": "kernels and gamma",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터를 높은 차원으로 옮긴 것처럼 계산해 곡선 경계를 만드는 함수. 선형, RBF 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/svm"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/threshold",
    "@type": [
     "skos:Concept",
@@ -18138,12 +16971,7 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/data-driven-fintech-service"
-    }
-   ]
+   }
   },
   {
    "@id": "lab:metric/gini-impurity",
@@ -18374,6 +17202,40 @@
    "lab:partOf": [
     {
      "@id": "lab:metric/regression-metrics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/activation-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -19519,11 +18381,6 @@
     {
      "@id": "lab:concept/test-set"
     }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    }
    ]
   },
   {
@@ -20029,6 +18886,35 @@
    ]
   },
   {
+   "@id": "lab:concept/kernel",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "커널",
+     "@language": "ko"
+    },
+    {
+     "@value": "kernel",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터를 고차원으로 옮긴 효과를 내어 곡선 경계를 만드는 함수(RBF 등).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/svm"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/class-weight",
    "@type": [
     "skos:Concept",
@@ -20219,12 +19105,7 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ]
+   }
   },
   {
    "@id": "lab:term/reshape",
@@ -20350,11 +19231,6 @@
     {
      "@id": "lab:topic/feature-engineering"
     }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
    ]
   },
   {
@@ -20472,11 +19348,6 @@
      "@id": "lab:topic/arima"
     }
    ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/central-tendency-skewness"
-    }
-   ],
    "lab:partOf": [
     {
      "@id": "lab:method/arima"
@@ -20546,6 +19417,45 @@
     },
     {
      "@id": "lab:concept/normalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/random-walk",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임의보행",
+     "@language": "ko"
+    },
+    {
+     "@value": "random walk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다음 값 = 지금 값 + 예측할 수 없는 충격. 주가가 이에 가까움.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/efficient-market-hypothesis"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ar-model"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/text-mining"
     }
    ]
   },
@@ -20787,12 +19697,7 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/13_robo_advisor.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/cia-triad"
-    }
-   ]
+   }
   },
   {
    "@id": "lab:term/thin-filer",
@@ -22210,40 +21115,6 @@
    ]
   },
   {
-   "@id": "lab:concept/data-augmentation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "데이터 증강",
-     "@language": "ko"
-    },
-    {
-     "@value": "Data augmentation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원본을 조금씩 바꿔 시료를 늘리는 것. 늘린 시료는 원본과 닮았다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/index.html#assign"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-augmentation"
-    }
-   ],
-   "lab:raises": [
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/loss",
    "@type": [
     "skos:Concept",
@@ -22293,7 +21164,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/3_problems_fixes.html#fix2"
    },
    "lab:topic": [
     {
@@ -22340,56 +21211,6 @@
    "lab:builtOn": [
     {
      "@id": "lab:method/decision-tree"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/expectations",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expectations",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/expectations"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/groups",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "군",
-     "@language": "ko"
-    },
-    {
-     "@value": "Groups",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#foldvar"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/groups"
     }
    ]
   },
@@ -22543,7 +21364,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/3_problems_fixes.html#fix2"
    },
    "lab:topic": [
     {
@@ -22852,31 +21673,6 @@
    ]
   },
   {
-   "@id": "lab:concept/cost-curves",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용곡선",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cost curves",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/4_margin_lab.html#practice"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cost-curves"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/baseline-mean-prediction",
    "@type": [
     "skos:Concept",
@@ -23161,6 +21957,40 @@
    ]
   },
   {
+   "@id": "lab:concept/data-augmentation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 증강",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data augmentation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원본을 조금씩 바꿔 시료를 늘리는 것. 늘린 시료는 원본과 닮았다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#task"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-augmentation"
+    }
+   ],
+   "lab:raises": [
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/accuracy-paradox",
    "@type": [
     "skos:Concept",
@@ -23398,11 +22228,6 @@
     {
      "@id": "lab:concept/kernel"
     }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/generalization"
-    }
    ]
   },
   {
@@ -23522,6 +22347,31 @@
    ]
   },
   {
+   "@id": "lab:concept/cost-curves",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용곡선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost curves",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/answers.html#a4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cost-curves"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/sentiment-analysis",
    "@type": [
     "skos:Concept",
@@ -23616,16 +22466,16 @@
    ],
    "skos:prefLabel": [
     {
-     "@value": "반복",
+     "@value": "반복 단계",
      "@language": "ko"
     },
     {
-     "@value": "frame repeat",
+     "@value": "hold",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "앞 장면을 한 번 더 보여 준다.",
+    "@value": "그림 한 장은 25단계 반복으로 만들어지며, 한 단계에 약 1.03초가 걸린다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -23644,35 +22494,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/excess-return"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값들이 평균에서 보통 얼마나 떨어져 있는지 나타내는 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
     }
    ]
   },
@@ -23757,6 +22578,59 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r4"
    }
+  },
+  {
+   "@id": "lab:term/significance-level",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유의수준",
+     "@language": "ko"
+    },
+    {
+     "@value": "Significance level",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "효과가 없을 때 잘못 '효과 있다'고 말할 위험을 얼마까지 받아들일지 정한 값. 보통 α = 0.05.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r2"
+   }
+  },
+  {
+   "@id": "lab:term/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "Standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값들이 평균에서 평균적으로 떨어진 정도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    }
+   ]
   },
   {
    "@id": "lab:concept/virtual-currency",
@@ -24516,6 +23390,30 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#lab"
+   }
+  },
+  {
+   "@id": "lab:term/confidence-level",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신뢰수준",
+     "@language": "ko"
+    },
+    {
+     "@value": "confidence level",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "VaR에서 “이 확률만큼은 손실이 경계 안에 있다”는 비율. 95%면 20일 중 19일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
    }
   },
   {

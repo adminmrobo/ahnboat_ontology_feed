@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/deep-learning-neuroscience.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 딥러닝·뇌과학",
- "dct:modified": "2026-12-24",
+ "dct:modified": "2026-12-25",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -211,11 +211,6 @@
      "@id": "lab:concept/artificial-neural-network"
     }
    ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/gradient"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/adam"
@@ -225,6 +220,11 @@
     },
     {
      "@id": "lab:method/cnn"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/gradient"
     }
    ]
   },
@@ -257,9 +257,6 @@
     }
    ],
    "lab:partOf": [
-    {
-     "@id": "lab:concept/single-neuron"
-    },
     {
      "@id": "lab:method/perceptron"
     },
@@ -1092,157 +1089,6 @@
    ]
   },
   {
-   "@id": "lab:method/rnn",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RNN",
-     "@language": "ko"
-    },
-    {
-     "@value": "recurrent neural network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#weeks"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm-gru"
-    },
-    {
-     "@id": "lab:method/lstm"
-    },
-    {
-     "@id": "lab:method/gru"
-    },
-    {
-     "@id": "lab:concept/attention"
-    },
-    {
-     "@id": "lab:method/transformer"
-    },
-    {
-     "@id": "lab:concept/embedding"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/hidden-state"
-    },
-    {
-     "@id": "lab:concept/shared-weights-time"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    },
-    {
-     "@id": "lab:concept/deep-learning"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/vanishing-gradient"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a2"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lstm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSTM",
-     "@language": "ko"
-    },
-    {
-     "@value": "long short-term memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#weeks"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/gru"
-    }
-   ],
-   "lab:specialCaseOf": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/cell-state"
-    },
-    {
-     "@id": "lab:concept/gate"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a2"
-    },
-    {
-     "@id": "lab:concept/recurrent-networks"
-    },
-    {
-     "@id": "lab:concept/artificial-neural-network"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/self-attention",
    "@type": [
     "skos:Concept",
@@ -1410,9 +1256,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/deepfake-crime"
-    },
-    {
-     "@id": "lab:topic/gan"
     }
    ]
   },
@@ -1544,11 +1387,6 @@
      "@id": "lab:concept/embedding"
     }
    ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/context-window"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/language-model"
@@ -1668,7 +1506,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s5"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w02_mlp_backprop.html#s1"
    },
    "lab:topic": [
     {
@@ -1683,43 +1521,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/cross-entropy-loss"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/time-series",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시계열",
-     "@language": "ko"
-    },
-    {
-     "@value": "time series",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 순서대로 쌓인 측정값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#hero"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/time-series"
-    },
-    {
-     "@id": "lab:topic/trend-seasonality"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/lookback"
     }
    ]
   },
@@ -1755,59 +1556,6 @@
     },
     {
      "@id": "lab:topic/process-design"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/energy-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weighted-sum",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weighted sum",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력마다 가중치를 곱해 더한 값. z = w·x + b.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/linear-algebra"
-    },
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/perceptron"
-    },
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/linear-collapse"
-    },
-    {
-     "@id": "lab:method/activation-function"
     }
    ]
   },
@@ -1935,7 +1683,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s4"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w04_gradient_descent.html#plain"
    },
    "lab:topic": [
     {
@@ -1952,10 +1700,10 @@
    ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/activation-function"
+     "@id": "lab:method/cnn"
     },
     {
-     "@id": "lab:method/cnn"
+     "@id": "lab:concept/activation-function"
     },
     {
      "@id": "lab:concept/cnn-vision-pipeline"
@@ -1963,21 +1711,16 @@
    ],
    "lab:contrastsWith": [
     {
-     "@id": "lab:method/gelu"
-    },
-    {
-     "@id": "lab:method/leaky-relu"
-    },
-    {
      "@id": "lab:method/silu"
     },
     {
      "@id": "lab:method/sigmoid"
-    }
-   ],
-   "lab:evaluatedOn": [
+    },
     {
-     "@id": "lab:dataset/spiral"
+     "@id": "lab:method/gelu"
+    },
+    {
+     "@id": "lab:method/leaky-relu"
     }
    ]
   },
@@ -2395,14 +2138,41 @@
      "@id": "lab:topic/normalization-layers"
     }
    ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/confusion-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/hidden-unit",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "은닉 뉴런",
+     "@language": "ko"
+    },
+    {
+     "@value": "hidden unit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "은닉층의 한 칸. 입력의 가중합에 비선형 함수를 씌운 값 하나를 낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w02_mlp_backprop.html#s2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:term/hidden-layer"
+    },
+    {
+     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -2458,38 +2228,6 @@
    ]
   },
   {
-   "@id": "lab:term/hidden-unit",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "은닉 뉴런",
-     "@language": "ko"
-    },
-    {
-     "@value": "hidden unit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "은닉층의 한 칸. 입력의 가중합에 비선형 함수를 씌운 값 하나를 낸다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w02_mlp_backprop.html#s2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:term/hidden-layer"
-    },
-    {
-     "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/activation-function",
    "@type": [
     "skos:Concept",
@@ -2510,7 +2248,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s4"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w04_gradient_descent.html#s5"
    },
    "lab:topic": [
     {
@@ -2561,25 +2299,10 @@
    ],
    "lab:partOf": [
     {
-     "@id": "lab:method/gradient-descent"
+     "@id": "lab:method/mlp"
     },
     {
-     "@id": "lab:method/mlp"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/seed-variance"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/gd"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/steps-to-95"
+     "@id": "lab:method/gradient-descent"
     }
    ]
   },
@@ -2766,125 +2489,70 @@
    ]
   },
   {
-   "@id": "lab:concept/embedding",
+   "@id": "lab:method/lstm",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "임베딩",
+     "@value": "LSTM",
      "@language": "ko"
     },
     {
-     "@value": "embedding",
+     "@value": "long short-term memory",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
+    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w12_pytorch_text_seq2seq.html#s4"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#weeks"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
+     "@id": "lab:topic/lstm-gru"
     }
    ],
-   "lab:prerequisiteOf": [
+   "lab:contrastsWith": [
     {
-     "@id": "lab:concept/softmax"
+     "@id": "lab:method/gru"
+    }
+   ],
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/cell-state"
     },
     {
-     "@id": "lab:concept/attention"
+     "@id": "lab:concept/gate"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
     }
    ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/positional-encoding",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "위치 정보",
-     "@language": "ko"
-    },
-    {
-     "@value": "Positional encoding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한꺼번에 보느라 잃는 순서 정보를 숫자로 더해 주는 장치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w13_transformer.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/positional-encoding"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/transformer"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "벡터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/answers_final.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vector-spaces"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/dot-product"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/matrix"
+     "@id": "lab:concept/artificial-neuron"
     }
    ],
    "lab:broader": [
     {
-     "@id": "lab:concept/tensor"
+     "@id": "lab:concept/atlas-a2"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    },
+    {
+     "@id": "lab:concept/artificial-neural-network"
     }
    ]
   },
@@ -2952,6 +2620,86 @@
    ]
   },
   {
+   "@id": "lab:method/rnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RNN",
+     "@language": "ko"
+    },
+    {
+     "@value": "recurrent neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#weeks"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm-gru"
+    },
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:method/gru"
+    },
+    {
+     "@id": "lab:concept/attention"
+    },
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/hidden-state"
+    },
+    {
+     "@id": "lab:concept/shared-weights-time"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/vanishing-gradient"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/transformer"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a2"
+    },
+    {
+     "@id": "lab:concept/recurrent-networks"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/gru",
    "@type": [
     "skos:Concept",
@@ -2972,7 +2720,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#hero"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w12_pytorch_text_seq2seq.html#s4"
    },
    "lab:topic": [
     {
@@ -2984,17 +2732,17 @@
      "@id": "lab:method/rnn"
     }
    ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
    "lab:uses": [
     {
      "@id": "lab:concept/update-gate"
     },
     {
      "@id": "lab:concept/reset-gate"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/lstm"
     }
    ],
    "lab:evaluatedBy": [
@@ -3032,7 +2780,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s4"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w04_gradient_descent.html#s5"
    },
    "lab:topic": [
     {
@@ -3180,6 +2928,50 @@
    ]
   },
   {
+   "@id": "lab:concept/vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 한 줄. 데이터 한 행, 가중치, 임베딩",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/answers_final.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vector-spaces"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/dot-product"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/matrix"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/tensor"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/encoder",
    "@type": [
     "skos:Concept",
@@ -3219,73 +3011,36 @@
    ]
   },
   {
-   "@id": "lab:metric/validation-loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검증 손실",
-     "@language": "ko"
-    },
-    {
-     "@value": "Validation loss",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않은 글로 잰 손실. 학습 손실과 함께 내려가면 외우지 않고 배우는 중.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/answers.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/rule-based",
+   "@id": "lab:concept/positional-encoding",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "규칙 기반",
+     "@value": "위치 정보",
      "@language": "ko"
     },
     {
-     "@value": "Rule-based system",
+     "@value": "Positional encoding",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
+    "@value": "한꺼번에 보느라 잃는 순서 정보를 숫자로 더해 주는 장치.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s2"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w13_transformer.html#s2"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/rule-vs-learning"
+     "@id": "lab:topic/positional-encoding"
     }
    ],
-   "lab:contrastsWith": [
+   "lab:partOf": [
     {
-     "@id": "lab:concept/learning-based"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/machine-learning"
+     "@id": "lab:method/transformer"
     }
    ]
   },
@@ -3325,6 +3080,51 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/feature-hierarchy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w12_pytorch_text_seq2seq.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/softmax"
+    },
+    {
+     "@id": "lab:concept/attention"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -3432,45 +3232,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w10_autoencoder_gan.html#s2"
    }
-  },
-  {
-   "@id": "lab:concept/step-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "계단 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "step function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값이 뚝뚝 끊겨 바뀌는 함수. 디딤판에서 기울기 0.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/perceptron"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/sigmoid"
-    }
-   ]
   },
   {
    "@id": "lab:concept/mc-noise",
@@ -3615,69 +3376,11 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w14_gpt_chatgpt.html#s6"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w15_final_boss.html#exam-quiz"
    },
    "lab:topic": [
     {
      "@id": "lab:topic/rag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/model-as-engine",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "엔진 (모델)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Model as engine",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w14_gpt_chatgpt.html#mission"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/google-colab",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Colab",
-     "@language": "ko"
-    },
-    {
-     "@value": "google colab",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#how"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
     }
    ]
   },
@@ -3702,7 +3405,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s2"
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w02_mlp_backprop.html#s4"
    },
    "lab:topic": [
     {
@@ -3746,34 +3449,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/cnn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compensation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상",
-     "@language": "ko"
-    },
-    {
-     "@value": "Compensation",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w14_gpt_chatgpt.html#hero"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/compensation"
-    },
-    {
-     "@id": "lab:topic/reward"
     }
    ]
   },
@@ -4038,6 +3713,64 @@
    ]
   },
   {
+   "@id": "lab:term/google-colab",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Colab",
+     "@language": "ko"
+    },
+    {
+     "@value": "google colab",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/index.html#how"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/minibatch",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "미니배치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Minibatch",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 걸음에 쓰는 샘플 묶음. 훈련 데이터를 처음부터 끝까지 한 번 다 돌면 1에포크다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w04_gradient_descent.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sgd-minibatch"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/epoch",
    "@type": [
     "skos:Concept",
@@ -4077,98 +3810,6 @@
    ]
   },
   {
-   "@id": "lab:method/s10-01",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SPLIT",
-     "@language": "ko"
-    },
-    {
-     "@value": "SPLIT",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구분기호로 문자열을 여러 셀에 나눠요.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-cleaning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gelu",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "GELU",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gaussian error linear unit",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "z × 통과 비율(정규분포 누적). 최저 약 −0.17.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/silu"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/minibatch",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "미니배치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Minibatch",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 걸음에 쓰는 샘플 묶음. 훈련 데이터를 처음부터 끝까지 한 번 다 돌면 1에포크다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w04_gradient_descent.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sgd-minibatch"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/batch-size",
    "@type": [
     "skos:Concept",
@@ -4199,6 +3840,38 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/epoch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/validation-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 손실",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation loss",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않은 글로 잰 손실. 학습 손실과 함께 내려가면 외우지 않고 배우는 중.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/answers.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    },
+    {
+     "@id": "lab:topic/generalization"
     }
    ]
   },
@@ -4299,40 +3972,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/pooling"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/silu",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "SiLU",
-     "@language": "ko"
-    },
-    {
-     "@value": "SiLU",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "z·σ(z). 음수 쪽을 부드럽게 0 근처로 보내는 활성화 함수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w01_why_deep_learning.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/activation-function"
     }
    ]
   },
@@ -4517,109 +4156,6 @@
    ]
   },
   {
-   "@id": "lab:concept/rnn",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "순환 신경망",
-     "@language": "ko"
-    },
-    {
-     "@value": "Recurrent neural network",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/trend-seasonality",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "추세·계절",
-     "@language": "ko"
-    },
-    {
-     "@value": "Trend and seasonality",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/trend-seasonality"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/toy-memory-box",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억 상자 (장난감 RNN)",
-     "@language": "ko"
-    },
-    {
-     "@value": "toy decaying memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "단계마다 기억에 λ를 곱하고 지금 기호를 더하는 장난감 모형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#s6"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모장(문맥)",
-     "@language": "ko"
-    },
-    {
-     "@value": "context",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w11_rnn_lstm_gru.html#story"
-   }
-  },
-  {
    "@id": "lab:concept/attention",
    "@type": [
     "skos:Concept",
@@ -4650,48 +4186,14 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/gpt"
-    },
+    }
+   ],
+   "lab:partOf": [
     {
      "@id": "lab:method/transformer"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/reward-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보상모델",
-     "@language": "ko"
     },
     {
-     "@value": "Reward model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 답 중 사람이 무엇을 더 좋아할지 점수로 예측하는 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_class_lab/w14_gpt_chatgpt.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rlhf"
+     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -4939,17 +4441,6 @@
      "@id": "lab:method/data-augmentation"
     }
    ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
-    },
-    {
-     "@id": "lab:metric/train-accuracy"
-    },
-    {
-     "@id": "lab:metric/validation-accuracy"
-    }
-   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/underfitting"
@@ -4969,6 +4460,17 @@
    "lab:raises": [
     {
      "@id": "lab:concept/double-descent"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/train-accuracy"
+    },
+    {
+     "@id": "lab:metric/validation-accuracy"
     }
    ]
   },
@@ -5355,6 +4857,54 @@
    ]
   },
   {
+   "@id": "lab:concept/weighted-sum",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weighted sum",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력마다 가중치를 곱해 더한 값. z = w·x + b.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/01_fnn.html#math"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-algebra"
+    },
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/perceptron"
+    },
+    {
+     "@id": "lab:concept/artificial-neuron"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/linear-collapse"
+    },
+    {
+     "@id": "lab:method/activation-function"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/weight-sharing",
    "@type": [
     "skos:Concept",
@@ -5388,11 +4938,6 @@
     },
     {
      "@id": "lab:concept/convolution-filter"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/parameter-count"
     }
    ]
   },
@@ -5509,35 +5054,6 @@
    ]
   },
   {
-   "@id": "lab:concept/activation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성화 함수(시그모이드·ReLU)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Activation functions",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신경망에 쓰는 비선형 함수. 시그모이드 치역 0~1",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/01_fnn.html#math"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/fnn",
    "@type": [
     "skos:Concept",
@@ -5579,6 +5095,35 @@
     },
     {
      "@id": "lab:method/rnn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/activation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합을 구부려 비선형성을 더하는 함수. ReLU, 시그모이드, tanh 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_model_design_lab_01/01_fnn.html#math"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
     }
    ]
   },
@@ -5848,11 +5393,6 @@
     },
     {
      "@id": "lab:concept/pretraining"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/autoencoder"
     }
    ],
    "lab:broader": [
@@ -6225,11 +5765,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/what_is_tensor/W01_word_embedding.html#lv4"
    },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ],
    "lab:broader": [
     {
      "@id": "lab:method/learned-embedding"
@@ -6357,40 +5892,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/analogy-accuracy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/activation-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성화 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Activation function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/what_is_tensor/index.html#list"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -6616,6 +6117,40 @@
    ]
   },
   {
+   "@id": "lab:concept/activation-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/what_is_tensor/index.html#list"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/dot-product",
    "@type": [
     "skos:Concept",
@@ -6649,14 +6184,14 @@
      "@id": "lab:topic/vectors-geometry"
     }
    ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cosine-similarity"
-    }
-   ],
    "lab:motivates": [
     {
      "@id": "lab:concept/matmul"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/cosine-similarity"
     }
    ]
   },
@@ -9737,31 +9272,36 @@
    ]
   },
   {
-   "@id": "lab:method/leaky-relu",
+   "@id": "lab:method/silu",
    "@type": [
     "skos:Concept",
     "lab:Method"
    ],
    "skos:prefLabel": [
     {
-     "@value": "Leaky ReLU",
+     "@value": "SiLU",
      "@language": "ko"
     },
     {
-     "@value": "leaky ReLU",
+     "@value": "SiLU",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "음수 쪽에 0.01배를 흘리는 ReLU.",
+    "@value": "z·σ(z). 음수 쪽을 부드럽게 0 근처로 보내는 활성화 함수.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/01_activation.html#lv4"
+    "@id": "https://adminmrobo.github.io/neuron_reaction/01_activation.html#lv5"
    },
    "lab:topic": [
     {
      "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/activation-function"
     }
    ]
   },
@@ -9940,7 +9480,67 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/sigmoid"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/leaky-relu",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Leaky ReLU",
+     "@language": "ko"
     },
+    {
+     "@value": "leaky ReLU",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "음수 쪽에 0.01배를 흘리는 ReLU.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neuron_reaction/01_activation.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/gelu",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GELU",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gaussian error linear unit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "z × 통과 비율(정규분포 누적). 최저 약 −0.17.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neuron_reaction/01_activation.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:contrastsWith": [
     {
      "@id": "lab:method/silu"
     }
@@ -10007,11 +9607,6 @@
     {
      "@id": "lab:metric/first-layer-ratio"
     }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/adam"
-    }
    ]
   },
   {
@@ -10052,319 +9647,6 @@
    ],
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/neuron_reaction/01_activation.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/fair-comparison",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공정한 비교 조건",
-     "@language": "ko"
-    },
-    {
-     "@value": "fair comparison",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 데이터·구조·출발점·학습 방법에서 재야 비교가 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#rule"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/compute-cost"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/compute-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "문의 계산 비용",
-     "@language": "ko"
-    },
-    {
-     "@value": "activation compute cost",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지수 계산이 들어간 문은 비교 한 번인 ReLU보다 무겁다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/gradient-signal-depth"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/time-1m"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/he-init",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "He 출발 가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "He initialization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치를 분산 2/n으로 뽑아 ReLU가 줄이는 신호를 보충한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/std-init"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/std-init",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준 1/n 출발 가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "1/n initialization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분산 1/n으로 뽑는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/gd",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일반 경사하강",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient descent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습률 × 기울기만큼 움직인다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/test-accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험 정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "test accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않은 데이터로 잰 정확도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/fair-comparison"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/seed-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시드에 따른 흩어짐",
-     "@language": "ko"
-    },
-    {
-     "@value": "seed variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "출발 난수가 바뀌면 결과가 흔들린다. 평균과 범위를 함께 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/moons"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/time-1m",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "100만 번 계산 시간",
-     "@language": "ko"
-    },
-    {
-     "@value": "time per 1M evaluations",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:metric/steps-to-95",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "95% 도달 걸음 수",
-     "@language": "ko"
-    },
-    {
-     "@value": "steps to 95% test accuracy",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv3"
-   }
-  },
-  {
-   "@id": "lab:dataset/spiral",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "나선 데이터(점 160개)",
-     "@language": "ko"
-    },
-    {
-     "@value": "two spirals",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv3"
-   }
-  },
-  {
-   "@id": "lab:dataset/moons",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "초승달 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "two moons",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuron_reaction/02_reaction_race.html#lv4"
    }
   },
   {
@@ -10791,11 +10073,6 @@
      "@id": "lab:topic/vae"
     }
    ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/latent-space"
-    }
-   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/gan"
@@ -10970,43 +10247,6 @@
     },
     {
      "@id": "lab:concept/energy-networks"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/denoising-ae",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "디노이징 오토인코더 (6-12)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Denoising autoencoder (6-12)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 가지 세기의 잡음을 한 번에 걷어 내는 망. 확산 모델은 그것을 200가지 세기로 나눠 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-denoising-ae"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autoencoder"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/atlas-a3"
-    },
-    {
-     "@id": "lab:concept/generative-networks"
     }
    ]
   },
@@ -11303,6 +10543,38 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/atlas-a4"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/denoising-ae",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡음 제거 오토인코더",
+     "@language": "ko"
+    },
+    {
+     "@value": "Denoising Auto Encoder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력에 일부러 잡음을 섞고, 깨끗한 원본을 복원하게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_network_atlas/1_neural_network_atlas_chart.html#m-denoising-ae"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/atlas-a3"
+    },
+    {
+     "@id": "lab:concept/generative-networks"
     }
    ]
   },
@@ -13453,46 +12725,6 @@
    ]
   },
   {
-   "@id": "lab:method/rlhf",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사람 피드백 강화학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "RLHF",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람이 더 좋은 답을 골라 준 결과로 보상을 주는 강화학습.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/policy-gradient"
-    },
-    {
-     "@id": "lab:topic/reward"
-    },
-    {
-     "@id": "lab:topic/rlhf"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/reinforcement-learning"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/reinforcement-learning",
    "@type": [
     "skos:Concept",
@@ -13526,40 +12758,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/end-to-end-driving"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/q-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Q-러닝",
-     "@language": "ko"
-    },
-    {
-     "@value": "Q-learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상태-행동 가치 Q를 보상으로 고쳐 가는 강화학습 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html#lv4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/q-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:method/reinforcement-learning"
     }
    ]
   },
@@ -13657,6 +12855,40 @@
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/q-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Q-러닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "Q-learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상태-행동 가치 Q를 보상으로 고쳐 가는 강화학습 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/q-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/reinforcement-learning"
     }
    ]
   },
@@ -14155,6 +13387,35 @@
    ]
   },
   {
+   "@id": "lab:method/rlhf",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RLHF",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning from human feedback",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람 선호로 만든 보상 모델로 언어 모델을 강화학습.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neuralink_animal_brain_ai/4_neuralink_animal_brain_ai.html#lv4"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:method/reinforcement-learning"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/cost-function",
    "@type": [
     "skos:Concept",
@@ -14175,7 +13436,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#top"
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/3_cost_function.html#top"
    },
    "lab:partOf": [
     {
@@ -14212,35 +13473,6 @@
     },
     {
      "@id": "lab:topic/normalization-db"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/vanishing-gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기 소실",
-     "@language": "ko"
-    },
-    {
-     "@value": "vanishing gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/2_activation.html#g-기울기소실"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
     }
    ]
   },
@@ -14299,7 +13531,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#prompt"
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/3_cost_function.html#prompt"
    },
    "lab:topic": [
     {
@@ -14331,7 +13563,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#practice"
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/4_normalization.html#m4"
    },
    "lab:topic": [
     {
@@ -14371,7 +13603,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/1_perceptron.html#practice"
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/3_cost_function.html#g-로지스틱회귀"
    },
    "lab:topic": [
     {
@@ -14392,11 +13624,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/decision-tree"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/single-neuron"
     }
    ]
   },
@@ -14603,6 +13830,35 @@
    ]
   },
   {
+   "@id": "lab:method/s10-01",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SPLIT",
+     "@language": "ko"
+    },
+    {
+     "@value": "SPLIT",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구분기호로 문자열을 여러 셀에 나눠요.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/deep_learning_00_neural_net_learns/5_lab.html#prompt"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-cleaning"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/distributions",
    "@type": [
     "skos:Concept",
@@ -14662,122 +13918,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/standardization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/local-minimum",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "작은 웅덩이(국소 최솟값)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Local minimum",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답은 아닌데 한 자리만 바꿔서는 벌점이 줄지 않는 곳.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_in_3d/math_behind_ai/index.html#gdS"
-   }
-  },
-  {
-   "@id": "lab:method/energy-descent",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공 굴리기(에너지 내려가기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Energy descent inference",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "힌트 고정 → 빈자리 아무 숫자 → 벌점이 큰 자리를 벌점이 줄어드는 숫자로 → 가끔 흔들기 → 멈춤선에서 멈춤.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_in_3d/math_behind_ai/index.html#panel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/local-minimum"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/single-neuron",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "뉴런 하나",
-     "@language": "ko"
-    },
-    {
-     "@value": "Single neuron",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합 z = Σwx + b를 만들고 활성화 함수를 거쳐 내보내는 단위. 파라미터 3개(입력 2개일 때).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_in_3d/math_behind_ai/index.html#panel"
-   }
-  },
-  {
-   "@id": "lab:concept/weight-and-bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치와 편향",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weights and bias",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습으로 바뀌는 숫자. 이 페이지의 별명은 손잡이.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_in_3d/math_behind_ai/index.html#panel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/weighted-sum"
     }
    ]
   },
@@ -15017,6 +14157,40 @@
    "lab:partOf": [
     {
      "@id": "lab:method/transformer"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weight-and-bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치와 편향",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weights and bias",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습으로 바뀌는 숫자. 이 페이지의 별명은 손잡이.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/one_day_deep_learning/index.html#r1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/weighted-sum"
     }
    ]
   },
@@ -15861,45 +15035,11 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-5_text.html#insE"
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/index.html#hello"
    },
    "lab:topic": [
     {
      "@id": "lab:topic/pretrained-lm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/hidden-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "은닉 상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "hidden state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "RNN이 지금까지 읽은 내용을 담아 다음 시점에 넘기는 벡터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-7_sequence_models.html#rnn"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
     }
    ]
   },
@@ -15941,31 +15081,39 @@
    ]
   },
   {
-   "@id": "lab:concept/parameter-count",
+   "@id": "lab:concept/time-series",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "파라미터 수",
+     "@value": "시계열",
      "@language": "ko"
     },
     {
-     "@value": "Parameter count",
+     "@value": "time series",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "학습으로 바뀌는 숫자의 개수. 합성곱 층 (Kh·Kw·Cin + 1)·Cout, 완전연결층 (nin + 1)·nout.",
+    "@value": "시간 순서대로 쌓인 측정값.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_Model_Review/answers.html#a3-7"
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-4_speech.html#author"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    },
+    {
+     "@id": "lab:topic/trend-seasonality"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:concept/loss"
+     "@id": "lab:concept/lookback"
     }
    ]
   },
@@ -16047,6 +15195,35 @@
    "lab:broader": [
     {
      "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/vanishing-gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기 소실",
+     "@language": "ko"
+    },
+    {
+     "@value": "vanishing gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-2_building_blocks.html#insA"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
     }
    ]
   },
@@ -16247,6 +15424,40 @@
    ]
   },
   {
+   "@id": "lab:term/hidden-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "은닉 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "hidden state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RNN이 지금까지 읽은 내용을 담아 다음 시점에 넘기는 벡터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review/3-7_sequence_models.html#rnn"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/input-gate",
    "@type": [
     "skos:Concept",
@@ -16317,11 +15528,6 @@
     },
     {
      "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/single-neuron"
     }
    ]
   },
@@ -17050,6 +16256,45 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/mlp"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rule-based",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규칙 기반",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rule-based system",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람(또는 진화)이 미리 규칙을 써 두는 방식. 설명은 쉽지만 환경이 바뀌면 직접 고쳐야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_Model_Review_Fruit_fly_special/1_fruitfly_brain_deep_learning.html#rule"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rule-vs-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/learning-based"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/machine-learning"
     }
    ]
   },
