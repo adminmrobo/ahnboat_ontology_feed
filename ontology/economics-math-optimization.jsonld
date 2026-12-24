@@ -5209,6 +5209,35 @@
    ]
   },
   {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#lineup"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/norm",
    "@type": [
     "skos:Concept",
@@ -5244,35 +5273,6 @@
    "lab:derivedFrom": [
     {
      "@id": "lab:concept/function-inner-product"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/nabla_field_lab/index.html#lineup"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
     }
    ]
   },
@@ -8562,6 +8562,113 @@
    ]
   },
   {
+   "@id": "lab:term/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값들이 평균에서 보통 얼마나 떨어져 있는지 나타내는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part05.html#sigma"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:symbol/sigma"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/correlation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상관계수",
+     "@language": "ko"
+    },
+    {
+     "@value": "correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 값이 직선으로 함께 움직이는 정도. −1~1. 원인을 뜻하지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part05.html#rho"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/correlation"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:symbol/rho"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/expected-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기댓값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expected value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값마다 확률을 곱해 모두 더한 것. 여러 번 되풀이했을 때 한 번당 평균이 다가가는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part04.html#xi"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:concept/probability"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:symbol/xi"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/greek-alphabet",
    "@type": [
     "skos:Concept",
@@ -9626,35 +9733,6 @@
    ]
   },
   {
-   "@id": "lab:term/expected-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기댓값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expected value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "아주 많이 했을 때의 평균. 주사위는 3.5.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part04.html#xi"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:symbol/xi"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/big-o",
    "@type": [
     "skos:Concept",
@@ -9863,69 +9941,6 @@
    "lab:broader": [
     {
      "@id": "lab:symbol/rho"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상관계수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Correlation coefficient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 값이 함께 오르내리는 정도. −1~1, 원인과 결과를 뜻하지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part05.html#rho"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:symbol/rho"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "Standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값들이 평균에서 평균적으로 떨어진 정도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/greek_letters_lab/parts/part05.html#sigma"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:symbol/sigma"
     }
    ]
   },
@@ -10564,6 +10579,9 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/central-limit-theorem"
+    },
+    {
+     "@id": "lab:concept/standardization"
     }
    ]
   },
@@ -12095,6 +12113,9 @@
      "@id": "lab:concept/marginal-thinking"
     },
     {
+     "@id": "lab:concept/sunk-cost"
+    },
+    {
      "@id": "lab:concept/shutdown-condition"
     },
     {
@@ -13135,6 +13156,88 @@
    }
   },
   {
+   "@id": "lab:concept/hahn-banach",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한-바나흐 정리 (넓히기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hahn–Banach theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부분공간 위 유계 선형 범함수를 노름을 늘리지 않고 전체로 확장할 수 있다. 그래서 쌍대 공간이 점들을 구별한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/06_four_pillars.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/uniform-boundedness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/uniform-boundedness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베르 범주 정리와 균등 유계 원리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Baire category theorem, uniform boundedness principle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "완비 공간은 얇은 집합의 가산 합집합이 아니다. 그래서 바나흐 공간 위에서 점마다 유계인 연산자 모음은 균등 유계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/06_four_pillars.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/open-mapping"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/open-mapping",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "열린 사상 정리와 닫힌 그래프 정리 (거꾸로 돌리기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "open mapping, closed graph theorems",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바나흐 공간 사이 유계 선형 전사는 열린 사상이고 전단사면 역도 유계. 전체에 정의된 닫힌 연산자는 유계. 실무 민감도는 조건수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/06_four_pillars.html#lv3"
+   }
+  },
+  {
    "@id": "lab:concept/weak-convergence",
    "@type": [
     "skos:Concept",
@@ -13378,6 +13481,88 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/functional_analysis_lab/09_spectrum.html#lv3"
+   }
+  },
+  {
+   "@id": "lab:concept/sobolev-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약미분과 소볼레프 공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "weak derivative, Sobolev space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "∫uφ′ = −∫vφ (모든 시험 함수)이면 v가 약미분. H¹ = {u ∈ L² : u′ ∈ L²}, 노름 √(‖u‖² + ‖u′‖²). 지붕 함수는 H¹, 계단은 아님.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/10_sobolev_fem.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/weak-solution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weak-solution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "약해와 락스-밀그램 보조정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "weak solution, Lax–Milgram lemma",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "약형식 ∫∇u·∇v = ∫fv (모든 v ∈ H₀¹)의 해. a가 연속·강압적이면 유일하게 존재(락스-밀그램).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/10_sobolev_fem.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/fem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유한요소법 (FEM)",
+     "@language": "ko"
+    },
+    {
+     "@value": "finite element method",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "갤러킨 근사로 약형식을 유한 차원(지붕 함수)에서 풀어 K·d = F. 체아 보조정리로 에너지 오차 ≤ 상수 × 최선 근사 오차, 1차 요소는 O(h).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/functional_analysis_lab/10_sobolev_fem.html#lv3"
    }
   },
   {
@@ -14017,6 +14202,103 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/poincare-disk"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/antipodal-points",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정반대편 두 점 (대척점)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Antipodal points",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지구 중심을 사이에 둔 두 점. 이을 수 있는 대원이 무수히 많아 최단 길이 하나로 정해지지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#route"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/geodesics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/great-circle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/geodesic-circle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "굽은 면 위의 원 (측지 원)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Geodesic circle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 점에서 같은 최단 거리에 있는 점들. 공에서는 둘레·넓이가 평면보다 작고, 말안장에서는 크다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#search"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/curvature"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/gaussian-curvature"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/step-size",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보폭 (학습률)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Step size (learning rate)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 걸음에 얼마나 움직일지 정하는 값. 작으면 느리고, 2를 넘기면 비행선이 자리를 찾지 못하고 흔들린다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/curved_space_lab/practice/index.html#relay"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/riemannian-gradient-descent"
     }
    ]
   },
@@ -17044,6 +17326,262 @@
    }
   },
   {
+   "@id": "lab:concept/m02-what",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "선형대수란",
+     "@language": "ko"
+    },
+    {
+     "@value": "What is Linear Algebra",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "벡터·행렬과 \"선형 변환\"을 다루는 수학. 데이터를 숫자 표로 다루는 도구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-what"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-scalar"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-scalar",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스칼라",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scalar",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 하나. a, b, c 같은 소문자로 씁니다. 예: a = 5.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-scalar"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-vector"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자를 한 줄로 늘어놓은 묶음. 굵은 글씨 v나 화살표 v⃗로 씁니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-vector"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-matrix"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자를 행(가로줄)과 열(세로줄)로 배열한 표. 대문자 A, B로 씁니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-matrix"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-types"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-types",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행렬의 종류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Types of Matrices",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행 행렬·열 행렬·정사각·대각·단위·영행렬 — 모양과 채워진 수로 붙인 이름.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-types"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-dim"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-dim",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행렬의 크기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Matrix Dimensions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행이 m개, 열이 n개면 m × n 행렬. 행을 먼저, 열을 나중에 읽습니다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-dim"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-notation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-notation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자주 쓰는 기호",
+     "@language": "ko"
+    },
+    {
+     "@value": "Common Notations",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "A 행렬, Aᵢⱼ i행 j열의 수, Aᵀ 전치, A⁻¹ 역행렬, I 단위, O 영행렬, ℝ^(m×n) m × n 행렬 전체.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-notation"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-data"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-data",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터를 행렬로",
+     "@language": "ko"
+    },
+    {
+     "@value": "Data Representation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "ML에서 데이터셋은 행렬 X. 행 하나 = 표본(데이터 한 건), 열 하나 = 특성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-data"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m02-interview"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m02-interview",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "핵심 정리와 면접 질문",
+     "@language": "ko"
+    },
+    {
+     "@value": "Key Takeaways & Interview Questions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "스칼라 → 숫자 하나, 벡터 → 1차원 배열, 행렬 → 2차원 표. 행렬은 실제 데이터를 담는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/02_linear_algebra.html#m02-interview"
+   }
+  },
+  {
    "@id": "lab:concept/m03-what",
    "@type": [
     "skos:Concept",
@@ -19551,6 +20089,233 @@
    }
   },
   {
+   "@id": "lab:concept/m14-what",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고윳값과 고유벡터란",
+     "@language": "ko"
+    },
+    {
+     "@value": "What are Eigenvalues and Eigenvectors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정사각 행렬 A에 대해 Ax = λx이면 x는 고유벡터, λ는 고윳값. A를 곱해도 방향은 그대로, 크기만 λ배.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-what"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-find"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-find",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고윳값 찾기",
+     "@language": "ko"
+    },
+    {
+     "@value": "How to Find Eigenvalues",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "특성방정식 det(A − λI) = 0을 풀어 λ를 구한다. ① A − λI ② 행렬식 ③ λ에 대해 풀기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-find"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-vec"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-vec",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고유벡터 찾기",
+     "@language": "ko"
+    },
+    {
+     "@value": "How to Find Eigenvectors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고윳값 λ마다 (A − λI)x = 0을 풀어 x를 구한다. 0이 아닌 상수배는 모두 같은 고유벡터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-vec"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-props"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-props",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고윳값의 성질",
+     "@language": "ko"
+    },
+    {
+     "@value": "Properties of Eigenvalues",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "n × n 행렬은 고윳값 n개(중복 포함). 합 = 대각합 tr A, 곱 = 행렬식 det A. 대칭 행렬은 고윳값이 실수, 고유벡터가 서로 직각.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-props"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-cov"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-cov",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PCA의 공분산 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Covariance Matrix in PCA",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "PCA는 먼저 데이터의 공분산 행렬 Σ = (1/(n−1))(X − μ)ᵀ(X − μ)를 계산한다. 대칭이며 특성들이 함께 움직이는 정도를 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-cov"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-pca"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-pca",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고유벡터로 하는 PCA",
+     "@language": "ko"
+    },
+    {
+     "@value": "PCA using Eigenvalues & Eigenvectors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "① 표준화 ② 공분산 행렬 Σ ③ Σ의 고윳값·고유벡터 ④ 고윳값 내림차순 정렬 ⑤ 상위 k개 고유벡터(주성분) 선택 ⑥ Z = X_centered · W로 투영.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-pca"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-example"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-example",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PCA 2차원 예제",
+     "@language": "ko"
+    },
+    {
+     "@value": "PCA Example (2D Data)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "X = [[0,0],[1,1],[0,−1],[−1,0]] → Σ = [[2/3, 1/3], [1/3, 2/3]] → λ₁ = 1, v₁ = (1/√2)[1, 1], λ₂ = 1/3, v₂ = (1…",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-example"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/m14-visual"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/m14-visual",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "PCA 시각화와 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "PCA Visualization & Key Takeaways",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원래 축(특성1, 특성2) 대신 PC1(가장 넓게 퍼진 방향)과 PC2(그와 직각)를 새 축으로 쓰면, 비스듬한 점 구름이 가로로 눕는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_basic_for_ai_dictionary/14_eigen_pca.html#m14-visual"
+   }
+  },
+  {
    "@id": "lab:concept/m15-la",
    "@type": [
     "skos:Concept",
@@ -20956,9 +21721,19 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/07_education.html#lv1"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/schooling-model"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/present-value"
     }
    ]
   },
@@ -21280,6 +22055,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/02_labor_supply.html#lv3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/income-substitution-effects"
@@ -21493,6 +22273,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/02_labor_supply.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/leisure-consumption-choice"
@@ -21522,12 +22307,22 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/02_labor_supply.html#lv3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/optimal-labor-supply"
     },
     {
      "@id": "lab:concept/discouraged-worker"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:term/nonlabor-income"
     }
    ]
   },
@@ -21560,6 +22355,9 @@
     },
     {
      "@id": "lab:concept/threshold-wage"
+    },
+    {
+     "@id": "lab:concept/sunk-cost"
     },
     {
      "@id": "lab:concept/mrs"
@@ -21879,9 +22677,19 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/04_labor_demand.html#lv1"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/short-run-labor-demand"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:term/vmp"
     }
    ]
   },
@@ -21908,6 +22716,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/04_labor_demand.html#lv1"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/short-run-labor-demand"
@@ -22346,6 +23159,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/05_labor_market_equilibrium.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/immigration-surplus"
@@ -22428,6 +23246,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/05_labor_market_equilibrium.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/minimum-wage"
@@ -22457,9 +23280,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/05_labor_market_equilibrium.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/minimum-wage"
+    },
+    {
+     "@id": "lab:term/monopsony"
     }
    ]
   },
@@ -22747,9 +23578,25 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/07_education.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/ability-bias"
+    }
+   ],
+   "lab:appliesIn": [
+    {
+     "@id": "lab:concept/optimal-labor-supply"
+    },
+    {
+     "@id": "lab:term/vmp"
+    },
+    {
+     "@id": "lab:term/mrr"
     }
    ]
   },
@@ -22900,6 +23747,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/labor_economics/07_education.html#lv2"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/stopping-rule"
@@ -23597,6 +24449,116 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/immigrant-assimilation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/utility-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "효용함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "utility-function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이 장면에서는 소비와 여가를 곱한 U = C × L로 만족의 크기를 나타낸다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/labor_economics/practice/index.html#home"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/optimal-labor-supply"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/utility-maximization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/present-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "현재가치",
+     "@language": "ko"
+    },
+    {
+     "@value": "present-value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "미래에 얻을 소득을 할인율로 환산해 지금의 가치로 나타낸 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/labor_economics/practice/index.html#career"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/portfolio-variance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/income-effect",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소득효과",
+     "@language": "ko"
+    },
+    {
+     "@value": "income-effect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비근로소득이 늘면 일하는 시간이 줄어드는 식으로 소득 변화가 근로 선택에 미치는 영향이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/labor_economics/practice/index.html#home-V"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/compensating-variation"
+    },
+    {
+     "@id": "lab:concept/hicks-decomposition"
     }
    ]
   },
@@ -26254,6 +27216,59 @@
    }
   },
   {
+   "@id": "lab:concept/roux",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Roux 풀이법",
+     "@language": "ko"
+    },
+    {
+     "@value": "Roux method",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "양쪽 1×2×3 블록을 먼저 쌓고, 윗면 꼭짓점(CMLL)을 맞춘 뒤, 가운데 줄과 윗면만으로 마지막 모서리 6개를 정리하는 풀이법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_cube_lab/04_roux_zz.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/zz-eo"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/zz-eo",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ZZ와 모서리 방향 보존",
+     "@language": "ko"
+    },
+    {
+     "@value": "ZZ method and edge orientation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처음에 모든 모서리 방향을 맞추고(EOLine) 이후 L·R·U·D만 쓰면 모서리 방향이 보존된다는 성질을 이용한 풀이법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_cube_lab/04_roux_zz.html#lv2"
+   }
+  },
+  {
    "@id": "lab:concept/algorithm-sets",
    "@type": [
     "skos:Concept",
@@ -26439,6 +27454,88 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/ai_cube_lab/07_conjugates_commutators.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/orientation-invariants",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "방향 불변량 (비틀림·뒤집힘)",
+     "@language": "ko"
+    },
+    {
+     "@value": "orientation invariants",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "돌려서 만든 큐브에서 꼭짓점 비틀림의 합은 3의 배수이고, 뒤집힌 모서리의 수는 짝수다. 움직임은 이 두 값을 바꾸지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_cube_lab/08_solvability.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/permutation-parity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/permutation-parity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자리 바꿈 홀짝 조건",
+     "@language": "ko"
+    },
+    {
+     "@value": "permutation parity condition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "돌려서 만든 큐브에서 꼭짓점 순열과 모서리 순열의 홀짝은 같다. 면 하나의 회전은 둘을 동시에 홀순열만큼 바꾸기 때문이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_cube_lab/08_solvability.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/cube-fundamental-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cube-fundamental-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "큐브 기본정리 (풀 수 있는 세 조건)",
+     "@language": "ko"
+    },
+    {
+     "@value": "fundamental theorem of cubology",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조각 배치가 돌려서 풀 수 있는 상태일 필요충분조건은 비틀림 합 ≡ 0 (mod 3), 뒤집힘 합 ≡ 0 (mod 2), 꼭짓점·모서리 순열의 홀짝 일치이며, 무작위 조립의 1/12이 이를 만족한…",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_cube_lab/08_solvability.html#lv3"
    }
   },
   {
@@ -27543,14 +28640,14 @@
      "@id": "lab:topic/logistic-regression"
     }
    ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/hamming-threshold"
-    }
-   ],
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/accuracy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/hamming-threshold"
     }
    ],
    "lab:evaluatedOn": [
@@ -28644,6 +29741,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/marginal-thinking"
+    },
+    {
+     "@id": "lab:concept/sunk-cost"
     }
    ]
   },
@@ -29147,6 +30247,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/demand"
+    },
+    {
+     "@id": "lab:concept/comparative-statics"
     }
    ]
   },
@@ -30275,6 +31378,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/total-surplus"
+    },
+    {
+     "@id": "lab:concept/pareto-efficiency"
     }
    ]
   },
@@ -30790,6 +31896,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/oligopoly"
+    },
+    {
+     "@id": "lab:concept/best-response"
     }
    ]
   },
@@ -33746,49 +34855,45 @@
    ]
   },
   {
-   "@id": "lab:concept/projection",
+   "@id": "lab:concept/standardization",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "투영",
+     "@value": "표준화",
      "@language": "ko"
     },
     {
-     "@value": "projection",
+     "@value": "standardization",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "3D 좌표를 화면 좌표로 옮기는 것. 원근 투영은 z로 나눠 멀수록 작게 한다.",
+    "@value": "비교 전에 상관없는 차이(단위·자리·크기)를 없앤다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/hello_space_lab/04_space.html#s41"
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s13"
    },
    "lab:topic": [
     {
-     "@id": "lab:topic/linear-algebra"
+     "@id": "lab:topic/feature-engineering"
     },
     {
-     "@id": "lab:topic/projections"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/hyperplane"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/space-coordinates"
+     "@id": "lab:topic/high-dim-geometry"
     }
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:method/pca"
+     "@id": "lab:concept/learning-rate"
+    },
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:concept/knn"
     }
    ]
   },
@@ -33836,6 +34941,53 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/vector-database"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/projection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "투영",
+     "@language": "ko"
+    },
+    {
+     "@value": "projection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "3D 좌표를 화면 좌표로 옮기는 것. 원근 투영은 z로 나눠 멀수록 작게 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/04_space.html#s41"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-algebra"
+    },
+    {
+     "@id": "lab:topic/projections"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/hyperplane"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/space-coordinates"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/pca"
     }
    ]
   },
@@ -33907,6 +35059,166 @@
    "lab:topic": [
     {
      "@id": "lab:topic/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/origin",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원점(기준점)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Origin",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 0을 놓는 자리. 위치를 말하기 전에 사람이 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s11"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/number-line"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/number-line",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수직선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Number line",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 줄 위의 자리를 숫자 하나로 적는 자.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s11"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/coordinates"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/distance-1d"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/distance-1d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수직선 위의 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Distance on a line",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 숫자 차이의 절댓값. 눈금이 고른 자에서만 성립.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/ordinal-scale",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순서형 자료",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ordinal scale",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순서만 의미 있고 간격은 고르지 않은 숫자(층 번호·등급).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s12"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/distance-1d"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/unit-change",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "눈금 바꾸기(선형 변환)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Change of scale",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 숫자 = 배율 × 옛 숫자 + 기준점 이동.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/hello_space_lab/01_number_line.html#s13"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/transformations"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/standardization"
     }
    ]
   },
@@ -34803,11 +36115,48 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/prisoners-dilemma"
+    },
+    {
+     "@id": "lab:concept/best-response"
     }
    ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:model/cournot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mixed-strategy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼합 전략",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mixed strategy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동을 확률로 섞어 고르는 전략. 순수 전략 균형이 없을 때의 균형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/nash-equilibrium"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/subgame-perfection"
     }
    ]
   },
@@ -35311,6 +36660,309 @@
    ]
   },
   {
+   "@id": "lab:concept/comparative-statics",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비교정태",
+     "@language": "ko"
+    },
+    {
+     "@value": "comparative statics",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "외생조건이 바뀌기 전후의 균형을 비교하는 분석. 이동 경로나 속도는 다루지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/pareto-efficiency"
+    },
+    {
+     "@id": "lab:concept/tatonnement-stability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/pareto-efficiency",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파레토 효율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pareto efficiency",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 누구도 손해 보지 않으면서 누군가를 더 낫게 할 수 없는 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/sunk-cost"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/contract-curve"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/00-duel-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한계편익 = 한계비용인 15회",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel choice A 00",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한계편익 = 한계비용인 15회",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#duel"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/00-duel-robo"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/00-duel"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/00-duel-robo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최대 25회까지 모두",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel choice B 00",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최대 25회까지 모두",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/00-duel"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/00-duel",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앞으로의 순편익",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel metric 00",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞으로의 순편익",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#duel"
+   }
+  },
+  {
+   "@id": "lab:term/endogenous-variable",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "내생변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "endogenous variable",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모형 안에서 풀어서 정해지는 변수(예: 균형가격).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/comparative-statics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/exogenous-variable",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외생변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "exogenous variable",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모형 밖에서 주어진다고 두는 변수(예: 소득, 날씨, 다른 시장 가격을 고정할 때).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/comparative-statics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/partial-equilibrium",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부분균형",
+     "@language": "ko"
+    },
+    {
+     "@value": "partial equilibrium",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 시장의 가격·소득을 고정하고 한 시장만 푸는 균형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/comparative-statics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/utility-possibility-frontier",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "효용가능경계",
+     "@language": "ko"
+    },
+    {
+     "@value": "utility possibility frontier",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주어진 자원으로 얻을 수 있는 효용 조합의 바깥 경계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pareto-efficiency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/kkt",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "KKT",
+     "@language": "ko"
+    },
+    {
+     "@value": "Karush–Kuhn–Tucker conditions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부등식 제약이 있는 최적화의 필요조건. 경계해까지 한 번에 다룸.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/00_economic_models.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/kkt-conditions"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sunk-cost"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/marginal-rate-of-substitution",
    "@type": [
     "skos:Concept",
@@ -35620,38 +37272,6 @@
      "@id": "lab:topic/income-substitution-effects"
     }
    ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/compensating-variation"
-    },
-    {
-     "@id": "lab:concept/hicks-decomposition"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/income-effect",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "소득효과",
-     "@language": "ko"
-    },
-    {
-     "@value": "income effect",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가격 변화로 실질소득이 바뀌어 생긴 수요 변화.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/01_consumer_choice.html#lv3"
-   },
    "lab:partOf": [
     {
      "@id": "lab:concept/compensating-variation"
@@ -36206,72 +37826,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/price-discrimination"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/comparative-statics",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비교정태",
-     "@language": "ko"
     },
     {
-     "@value": "comparative statics",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "외생조건이 바뀌기 전후의 균형을 비교하는 분석. 이동 경로나 속도는 다루지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/03m_midterm_review.html#summary"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/pareto-efficiency"
-    },
-    {
-     "@id": "lab:concept/tatonnement-stability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/pareto-efficiency",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "파레토 효율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pareto efficiency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다른 누구도 손해 보지 않으면서 누군가를 더 낫게 할 수 없는 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/03m_midterm_review.html#summary"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/sunk-cost"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/contract-curve"
+     "@id": "lab:concept/adverse-selection"
     }
    ]
   },
@@ -36398,6 +37955,11 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/nash-equilibrium"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/mixed-strategy"
     }
    ]
   },
@@ -36601,35 +38163,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/present-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/present-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "현재가치",
-     "@language": "ko"
-    },
-    {
-     "@value": "present value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "미래의 금액을 이자율로 할인해 오늘의 금액으로 바꾼 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/05_general_equilibrium.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/portfolio-variance"
     }
    ]
   },
@@ -37146,7 +38679,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/07f_final_review.html#summary"
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv1"
    },
    "lab:prerequisiteOf": [
     {
@@ -37178,7 +38711,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/07f_final_review.html#summary"
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv2"
    },
    "lab:prerequisiteOf": [
     {
@@ -37207,8 +38740,282 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/07f_final_review.html#summary"
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv3"
    }
+  },
+  {
+   "@id": "lab:method/bayesian-updating",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베이즈 갱신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bayesian updating",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신호를 받은 뒤 사전확률을 사후확률로 고치는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/value-of-information"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/evsi",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "EVSI",
+     "@language": "ko"
+    },
+    {
+     "@value": "expected value of sample information",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신호(표본) 정보의 기대가치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/value-of-information"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/evpi",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "EVPI",
+     "@language": "ko"
+    },
+    {
+     "@value": "expected value of perfect information",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "완전정보의 기대가치. 정보 가치의 상한.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/value-of-information"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/search",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "탐색",
+     "@language": "ko"
+    },
+    {
+     "@value": "search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "더 좋은 가격·상대를 찾기 위해 비용을 들여 알아보는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/value-of-information"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/moral-hazard"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/asymmetric-information",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 비대칭",
+     "@language": "ko"
+    },
+    {
+     "@value": "asymmetric information",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거래 당사자 한쪽만 중요한 정보를 가진 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/information-asymmetry"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/adverse-selection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/signaling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신호",
+     "@language": "ko"
+    },
+    {
+     "@value": "signaling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보를 가진 쪽이 비용이 드는 행동으로 자기 유형을 알리는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/adverse-selection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/moral-hazard",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도덕적 해이",
+     "@language": "ko"
+    },
+    {
+     "@value": "moral hazard",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계약 뒤 상대의 행동을 볼 수 없어 생기는 유인 문제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/principal-agent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/risk-premium",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위험 프리미엄",
+     "@language": "ko"
+    },
+    {
+     "@value": "risk premium",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흔들리는 보수를 받아들이게 하려고 더 줘야 하는 금액.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/principal-agent"
+    },
+    {
+     "@id": "lab:concept/risk-aversion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/performance-pay",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "성과급",
+     "@language": "ko"
+    },
+    {
+     "@value": "performance pay",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "성과에 비례해 주는 보수. 여기서는 비율 β.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/07_information.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/principal-agent"
+    }
+   ]
   },
   {
    "@id": "lab:concept/profit-maximization",
@@ -38441,35 +40248,6 @@
    ]
   },
   {
-   "@id": "lab:concept/utility-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "효용함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "utility function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "선호 순서를 숫자로 나타낸 것. 증가변환해도 같은 선호.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/v2/07_utility_maximization.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/utility-maximization"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/ordinal-utility",
    "@type": [
     "skos:Concept",
@@ -39175,35 +40953,6 @@
    ]
   },
   {
-   "@id": "lab:concept/risk-premium",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "위험프리미엄",
-     "@language": "ko"
-    },
-    {
-     "@value": "risk premium",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "E[W] − CE.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/v2/11_uncertainty.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/risk-aversion"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/fair-premium",
    "@type": [
     "skos:Concept",
@@ -39799,6 +41548,204 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/price-discrimination"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/subgame-perfection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부분게임완전성",
+     "@language": "ko"
+    },
+    {
+     "@value": "subgame perfection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 부분게임에서 내시균형인 전략 조합. 신뢰할 수 없는 위협을 배제.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#lv3"
+   }
+  },
+  {
+   "@id": "lab:method/15-duel-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최적반응 (순수 \"위\")",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel choice A 15",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최적반응 (순수 \"위\")",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#duel"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/15-duel-robo"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/15-duel"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/15-duel-robo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "반반 무작위",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel choice B 15",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반반 무작위",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/15-duel"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/15-duel",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "행의 기대보수",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel metric 15",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행의 기대보수",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#duel"
+   }
+  },
+  {
+   "@id": "lab:term/strategy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전략",
+     "@language": "ko"
+    },
+    {
+     "@value": "strategy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마주칠 수 있는 모든 상황에서 무엇을 할지 정한 완전한 계획.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/best-response"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/indifference-principle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "무차별 원리",
+     "@language": "ko"
+    },
+    {
+     "@value": "indifference principle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "혼합 균형에서 섞는 순수전략들의 기대보수는 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/mixed-strategy"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/backward-induction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역진귀납",
+     "@language": "ko"
+    },
+    {
+     "@value": "backward induction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "마지막 결정부터 거꾸로 푸는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/micro_economics/v2/15_game_theory.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/subgame-perfection"
     }
    ]
   },
@@ -42067,59 +44014,6 @@
    ]
   },
   {
-   "@id": "lab:concept/search",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "탐색 이론",
-     "@language": "ko"
-    },
-    {
-     "@value": "search theory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보를 모으는 비용과 기대 절약을 비교해 탐색량·중단 시점을 정하는 이론.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/v2/25_information.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/moral-hazard"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/moral-hazard",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "도덕적 해이",
-     "@language": "ko"
-    },
-    {
-     "@value": "moral hazard",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계약 후 행동을 관찰·집행하기 어려워 생기는 유인 문제.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/micro_economics/v2/25_information.html#lv3"
-   }
-  },
-  {
    "@id": "lab:method/25-duel-fly",
    "@type": [
     "skos:Concept",
@@ -42389,6 +44283,46 @@
    ]
   },
   {
+   "@id": "lab:concept/probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어떤 일이 일어날 가능성을 0과 1 사이의 숫자로 나타낸 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_for_ai_lab/part2.html#c09"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-rules"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/distributions"
+    },
+    {
+     "@id": "lab:concept/bayes"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/dispersion",
    "@type": [
     "skos:Concept",
@@ -42419,43 +44353,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/sampling-error"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/probability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확률",
-     "@language": "ko"
-    },
-    {
-     "@value": "probability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 일이 일어날 가능성을 0과 1 사이의 숫자로 나타낸 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/math_for_ai_lab/part2.html#c09"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-rules"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/distributions"
-    },
-    {
-     "@id": "lab:concept/bayes"
     }
    ]
   },
@@ -42492,6 +44389,35 @@
    ]
   },
   {
+   "@id": "lab:concept/activation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수(시그모이드·ReLU)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation functions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신경망에 쓰는 비선형 함수. 시그모이드 치역 0~1",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/math_for_ai_lab/index.html#c01"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/distributions",
    "@type": [
     "skos:Concept",
@@ -42522,35 +44448,6 @@
    "lab:motivates": [
     {
      "@id": "lab:concept/entropy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/activation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성화 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Activation function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합을 구부려 비선형성을 더하는 함수. ReLU, 시그모이드, tanh 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/math_for_ai_lab/index.html#c01"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
     }
    ]
   },
@@ -42596,7 +44493,7 @@
      "@id": "lab:concept/matmul"
     }
    ],
-   "lab:prerequisiteOf": [
+   "lab:partOf": [
     {
      "@id": "lab:concept/cosine-similarity"
     }
@@ -42808,6 +44705,11 @@
     {
      "@id": "lab:topic/knowledge-graph"
     }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ontology"
+    }
    ]
   },
   {
@@ -42938,6 +44840,11 @@
    "lab:topic": [
     {
      "@id": "lab:topic/weight-decay"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/regularization"
     }
    ]
   },
@@ -43444,6 +45351,11 @@
      "@id": "lab:method/early-stopping"
     }
    ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    }
+   ],
    "lab:relatedTo": [
     {
      "@id": "lab:concept/epoch"
@@ -43453,11 +45365,6 @@
     },
     {
      "@id": "lab:concept/variance"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
     }
    ]
   },
@@ -43518,6 +45425,11 @@
      "@id": "lab:topic/backpropagation"
     }
    ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/adam"
@@ -43527,11 +45439,6 @@
     },
     {
      "@id": "lab:concept/saddle-point"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/gradient"
     }
    ]
   },
@@ -43655,6 +45562,38 @@
    "lab:evaluatedOn": [
     {
      "@id": "lab:concept/validation-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/validation-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 손실",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation loss",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않은 글로 잰 손실. 학습 손실과 함께 내려가면 외우지 않고 배우는 중.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    },
+    {
+     "@id": "lab:topic/generalization"
     }
    ]
   },
@@ -43812,38 +45751,6 @@
     },
     {
      "@id": "lab:method/minibatch-sgd"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/validation-loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검증 손실",
-     "@language": "ko"
-    },
-    {
-     "@value": "Validation loss",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않은 글로 잰 손실. 학습 손실과 함께 내려가면 외우지 않고 배우는 중.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    },
-    {
-     "@id": "lab:topic/generalization"
     }
    ]
   },
@@ -44021,6 +45928,48 @@
     },
     {
      "@id": "lab:concept/test-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/momentum",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추세 추종 (승자 묶음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "momentum portfolio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 많이 오른 종목 묶음을 사는 전략.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html#sum"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/learning-rate-sweep"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
     }
    ]
   },
@@ -45036,48 +46985,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/random-direction-slice"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/momentum",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모멘텀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Momentum",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지난 걸음의 방향을 이어 받아 걷는 경사하강 변형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html#sum"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/momentum-adam"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/learning-rate-sweep"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
     }
    ]
   },
@@ -46415,6 +48322,35 @@
    ]
   },
   {
+   "@id": "lab:term/vanishing-gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기 소실",
+     "@language": "ko"
+    },
+    {
+     "@value": "vanishing gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/04_deep_learning.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/pareto-front",
    "@type": [
     "skos:Concept",
@@ -46466,35 +48402,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/vector_calculus_lab/06_factory.html"
    }
-  },
-  {
-   "@id": "lab:term/vanishing-gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기 소실",
-     "@language": "ko"
-    },
-    {
-     "@value": "vanishing gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/vector_calculus_lab/04_deep_learning.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
-    }
-   ]
   },
   {
    "@id": "lab:term/gradient-descent",
@@ -48321,6 +50228,151 @@
    }
   },
   {
+   "@id": "lab:term/nabla",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "∇",
+     "@language": "ko"
+    },
+    {
+     "@value": "nabla",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "방향별 기울기를 한 줄로 묶은 미분 도구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그래디언트",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가장 가파르게 오르는 화살표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/divergence",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "발산",
+     "@language": "ko"
+    },
+    {
+     "@value": "divergence",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "샘(+)·배수구(−)의 세기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/divergence-curl"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/curl",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "회전",
+     "@language": "ko"
+    },
+    {
+     "@value": "curl",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그 자리에서 도는 빠르기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/divergence-curl"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/laplacian",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라플라시안",
+     "@language": "ko"
+    },
+    {
+     "@value": "laplacian",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주변 평균과의 차이.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_calculus_lab/index.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/divergence-curl"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/structured-data",
    "@type": [
     "skos:Concept",
@@ -48498,6 +50550,9 @@
      "@id": "lab:topic/crime-anomaly-detection"
     },
     {
+     "@id": "lab:topic/llm-benchmarks"
+    },
+    {
      "@id": "lab:topic/precision-recall"
     }
    ]
@@ -48576,6 +50631,48 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/vector-record"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector-database",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "벡터 DB",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector database",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조각과 그 숫자 줄을 모아 두고 비슷한 것을 빨리 찾는 저장소.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/vector_db_lab/03_vector_store.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/vector-database"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/relational-database"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/vdb-virtual"
     }
    ]
   },
@@ -49008,48 +51105,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:metric/cosine"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-database",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "벡터 데이터베이스",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector database",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "좌표·메타데이터·원문 레코드와 ANN 색인",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/vector_db_lab/03_vector_store.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/vector-database"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/relational-database"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/vdb-virtual"
     }
    ]
   },
@@ -49847,6 +51902,74 @@
    ]
   },
   {
+   "@id": "lab:concept/point-vector",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "점과 화살표",
+     "@language": "ko"
+    },
+    {
+     "@value": "Point and vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점은 자리, 화살표는 이동. B − A = 이동",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/euclidean_space_lab/01_ruler_rooms.html#r02"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/distance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/orthonormal-basis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길이 1이고 서로 직각인 자 세트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Orthonormal basis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "좌표 = 그 자와의 겹침 점수. 자를 돌려도 길이는 그대로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/euclidean_space_lab/01_ruler_rooms.html#r05"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/inner-product-orthogonality"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/projection"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/hyperplane",
    "@type": [
     "skos:Concept",
@@ -50037,74 +52160,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/distance-angle"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/point-vector",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "점과 화살표",
-     "@language": "ko"
-    },
-    {
-     "@value": "Point and vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점은 자리, 화살표는 이동. B − A = 이동",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/euclidean_space_lab/index.html#r02"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/distance"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/orthonormal-basis",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길이 1이고 서로 직각인 자 세트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Orthonormal basis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "좌표 = 그 자와의 겹침 점수. 자를 돌려도 길이는 그대로",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/euclidean_space_lab/index.html#r05"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/inner-product-orthogonality"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/projection"
     }
    ]
   },

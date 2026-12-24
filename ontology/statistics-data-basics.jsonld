@@ -412,6 +412,9 @@
     },
     {
      "@id": "lab:method/linear-regression"
+    },
+    {
+     "@id": "lab:method/ridge"
     }
    ]
   },
@@ -599,6 +602,61 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/statistics_note/ch01/1-2_data_distribution.html#lv3"
    }
+  },
+  {
+   "@id": "lab:concept/probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어떤 일이 일어날 가능성을 0과 1 사이의 숫자로 나타낸 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-rules"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/equally-likely"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/conditional-probability"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/distributions"
+    },
+    {
+     "@id": "lab:concept/bayes"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/likelihood"
+    }
+   ]
   },
   {
    "@id": "lab:concept/dispersion",
@@ -854,53 +912,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:distribution/binomial"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/probability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확률",
-     "@language": "ko"
-    },
-    {
-     "@value": "probability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 일이 일어날 가능성을 0과 1 사이의 숫자로 나타낸 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/statistics_note/ch02/2-1_probability_basics.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-rules"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/conditional-probability"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/distributions"
-    },
-    {
-     "@id": "lab:concept/bayes"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/likelihood"
     }
    ]
   },
@@ -2832,6 +2843,38 @@
    ]
   },
   {
+   "@id": "lab:dataset/patients",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가상 환자 1,000명",
+     "@language": "ko"
+    },
+    {
+     "@value": "simulated patient data",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "15개 변수",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/statistics_note/ch04/2-8_medical_data.html#lv1"
+   },
+   "lab:supports": [
+    {
+     "@id": "lab:method/t-interval"
+    },
+    {
+     "@id": "lab:concept/proportion-ci"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/chi2-var-interval",
    "@type": [
     "skos:Concept",
@@ -3276,6 +3319,1088 @@
    ]
   },
   {
+   "@id": "lab:term/false-positive",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "거짓 양성",
+     "@language": "ko"
+    },
+    {
+     "@value": "false positive",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch07.html#rare"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    },
+    {
+     "@id": "lab:topic/type-i-ii-errors"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:theory/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/equally-likely",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "똑같이 잘 나옴",
+     "@language": "ko"
+    },
+    {
+     "@value": "Equally likely outcomes",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 경우가 같은 정도로 일어난다고 볼 수 있는 상태. 경우를 세어 나누려면 필요하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch01.html#equal"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/law-of-large-numbers",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "큰 수의 법칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Law of large numbers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 시행을 많이 되풀이할수록 해 본 비율이 확률에 가까워진다는 법칙.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch01.html#many"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/law-of-large-numbers"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/relative-frequency"
+    },
+    {
+     "@id": "lab:term/expected-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/relative-frequency",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상대도수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Relative frequency",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일어난 횟수를 전체 횟수로 나눈 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch01.html#many"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/sample-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표본공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sample space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번 해 볼 때 나올 수 있는 모든 경우를 빠짐없이 모은 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch02.html#cases"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/event",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Event",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표본공간 가운데 내가 관심 있는 경우들의 모음.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch02.html#table"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:term/sample-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/multiplication-principle",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "곱의 법칙(경우의 수)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Multiplication principle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "첫째 일의 가짓수마다 둘째 일의 가짓수가 같게 있을 때 두 수를 곱해 센다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch02.html#table"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/permutation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "순열",
+     "@language": "ko"
+    },
+    {
+     "@value": "Permutation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서로 다른 것을 순서 있게 늘어놓는 방법. 셋이면 3 × 2 × 1.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch02.html#order"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:method/multiplication-principle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/addition-rule",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률의 덧셈 법칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Addition rule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "P(A∪B) = P(A) + P(B) − P(A∩B). 겹친 부분을 한 번 뺀다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch03.html#add"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/mutually-exclusive",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "배반사건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mutually exclusive events",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "함께 일어날 수 없는 두 사건. 겹침이 0이라 그냥 더할 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch03.html#exclusive"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/addition-rule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/complement",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "여사건",
+     "@language": "ko"
+    },
+    {
+     "@value": "Complement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어떤 사건이 일어나지 않는 것. 확률은 1에서 뺀 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch03.html#exclusive"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/at-least-one",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적어도 하나의 확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "At least one",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 일어나지 않을 확률을 1에서 빼서 구한다. 서로 영향이 없으면 1 − (1 − p)ⁿ.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch03.html#atleast"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/complement"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/conditional-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조건부확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Conditional probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "B가 일어났다는 조건 아래에서 A가 일어날 확률. P(A|B) = P(A∩B)/P(B).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch04.html#given"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/conditional-probability"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:concept/probability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/reduced-sample-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "줄어든 표본공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Reduced sample space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조건에 맞는 경우만 남긴 범위. 조건부확률의 나누는 수가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch04.html#given"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:term/conditional-probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/transposed-conditional",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조건 뒤집기의 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Transposed conditional",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "P(A|B)와 P(B|A)를 같은 것으로 여기는 실수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch04.html#flip"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/conditional-probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/list-and-eliminate",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적고 지우기",
+     "@language": "ko"
+    },
+    {
+     "@value": "List and eliminate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 경우를 적은 뒤, 들은 정보에 맞지 않는 경우를 지우고 남은 것으로 확률을 구하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch04.html#boxes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/reduced-sample-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/multiplication-rule",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률의 곱셈정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Multiplication rule",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "P(A∩B) = P(A) × P(B|A). 이어지는 일은 앞의 일이 일어난 뒤의 확률을 곱한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch05.html#multiply"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/independence",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "독립",
+     "@language": "ko"
+    },
+    {
+     "@value": "Independence",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 사건이 일어났다는 사실을 알아도 다른 사건의 확률이 바뀌지 않는 관계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch05.html#independent"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/independence"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/multiplication-rule"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/gamblers-fallacy",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도박사의 오류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gambler's fallacy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "독립인 일에서, 한쪽이 많이 나왔으니 이제 다른 쪽이 나올 차례라고 여기는 착각.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch05.html#independent"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/independence"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/dependence",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "종속",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dependence",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 사건을 알면 다른 사건의 확률이 바뀌는 관계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch05.html#check"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:term/independence"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/total-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전확률의 법칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Law of total probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "겹치지 않고 빠짐없는 갈래마다 P(갈래) × P(결과|갈래)를 구해 모두 더하면 결과의 확률이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch06.html#total"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/partition"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/weighted-average",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weighted average",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값마다 비중을 곱해 더한 평균. 비중이 큰 쪽에 가까워진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch06.html#weight"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/total-probability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/grading-and-ai-ethics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/partition",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "Partition",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "서로 겹치지 않고, 모두 합치면 전체가 되는 나눔.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch06.html#partition"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/bayes-theorem",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "베이즈 정리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bayes' theorem",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과를 본 뒤 원인의 확률을 구하는 식. P(원인|결과) = P(원인) × P(결과|원인) ÷ P(결과).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch07.html#reverse"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bayes-theorem"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/total-probability"
+    },
+    {
+     "@id": "lab:term/conditional-probability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/prior-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사전확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Prior probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 정보를 보기 전의 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch07.html#rare"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:term/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/posterior-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사후확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Posterior probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 정보를 반영해 고친 확률.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch07.html#rare"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:term/bayes-theorem"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/base-rate-fallacy",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기저율 무시",
+     "@language": "ko"
+    },
+    {
+     "@value": "Base rate neglect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원래 얼마나 드문 일인지를 빼놓고 판단하는 실수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch07.html#rare"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/prior-probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/expected-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기댓값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expected value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값마다 확률을 곱해 모두 더한 것. 여러 번 되풀이했을 때 한 번당 평균이 다가가는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch08.html#ev"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/random-variable"
+    },
+    {
+     "@id": "lab:concept/probability"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/random-variable",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률변수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random variable",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "해 볼 때마다 값이 달라지고, 값마다 확률이 정해져 있는 수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch08.html#ev"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/break-even-probability",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손익이 갈리는 확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Break-even probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 선택의 기댓값이 같아지는 확률. 이 값을 기준으로 유리한 쪽이 바뀐다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch08.html#decide"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:requires": [
+    {
+     "@id": "lab:term/expected-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/risk",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "위험",
+     "@language": "ko"
+    },
+    {
+     "@value": "Risk",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균만으로는 보이지 않는, 나쁜 결과의 크기와 가능성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/ch08.html#decide"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:term/expected-value"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/three-questions",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률 확인 질문 세 가지",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three checks for a probability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전체는 얼마인가, 그중 몇 번인가, 빠뜨린 갈래는 없는가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/basic_statistics_lab/practice/index.html#parts"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/confusion-matrix",
    "@type": [
     "skos:Concept",
@@ -3388,6 +4513,35 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/bayesian-average"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vector-2d",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화살표(벡터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vector",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-notes"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/vectors-geometry"
     }
    ]
   },
@@ -3574,35 +4728,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/confusion-matrix"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vector-2d",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화살표(벡터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vector",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "자리가 아닌 이동. 같은 자리끼리 더한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/probability_distribution_dictionary/dictionary.html#h-notes"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/vectors-geometry"
     }
    ]
   },
@@ -9371,6 +10496,103 @@
    ]
   },
   {
+   "@id": "lab:term/hidden-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "은닉 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "hidden state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "RNN이 지금까지 읽은 내용을 담아 다음 시점에 넘기는 벡터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/2_1_calculator_vs_reader.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:concept/hidden-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lstm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LSTM",
+     "@language": "ko"
+    },
+    {
+     "@value": "long short-term memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/feature-learning"
+    },
+    {
+     "@id": "lab:concept/representation-learning"
+    },
+    {
+     "@id": "lab:concept/inductive-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/ar14"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/sales record-e"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/artificial-neural-network"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/hidden-state",
    "@type": [
     "skos:Concept",
@@ -9601,14 +10823,17 @@
      "@id": "lab:method/gradient-descent"
     }
    ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/ridge"
+    },
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/feature-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -9827,6 +11052,11 @@
      "@id": "lab:concept/artificial-neural-network"
     }
    ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/gradient"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/adam"
@@ -9837,10 +11067,50 @@
     {
      "@id": "lab:method/cnn"
     }
+   ]
+  },
+  {
+   "@id": "lab:concept/bias",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
    ],
-   "lab:solves": [
+   "skos:prefLabel": [
     {
-     "@id": "lab:concept/gradient"
+     "@value": "편향",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bias",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합에 더하는 값. 얼마나 쉽게 반응할지를 정한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unbiasedness"
+    },
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sampling-error"
+    },
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/variance"
     }
    ]
   },
@@ -9943,10 +11213,10 @@
    ],
    "lab:partOf": [
     {
-     "@id": "lab:method/mlp"
+     "@id": "lab:method/gradient-descent"
     },
     {
-     "@id": "lab:method/gradient-descent"
+     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -10106,66 +11376,6 @@
    ]
   },
   {
-   "@id": "lab:method/lstm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSTM",
-     "@language": "ko"
-    },
-    {
-     "@value": "long short-term memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/feature-learning"
-    },
-    {
-     "@id": "lab:concept/representation-learning"
-    },
-    {
-     "@id": "lab:concept/inductive-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/ar14"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/sales record-e"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/artificial-neural-network"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/gate",
    "@type": [
     "skos:Concept",
@@ -10263,43 +11473,6 @@
    ]
   },
   {
-   "@id": "lab:term/hidden-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "은닉 상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "hidden state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "RNN이 지금까지 읽은 내용을 담아 다음 시점에 넘기는 벡터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/2_1_calculator_vs_reader.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
-    },
-    {
-     "@id": "lab:concept/hidden-space"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/input-gate",
    "@type": [
     "skos:Concept",
@@ -10374,51 +11547,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/sparse-connectivity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bias",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "편향",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bias",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합에 더하는 값. 얼마나 쉽게 반응할지를 정한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/00_answers.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/unbiasedness"
-    },
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/sampling-error"
-    },
-    {
-     "@id": "lab:concept/parameter"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/variance"
     }
    ]
   },
@@ -11268,6 +12396,30 @@
    ]
   },
   {
+   "@id": "lab:method/l2-regularization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "L2 규제",
+     "@language": "ko"
+    },
+    {
+     "@value": "L2 regularization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치가 커질수록 손실에 벌점을 더해 곡선을 매끄럽게 만드는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_5_overfitting_restraint.html#lv3"
+   }
+  },
+  {
    "@id": "lab:concept/validation-set",
    "@type": [
     "skos:Concept",
@@ -11604,6 +12756,72 @@
    ]
   },
   {
+   "@id": "lab:method/momentum",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "추세 추종 (승자 묶음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "momentum portfolio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 많이 오른 종목 묶음을 사는 전략.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_4_capacity_and_search.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/lambda",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "λ (람다)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lambda",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "EWMA에서 어제까지의 어림값을 얼마나 남길지 정하는 값. 0.94면 하루마다 무게가 6%씩 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_5_overfitting_restraint.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/l2-regularization"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/backpropagation",
    "@type": [
     "skos:Concept",
@@ -11701,43 +12919,6 @@
    ]
   },
   {
-   "@id": "lab:method/momentum",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모멘텀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Momentum",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지난 걸음의 방향을 이어 받아 걷는 경사하강 변형.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_4_capacity_and_search.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/momentum-adam"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/learning-rate",
    "@type": [
     "skos:Concept",
@@ -11773,26 +12954,6 @@
      "@id": "lab:method/gradient-descent"
     }
    ]
-  },
-  {
-   "@id": "lab:method/l2-regularization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "L2 규제(가중치 감쇠)",
-     "@language": "ko"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치가 커질수록 손실에 벌점을 더해 곡선을 매끄럽게 만드는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_5_overfitting_restraint.html#lv3"
-   }
   },
   {
    "@id": "lab:concept/nonlinear-combination",
@@ -13480,35 +14641,6 @@
    ]
   },
   {
-   "@id": "lab:term/lambda",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "λ",
-     "@language": "ko"
-    },
-    {
-     "@value": "lambda",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "L2 정규화의 세기. 클수록 가중치를 작게 누른다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/timeseries-trilogy/3_5_overfitting_restraint.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/l2-regularization"
-    }
-   ]
-  },
-  {
    "@id": "lab:bio/synapse",
    "@type": [
     "skos:Concept",
@@ -14295,12 +15427,14 @@
      "@id": "lab:topic/vectors-geometry"
     }
    ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/matrix-multiplication"
-    },
-    {
-     "@id": "lab:concept/cosine-similarity"
     }
    ]
   },
@@ -19447,6 +20581,11 @@
      "@id": "lab:topic/bayes-theorem"
     }
    ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/posterior"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/sequential-bayesian-update"
@@ -19862,40 +21001,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/false-positive",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "거짓 양성",
-     "@language": "ko"
-    },
-    {
-     "@value": "false positive",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/03_bayesian_thinking.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/type-i-ii-errors"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:theory/bayes-theorem"
     }
    ]
   },
@@ -21468,6 +22573,11 @@
     {
      "@id": "lab:concept/diagnostic-uncertainty"
     }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
    ]
   },
   {
@@ -22572,6 +23682,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/bayesian-statistics-for-data-scientists/07_markov_chain.html#lv3"
    },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/loss-function"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/customer-lifetime-value"
@@ -24994,6 +26109,64 @@
    }
   },
   {
+   "@id": "lab:concept/probability-density",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확률밀도 p(x, t)",
+     "@language": "ko"
+    },
+    {
+     "@value": "probability density",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시각 t에 위치 x 근처에 있을 확률의 밀도. 폭을 곱하면 확률이 되고, 곡선 아래 넓이는 늘 1.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Stochastic_labs/10_fokker_planck.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/fokker-planck"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fokker-planck",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "포커-플랑크 방정식",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fokker–Planck equation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "∂p/∂t = −∂(bp)/∂x + ½∂²(σ²p)/∂x². SDE의 밀도 p(x, t)가 표류로 옮겨지고 확산으로 퍼지는 변화를 적은 식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Stochastic_labs/10_fokker_planck.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/stationary-distribution"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/first-hitting-time",
    "@type": [
     "skos:Concept",
@@ -25207,6 +26380,31 @@
    ]
   },
   {
+   "@id": "lab:concept/training-development",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교육",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training and development",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/practice/index.html#logi-say"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/training-development"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/kpi-dashboard",
    "@type": [
     "skos:Concept",
@@ -25268,6 +26466,35 @@
    ]
   },
   {
+   "@id": "lab:term/prompt-chaining",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "체이닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt chaining",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 일을 작은 단계로 나눠, 앞 단계 결과를 다음 지시에 넣어 차례로 처리하는 기법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/prompt-chain"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/missing-value",
    "@type": [
     "skos:Concept",
@@ -25293,6 +26520,65 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/zero-baseline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/expectations",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expectations",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/practice/index.html#sc-cafe"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/expectations"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/google-colab",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Colab",
+     "@language": "ko"
+    },
+    {
+     "@value": "google colab",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w01_orientation.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/prompt-to-code-workflow"
     }
    ]
   },
@@ -25471,40 +26757,6 @@
    ]
   },
   {
-   "@id": "lab:term/google-colab",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Colab",
-     "@language": "ko"
-    },
-    {
-     "@value": "google colab",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w01_orientation.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/prompt-to-code-workflow"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/readme",
    "@type": [
     "skos:Concept",
@@ -25522,35 +26774,6 @@
    ],
    "skos:definition": {
     "@value": "결과물과 함께 내는 설명 파일. 데이터 출처, 도구, 프롬프트를 적는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w01_orientation.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/grading-and-ai-ethics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/weighted-average",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "weighted average",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "항목마다 다른 무게(비율)를 곱해 더한 평균.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -26378,6 +27601,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/matplotlib-seaborn"
+    },
+    {
+     "@id": "lab:concept/when-where-howmuch"
     },
     {
      "@id": "lab:concept/correlation"
@@ -27885,6 +29111,326 @@
    }
   },
   {
+   "@id": "lab:concept/when-where-howmuch",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간·장소·크기로 읽기",
+     "@language": "ko"
+    },
+    {
+     "@value": "when where how much",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간·장소·크기(언제·어디서·얼마나)로 데이터를 읽고 질문의 핵심 동사로 차트를 고르는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/prompt-chain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/prompt-chain",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트 사슬",
+     "@language": "ko"
+    },
+    {
+     "@value": "prompt chaining",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "역할·데이터·요청·조건 네 요소로 한 번에 하나씩, 같은 대화창에서 다섯 번 이어 묻는 프롬프트 사슬.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/weekday-hour-heatmap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weekday-hour-heatmap",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간 교차 히트맵",
+     "@language": "ko"
+    },
+    {
+     "@value": "weekday by hour heatmap",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 가지가 겹치는 시간 패턴을 요일×시간 히트맵으로 보고, 답하는 제목·단위·주석 하나로 다듬는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/pareto-chart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/pareto-chart",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파레토 차트",
+     "@language": "ko"
+    },
+    {
+     "@value": "pareto chart for delay causes",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지연된 건만 골라 원인을 큰 것부터 세우고 누적 비율 선을 겹쳐 개선 우선순위를 정하는 차트.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:term/pareto-chart",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "파레토",
+     "@language": "ko"
+    },
+    {
+     "@value": "pareto chart",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원인을 큰 것부터 왼쪽에 세운 막대에 누적 비율 선을 겹친 차트.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pareto-chart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/cumulative-share",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "cumulative share",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞에서부터 더해 간 몫이 전체의 몇 %인지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pareto-chart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/bubble-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "버블 지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "bubble map",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "장소마다 원을 놓고 값이 클수록 원을 크게 그린 지도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pareto-chart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/annotation",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주석",
+     "@language": "ko"
+    },
+    {
+     "@value": "annotation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차트 위에 붙이는 짧은 설명 글. 가장 중요한 값 한 곳에만 단다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/weekday-hour-heatmap"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dv_w11-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다섯 번 이어 묻기",
+     "@language": "ko"
+    },
+    {
+     "@value": "option A (fly team)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 번에 하나. 결과를 보고 다음을 물어.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#duel"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/dv_w11-robo"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/dv_w11"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/prompt-chain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/dv_w11-robo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 번에 일곱 개",
+     "@language": "ko"
+    },
+    {
+     "@value": "option B (jupanbot team)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 방에 끝내야 빠르지! 일곱 개 다 넣었어!",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/dv_w11"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/prompt-chain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/dv_w11",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일곱 요청 중 반영된 개수",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel metric",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Data_visuialization_lecture_lab/weeks/w11_smartcity-logistics.html#duel"
+   }
+  },
+  {
    "@id": "lab:concept/dashboard-filter",
    "@type": [
     "skos:Concept",
@@ -28296,6 +29842,40 @@
     },
     {
      "@id": "lab:topic/normalization-db"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/query",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Query",
+     "@language": "ko"
+    },
+    {
+     "@value": "query",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어텐션에서 \"지금 찾는 것\". 디코더의 현재 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w01_course_guide.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/database"
     }
    ]
   },
@@ -28775,40 +30355,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/relational-model"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/database"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/query",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "질의",
-     "@language": "ko"
-    },
-    {
-     "@value": "query",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터베이스에 “이런 데이터를 달라”고 요청하는 문장. SQL로 씁니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w01_course_guide.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sql"
     }
    ],
    "lab:partOf": [
@@ -32228,6 +33774,1057 @@
    }
   },
   {
+   "@id": "lab:concept/sql-categories",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SQL의 분류",
+     "@language": "ko"
+    },
+    {
+     "@value": "sql statement categories",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "SQL 문장을 하는 일에 따라 DDL·DML·DCL·TCL로 나눈 것과, 칸의 도메인을 정하는 자료형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/create-table",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "CREATE TABLE",
+     "@language": "ko"
+    },
+    {
+     "@value": "create table statement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "속성·기본키·대체키·외래키·CHECK를 정의해 표를 만드는 DDL 문.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/referential-actions"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/referential-actions",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "참조 무결성 옵션",
+     "@language": "ko"
+    },
+    {
+     "@value": "referential actions",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "참조되는 부모 튜플을 삭제·변경할 때 자식 튜플을 어떻게 처리할지 정하는 외래키 옵션(NO ACTION·CASCADE·SET NULL·SET DEFAULT).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/alter-drop"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/alter-drop",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ALTER TABLE과 DROP TABLE",
+     "@language": "ko"
+    },
+    {
+     "@value": "alter and drop table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이미 있는 표의 칸·제약을 바꾸는 ALTER TABLE과, 표를 지우는 DROP TABLE·TRUNCATE.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:term/data-type",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자료형",
+     "@language": "ko"
+    },
+    {
+     "@value": "data type",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "칸에 들어갈 값의 종류와 크기. INT, DECIMAL, VARCHAR, CHAR, DATE 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sql-categories"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/varchar",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VARCHAR",
+     "@language": "ko"
+    },
+    {
+     "@value": "varchar",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최대 n글자까지 저장하는 가변 길이 문자 자료형.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sql-categories"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/truncate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "TRUNCATE",
+     "@language": "ko"
+    },
+    {
+     "@value": "truncate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표의 구조는 남기고 모든 행을 지우는 DDL 명령.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sql-categories"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/not-null",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NOT NULL",
+     "@language": "ko"
+    },
+    {
+     "@value": "not null",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그 칸이 비어 있을 수 없게 하는 제약.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/default",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "DEFAULT",
+     "@language": "ko"
+    },
+    {
+     "@value": "default",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값을 생략했을 때 들어갈 기본값을 정하는 키워드.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/unique",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "UNIQUE",
+     "@language": "ko"
+    },
+    {
+     "@value": "unique",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대체키 지정. 값이 유일해야 하지만 NULL은 허용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/check-constraint",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "CHECK",
+     "@language": "ko"
+    },
+    {
+     "@value": "check constraint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 행이 만족해야 할 조건을 지정하는 제약.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/utf8mb4",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "utf8mb4",
+     "@language": "ko"
+    },
+    {
+     "@value": "utf8mb4",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "MariaDB에서 한글·이모지를 온전히 저장하는 문자 집합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/cascade",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "CASCADE",
+     "@language": "ko"
+    },
+    {
+     "@value": "cascade",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부모 튜플을 지우면 참조하는 자식 튜플도 함께 지우는 옵션.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/referential-actions"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/set-null",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SET NULL",
+     "@language": "ko"
+    },
+    {
+     "@value": "set null",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "부모를 지우면 자식의 외래키 값을 NULL로 바꾸는 옵션.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/referential-actions"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/alter-table",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ALTER TABLE",
+     "@language": "ko"
+    },
+    {
+     "@value": "alter table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이미 있는 표의 구조(칸·제약)를 바꾸는 DDL 명령.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/alter-drop"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/db_w09-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제약 없이 단순한 표 (검사는 화면에서)",
+     "@language": "ko"
+    },
+    {
+     "@value": "option A (fly)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "표는 가볍게. 이상한 값은 입력 화면에서 거르면 되지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#duel"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/db_w09-robo"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/db_w09"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/db_w09-robo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "NOT NULL · PK · CHECK · 길이 제한 모두",
+     "@language": "ko"
+    },
+    {
+     "@value": "option B (jupanbot)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "규칙은 많을수록 든든해! 표에 다 새겨 둘 거야!",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/db_w09"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/create-table"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/db_w09",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잘못된 입력 10건 중 DB가 막아 낸 건수 (입력 화면을 거치지 않은 일괄 입력 기준)",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel metric",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w09_sql_ddl.html#duel"
+   }
+  },
+  {
+   "@id": "lab:concept/select-statement",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "SELECT 문",
+     "@language": "ko"
+    },
+    {
+     "@value": "select statement",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "SELECT·FROM·WHERE·ORDER BY로 조건에 맞는 행과 칸을 골라 정렬해 보여 주는 질의.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/aggregation-grouping"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/aggregation-grouping",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "집계와 그룹",
+     "@language": "ko"
+    },
+    {
+     "@value": "aggregation and grouping",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "집계 함수로 여러 행을 하나의 값으로 계산하고 GROUP BY·HAVING으로 그룹별 집계·조건을 거는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/join-subquery"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/join-subquery",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조인 검색과 부속 질의",
+     "@language": "ko"
+    },
+    {
+     "@value": "joins and subqueries",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 표를 조인 속성으로 이어 검색하거나, 괄호 속 SELECT(부속 질의)의 결과로 상위 질의를 수행하는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/dml-view"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dml-view",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "데이터 변경과 뷰",
+     "@language": "ko"
+    },
+    {
+     "@value": "data modification and views",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "INSERT·UPDATE·DELETE로 데이터를 바꾸고, 뷰로 질의를 가상 테이블로 저장하며, 삽입 SQL로 프로그램에서 SQL을 쓰는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:term/like",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LIKE",
+     "@language": "ko"
+    },
+    {
+     "@value": "like",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문자열의 일부가 일치하는지 검사. %는 0자 이상, _는 정확히 1자.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/select-statement"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/is-null",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "IS NULL",
+     "@language": "ko"
+    },
+    {
+     "@value": "is null",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값이 NULL인지 검사. = NULL은 쓰지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/select-statement"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/order-by",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ORDER BY",
+     "@language": "ko"
+    },
+    {
+     "@value": "order by",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과를 정렬. ASC(오름차순, 기본) / DESC(내림차순).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/select-statement"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/distinct",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "DISTINCT",
+     "@language": "ko"
+    },
+    {
+     "@value": "distinct",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과에서 중복 행을 제거.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/select-statement"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/aggregate-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "집계 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "aggregate function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 행을 하나의 값으로 계산(COUNT, SUM, AVG, MAX, MIN). NULL은 제외.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/aggregation-grouping"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/group-by",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "GROUP BY",
+     "@language": "ko"
+    },
+    {
+     "@value": "group by",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 값을 가진 행끼리 묶어 그룹별로 집계.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/aggregation-grouping"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/having",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "HAVING",
+     "@language": "ko"
+    },
+    {
+     "@value": "having",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그룹에 대한 조건. 집계 함수를 쓸 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/aggregation-grouping"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/subquery",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부속 질의",
+     "@language": "ko"
+    },
+    {
+     "@value": "subquery",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "SELECT 문 안에 괄호로 넣은 또 다른 SELECT 문.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/join-subquery"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/join-attribute",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조인 속성",
+     "@language": "ko"
+    },
+    {
+     "@value": "join attribute",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 표를 잇는 데 쓰는 속성. 이름은 달라도 도메인이 같아야 하며 보통 외래키.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/join-subquery"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/cursor",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "커서",
+     "@language": "ko"
+    },
+    {
+     "@value": "cursor",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "삽입 SQL에서 여러 행의 결과를 한 줄씩 차례로 받는 장치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dml-view"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/embedded-sql",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "삽입 SQL",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedded sql",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "응용 프로그램 안에 넣어 실행하는 SQL.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sql"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dml-view"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/db_w10-fly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부속 질의 IN",
+     "@language": "ko"
+    },
+    {
+     "@value": "option A (fly)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고객 표는 한 번만 훑고, 주문 목록에 있는지만 물어보면 돼.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#duel"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/db_w10-robo"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/db_w10"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/join-subquery"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/db_w10-robo",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "고객 ⋈ 주문 JOIN",
+     "@language": "ko"
+    },
+    {
+     "@value": "option B (jupanbot)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 표를 이어 붙이면 다 나오지! JOIN이 제일 확실해!",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/db_w10"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/join-subquery"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/db_w10",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결과에 담긴 서로 다른 고객 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "duel metric",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_base_design/weeks/w10_sql_dml.html#duel"
+   }
+  },
+  {
    "@id": "lab:concept/requirements-specification",
    "@type": [
     "skos:Concept",
@@ -34833,6 +37430,82 @@
    ]
   },
   {
+   "@id": "lab:concept/temperature",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "번짐 폭 τ",
+     "@language": "ko"
+    },
+    {
+     "@value": "blur width (temperature)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "경계를 얼마나 번지게 할지 정하는 숫자.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/05_lighter_models.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/knowledge-distillation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fgsm",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FGSM (기울기 부호 공격)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fast Gradient Sign Method",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모든 픽셀을 점수가 깎이는 부호 방향으로 ε씩",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/04_noise_and_attacks.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/adversarial-example"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adversarial-training"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/data-as-numbers",
    "@type": [
     "skos:Concept",
@@ -36289,48 +38962,6 @@
    ]
   },
   {
-   "@id": "lab:method/fgsm",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "FGSM (기울기 부호 공격)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fast Gradient Sign Method",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모든 픽셀을 점수가 깎이는 부호 방향으로 ε씩",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/04_noise_and_attacks.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ai-safety"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/adversarial-example"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/adversarial-training"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/word-substitution-attack",
    "@type": [
     "skos:Concept",
@@ -36692,40 +39323,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/transfer-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/temperature",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "온도 T (확률 펴기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Softmax temperature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "더우면 근육이 풀리고 추우면 움츠러든다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_to_numbers_lab/05_lighter_models.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/knowledge-distillation"
     }
    ]
   },
