@@ -51,6 +51,45 @@
    ]
   },
   {
+   "@id": "lab:concept/standard-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sampling-distribution-mean"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sample-size"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/t-interval"
+    }
+   ]
+  },
+  {
    "@id": "lab:distribution/t",
    "@type": [
     "skos:Concept",
@@ -118,45 +157,6 @@
    "lab:derivedFrom": [
     {
      "@id": "lab:metric/power"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/standard-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/health_stats_lab/01_clinical_stats_ai.html#lv3a"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sampling-distribution-mean"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/sample-size"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/t-interval"
     }
    ]
   },
@@ -947,6 +947,51 @@
    ]
   },
   {
+   "@id": "lab:concept/correlation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상관",
+     "@language": "ko"
+    },
+    {
+     "@value": "Correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 값이 함께 움직이는 정도. −1(반대로)~+1(똑같이).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch2_data.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/correlation"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/regression"
+    },
+    {
+     "@id": "lab:method/chart-selection"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/categorical-variable"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/confusion-matrix",
    "@type": [
     "skos:Concept",
@@ -1070,51 +1115,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상관",
-     "@language": "ko"
-    },
-    {
-     "@value": "Correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 값이 함께 움직이는 정도. −1(반대로)~+1(똑같이).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/industrial-accident-prediction/ch2_data.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/correlation"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/regression"
-    },
-    {
-     "@id": "lab:method/chart-selection"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/categorical-variable"
     }
    ]
   },
@@ -9997,6 +9997,46 @@
    ]
   },
   {
+   "@id": "lab:concept/gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기",
+     "@language": "ko"
+    },
+    {
+     "@value": "gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-2_slope.html"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
    "@id": "lab:metric/mae",
    "@type": [
     "skos:Concept",
@@ -10846,46 +10886,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기",
-     "@language": "ko"
-    },
-    {
-     "@value": "gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/ch03/3-2_slope.html"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/gradient"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
     }
    ]
   },
@@ -12010,6 +12010,40 @@
    ]
   },
   {
+   "@id": "lab:method/ai-agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AI 에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "AI agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계획·행동·확인을 되풀이하며 여러 단계 일을 하는 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch12"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/loss-landscape",
    "@type": [
     "skos:Concept",
@@ -12282,40 +12316,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/recall"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ai-agent",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "AI 에이전트",
-     "@language": "ko"
-    },
-    {
-     "@value": "AI agent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계획·행동·확인을 되풀이하며 여러 단계 일을 하는 시스템.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/technomagia_chronicles/answers.html#ch12"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
     }
    ]
   },
@@ -20120,6 +20120,46 @@
    ]
   },
   {
+   "@id": "lab:concept/optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "최적화(최솟값 찾기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Optimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가장 좋은(여기서는 가장 낮은) 곳을 찾는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/index.html#factories"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/calculus-optimization-math"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/process-design"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/energy-descent"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/weight",
    "@type": [
     "skos:Concept",
@@ -20437,46 +20477,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/optimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최적화(최솟값 찾기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Optimization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가장 좋은(여기서는 가장 낮은) 곳을 찾는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/how_to_make_ai_model_factory_version/index.html#factories"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/calculus-optimization-math"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/process-design"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/energy-descent"
     }
    ]
   },
@@ -24285,40 +24285,6 @@
    ]
   },
   {
-   "@id": "lab:term/index",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "인덱스",
-     "@language": "ko"
-    },
-    {
-     "@value": "index",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/keys-constraints"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/list-and-dict"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/hidden-state",
    "@type": [
     "skos:Concept",
@@ -24349,6 +24315,40 @@
    "lab:partOf": [
     {
      "@id": "lab:method/rnn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/index",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "인덱스",
+     "@language": "ko"
+    },
+    {
+     "@value": "index",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "책 뒤의 찾아보기처럼, 특정 열로 빨리 찾도록 미리 정리해 둔 구조.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/AI_for_cement_produce/ch08_timeseries_lag_preprocessing/practice_guide.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/keys-constraints"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/list-and-dict"
     }
    ]
   },
@@ -29782,6 +29782,74 @@
    ]
   },
   {
+   "@id": "lab:term/assumption",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가정",
+     "@language": "ko"
+    },
+    {
+     "@value": "assumption",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "분석을 위해 단순하게 정한 조건.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_crime_lab/data.html#kg"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/economic-models-assumptions"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scalable-identity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규모(대량 생산)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scalable",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "신원을 공장처럼 만들고 시험·반복한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_crime_lab/reports/2026-11-23_lnrs-synthetic-identity-deepfake/index.html#sec-3-1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ai-safety"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/synthetic-identity"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/crime-unit-cost"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/expected-utility-crime",
    "@type": [
     "skos:Concept",
@@ -31763,35 +31831,6 @@
    ]
   },
   {
-   "@id": "lab:term/assumption",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가정",
-     "@language": "ko"
-    },
-    {
-     "@value": "assumption",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "분석을 위해 단순하게 정한 조건.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_crime_lab/data.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/economic-models-assumptions"
-    }
-   ]
-  },
-  {
    "@id": "lab:dist/binomial",
    "@type": [
     "skos:Concept",
@@ -32318,45 +32357,6 @@
    "lab:measuredBy": [
     {
      "@id": "lab:indicator/first-party-share"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/scalable-identity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "규모(대량 생산)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Scalable",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "신원을 공장처럼 만들고 시험·반복한다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_crime_lab/reports/2026-11-23_lnrs-synthetic-identity-deepfake/index.html#sec-3-1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/ai-safety"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/synthetic-identity"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/crime-unit-cost"
     }
    ]
   },
@@ -33329,31 +33329,31 @@
    ]
   },
   {
-   "@id": "lab:concept/masking",
+   "@id": "lab:concept/norm",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "가림 효과",
+     "@value": "길이(노름)",
      "@language": "ko"
     },
     {
-     "@value": "masking effect",
+     "@value": "Norm",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "아주 큰 이상치가 평균과 표준편차를 부풀려, 다른 이상치를 평범해 보이게 하는 현상.",
+    "@value": "‖w‖ = √(w₁² + w₂²)",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week03_analysis_prep.html#lv3"
+    "@id": "https://adminmrobo.github.io/data_science_for_business/week08_practice_1.html#calc4"
    },
-   "lab:partOf": [
+   "lab:topic": [
     {
-     "@id": "lab:method/outlier-detection"
+     "@id": "lab:topic/normed-spaces"
     }
    ]
   },
@@ -33388,6 +33388,35 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/dispersion"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/masking",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가림 효과",
+     "@language": "ko"
+    },
+    {
+     "@value": "masking effect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "아주 큰 이상치가 평균과 표준편차를 부풀려, 다른 이상치를 평범해 보이게 하는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/data_science_for_business/week03_analysis_prep.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/outlier-detection"
     }
    ]
   },
@@ -36424,35 +36453,6 @@
    }
   },
   {
-   "@id": "lab:concept/norm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길이(노름)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Norm",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "‖w‖ = √(w₁² + w₂²)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/data_science_for_business/week08_practice_1.html#calc4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/normed-spaces"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/loop-cost",
    "@type": [
     "skos:Concept",
@@ -37622,6 +37622,40 @@
    "lab:partOf": [
     {
      "@id": "lab:method/decision-tree"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/depreciation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감가상각",
+     "@language": "ko"
+    },
+    {
+     "@value": "depreciation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "유형자산의 원가를 쓰는 기간에 걸쳐 비용으로 나누는 절차.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/python-accounting-analytics/04_fixed_assets_tax.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/depreciation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/straight-line-depreciation"
     }
    ]
   },
@@ -40056,40 +40090,6 @@
    ]
   },
   {
-   "@id": "lab:concept/depreciation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "감가상각",
-     "@language": "ko"
-    },
-    {
-     "@value": "depreciation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "유형자산의 원가를 쓰는 기간에 걸쳐 비용으로 나누는 절차.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python-accounting-analytics/04_fixed_assets_tax.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/depreciation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/straight-line-depreciation"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/useful-life",
    "@type": [
     "skos:Concept",
@@ -41748,6 +41748,35 @@
    ]
   },
   {
+   "@id": "lab:concept/policy-table",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정책(받기·서기 표)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Policy table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상황 200개마다 받기·서기를 정한 표.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ai_game_lab/blackjack/index.html#c4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reward"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/expected-value",
    "@type": [
     "skos:Concept",
@@ -41860,35 +41889,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/expected-value"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/policy-table",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정책(받기·서기 표)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Policy table",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상황 200개마다 받기·서기를 정한 표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_game_lab/blackjack/index.html#c4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reward"
     }
    ]
   },
