@@ -3,972 +3,315 @@
 기준: Fri, 25 Dec 2026 00:00:00 +0900 · 라이선스 CC BY-NC 4.0 · 원본 RSS: https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/economics-math-optimization-p1.xml
 
 
-## 일할 사람이 줄어든다
-주소: https://adminmrobo.github.io/aging_ai_labor_research/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 경제학 · 페이지 4쪽 · 개념 22개 · 관계 0개
-사이트: https://adminmrobo.github.io/aging_ai_labor_research/
+## 벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 | 목차
+주소: https://adminmrobo.github.io/vector_db_lab/
+분야: 경제·수학·최적화 · 학문 분야: 데이터 공학·DB, LLM·추론 엔지니어링, 수학(해석·대수) · 페이지 9쪽 · 개념 44개 · 관계 35개
+사이트: https://adminmrobo.github.io/vector_db_lab/
 
 [페이지] 기호 = 제목 — 주소
-p1 = 연구소 식구들의 대화 — 일할 사람이 줄어든다 — https://adminmrobo.github.io/aging_ai_labor_research/dialogue.html
-p2 = 일할 사람이 줄어든다 — https://adminmrobo.github.io/aging_ai_labor_research/index.html
-p3 = 실전 연습장 — 일할 사람이 줄어든다 — https://adminmrobo.github.io/aging_ai_labor_research/practice/index.html
-p4 = 친절한 기본서 — 일할 사람이 줄어든다 — https://adminmrobo.github.io/aging_ai_labor_research/textbook.html
+p1 = 1장 · 표에 담기지 않는 말 — 관계형 DB의 한계와 자연어 데이터의 특징 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/01_why_not_table.html
+p2 = 2장 · 말을 좌표로 — 임베딩과 유사도 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/02_embedding.html
+p3 = 3장 · 벡터 창고 — 벡터 DB의 저장·색인·검색 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/03_vector_store.html
+p4 = 4장 · 찾아서 답하는 AI — LLM과 RAG | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/04_llm_rag.html
+p5 = 5장 · 현장 사례 — 영화 추천, SNS 모니터링, 챗봇의 기억, 도입 판단 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/05_cases.html
+p6 = 6장 · LLM은 찾은 자료를 어떻게 읽나 — 어텐션과 트랜스포머를 3D로 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/06_attention_3d.html
+p7 = 7장 · 좌표와 관계 — 코사인 유사도 실전, 지식 그래프, 온톨로지 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/07_graph_ontology.html
+p8 = 벡터 DB 연구실 — 표에 담기지 않는 말을 저장하는 법 | 목차 — https://adminmrobo.github.io/vector_db_lab/index.html
+p9 = 마지막 장 · 실전 연습장 — 랩플릭스 운영실 | 벡터 DB 연구실 — https://adminmrobo.github.io/vector_db_lab/practice/index.html
 
 [개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 판단 (용어) — AI와 컴퓨터의 결과가 방향을 얼마나 믿을 만한지 확인하고 판단하는 힘이 이 시리즈의 목표이다. [p1#s7]
-- 실전 연습장 (개념) — 드론 속도계 공장, 복리 은행, AI 채점실이라는 세 사업장에서 극한을 직접 시뮬레이션해 보는 마지막 장이다. [p2#choose]
-- 생산함수 (개념) — 투입 묶음으로 만들 수 있는 최대 산출을 나타낸 함수. [p1#s4]
-- 가정 (용어) — 분석을 위해 단순하게 정한 조건. [p1#s3]
-- 표준오차 (개념) — 같은 실험을 반복할 때 추정값이 흔들리는 정도. 표본이 4배가 되면 절반이 된다. [p1#s25]
-- 관계 (개념) — 개체와 개체 사이의 연관. ERD에서 마름모. [p1#s26]
-- 기울기 (개념) — 변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다. [p1#s12]
-- 조각 (토큰) (개념) — 모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다. [p1#s7]
-- 수요 (개념) — 일정 기간 각 가격에서 살 의사와 능력이 있는 양의 관계. [p1#s14]
-- 정책(받기·서기 표) (개념) — 상황 200개마다 받기·서기를 정한 표. [p1#s3]
-- 최적화(최솟값 찾기) (개념) — 가장 좋은(여기서는 가장 낮은) 곳을 찾는 일. [p1#s12]
-- 화살표(벡터) (개념) — 자리가 아닌 이동. 같은 자리끼리 더한다. [p1#s19]
-- 감가상각 (개념) — 유형자산의 원가를 쓰는 기간에 걸쳐 비용으로 나누는 절차. [p1#s23]
-- 상관 (개념) — 두 값이 함께 움직이는 정도. −1(반대로)~+1(똑같이). [p1#s18]
-- 상태 (개념) — 지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다. [p1#s6]
-- 자본비용 (개념) — 정의 없음 [p1#s9]
-- 명목과 실질 (개념) — 명목 산출은 물가 × 실질 산출. 실질은 물가 변화를 뺀 양. [p1#s24]
-- 규모(대량 생산) (개념) — 신원을 공장처럼 만들고 시험·반복한다 [p1#s14]
-- 거짓 양성 (용어) — 실제로는 정상인데 이상이라고 판정한 경우. 과잉 경보. [p3#x-c4]
-- 인구통계 (개념) — 나이·성별·학력·소득처럼 고객이 "어떤 사람인지"를 나타내는 열. [p3#c-m3]
-- 머리 (멀티헤드) (개념) — 셀프 어텐션을 서로 다른 Q·K·V로 여러 번 하는 갈래. 이 편은 머리 4개를 쓴다. [p4#s2]
-- 라그랑주 승수 (개념) — 제약을 1 늘릴 때 최적값의 변화. 비용최소화에서는 한계비용. [p4#s12]
-
-## 주판봇의 그리스 문자 특강 — α부터 ω까지 읽어 보기
-주소: https://adminmrobo.github.io/greek_letters_lab/
-분야: 경제·수학·최적화 · 학문 분야: - · 페이지 10쪽 · 개념 69개 · 관계 43개
-사이트: https://adminmrobo.github.io/greek_letters_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 주판봇의 그리스 문자 특강 — α부터 ω까지 읽어 보기 — https://adminmrobo.github.io/greek_letters_lab/index.html
-p2 = 0부 · 오리엔테이션 — 그리스 문자 24자 한눈에 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part00.html
-p3 = 1부 · α β γ δ — 알파·베타·감마·델타 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part01.html
-p4 = 2부 · ε ζ η θ — 엡실론·제타·에타·세타 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part02.html
-p5 = 3부 · ι κ λ μ — 요타·카파·람다·뮤 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part03.html
-p6 = 4부 · ν ξ ο π — 뉴·크사이·오미크론·파이 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part04.html
-p7 = 5부 · ρ σ τ υ — 로·시그마·타우·입실론 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part05.html
-p8 = 6부 · φ χ ψ ω — 파이(피)·카이·프사이·오메가 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part06.html
-p9 = 7부 · 수료 특강 — 수식 한 줄을 처음부터 끝까지 읽기 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/parts/part07.html
-p10 = 실전 연습장 | 주판봇의 그리스 문자 특강 — https://adminmrobo.github.io/greek_letters_lab/practice/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 분산 (용어) — 값들이 평균에서 얼마나 퍼져 있는지 나타내는 수. [p9#variance]
-- 표준편차 (용어) — 값들이 평균에서 보통 얼마나 떨어져 있는지 나타내는 값. [p7#sigma]
-- 상관계수 (용어) — 두 값이 직선으로 함께 움직이는 정도. −1~1. 원인을 뜻하지 않는다. [p7#rho]
-- 기댓값 (용어) — 값마다 확률을 곱해 모두 더한 것. 여러 번 되풀이했을 때 한 번당 평균이 다가가는 값. [p6#xi]
-- 그리스 문자 (개념) — α부터 ω까지 24자. 공학·통계·경제 수식에서 기호로 널리 쓴다. [p1#all24]
-- 수식 기호 (개념) — 자주 쓰는 개념에 붙이는 짧은 이름표. 뜻은 대부분 분야의 관례로 정해진다. [p1#first]
-- 관례 (용어) — 법으로 정하지는 않았지만 한 분야 사람들이 같이 쓰기로 한 약속. [p2#why]
-- 영문자와 같은 모양의 대문자 14자 (용어) — Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ. 영문 대문자와 구별이 안 되어 기호로 거의 쓰지 않는다. [p2#latin]
-- 기호로 쓰는 대문자 10자 (용어) — Γ Δ Θ Λ Ξ Π Σ Φ Ψ Ω. 영문에 없는 모양이라 대문자 기호로 자주 쓴다. [p2#latin]
-- 이름이 겹치는 글자 (용어) — π와 φ(둘 다 파이), ε(엡실론)와 υ(입실론) 등. 말로 할 때는 영어 이름을 함께 쓴다. [p2#samename]
-- 모양 별명에 이름 잇기 (방법) — 이름이 떠오르지 않는 글자는 모양으로 별명을 붙여 기억하고(ψ = 삼지창), 그 별명에 진짜 이름(프사이)을 이어 붙인다. [p2#trident]
-- 기호의 분야부터 확인하기 (방법) — 같은 기호도 분야마다 뜻이 다르므로 문서의 기호 설명과 분야를 먼저 확인한다. [p2#ai]
-- α 알파 (개념) — 그리스 문자 첫째 글자. 통계에서는 유의수준, 공학에서는 각도·열확산율로 자주 쓴다. [p3#alpha]
-- β 베타 (개념) — 그리스 문자 둘째 글자. 회귀식의 기울기(회귀계수), 전류 이득 등으로 쓴다. [p3#beta]
-- γ·Γ 감마 (개념) — 그리스 문자 셋째 글자. 소문자는 전단 변형률·로런츠 인자, 대문자 Γ는 감마 함수로 쓴다. [p3#gamma]
-- Δ·δ 델타 (개념) — 그리스 문자 넷째 글자. 대문자 Δ는 변화량(나중 − 처음), 소문자 δ는 아주 작은 변화·감가상각률 등으로 쓴다. [p3#delta]
-- 유의수준 (용어) — 효과가 없을 때 잘못 '효과 있다'고 말할 위험을 얼마까지 받아들일지 정한 값. 보통 α = 0.05. [p3#alpha]
-- 회귀계수 (용어) — x가 1 늘 때 y가 평균적으로 얼마 달라지는지 나타내는 기울기. [p3#beta]
-- 전단 변형률 (용어) — 옆으로 밀린 거리를 높이로 나눈 비율. [p3#gamma]
-- 평균변화율 (용어) — Δy/Δx. 두 점을 잇는 직선의 기울기. [p3#delta]
-- ε 엡실론 (개념) — 그리스 문자 다섯째 글자. 통계의 오차항, 재료의 수직 변형률, 경제의 탄력성 등으로 쓴다. [p4#epsilon]
-- ζ 제타 (개념) — 그리스 문자 여섯째 글자. 공학의 감쇠비, 수학의 제타 함수로 쓴다. [p4#zeta]
-- η 에타 (개념) — 그리스 문자 일곱째 글자. 효율, 점성, 통계의 에타제곱 등으로 쓴다. [p4#eta]
-- θ 세타 (개념) — 그리스 문자 여덟째 글자. 각도, 통계의 모수(참값)로 쓰고 추정값은 θ̂로 쓴다. [p4#theta]
-- 오차항 (용어) — 직선 예측으로 설명하지 못한 나머지. 실제 − 예측. [p4#epsilon]
-- 감쇠비 (용어) — 흔들림이 잦아드는 정도. 1보다 작으면 출렁이고, 1보다 크면 천천히 돌아온다. [p4#zeta]
-- 효율 (용어) — 출력 ÷ 입력. 0과 1 사이이며 1을 넘으면 측정을 의심한다. [p4#eta]
-- 모수와 추정값 (용어) — 알고 싶은 참값 θ와 자료로 짐작한 값 θ̂를 구별한다. [p4#theta]
-- 짐작한 값을 참값처럼 말하지 않기 (방법) — AI나 보고서의 숫자가 θ인지 θ̂인지, 자료가 몇 개였는지 확인한다. [p4#ai]
-- ι 요타 (개념) — 그리스 문자 아홉째 글자. 가장 작은 글자라 '아주 조금'이라는 뜻의 영어 표현에 남았고, 기호로는 드물다. [p5#iota]
-- κ 카파 (개념) — 그리스 문자 열째 글자. 통계의 코헨 카파(일치도), 공학의 열전도율·곡률로 쓴다. [p5#kappa]
-- λ·Λ 람다 (개념) — 그리스 문자 열한째 글자. 파장, 포아송 평균 발생 수, 고윳값, 라그랑주 승수 등 분야마다 뜻이 다르다. [p5#lambda]
-- μ 뮤 (개념) — 그리스 문자 열두째 글자. 단위 앞에서는 백만분의 1(마이크로), 수식에서는 모평균, 물리에서는 마찰계수로 쓴다. [p5#mu]
-- 코헨의 카파 (용어) — (실제 일치율 − 우연 일치율) ÷ (1 − 우연 일치율). 우연을 뺀 일치도. [p5#kappa]
-- 파장 (용어) — 파도 한 번의 길이. 빠르기 ÷ 진동수. [p5#lambda]
-- 포아송 평균 발생 수 (용어) — 일정 시간 동안 일이 평균 몇 번 일어나는지. [p5#lambda]
-- 마이크로(μ) (용어) — 백만분의 1. 1 mm = 1000 μm. [p5#mu]
-- 단위와 분야로 기호 뜻 고르기 (방법) — 같은 기호의 뜻은 숫자 뒤의 단위와 문서의 분야를 보고 고른다. [p5#lambda]
-- ν 뉴 (개념) — 그리스 문자 열셋째 글자. 통계의 자유도, 물리의 진동수, 유체의 동점성으로 쓴다. 영문 v와 닮았다. [p6#nu]
-- ξ·Ξ 크사이 (개념) — 그리스 문자 열넷째 글자. 확률변수·무작위 충격, 일부 교재의 감쇠비로 쓴다. [p6#xi]
-- ο 오미크론 (개념) — 그리스 문자 열다섯째 글자. 영문 o와 구별이 안 되어 기호로 거의 쓰지 않는다. [p6#omicron]
-- π·Π 파이 (개념) — 그리스 문자 열여섯째 글자. 원주율, 경제의 물가상승률·이윤, 대문자 Π는 곱 기호. [p6#pi]
-- 자유도 (용어) — 조건 아래에서 마음대로 정할 수 있는 값의 개수. 평균 하나를 정하면 n − 1. [p6#nu]
-- 빅 오 표기 (용어) — 자료가 늘 때 계산 시간이 느는 정도. 영문 O로 읽는다. [p6#omicron]
-- 곱 기호 Π (용어) — 여러 값을 모두 곱하라는 기호. [p6#pi]
-- 닮은 글자는 단위로 가르기 (방법) — v와 ν처럼 닮은 글자는 숫자 뒤의 단위와 문서의 기호 설명으로 구별한다. [p6#ai]
-- ρ 로 (개념) — 그리스 문자 열일곱째 글자. 밀도, 비저항, 상관계수(모집단), 경제의 할인율로 쓴다. [p7#rho]
-- σ·Σ 시그마 (개념) — 그리스 문자 열여덟째 글자. 소문자는 표준편차·응력, 대문자 Σ는 모두 더하기. [p7#sigma]
-- τ 타우 (개념) — 그리스 문자 열아홉째 글자. 토크, 시간 상수, 경제의 세율로 쓴다. [p7#tau]
-- υ 입실론 (개념) — 그리스 문자 스무째 글자. u·v·ν와 닮아 기호로 드물다. [p7#upsilon]
-- 밀도 (용어) — 질량 ÷ 부피. 물은 1 g/cm³. [p7#rho]
-- 합 기호 Σ (용어) — 여러 값을 모두 더하라는 기호. 곱 기호 Π와 짝. [p7#sigma]
-- 토크 (용어) — 힘 × 돌리는 중심까지의 거리. [p7#tau]
-- 상관을 원인으로 읽지 않기 (방법) — 상관계수를 %나 원인·비례로 바꿔 말하지 않는다. [p7#ai]
-- φ·Φ 파이(피) (개념) — 그리스 문자 스물한째 글자. 황금비, 위상각, 정규분포 누적 확률 Φ, 도면의 지름 표기로 쓴다. [p8#phi]
-- χ 카이 (개념) — 그리스 문자 스물두째 글자. 통계의 카이제곱 χ², 물리의 자화율로 쓴다. [p8#chi]
-- ψ·Ψ 프사이 (개념) — 그리스 문자 스물셋째 글자. 파동함수, 쇄교자속. 타이어의 psi는 영문 단위 약자다. [p8#psi]
-- ω·Ω 오메가 (개념) — 그리스 문자 마지막 글자. 소문자는 각속도, 대문자는 저항 단위 옴과 표본공간. [p8#omega]
-- 황금비 (용어) — 약 1.618. 피보나치 수열의 이웃한 두 수의 비가 다가가는 값. [p8#phi]
-- 카이제곱 (용어) — Σ(관찰 − 기대)² ÷ 기대. 기대에서 벗어난 정도. [p8#chi]
-- psi(압력 단위) (용어) — 제곱인치당 파운드. 1 psi ≈ 6.9 kPa. 그리스 문자 ψ와 별개. [p8#psi]
-- 옴의 법칙 (용어) — V = I × R. 저항의 단위는 옴(Ω). [p8#omega]
-- 소리가 같아도 글자를 확인하기 (방법) — psi와 ψ처럼 소리가 같아도 글자와 쓰인 자리(단위인지 수식인지)를 먼저 확인한다. [p8#ai]
-- 수식 한 줄 읽는 순서 (방법) — 왼쪽(구하는 값)부터, 오른쪽은 괄호 안쪽부터 바깥으로 읽는다. [p9#variance]
-- 한 줄 안의 같은 글자 구별하기 (방법) — AI 결과의 α처럼 같은 글자가 두 번 나오면 자리마다 뜻을 따로 확인한다. [p9#ai-output]
-- ω = 2πf (용어) — 1초에 도는 각도 = 한 바퀴 각도 2π × 1초당 바퀴 수. [p9#engineering]
-- 생산함수 (용어) — Y = K^α L^(1−α). α는 자본의 몫, 1 − α는 노동의 몫. [p9#economics]
-- 제곱·모자·첨자까지 확인하기 (방법) — σ와 σ², θ와 θ̂처럼 작은 표시 하나가 뜻과 값을 바꾼다. [p9#ai]
-- 요약값이 빠뜨린 것 묻기 (방법) — β·κ·λ·σ 같은 요약값은 튀는 값, 우연, 조건, 퍼짐 중 무엇을 빼고 요약했는지 함께 본다. [p10#practice]
+- 정형 데이터 (개념) — 행과 열이 정해진 표 형태의 데이터. 데이터베이스·스프레드시트. [p1#s1]
+- 비정형 데이터 (개념) — 일정한 구조가 없는 데이터. 텍스트·이미지·음성·영상. [p1#s4]
+- LLM과 RAG (방법) — 대규모 언어모델에 벡터 데이터베이스에서 검색한 관련 문서를 함께 넣어, 최신·조직 고유 정보를 근거로 답을 생성하게 하는 방법. [p4#s2]
+- LLM (용어) — 수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성. [p4#s1]
+- 정밀도·재현율 (지표) — 경보 중 진짜 비율과 공격 중 잡은 비율 [p1#s2]
+- 온톨로지 (개념) — 개념·관계·속성·규칙을 명시적으로 정한 공유 가능한 지식 모델. [p7#s4]
+- 양자화 (방법) — 가중치를 2ᵇ개 눈금 중 가장 가까운 값으로 [p3#s1]
+- 임베딩 (개념) — 그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것. [p2#s2]
+- 벡터 DB (개념) — 조각과 그 숫자 줄을 모아 두고 비슷한 것을 빨리 찾는 저장소. [p3#s1]
+- 지식 그래프 (개념) — 대상과 관계를 뽑아 “누가 — 무슨 관계 — 무엇”으로 이어 둔 기록. [p7#s2]
+- 단어 주머니 (방법) — 순서를 버리고 낱말 개수만 센 숫자 줄 [p2#s1]
+- 의미 검색 (방법) — 문장 임베딩과 벡터 DB로 뜻이 가까운 글을 찾기 [p2#s4]
+- BM25 키워드 검색 (방법) — 낱말 일치에 무게를 다는 고전 검색 순위 방법 [p4#s4]
+- GraphRAG (방법) — 문서에서 지식 그래프를 만든 뒤 그 그래프를 근거로 답을 찾는 검색 증강 생성 방식. [p7#s3]
+- 관계형 데이터베이스 (개념) — 행과 열의 표, 키로 잇고 SQL로 묻는다 [p1#s1]
+- SQL LIKE 검색 (방법) — 글자 일부가 들어 있는지 찾는 조건 [p1#s2]
+- 사람이 만든 동의어 사전·태그 규칙 (방법) — 말투를 사람이 목록으로 관리 [p1#s3]
+- 자연어 데이터의 아홉 가지 특징 (개념) — 비정형·맥락·변화·단위 없음·어순·사전에 없는 말·같은 뜻 다른 표현·잡음·다의어 [p1#s4]
+- 문장 임베딩 (개념) — 문장 전체를 좌표 하나로 [p2#s2]
+- 코사인 유사도 (지표) — 두 화살표 사이 각도로 잰 닮음, −1~1 [p2#s3]
+- 유클리드 거리·내적 (지표) — 끝점 거리, 자리끼리 곱의 합 [p2#s3]
+- 벡터 레코드와 저장 용량 (개념) — 건수 × 차원 × 4바이트 [p3#s1]
+- 근사 최근접 이웃 검색 (ANN) (개념) — 재현율을 조금 내주고 속도를 얻음 [p3#s2]
+- 서랍 색인 (IVF) (방법) — 군집 서랍 몇 개만 열어 찾음 [p3#s2]
+- 그래프 색인 (HNSW) (방법) — 위층 지름길, 아래층 이웃 길 [p3#s3]
+- 메타데이터 필터 (먼저/나중 거르기) (방법) — 좌표 검색에 표 조건을 함께 [p3#s4]
+- 관계형 DB와 벡터 DB의 역할 나누기 (pgvector) (개념) — 사실은 표, 뜻은 벡터 [p3#s5]
+- 청킹 (조각 크기·겹침) (방법) — 문장 단위로 목표 글자 수까지 모음 [p4#s3]
+- 하이브리드 검색 (α × 뜻 + (1−α) × 글자) (방법) — 뜻 점수와 글자 점수를 섞음 [p4#s4]
+- 날짜·버전 필터와 출처 표시 (방법) — 정의 없음 [p4#s5]
+- 리뷰 좌표 평균으로 하는 콘텐츠 추천 (방법) — 좋아한 이유의 좌표가 닮은 작품 [p5#s1]
+- 광고 걸러내기와 새 이야기 알림 (방법) — 닮음으로 거르고 다름으로 알림 [p5#s2]
+- 대화 기억 창고 (장기 기억) (방법) — 지난 대화를 좌표로 저장, 가까운 기억만 꺼냄 [p5#s3]
+- 벡터 DB 도입 판단 다섯 질문 (방법) — 질문 종류·데이터·규모·갱신·보안 [p5#s4]
+- 글과 그림을 같은 좌표에 (CLIP) (개념) — 정의 없음 [p5#sum]
+- 찾기(벡터 DB, 모델 밖)와 읽기(어텐션, 모델 안)의 경계 (개념) — LLM은 좌표가 아니라 프롬프트에 붙은 조각의 글을 받는다 [p6#s1]
+- 토큰 임베딩과 위치 정보 (개념) — 토큰 좌표 + 위치 좌표 [p6#s2]
+- 어텐션 (Q·K 내적 → softmax → V 섞기) (방법) — 모델 안의 부드러운 벡터 검색 [p6#s3]
+- 여러 머리 어텐션과 층 쌓기 (인과 마스크) (개념) — 정의 없음 [p6#s4]
+- 다음 말 확률과 근거의 영향 (개념) — 정의 없음 [p6#s5]
+- 코사인 점수 분포로 문턱 정하기 (방법) — 정답·오답 분포가 갈리는 곳 [p7#s1]
+- 하위 개념 추론으로 검색 범위 정하기 (방법) — 정의 없음 [p7#s4]
+- 질문 모양별 도구 고르기 (표·좌표·그래프·온톨로지) (방법) — 정의 없음 [p7#s5]
+- 가상 영화 리뷰·SNS 글·랩플릭스 문서 (데이터) — 이 연구실이 만든 설명용 데이터 [p8#data]
 
 [관계] A → B, C : 관계
-- 표준편차 → σ·Σ 시그마 : 상위 개념
-- 상관계수 → ρ 로 : 상위 개념
-- 기댓값 → ξ·Ξ 크사이 : 상위 개념
-- 그리스 문자 → 수식 기호 : ~의 일부
-- 관례 → 수식 기호 : 관련
-- 영문자와 같은 모양의 대문자 14자 → 그리스 문자 : ~의 일부
-- 기호로 쓰는 대문자 10자 → 그리스 문자 : ~의 일부
-- 이름이 겹치는 글자 → 그리스 문자 : ~의 일부
-- 모양 별명에 이름 잇기 → 이름이 겹치는 글자 : 관련
-- 기호의 분야부터 확인하기 → 관례, β 베타 : 관련
-- 유의수준 → α 알파 : 상위 개념
-- 회귀계수 → β 베타 : 상위 개념
-- 전단 변형률 → γ·Γ 감마 : 상위 개념
-- 평균변화율 → Δ·δ 델타 : 상위 개념
-- 평균변화율 → 회귀계수 : 관련
-- 오차항 → ε 엡실론 : 상위 개념
-- 감쇠비 → ζ 제타 : 상위 개념
-- 효율 → η 에타 : 상위 개념
-- 모수와 추정값 → θ 세타 : 상위 개념
-- 짐작한 값을 참값처럼 말하지 않기 → 모수와 추정값 : 관련
-- 코헨의 카파 → κ 카파 : 상위 개념
-- 파장 → λ·Λ 람다 : 상위 개념
-- 포아송 평균 발생 수 → λ·Λ 람다 : 상위 개념
-- 마이크로(μ) → μ 뮤 : 상위 개념
-- 단위와 분야로 기호 뜻 고르기 → λ·Λ 람다 : 관련
-- 자유도 → ν 뉴 : 상위 개념
-- 빅 오 표기 → ο 오미크론 : 관련
-- 곱 기호 Π → π·Π 파이 : 상위 개념
-- 닮은 글자는 단위로 가르기 → ν 뉴 : 관련
-- 밀도 → ρ 로 : 상위 개념
-- 합 기호 Σ → σ·Σ 시그마 : 상위 개념
-- 토크 → τ 타우 : 상위 개념
-- 상관을 원인으로 읽지 않기 → 상관계수 : 관련
-- 황금비 → φ·Φ 파이(피) : 상위 개념
-- 카이제곱 → χ 카이 : 상위 개념
-- psi(압력 단위) → ψ·Ψ 프사이 : 관련
-- 옴의 법칙 → ω·Ω 오메가 : 관련
-- 소리가 같아도 글자를 확인하기 → psi(압력 단위) : 관련
-- 수식 한 줄 읽는 순서 → 분산 : 관련
-- 한 줄 안의 같은 글자 구별하기 → 생산함수 : 관련
-- 제곱·모자·첨자까지 확인하기 → 분산 : 관련
-- 요약값이 빠뜨린 것 묻기 → 표준편차 : 관련
+- 정형 데이터 → 비정형 데이터 : 대비
+- LLM과 RAG → LLM : 관련
+- LLM과 RAG → GraphRAG : 먼저 알아야 함
+- LLM과 RAG → 벡터 DB : ~에서 나옴
+- LLM → LLM과 RAG : ~의 일부
+- 온톨로지 → 지식 그래프 : 먼저 알아야 함
+- 양자화 → 벡터 레코드와 저장 용량 : ~의 일부
+- 임베딩 → 단어 주머니 : 대비
+- 임베딩 → 벡터 DB : 먼저 알아야 함
+- 벡터 DB → 관계형 데이터베이스 : 대비
+- 벡터 DB → 가상 영화 리뷰·SNS 글·랩플릭스 문서 : ~에서 평가
+- 지식 그래프 → GraphRAG : 먼저 알아야 함
+- 의미 검색 → LLM과 RAG : 관련
+- 의미 검색 → 코사인 유사도 : measuredBy
+- BM25 키워드 검색 → 의미 검색 : 대비
+- BM25 키워드 검색 → 하이브리드 검색 (α × 뜻 + (1−α) × 글자) : ~의 일부
+- GraphRAG → LLM과 RAG : 대비
+- GraphRAG → 지식 그래프 : ~에서 나옴
+- 관계형 데이터베이스 → 비정형 데이터 : 한계
+- SQL LIKE 검색 → 정밀도·재현율 : ~로 평가
+- 자연어 데이터의 아홉 가지 특징 → 비정형 데이터 : ~의 일부
+- 문장 임베딩 → 임베딩 : ~의 일부
+- 유클리드 거리·내적 → 코사인 유사도 : 대비
+- 벡터 레코드와 저장 용량 → 벡터 DB : ~의 일부
+- 근사 최근접 이웃 검색 (ANN) → 벡터 DB : ~의 일부
+- 서랍 색인 (IVF) → 근사 최근접 이웃 검색 (ANN) : ~의 일부
+- 그래프 색인 (HNSW) → 근사 최근접 이웃 검색 (ANN) : ~의 일부
+- 그래프 색인 (HNSW) → 서랍 색인 (IVF) : 대비
+- 관계형 DB와 벡터 DB의 역할 나누기 (pgvector) → 벡터 DB : 관련
+- 청킹 (조각 크기·겹침) → LLM과 RAG : ~의 일부
+- 하이브리드 검색 (α × 뜻 + (1−α) × 글자) → LLM과 RAG : ~의 일부
+- 찾기(벡터 DB, 모델 밖)와 읽기(어텐션, 모델 안)의 경계 → 어텐션 (Q·K 내적 → softmax → V 섞기) : 대비
+- 토큰 임베딩과 위치 정보 → 어텐션 (Q·K 내적 → softmax → V 섞기) : 먼저 알아야 함
+- 어텐션 (Q·K 내적 → softmax → V 섞기) → 여러 머리 어텐션과 층 쌓기 (인과 마스크) : ~의 일부
+- 하위 개념 추론으로 검색 범위 정하기 → 온톨로지 : ~에서 나옴
 
-## 문어 수학 연구실 · creature_math_09_octopus
-주소: https://adminmrobo.github.io/creature_math_09_octopus/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 12쪽 · 개념 21개 · 관계 1개
-사이트: https://adminmrobo.github.io/creature_math_09_octopus/
+## ∇ 특별편 — 화살표 하나로 보는 미분·적분과 다섯 현장 · ∇ 특별편
+주소: https://adminmrobo.github.io/vector_calculus_lab/
+분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학, 수학(해석·대수) · 페이지 9쪽 · 개념 86개 · 관계 67개
+사이트: https://adminmrobo.github.io/vector_calculus_lab/
 
 [페이지] 기호 = 제목 — 주소
-p1 = 1장 팔 끝은 어디에 있을까 — 마디 잇기 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch01.html
-p2 = 2장 얼마나 휘었을까 — 곡률 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch02.html
-p3 = 3장 팔은 어떻게 펴질까 — 굽힘 파도 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch03.html
-p4 = 4장 왜 끝만 돌돌 말릴까 — 굵기의 네제곱 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch04.html
-p5 = 5장 먹이 쪽으로 어떻게 돌릴까 — 비례 제어 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch05.html
-p6 = 6장 여덟 팔은 어떻게 의논할까 — 분산 제어 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch06.html
-p7 = 7장 여덟 팔로 고르게 걸으려면 — 박자 늦추기 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/ch07.html
-p8 = 문어 수학 연구실 · creature_math_09_octopus — https://adminmrobo.github.io/creature_math_09_octopus/index.html
-p9 = 문어 놀이터 · creature_math_09_octopus — https://adminmrobo.github.io/creature_math_09_octopus/playground.html
-p10 = 활동지 2장 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/worksheet/ch02.html
-p11 = 활동지 3장 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/worksheet/ch03.html
-p12 = 활동지 6장 · 문어 수학 연구실 — https://adminmrobo.github.io/creature_math_09_octopus/worksheet/ch06.html
+p1 = 오리엔테이션 — 기울기 하나에서 화살표 지도까지 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/00_orientation.html
+p2 = ∇ 네 형제 — 언덕·샘·소용돌이·주변과의 차이 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/01_differential.html
+p3 = 세 정리 — 한 점의 미분을 넓은 영역으로 더하기 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/02_integral.html
+p4 = 머신러닝 — 손실 그릇을 화살표로 내려가기 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/03_machine_learning.html
+p5 = 딥러닝 — 화살표 이어 달리기, 안장, 그리고 도는 학습 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/04_deep_learning.html
+p6 = 렌더링 — 빛, 연기, 그리고 그림을 만드는 화살표 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/05_rendering.html
+p7 = 공장 최적화 — 가마 온도, 들고 나는 양, 예산 안의 생산 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/06_factory.html
+p8 = 생선 선별대 — 정확도·시간·비용의 3D 지도 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/07_fish_market.html
+p9 = ∇ 특별편 — 화살표 하나로 보는 미분·적분과 다섯 현장 · ∇ 특별편 — https://adminmrobo.github.io/vector_calculus_lab/index.html
 
 [개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 온도 (용어) — 점수를 나누어 고르기를 날카롭게 또는 고르게 하는 챗봇 설정값. [p5#meaning]
-- SUM (방법) — 범위의 숫자를 더하거나 평균을 구해요. [p2#python]
-- R² (결정계수) (지표) — 설명된 변동의 비율. [p4#why]
-- 프롬프트 (개념) — AI에게 무엇을 만들지 알려 주는 글. [p1#prompt]
-- 기준값 (개념) — 아무 정보가 없을 때의 예측 = 배경 배치의 평균 예측. [p10#kg]
-- 분산 (개념) — 값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다. [p1#kg]
-- 길이(노름) (개념) — ‖w‖ = √(w₁² + w₂²) [p1#why]
-- 회전 (개념) — ∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배). [p3#python]
-- 평균 (개념) — 모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄. [p6#why]
-- 곡률 (개념) — 닫힌 길로 평행이동하고 돌아왔을 때 화살표가 돌아간 정도. 좌표로 지울 수 없다. [p1#meaning]
-- 엔진 (모델) (개념) — 판정기에서 갈아 끼울 수 있는 판정 부분. 이 페이지에서는 도감의 모델 9종. [p6#meaning]
-- 강화학습 (개념) — 행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법. [p8#refs]
-- 라디안 (개념) — 호의 길이로 잰 각도. [p1#prompt]
-- 적분 (개념) — 미분의 반대 과정. 곡선 아래 넓이를 구한다. ∫xⁿ dx = xⁿ⁺¹/(n+1) + C (n ≠ −1). [p3#more]
-- 그래프 이론 (개념) — 정의 없음 [p6#more]
-- 연속 (개념) — 정의 없음 [p2#meaning]
-- 호의 길이 (개념) — 반지름 × 각도(라디안). 각도 눈금 한 걸음의 실제 길이. [p2#why]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 조각 (토큰), 머리 (멀티헤드)
+- 미분 (개념) — 곡선 위 한 점에서의 기울기를 극한으로 다루는 개념이다. [p1#room-A]
+- 기울기 (개념) — 변수를 아주 조금 바꿨을 때 손실이 얼마나 변하는지. 손실을 줄이려면 기울기 반대쪽으로 고친다. [p2#room-2]
+- 라그랑주 승수 (개념) — 제약을 1 늘릴 때 최적값의 변화. 비용최소화에서는 한계비용. [p4]
+- 로지스틱 회귀 (개념) — 특성의 가중합을 시그모이드 함수로 0~1 확률로 바꿔 분류하는 모델. [p8]
+- 기울기 소실 (용어) — 긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상. [p5]
+- 파레토 경계 (개념) — 같은 강도에서 이보다 싼 배합은 없는 최선의 점들을 이은 선. [p8#room-26]
+- 클링커 (용어) — 가마에서 구운 회색 덩어리. [p7]
+- 역전파 (방법) — 출력의 오차를 누구 책임인가에 따라 거꾸로 나눠 주는 계산. [p5#room-13]
+- 경사하강 (용어) — 손실이 줄어드는 방향으로 가중치를 조금씩 옮기는 최적화 방법. [p2]
+- 경사하강법 (방법) — 예측 → 오차 → 책임 나누기 → 반대 방향으로 조금 옮기기를 반복한다. [p4#room-10]
+- 회전 (개념) — ∇×F. 작은 바람개비가 가장 빨리 도는 축과 세기(빠르기의 두 배). [p2#room-4]
+- 스토크스 정리 (개념) — 곡면 위 회전의 합 = 테두리 순환량. [p3#room-9]
+- 노이즈 (용어) — 진짜 패턴이 아닌 우연한 흔들림. [p6]
+- 뉴턴법 (용어) — 굽은 정도까지 써서 한 번에 크게 가는 방법. [p4]
+- 그래디언트 (용어) — 높이 지도에서 가장 가파르게 오르는 방향과 가파름을 나타내는 화살표. [p2]
+- 안장 (용어) — 한쪽으로는 오르고 다른 쪽으로는 내려가는 기울기 0인 점. [p4]
+- 제약 조건 (용어) — “비우면 안 된다”, “중복 금지”처럼 DB가 자동으로 지키게 하는 규칙. [p4]
+- 고윳값(스펙트럼) (용어) — 인접 행렬의 고윳값은 그래프의 숫자 지문 역할을 하며, 그 합은 0이고 제곱의 합은 선 수의 두 배이다. [p4]
+- 안장점 (개념) — 기울기가 0이지만 한 방향으로는 최저, 다른 방향으로는 최고인 곳. [p5#room-14]
+- 라플라시안 (개념) — 2차 편미분의 합 = 헤시안 고유값의 합 = ∇·∇f. [p2#room-5]
+- 발산·진동 (개념) — 보폭이 너무 크면 골짜기를 건너뛰며 연결 숫자가 크게 오간다. [p2#room-3]
+- 헤시안 (개념) — 2차 편미분을 모은 정사각 표. 방향마다의 굽음을 적는다. [p4#room-12]
+- 나블라(∇) 연산자 (개념) — 자리마다 편미분이 든 벡터 (∂/∂x, ∂/∂y, ∂/∂z). 붙는 방식에 따라 그래디언트·발산·회전·라플라시안이 된다. [p2#room-1]
+- 그림자 가격 (개념) — 제약 한 단위의 값어치. λ = df*/dc. [p7#room-21]
+- 점수 (용어) — 적합도·줄 수 등으로 도구 선택의 결과를 보여 주는 교육용 예시값이다. [p6]
+- 손실 (용어) — 틀린 정도를 숫자 하나로 만든 값. 오늘은 오차 제곱의 평균(MSE). [p1]
+- 학습률 (용어) — 경사하강법의 한 걸음 크기. 너무 크면 튕기고 너무 작으면 느리다. [p4]
+- 발산 정리 (개념) — 닫힌 겉면으로 나가는 양 = 안의 발산(솟는 양)의 합. [p3#room-8]
+- 내적 (용어) — 같은 자리끼리 곱해 더한 값. [p2]
+- 숫자 지도·화살표 지도 (개념) — 자리마다 숫자가 있는 지도(스칼라장)와 화살표가 있는 지도(벡터장). [p1#room-B]
+- 미분 (용어) — 아주 조금 움직일 때 바뀌는 비율. 접선의 기울기. [p1]
+- 접선 (용어) — 곡선에 한 점에서만 닿는 직선. [p1]
+- 숫자 지도 (용어) — 자리마다 숫자 하나. [p1]
+- 화살표 지도 (용어) — 자리마다 화살표 하나. [p1]
+- 원통·구 좌표 (개념) — 같은 점을 바닥 그림자 길이·각도(원통) 또는 원점 거리·두 각도(구)로 읽는 방법. [p2#room-6]
+- 발산 (용어) — 작은 상자에서 나가는 양 − 들어오는 양. 샘이면 +. [p2]
+- 회전 (용어) — 화살표 지도에 꽂은 바람개비가 도는 빠르기. [p2]
+- 라플라시안 (용어) — 둘레 평균과 그 자리 값의 차이에 비례하는 값. [p2]
+- 편미분 (용어) — 다른 방향은 그대로 두고 한 방향으로만 잰 기울기. [p2]
+- 등고선 (용어) — 높이가 같은 곳을 이은 선. [p2]
+- 외적 (용어) — 두 화살표에 수직인 화살표를 만드는 곱. 회전에 쓴다. [p2]
+- 기울기 정리 (항등식) — 그래디언트를 길 따라 더한 값은 양 끝 높이 차와 같다. [p3#room-7]
+- 적분 (용어) — 잘게 나눠 더하기. [p3]
+- 선적분 (용어) — 길을 따라 한 걸음씩 더하기. [p3]
+- 발산 정리 (용어) — 안쪽 발산의 합 = 겉면으로 나간 양. [p3]
+- 스토크스 정리 (용어) — 안쪽 회전의 합 = 테두리 한 바퀴 흐름. [p3]
+- 기울기 정리 (용어) — 그래디언트를 길 따라 더하면 양 끝 높이 차. [p3]
+- 항등식 (용어) — 어떤 경우에도 늘 성립하는 식. [p3]
+- 물질 수지 (용어) — 들어온 양 = 나간 양 + 쌓인 양. [p3]
+- 라그랑주 승수 (방법) — 제약 위의 최적점에서 목적 함수와 제약의 그래디언트가 나란하다는 조건으로 최적점을 찾는 방법. [p4#room-11]
+- 헤시안 (용어) — 두 번 미분한 값(굽은 정도)을 모은 표. [p4]
+- 도는 학습(GAN) (개념) — 반대 목표를 가진 두 모델이 동시에 경사 이동할 때 생기는 회전하는 화살표 밭. [p5#room-15]
+- 역전파 (용어) — 손실에서 거꾸로 층마다 기울기를 곱해 전달하는 계산. [p5]
+- 연쇄법칙 (용어) — 합성함수의 기울기 = 겉 미분 × 속 미분. [p5]
+- 안장점 (용어) — 기울기 0이지만 바닥이 아닌 점. [p5]
+- 미니배치 (용어) — 데이터를 조금씩 나눠 학습하는 묶음. 작은 흔들림을 만든다. [p5]
+- GAN (용어) — 만드는 쪽과 가려내는 쪽이 겨루는 생성 모델. [p5]
+- 균형점 (용어) — 두 선수 모두 더 움직일 이유가 없는 점. [p5]
+- 거리 지도의 법선 (방법) — 표면까지 거리 지도의 그래디언트로 표면 방향(법선)을 구하는 방법. [p6#room-16]
+- 회전 잡음 바람 (방법) — 잡음 지도의 회전으로 만든 발산 0인 바람. 입자가 뭉치지 않는다. [p6#room-17]
+- 점수 화살표(확산 모델) (방법) — 데이터 분포의 로그 그래디언트(점수)를 따라 잡음을 데이터로 바꾸는 생성 방법. [p6#room-18]
+- 법선 (용어) — 표면에 수직인 길이 1 화살표. [p6]
+- 거리 지도 (용어) — 자리마다 표면까지 거리를 적은 숫자 지도. [p6]
+- 렌더링 (용어) — 3D 장면을 그림으로 계산하는 일. [p6]
+- 확산 모델 (용어) — 잡음에서 시작해 점수 화살표를 따라 그림을 만드는 생성 모델. [p6]
+- 입자 (용어) — 연기·불꽃을 이루는 작은 점. [p6]
+- 열 퍼짐(라플라시안) (개념) — 온도 변화 속도가 둘레 평균과의 차이(라플라시안)에 비례하는 현상. [p7#room-19]
+- 물질 수지 (항등식) — 상자에 쌓이는 양 = 들어온 양 − 나간 양. 발산 정리의 현장 판. [p7#room-20]
+- 물질 수지 (용어) — 들어온 양 = 나간 양 + 쌓인 양. [p7]
+- 그림자 가격 (용어) — 예산을 1 더 줄 때 늘어나는 최대 생산. [p7]
+- 예열탑 (용어) — 가마에 들어가기 전 원료를 데우는 탑. [p7]
+- 열 방정식 (용어) — 온도 변화 속도 = 퍼지는 빠르기 × 라플라시안. [p7]
+- 시간 벌점 (방법) — 손실에 추론 시간 × 가중치를 더해 정확도와 속도를 함께 최적화하는 방법. [p8#room-23]
+- 비용 가중 학습 (방법) — 틀림마다 손해 크기를 곱해 학습 화살표와 판정 기준을 바꾸는 방법. [p8#room-24]
+- 예산 울타리와 그림자 가격 (개념) — 예산 제약 위 최적점에서 λ는 예산 1단위를 더 줄 때 늘어나는 최적 점수. [p8#room-25]
+- 추론 시간 (용어) — 생선 한 마리를 판정하는 데 걸리는 시간. [p8]
+- 시간 벌점 (용어) — 손실에 α × 시간을 더한 항. [p8]
+- 비용 가중 (용어) — 틀림마다 손해 크기를 곱하는 것. [p8]
+- 파레토 경계 (용어) — 더는 공짜로 나아질 수 없는 후보들의 줄. [p8]
+- 브림 (용어) — Fish Market 데이터의 민물고기. 바다 도미가 아님. [p8]
+- 퍼치 (용어) — Fish Market 데이터의 민물고기. 농어가 아님. [p8]
+- ∇ (용어) — 방향별 기울기를 한 줄로 묶은 미분 도구. [p9]
+- 그래디언트 (용어) — 가장 가파르게 오르는 화살표. [p9]
+- 발산 (용어) — 샘(+)·배수구(−)의 세기. [p9]
+- 회전 (용어) — 그 자리에서 도는 빠르기. [p9]
+- 라플라시안 (용어) — 주변 평균과의 차이. [p9]
 
 [관계] A → B, C : 관계
-- 라디안 → 호의 길이 : 먼저 알아야 함
-
-## 뱀 수학 연구실 · creature_math_08_snake
-주소: https://adminmrobo.github.io/creature_math_08_snake/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 12쪽 · 개념 21개 · 관계 4개
-사이트: https://adminmrobo.github.io/creature_math_08_snake/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 S자 몸은 어떤 곡선일까 — 사인파 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch01.html
-p2 = 2장 물결은 왜 꼬리로 흘러갈까 — 진행파 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch02.html
-p3 = 3장 길이가 변하지 않는 몸 — 각도 더하기 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch03.html
-p4 = 4장 구불구불한 몸은 얼마나 길까 — 곡선의 길이 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch04.html
-p5 = 5장 흔들기만 하는데 왜 앞으로 갈까 — 마찰의 비대칭 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch05.html
-p6 = 6장 얼마나 굽혀야 가장 빠를까 — 최댓값 찾기 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch06.html
-p7 = 7장 먹이 쪽으로 어떻게 돌까 — 곡률 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/ch07.html
-p8 = 뱀 수학 연구실 · creature_math_08_snake — https://adminmrobo.github.io/creature_math_08_snake/index.html
-p9 = 뱀 놀이터 · creature_math_08_snake — https://adminmrobo.github.io/creature_math_08_snake/playground.html
-p10 = 활동지 1장 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/worksheet/ch01.html
-p11 = 활동지 3장 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/worksheet/ch03.html
-p12 = 활동지 4장 · 뱀 수학 연구실 — https://adminmrobo.github.io/creature_math_08_snake/worksheet/ch04.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 미분 (개념) — 곡선 위 한 점에서의 기울기를 극한으로 다루는 개념이다. [p1#meaning]
-- 학습률 (용어) — 새 나무의 예측을 반영하는 배수. [p6#meaning]
-- 흔들기(온도) (개념) — 가끔 일부러 아무 숫자로 바꿔 작은 웅덩이를 빠져나오는 것. [p5#situation]
-- 벡터 (개념) — 숫자 한 줄. 데이터 한 행, 가중치, 임베딩 [p3#why]
-- 기울기 (개념) — n을 아주 조금 늘렸을 때 cost가 늘어나는지 줄어드는지와 그 크기. 바닥에서는 0. [p1#python]
-- 한계(marginal) (개념) — 하나 더 했을 때 늘어나는 양. 경제학에서 미분의 다른 이름. [p1#why]
-- 직각(직교) (개념) — 겹침 점수 0. [p4#situation]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 기울기, 조각 (토큰), 화살표(벡터), 머리 (멀티헤드), SUM, 프롬프트, 기준값, 길이(노름), 곡률, 엔진 (모델), 라디안, 호의 길이
-
-[관계] A → B, C : 관계
-- 미분 → 한계(marginal) : 먼저 알아야 함
-- 벡터 → 길이(노름) : hasPart
-- 라디안 → 호의 길이 : 먼저 알아야 함
-- 기울기 → 미분 : 먼저 알아야 함
-
-## 찌르레기 수학 연구실 · creature_math_07_starling
-주소: https://adminmrobo.github.io/creature_math_07_starling/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 12쪽 · 개념 21개 · 관계 3개
-사이트: https://adminmrobo.github.io/creature_math_07_starling/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 누가 내 이웃일까 — 거리와 시야각 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch01.html
-p2 = 2장 부딪히지 않게 — 떨어지기와 1/d · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch02.html
-p3 = 3장 같은 쪽으로 — 맞추기와 벡터 평균 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch03.html
-p4 = 4장 가운데로 — 모이기와 무게중심 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch04.html
-p5 = 5장 세 힘을 하나로 — 벡터의 합과 크기 제한 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch05.html
-p6 = 6장 얼마나 질서 있게 나나 — 질서 지표와 흔들림 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch06.html
-p7 = 7장 거리 말고 일곱 마리 — 위상적 이웃과 쌍의 수 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/ch07.html
-p8 = 찌르레기 수학 연구실 · creature_math_07_starling — https://adminmrobo.github.io/creature_math_07_starling/index.html
-p9 = 활동지 2장 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch02.html
-p10 = 활동지 3장 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch03.html
-p11 = 활동지 4장 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch04.html
-p12 = 활동지 6장 · 찌르레기 수학 연구실 — https://adminmrobo.github.io/creature_math_07_starling/worksheet/ch06.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 극한 (개념) — x를 어떤 값에 넣지 않고 다가가기만 해도 식의 값이 어디로 가는지 알 수 있는 개념이다. [p5#python]
-- 중심 (개념) — 묶음에 든 데이터들의 평균 위치. [p4#quiz]
-- 연결 (개념) — 서로소인 공집합이 아닌 두 열린 집합으로 나뉘지 않는 공간. [p7#meaning]
-- 군 (개념) — 정의 없음 [p4#python]
-- 배율(스케일 인자) (개념) — 좌표 1만큼이 실제 거리 몇인가. 원통 (1, r, 1), 구면 (1, r, r sin θ). [p7#python]
-- 축(axis) (개념) — 배열의 방향. 요약 함수에서 axis는 '사라지는 축'을 고른다. [p7#python]
-- KNN (선배) (방법) — 1차 공채 5-1의 선배. 사본까지 수천 장을 통째로 외워 두고 가장 가까운 글씨와 견준다. [p8#more]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 조각 (토큰), 화살표(벡터), 상관, 머리 (멀티헤드), SUM, R² (결정계수), 프롬프트, 기준값, 벡터, 길이(노름), 평균, 엔진 (모델)
-
-[관계] A → B, C : 관계
-- 극한 → 판단 : 먼저 알아야 함
-- 벡터 → 길이(노름) : hasPart
-- 축(axis) → 평균 : 먼저 알아야 함
-
-## 개미 수학 연구실 · creature_math_06_ant
-주소: https://adminmrobo.github.io/creature_math_06_ant/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 12쪽 · 개념 26개 · 관계 1개
-사이트: https://adminmrobo.github.io/creature_math_06_ant/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 길을 모르면 아무 데로나 — 무작위 걷기 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch01.html
-p2 = 2장 냄새는 날아간다 — 증발과 지수 감소 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch02.html
-p3 = 3장 두 더듬이로 길을 더듬다 — 삼각함수 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch03.html
-p4 = 4장 갈림길에서 어느 쪽으로 — 확률과 비율 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch04.html
-p5 = 5장 짧은 길이 이기는 이유 — 되먹임 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch05.html
-p6 = 6장 쌓임과 날아감의 균형 — 등비급수 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch06.html
-p7 = 7장 여러 곳을 들르는 가장 짧은 길 — 경우의 수와 개미 군집 최적화 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/ch07.html
-p8 = 개미 수학 연구실 · creature_math_06_ant — https://adminmrobo.github.io/creature_math_06_ant/index.html
-p9 = 개미 놀이터 · creature_math_06_ant — https://adminmrobo.github.io/creature_math_06_ant/playground.html
-p10 = 활동지 1장 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/worksheet/ch01.html
-p11 = 활동지 3장 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/worksheet/ch03.html
-p12 = 활동지 5장 · 개미 수학 연구실 — https://adminmrobo.github.io/creature_math_06_ant/worksheet/ch05.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 소프트맥스 (개념) — 점수 여러 개를 합이 1인 확률로 [p8#more]
-- 거리 (개념) — 두 데이터가 얼마나 다른지 나타내는 숫자. [p1#python]
-- 보상 (개념) — 정의 없음 [p8#more]
-- 빈자리(sorry) (용어) — 나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다. [p6#experiment]
-- 확률분포(정규·포아송·지수·균등·이항) (개념) — 데이터 모양의 이름표. 확률 = 넓이 [p8#more]
-- 되먹임 (개념) — 새 측정을 다음 계산에 다시 넣는 것. 바람 같은 방해에 버티게 한다. [p1#kg]
-- 임의보행 (개념) — 다음 값 = 지금 값 + 예측할 수 없는 충격. 주가가 이에 가까움. [p1#meaning]
-- 최단 경로(다익스트라) (방법) — 가까운 점부터 차례로 꺼내며 거리를 갱신해, 구간 수가 아니라 총 이동 시간이 가장 적은 길을 찾는다. [p1#kg]
-- 지름길(잔차 연결) (방법) — 층을 건너뛰는 길을 더해 층마다 비율을 1 + 조금으로 만든다. [p5#situation]
-- 등비급수 (개념) — 등비수열을 끝없이 더한 것. |r| < 1이면 1/(1 − r)로 수렴한다. [p6#situation]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 온도, 조각 (토큰), 최적화(최솟값 찾기), 머리 (멀티헤드), SUM, 프롬프트, 기준값, 길이(노름), 평균, 엔진 (모델), 강화학습, 라디안, 배율(스케일 인자), 축(axis)
-
-[관계] A → B, C : 관계
-- 축(axis) → 평균 : 먼저 알아야 함
-
-## 반딧불이 수학 연구실 · creature_math_05_firefly
-주소: https://adminmrobo.github.io/creature_math_05_firefly/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 10쪽 · 개념 21개 · 관계 1개
-사이트: https://adminmrobo.github.io/creature_math_05_firefly/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 박자를 각도로 세기 — 위상 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch01.html
-p2 = 2장 각도를 빛으로 바꾸기 — 빛 곡선 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch02.html
-p3 = 3장 서로 맞춰 가는 두 박자 — 결합 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch03.html
-p4 = 4장 빠르기로 한 걸음씩 — 오일러 방법 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch04.html
-p5 = 5장 무리가 얼마나 맞았나 — 질서 지표 r · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch05.html
-p6 = 6장 어느 순간 갑자기 맞춰진다 — 쿠라모토 문턱 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch06.html
-p7 = 7장 한 박자가 되기까지 몇 초 — 지수 감쇠 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/ch07.html
-p8 = 반딧불이 수학 연구실 · creature_math_05_firefly — https://adminmrobo.github.io/creature_math_05_firefly/index.html
-p9 = 활동지 1장 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/worksheet/ch01.html
-p10 = 활동지 5장 · 반딧불이 수학 연구실 — https://adminmrobo.github.io/creature_math_05_firefly/worksheet/ch05.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 각속도 (개념) — 물체가 진짜로 도는 빠르기와 축. [p1#quiz]
-- 로그 눈금 (개념) — 10배마다 같은 간격인 축. 같은 비율의 변화가 직선으로 보인다. [p7#quiz]
-- STaR (방법) — 정답에 닿은 자기 풀이만 골라 다시 학습하기를 반복 [p3#python]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 기울기, 조각 (토큰), 화살표(벡터), 상태, 프롬프트, 기준값, 벡터, 길이(노름), 회전, 평균, 엔진 (모델), 연결, 라디안, 적분, 되먹임, 기울기
-
-[관계] A → B, C : 관계
-- 벡터 → 길이(노름) : hasPart
-
-## 바이러스 수학 연구실 · creature_math_04_virus
-주소: https://adminmrobo.github.io/creature_math_04_virus/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 10쪽 · 개념 21개 · 관계 3개
-사이트: https://adminmrobo.github.io/creature_math_04_virus/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 껍질은 왜 삼각형 20개일까 — 정이십면체와 황금비 · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch01.html
-p2 = 2장 각진 공을 둥글게 — 측지 분할과 10n² + 2 · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch02.html
-p3 = 3장 스파이크를 고르게 꽂으려면 — 황금각 137.5° · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch03.html
-p4 = 4장 아무렇게나 떠돌면 얼마나 멀리 갈까 — 무작위 걸음과 √n · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch04.html
-p5 = 5장 두 배, 두 배, 또 두 배 — 지수 증가 · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch05.html
-p6 = 6장 접시가 꽉 차면 — 로지스틱 성장과 S자 곡선 · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch06.html
-p7 = 7장 둥글게 번지는 고리 — 반응-확산과 속도 2√(rD) · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/ch07.html
-p8 = 바이러스 수학 연구실 · creature_math_04_virus — https://adminmrobo.github.io/creature_math_04_virus/index.html
-p9 = 바이러스 봇 놀이터 · creature_math_04_virus — https://adminmrobo.github.io/creature_math_04_virus/playground.html
-p10 = 활동지 4장 · 바이러스 수학 연구실 — https://adminmrobo.github.io/creature_math_04_virus/worksheet/ch04.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 스파이크 (개념) — 뉴런 막의 전압이 문턱을 넘을 때 나가는 크기가 일정한 전기 펄스. [p2#why]
-- 자세 (개념) — 물체가 어느 쪽을 보고 얼마나 기울었는지. [p1#situation]
-- Colab (용어) — 설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구. [p8#toc]
-- 측지선 (개념) — 진행 방향 화살표의 공변미분이 0인 길. 휘어진 면 위에서 가장 곧은 길. [p2#python]
-- 분할 (개념) — 정의 없음 [p1#quiz]
-- 오일러 공식 (이론) — 연결된 평면 그래프에서 점 − 선 + 면(바깥 포함) = 2가 성립한다. [p1#why]
-- 배치 (개념) — n을 한 번 고칠 때 함께 보는 데이터 묶음. [p3#meaning]
-- (이 피드 위쪽에 이미 정의된 개념) 극한, 판단, 실전 연습장, 조각 (토큰), 프롬프트, 기준값, 벡터, 길이(노름), 평균, 엔진 (모델), 로그 눈금, 그래프 이론, 축(axis), 연속
-
-[관계] A → B, C : 관계
-- 극한 → 판단 : 먼저 알아야 함
-- 벡터 → 길이(노름) : hasPart
-- 축(axis) → 평균 : 먼저 알아야 함
-
-## 아메바 수학 연구실 · creature_math_03_amoeba
-주소: https://adminmrobo.github.io/creature_math_03_amoeba/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 8쪽 · 개념 21개 · 관계 2개
-사이트: https://adminmrobo.github.io/creature_math_03_amoeba/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 몸의 안과 밖을 정하는 값 — 거리장 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch01.html
-p2 = 2장 테두리는 정확히 어디일까 — 이분법 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch02.html
-p3 = 3장 제멋대로지만 부드럽게 — 매끄러운 노이즈 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch03.html
-p4 = 4장 냄새가 진한 쪽으로 — 기울기 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch04.html
-p5 = 5장 허리는 언제 끊어질까 — 분열 문턱 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch05.html
-p6 = 6장 반으로 나누면 반지름은 반일까 — 세제곱근 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch06.html
-p7 = 7장 한 마리가 접시를 채우기까지 — 지수 성장과 로그 · 아메바 수학 연구실 — https://adminmrobo.github.io/creature_math_03_amoeba/ch07.html
-p8 = 아메바 수학 연구실 · creature_math_03_amoeba — https://adminmrobo.github.io/creature_math_03_amoeba/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 활성화 함수 (개념) — 가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다. [p8#more]
-- 등고선 (개념) — 높이(목표 값)가 같은 점을 이은 선. [p1#meaning]
-- SPLIT (방법) — 구분기호로 문자열을 여러 셀에 나눠요. [p5#python]
-- 그래디언트 (용어) — 높이 지도에서 가장 가파르게 오르는 방향과 가파름을 나타내는 화살표. [p8#more]
-- 안장 (용어) — 한쪽으로는 오르고 다른 쪽으로는 내려가는 기울기 0인 점. [p8#more]
-- 재귀적 자기개선 (RSI) (개념) — AI가 자기 결과를 보고 자기를 고치고, 고친 방식이 다음 고침에 다시 쓰이는 제안→실행→측정→갱신의 순환 [p8#more]
-- 트리 (개념) — 사이클이 없는 연결 그래프. 점 n개면 선 n − 1개, 두 점 사이 경로는 하나뿐이다. [p8#more]
-- 핀테크 (개념) — 금융과 기술의 결합. 금융 서비스를 인터넷·모바일로 옮기고 데이터로 운영하는 사업. [p8#more]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 기울기, 조각 (토큰), 화살표(벡터), 상태, R² (결정계수), 프롬프트, 중심, 길이(노름), 엔진 (모델), 로그 눈금, 그래프 이론
-
-[관계] A → B, C : 관계
-- 등고선 → 기울기 : 먼저 알아야 함
+- 미분 → 숫자 지도·화살표 지도 : 먼저 알아야 함
+- 기울기 → 경사하강법 : ~의 일부
+- 기울기 → 라플라시안, 발산·진동 : 먼저 알아야 함
+- 기울기 → 나블라(∇) 연산자 : ~에서 나옴
+- 라그랑주 승수 → 라그랑주 승수 : ~의 일부
+- 역전파 → 기울기 : 해결
+- 역전파 → 경사하강법, 안장점 : 먼저 알아야 함
+- 경사하강법 → 역전파, 라그랑주 승수 : 먼저 알아야 함
+- 경사하강법 → 기울기 : 관련
+- 회전 → 스토크스 정리, 라플라시안 : 먼저 알아야 함
+- 회전 → 나블라(∇) 연산자 : ~에서 나옴
+- 노이즈 → 회전 잡음 바람 : ~의 일부
 - 그래디언트 → 기울기 : ~의 일부
-
-## 슬라임 수학 연구실 · creature_math_02_slime
-주소: https://adminmrobo.github.io/creature_math_02_slime/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 8쪽 · 개념 15개 · 관계 0개
-사이트: https://adminmrobo.github.io/creature_math_02_slime/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 점을 어디에 찍을까 — 구면좌표 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch01.html
-p2 = 2장 눌렀다 놓으면 출렁 — 감쇠 용수철 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch02.html
-p3 = 3장 눌러도 줄지 않는 젤리 — 부피 지키기 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch03.html
-p4 = 4장 통통 튀다가 멈추기 — 중력과 반발 계수 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch04.html
-p5 = 5장 꿈틀꿈틀 기어가기 — 진행파 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch05.html
-p6 = 6장 가까워지면 하나로 — 메타볼 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch06.html
-p7 = 7장 겉면은 정확히 어디? — 이분법 · 슬라임 수학 연구실 — https://adminmrobo.github.io/creature_math_02_slime/ch07.html
-p8 = 슬라임 수학 연구실 · creature_math_02_slime — https://adminmrobo.github.io/creature_math_02_slime/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 구면좌표(지구본 자) (개념) — (r, θ, φ). 위도·경도의 뿌리. [p1#kg]
-- 위도·경도 (개념) — 지구본 자에서 r을 지구 반지름으로 고정하고 남은 각도 두 개. [p8#toc]
-- 뉴턴법 (용어) — 굽은 정도까지 써서 한 번에 크게 가는 방법. [p8#more]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 기울기, 조각 (토큰), R² (결정계수), 프롬프트, 기준값, 길이(노름), 엔진 (모델), Colab, 라디안, 배율(스케일 인자)
-
-## 해파리 수학 연구실 · creature_math_01_jellyfish
-주소: https://adminmrobo.github.io/creature_math_01_jellyfish/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 10쪽 · 개념 28개 · 관계 4개
-사이트: https://adminmrobo.github.io/creature_math_01_jellyfish/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 1장 점을 어디에 찍을까 — 구면좌표 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch01.html
-p2 = 2장 가장자리는 왜 더 빛날까 — 내적과 거듭제곱 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch02.html
-p3 = 3장 1.5초마다 다시 뛰는 심장 — 나머지 연산과 지수 감쇠 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch03.html
-p4 = 4장 오므리면 왜 위로 갈까 — 감쇠 운동 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch04.html
-p5 = 5장 촉수는 어떻게 흐느적거릴까 — 베를레 적분과 거리 고정 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch05.html
-p6 = 6장 멀리 있는 해파리는 왜 작아 보일까 — 원근 투영 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch06.html
-p7 = 7장 은은한 빛 번짐 — 가우시안 흐림 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch07.html
-p8 = 8장 해파리가 남기는 소용돌이 고리 — 스토크스 정리 · 해파리 수학 연구실 — https://adminmrobo.github.io/creature_math_01_jellyfish/ch08.html
-p9 = 해파리 수학 연구실 · creature_math_01_jellyfish — https://adminmrobo.github.io/creature_math_01_jellyfish/index.html
-p10 = 해파리 놀이터 · creature_math_01_jellyfish — https://adminmrobo.github.io/creature_math_01_jellyfish/playground.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 잡음 (개념) — 광선이 적어 이웃 픽셀끼리 운이 달라 지글거리는 것. 광선 N배면 1/√N. [p7#meaning]
-- 스토크스 정리 (개념) — 곡면 위 회전의 합 = 테두리 순환량. [p8#why]
-- 조합 (개념) — 정의 없음 [p1#python]
-- 좌표계 (개념) — 자리를 숫자로 적는 약속: 기준점·방향·눈금. [p1#more]
-- 가중치 (개념) — 입력 하나가 출력에 얼마나 영향을 주는지 정하는 숫자. 학습으로 바뀐다. [p7#python]
-- (이 피드 위쪽에 이미 정의된 개념) 극한, 미분, 판단, 실전 연습장, 기울기, 조각 (토큰), 화살표(벡터), 머리 (멀티헤드), SUM, R² (결정계수), 프롬프트, 기준값, 벡터, 길이(노름), 회전, 평균, 엔진 (모델), Colab, 구면좌표(지구본 자), 위도·경도, 라디안, 적분, 확률분포(정규·포아송·지수·균등·이항)
-
-[관계] A → B, C : 관계
-- 극한 → 판단, 미분 : 먼저 알아야 함
-- 벡터 → 길이(노름) : hasPart
-- 회전 → 스토크스 정리 : 먼저 알아야 함
-
-## 공기 흐름 연구실
-주소: https://adminmrobo.github.io/air_flow_lab/
-분야: 경제·수학·최적화 · 학문 분야: 인공지능(공통), 수학(해석·대수) · 페이지 4쪽 · 개념 12개 · 관계 1개
-사이트: https://adminmrobo.github.io/air_flow_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 날개가 지는 순간 — https://adminmrobo.github.io/air_flow_lab/ch03.html
-p2 = 돌면서 보면 바람이 바뀐다 — https://adminmrobo.github.io/air_flow_lab/ch04.html
-p3 = AI가 공기를 배운다 — https://adminmrobo.github.io/air_flow_lab/ch05.html
-p4 = 부록 · 고리를 돌면 안쪽이 보인다 — https://adminmrobo.github.io/air_flow_lab/loop.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 진짜 변화 (용어) — 숫자가 변한 것과 실제로 변한 것을 구분해, 눈금(기준)이 돌아서 생긴 겉보기 변화를 걸러낸 변화이다. [p2#t0]
-- 공변미분 (개념) — 숫자(성분) 변화에서 눈금이 돈 몫을 빼고 남은 진짜 변화. ∇ = ∂ + Γ. [p2#q2]
-- (이 피드 위쪽에 이미 정의된 개념) 미분, 판단, 화살표(벡터), 중심, 길이(노름), 회전, 자세, 평균, 곡률, 스토크스 정리
-
-[관계] A → B, C : 관계
-- 회전 → 스토크스 정리 : 먼저 알아야 함
-
-## 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다
-주소: https://adminmrobo.github.io/stokes_theorem_lab/
-분야: 경제·수학·최적화 · 학문 분야: 수학(해석·대수), 머신러닝 · 페이지 4쪽 · 개념 17개 · 관계 13개
-사이트: https://adminmrobo.github.io/stokes_theorem_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/index.html
-p2 = 1부 · 소용돌이 점검 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part1.html
-p3 = 2부 · 다른 구역도 같은 원리일까 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part2.html
-p4 = 3부 · AI 안전 감시 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part3.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 하이퍼파라미터 (용어) — 학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등. [p4#ch13]
-- 오른손 법칙 (개념) — 네 손가락을 도는 쪽으로 감으면 엄지가 회전 화살표 방향. [p2#ch02]
-- 순환량 (개념) — 닫힌 테두리를 한 바퀴 돌며 흐름이 길 방향으로 민 양의 합. [p2#ch01]
-- 안쪽 경계 상쇄 (개념) — 이웃 조각의 공유 경계는 반대 방향으로 지나가 값이 지워지고 바깥 테두리만 남는다. [p2#ch03]
-- 같은 테두리 다른 곡면 (개념) — 테두리와 방향이 같고 흐름이 매끄러우면 어느 곡면으로 계산해도 같다. [p2#ch05]
-- 구멍과 여러 테두리 (개념) — 구멍이 있으면 테두리가 여럿. 곡면을 왼쪽에 두고 걸어 안쪽 테두리는 반대로 돈다. [p2#ch06]
-- 그린 정리 (개념) — 평면판 스토크스 정리. 테두리 순환량 = 안쪽 Qₓ − Pᵧ의 합. [p3#ch07]
-- 발산 정리 (개념) — 닫힌 겉면으로 나가는 양 = 안의 발산(솟는 양)의 합. [p3#ch08]
-- 물질 수지로 누수 찾기 (방법) — 들어온 양 − 정상 출구 양 = 새는 양(비압축성). [p3#ch08]
-- 미적분 기본정리 (개념) — 기울기의 합 = 끝 값 − 처음 값. 스토크스 정리의 1차원판. [p3#ch09]
-- 일반화된 스토크스 정리 (개념) — ∫_M dω = ∫_∂M ω. 미분형식으로 쓴 안 = 테두리. [p3#ch10]
-- 미분형식 (개념) — 테두리에서 더할 것 ω와 안에서 더할 꼴 dω의 공통 언어. [p3#ch10]
-- 구역 테두리 순찰 (방법) — 구역마다 테두리 순환량을 재 소용돌이 위치를 좁힌다. 구역 수는 사람이 정한다. [p4#ch11]
-- 센서 묶음 이상 탐지 (방법) — 묶음마다 출입량을 학습한 정상 범위와 비교. 묶음이 크면 작은 이상이 묻힌다. [p4#ch12]
-- 영상 흐름의 회전으로 군중 감지 (방법) — 영상 흐름 화살표의 구역 평균 회전이 기준을 넘으면 경보. [p4#ch13]
-- (이 피드 위쪽에 이미 정의된 개념) 회전, 스토크스 정리
-
-[관계] A → B, C : 관계
-- 회전 → 스토크스 정리 : 먼저 알아야 함
-- 오른손 법칙 → 회전 : ~의 일부
-- 오른손 법칙 → 스토크스 정리 : 관련
-- 순환량 → 스토크스 정리 : 먼저 알아야 함
-- 안쪽 경계 상쇄 → 스토크스 정리 : 관련
-- 구멍과 여러 테두리 → 오른손 법칙 : 관련
-- 그린 정리 → 일반화된 스토크스 정리 : 먼저 알아야 함
+- 안장 → 헤시안 : ~의 일부
+- 제약 조건 → 라그랑주 승수 : ~의 일부
+- 안장점 → 도는 학습(GAN) : 먼저 알아야 함
+- 라플라시안 → 발산·진동 : 관련
+- 라플라시안 → 헤시안, 나블라(∇) 연산자 : ~에서 나옴
+- 라플라시안 → 원통·구 좌표 : 먼저 알아야 함
+- 발산·진동 → 회전, 라플라시안 : 먼저 알아야 함
+- 발산·진동 → 나블라(∇) 연산자 : ~에서 나옴
+- 나블라(∇) 연산자 → 기울기, 발산·진동, 라플라시안 : 관련
+- 점수 → 거리 지도의 법선 : ~의 일부
+- 학습률 → 경사하강법 : ~의 일부
 - 발산 정리 → 스토크스 정리 : 먼저 알아야 함
-- 물질 수지로 누수 찾기 → 발산 정리 : 관련
-- 미적분 기본정리 → 일반화된 스토크스 정리 : 먼저 알아야 함
-- 미분형식 → 일반화된 스토크스 정리 : 먼저 알아야 함
-- 구역 테두리 순찰 → 하이퍼파라미터 : 관련
-- 센서 묶음 이상 탐지 → 하이퍼파라미터 : 관련
-
-## 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기
-주소: https://adminmrobo.github.io/sphere_tag_lab/
-분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학, 수학(해석·대수) · 페이지 1쪽 · 개념 28개 · 관계 28개
-사이트: https://adminmrobo.github.io/sphere_tag_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기 — https://adminmrobo.github.io/sphere_tag_lab/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 코사인 유사도 (개념) — 두 벡터가 이루는 각도의 코사인. −1(반대)~1(같은 방향) 값을 가지며 벡터의 길이는 무시한다. [p1#lv6]
-- 대원 (공 위의 최단 길) (개념) — 지구 중심을 지나는 평면으로 자른 가장 큰 원. 그 호가 공 위의 최단 길(측지선)이다. 서울→클리퍼턴 12,115 km. [p1#lv3]
-- 구면 코사인 법칙 (항해 삼각형) (방법) — cos a = cos b cos c + sin b sin c cos A. 북극·두 지점의 삼각형으로 위도·경도에서 거리를 구한다. [p1#lv2]
-- 넘친 각 (구면 과잉) (개념) — 공 위 삼각형 각의 합 − 180°. 넓이 = 넘친 각(라디안) × R². 세 섬 삼각형은 59.9°. [p1#lv4]
-- 접평면 (개념) — 곡면의 한 점에 댄 평평한 판. 그 위의 화살표가 방향과 거리를 나타낸다. [p1#lv6]
-- 말안장 공간(음의 곡률) (개념) — K < 0. 원 둘레가 2π sinh r로 지수적으로 늘어난다. [p1#lv4]
-- 위도·경도 → 3차원 좌표 (개념) — x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ. 계산은 중심을 원점으로 한 좌표로 한다. [p1#lv1]
-- 중심각 (개념) — 행성 중심에서 두 점을 바라본 각. 두 좌표의 내적 ÷ R² = cos(중심각). [p1#lv2]
-- 땅 위 최단 거리 (큰 원 거리) (개념) — 반지름 × 중심각(라디안). 둥근 땅 위에서 두 점 사이의 가장 짧은 거리. [p1#lv2]
-- 땅속 직선 (현) (개념) — 2R sin(θ/2). 두 점을 땅속으로 곧게 잇는 직선. 땅 위로는 갈 수 없다. [p1#lv2]
-- 평평한 지도 위 자 (방법) — 위도·경도 차를 그대로 가로세로로 놓고 피타고라스로 잰 거리. 1° = 1.745 m. [p1#lv2]
-- 위도선 (개념) — 같은 위도를 잇는 작은 원. 적도가 아니면 곧은 길이 아니다. [p1#lv3]
-- 대척점 (개념) — 행성의 정반대 쪽 점. 가장 짧은 길이 끝없이 많다. [p1#lv3]
-- 휘어짐의 부호 (평평·공·안장) (개념) — K = 0 평평, K > 0 공, K < 0 안장. 원 둘레가 2πr보다 짧으면 공, 길면 안장. [p1#lv4]
-- 삼변측량 (방법) — 기준점 셋까지의 거리를 겹쳐 자리를 한 점으로 정한다. 거리 하나가 일차식 하나가 된다. [p1#lv5]
-- 땅에 붙이기 (리트랙션) (방법) — 판 위로 간 점을 다시 곡면 위로 돌려놓는 계산. 공에서는 길이를 R로 맞추는 것. [p1#lv6]
-- 큰 원 걸음 (방법) — 큰 원을 따라 정확히 s만큼 가는 걸음. 가장 정확하지만 계산이 조금 더 든다. [p1#lv6]
-- 리만 최적화 (방법) — 조건이 있는 휘어진 공간 위에서 접평면 한 걸음 + 붙이기를 되풀이해 최적값을 찾는 방법. [p1#lv6]
-- 길이 1 임베딩 (개념) — 자료를 숫자 화살표로 바꾸고 길이를 1로 맞춘 것. 둥근 공간 위의 점이 된다. [p1#lv6]
-- 보이는 곳 쫓기 (순수 추적) (방법) — 매 걸음 도망자의 지금 자리를 큰 원으로 겨냥한다. [p1#duel]
-- 앞질러 가기 (예측 추적) (방법) — 도망자의 속도·방향으로 만날 수 있는 가장 빠른 곳을 계산해 그곳을 겨냥한다. [p1#duel]
-- 잡는 데 걸린 시간 (지표) — 2 m 안으로 다가갈 때까지 걸린 시간. 짧을수록 좋다. [p1#duel]
-- 끝은 없지만 넓이는 정해진 땅 (개념) — 큰 원을 따라 곧게 달려도 멀어지기만 할 수 없다(대척점을 지나면 다시 다가온다). 그래서 같은 속도에서도 앞질러 가기로 잡을 수 있다. [p1#practice]
-- 구 위의 작은 조각 넓이 (넓이 요소) (개념) — 남북 변 R·Δφ × 동서 변 R·cos φ·Δλ = R² cos φ Δφ Δλ. 원자료 표기(θ = 북극에서 잰 각)로는 r² sin θ dθ dφ. [p1#lv4b]
-- 띠 넓이 (아르키메데스) (개념) — 위도선 두 개 사이 띠의 넓이 = 2π × R × 높이 차. 조각을 모두 더하면 4πR². [p1#lv4b]
-- 넓이 가중치 (cos 위도) (방법) — 위도·경도 격자로 평균을 낼 때 격자마다 cos(위도)를 곱해 실제 넓이만큼 무게를 준다. [p1#lv4b]
-- 구 위에 점을 고르게 뿌리기 (방법) — 높이 z를 고르게, 경도를 고르게 뽑는다. 위도를 고르게 뽑으면 극에 몰린다(북위 60° 위 16.7% vs 실제 6.70%). [p1#lv4b]
-- (이 피드 위쪽에 이미 정의된 개념) 위도·경도
-
-[관계] A → B, C : 관계
-- 위도·경도 → 위도·경도 → 3차원 좌표 : 먼저 알아야 함
-- 구면 코사인 법칙 (항해 삼각형) → 넘친 각 (구면 과잉) : 먼저 알아야 함
-- 구면 코사인 법칙 (항해 삼각형) → 땅 위 최단 거리 (큰 원 거리) : 해결
-- 넘친 각 (구면 과잉) → 휘어짐의 부호 (평평·공·안장) : 먼저 알아야 함
-- 넘친 각 (구면 과잉) → 구 위의 작은 조각 넓이 (넓이 요소) : 관련
-- 접평면 → 땅에 붙이기 (리트랙션) : 먼저 알아야 함
-- 말안장 공간(음의 곡률) → 대원 (공 위의 최단 길) : 대비
-- 위도·경도 → 3차원 좌표 → 중심각, 구 위의 작은 조각 넓이 (넓이 요소) : 먼저 알아야 함
-- 중심각 → 구면 코사인 법칙 (항해 삼각형), 코사인 유사도 : 먼저 알아야 함
-- 땅 위 최단 거리 (큰 원 거리) → 대원 (공 위의 최단 길), 삼변측량 : 먼저 알아야 함
-- 땅속 직선 (현) → 땅 위 최단 거리 (큰 원 거리) : 대비
-- 위도선 → 대원 (공 위의 최단 길) : 대비
-- 위도선 → 구 위의 작은 조각 넓이 (넓이 요소) : 먼저 알아야 함
-- 대척점 → 끝은 없지만 넓이는 정해진 땅 : 관련
-- 땅에 붙이기 (리트랙션) → 리만 최적화 : ~의 일부
-- 큰 원 걸음 → 땅에 붙이기 (리트랙션) : 대비
-- 큰 원 걸음 → 앞질러 가기 (예측 추적) : 먼저 알아야 함
-- 리만 최적화 → 길이 1 임베딩 : 해결
-- 길이 1 임베딩 → 코사인 유사도 : 먼저 알아야 함
-- 보이는 곳 쫓기 (순수 추적) → 앞질러 가기 (예측 추적) : 대비
-- 보이는 곳 쫓기 (순수 추적) → 잡는 데 걸린 시간 : ~로 평가
-- 앞질러 가기 (예측 추적) → 잡는 데 걸린 시간 : ~로 평가
-- 구 위의 작은 조각 넓이 (넓이 요소) → 띠 넓이 (아르키메데스), 넓이 가중치 (cos 위도) : 먼저 알아야 함
-- 띠 넓이 (아르키메데스) → 구 위에 점을 고르게 뿌리기 : 먼저 알아야 함
-
-## 로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션
-주소: https://adminmrobo.github.io/adminmrobo-lhopital_lab/
-분야: 경제·수학·최적화 · 학문 분야: - · 페이지 14쪽 · 개념 51개 · 관계 41개
-사이트: https://adminmrobo.github.io/adminmrobo-lhopital_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 01 극한 — 가까워지기와 같아지기 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/01_limits.html
-p2 = 02 0/0 수수께끼 — 정해지지 않은 꼴 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/02_zero_over_zero.html
-p3 = 03 기울기와 미분 다시 잡기 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/03_slope_derivative.html
-p4 = 04 확대하면 직선 — 접선과 두 함수의 비 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/04_tangent_ratio.html
-p5 = 05 로피탈의 정리 — 위아래 따로 미분하기 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/05_lhopital_rule.html
-p6 = 06 한 번 더 미분 — 반복과 멈춤 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/06_repeat_and_stop.html
-p7 = 07 무한대 경주 — ∞/∞와 자라는 속도 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/07_infinity_race.html
-p8 = 08 변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/08_other_forms.html
-p9 = 09 오답 노트 ① — 계산 실수형 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/09_mistakes_calc.html
-p10 = 10 오답 노트 ② — 조건 위반형 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/10_mistakes_conditions.html
-p11 = 11 역사와 AI — 베르누이의 편지에서 컴퓨터까지 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/11_history_ai.html
-p12 = 12 종합 — 기말 쪽지시험과 졸업 발표 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/12_final_review.html
-p13 = 로피탈 교실 — 0/0의 정체를 밝히는 수업 · 오리엔테이션 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/index.html
-p14 = 마지막 장 · 실전 연습장 — 로피탈 교실 — 0/0의 정체를 밝히는 수업 — https://adminmrobo.github.io/adminmrobo-lhopital_lab/practice/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 극한 (다가가기) (개념) — 변수가 어떤 값에 한없이 다가갈 때 식의 값이 향해 가는 값. 그 값에 실제로 도달할 필요는 없다. [p1#lv1]
-- 다가가기 표 (개념) — 극한을 구하려는 점 바로 옆의 값들을 넣어, 식의 값이 모이는 곳을 확인하는 표. [p1#lv2]
-- 왼쪽 극한과 오른쪽 극한 (개념) — 왼쪽에서 다가갈 때와 오른쪽에서 다가갈 때의 극한. 둘이 같을 때만 극한이 있다. [p1#lv3]
-- 대입 판정 (개념) — 극한을 구하기 전에 분자와 분모에 값을 넣어, 확정값·부정형·발산 중 어느 꼴인지 확인하는 첫 단계. [p2#lv1]
-- 0/0 부정형 (개념) — 분자와 분모가 함께 0으로 가는 꼴. 극한값은 두 양이 0에 다가가는 빠르기의 비에 따라 달라진다. [p2#lv2]
-- 약분으로 극한 구하기 (개념) — 0/0의 원인인 공통 인수를 인수분해로 찾아 지운 뒤 대입하는 방법. 초월함수가 섞이면 쓸 수 없는 경우가 많다. [p2#lv3]
-- 평균 기울기와 순간 기울기 (개념) — 두 점의 기울기 (f(a+h) − f(a))/h에서 h를 0으로 보낸 극한이 a에서의 순간 기울기(미분계수) f′(a)다. [p3#lv1]
-- 국소 선형성 (확대하면 직선) (개념) — 미분 가능한 곡선은 한 점 주변을 크게 확대하면 직선(접선)처럼 보인다. 그 직선의 기울기가 미분계수다. [p3#lv2]
-- 미분 공식 (개념) — xⁿ, 상수, sin, cos, eˣ, ln x의 도함수와 합·상수배 규칙. 평균 기울기의 극한을 미리 계산해 둔 결과다. [p3#lv3]
-- 접선 근사 (일차 근사) (개념) — a 근처에서 f(x) ≈ f(a) + f′(a)(x − a)로 곡선을 접선으로 바꾸어 어림하는 방법. [p4#lv1]
-- 값의 비 ≈ 기울기의 비 (개념) — f(a) = g(a) = 0이고 g′(a) ≠ 0이면, a 근처에서 f(x)/g(x)는 f′(a)/g′(a)에 가까워진다(접선 근사를 분자·분모에 함께 적용). [p4#lv2]
-- 출발 속도의 비 (개념) — 함께 0에서 출발하는 두 양의 비는 출발 직후 출발 속도(미분계수)의 비로 정해진다는 직관. [p4#lv3]
-- 로피탈의 정리 (개념) — f, g가 a 근처에서 미분 가능하고 g′(x) ≠ 0이며 0/0 또는 ∞/∞ 꼴일 때, lim f′/g′가 존재하면 lim f/g = lim f′/g′. [p5#lv1]
-- 로피탈 계산 절차 (개념) — 대입으로 꼴 확인 → 부정형이면 분자·분모를 각각 미분 → 다시 대입하여 확정값이 나오면 멈추는 절차. [p5#lv2]
-- 로피탈 ≠ 몫의 미분 (개념) — 로피탈은 분자·분모를 각각 미분해 f′/g′의 극한을 보는 것이고, 몫의 미분 (f/g)′는 분수 함수의 도함수를 구하는 다른 공식이다. [p5#lv3]
-- 로피탈 반복 적용 (개념) — 한 번 적용한 뒤에도 0/0 또는 ∞/∞이면, 조건을 다시 확인하고 한 번 더 적용한다. [p6#lv1]
-- 멈춤 규칙 (개념) — 로피탈을 적용할 때마다 대입해, 확정값이 나오면 즉시 멈춘다. 횟수가 아니라 꼴이 기준이다. [p6#lv2]
-- 표로 검산하기 (개념) — 계산한 극한값을 극한점 근처의 함수값 표와 비교하여 큰 오류를 찾는 확인 절차. [p6#lv3]
-- ∞/∞ 부정형 (개념) — 분자와 분모가 함께 무한대로 가는 꼴. 로피탈의 정리를 0/0과 같은 절차로 적용할 수 있다. [p7#lv1]
-- 자라는 빠르기 순서 (개념) — x → ∞에서 ln x는 임의의 양의 거듭제곱보다, 거듭제곱은 지수 eˣ보다 느리게 자란다. 로피탈의 반복 적용으로 보일 수 있다. [p7#lv2]
-- 로피탈 무한 루프 (개념) — 로피탈을 적용할수록 식이 되풀이되어 답에 이르지 못하는 경우. 최고차항으로 나누기 등 다른 방법을 써야 한다. [p7#lv3]
-- 0 × ∞ 부정형 (개념) — 0으로 가는 양과 무한대로 가는 양의 곱. 한쪽을 역수로 분모에 보내 0/0 또는 ∞/∞로 바꾼 뒤 로피탈을 쓴다. [p8#lv1]
-- 1^∞ 부정형과 e (개념) — 1로 다가가는 밑을 무한히 거듭제곱하는 꼴. 로그를 취해 곱의 꼴로 바꾼 뒤 로피탈을 쓴다. (1 + 1/n)ⁿ → e. [p8#lv2]
-- ∞ − ∞ 부정형 (개념) — 함께 무한대로 가는 두 양의 차. 통분 등으로 하나의 분수(0/0 또는 ∞/∞)로 바꾼 뒤 로피탈을 쓴다. [p8#lv3]
-- 0⁰·∞⁰ 부정형 (개념) — 밑과 지수가 각각 0(또는 ∞)과 0으로 가는 거듭제곱 꼴. 로그를 취해 0·∞ 또는 ∞/∞로 바꾼 뒤 로피탈을 쓴다. xˣ → 1 (x → 0⁺). [p8#lv4]
-- 오용: 부정형이 아닌데 적용 (개념) — 대입하면 확정값이 나오는 식에 로피탈을 적용해 틀린 값을 얻는 실수. [p9#lv1]
-- 오용: 멈출 곳을 지나침 (개념) — 로피탈 적용 후 확정값이 나왔는데도 다시 적용해 틀린 값을 얻는 실수. [p9#lv2]
-- 오용: 변신 없이 적용 (개념) — 0·∞, 1^∞ 같은 꼴을 0/0 또는 ∞/∞로 바꾸지 않고 바로 미분하거나, 몫의 미분과 혼동하는 실수. [p9#lv3]
-- 오용: 미분한 비의 극한이 없음 (개념) — lim f′/g′가 존재하지 않을 때 원래 극한도 없다고 결론 내리는 실수. 로피탈은 이 경우 아무 정보도 주지 않는다. [p10#lv1]
-- 슈톨츠 반례 (g′ = 0 함정) (개념) — f = x + sin x cos x, g = e^(sin x)·f에서 lim f′/g′ = 0이지만 lim f/g는 존재하지 않는다. a 근처 g′(x) ≠ 0 조건이 필요함을 보여 준다. [p10#lv2]
-- 순환 논리와 미분 불가능 점 (개념) — sin x/x → 1을 로피탈로 증명하면 (sin x)′의 증명에 따라 순환이 될 수 있고, 뾰족한 점에서는 미분 가능 조건이 깨진다. [p10#lv3]
-- 로피탈 정리의 역사 (개념) — 요한 베르누이가 1691~92년 로피탈에게 미적분을 가르치고 1694년 계약으로 발견을 전했으며, 로피탈이 1696년 첫 미분학 교과서에 규칙을 실었다. [p11#lv1]
-- 컴퓨터의 자릿수 잃기 (개념) — 유한 자릿수 계산에서 거의 같은 두 수를 빼면 유효숫자가 사라지는 현상. 극한 계산을 컴퓨터로 확인할 때 x를 너무 작게 하면 틀린 값이 나온다. [p11#lv2]
-- AI의 0 · log 0 = 0 약속 (개념) — 엔트로피·교차 엔트로피 계산에서 lim p ln p = 0을 근거로 0 · log 0을 0으로 정하는 약속. 그대로 계산하면 NaN이 된다. [p11#lv3]
-- 극한 판정 순서 (개념) — 대입 → 꼴 확인 → 필요시 분수 꼴로 변신 → 조건을 지키며 로피탈(매번 대입) → 수치로 확인하는 다섯 걸음. [p12#lv1]
-- 기말 쪽지시험 (개념) — 극한·부정형·기울기·로피탈·반복·∞/∞·변신·오용·컴퓨터 계산을 고루 묻는 10문항 자가 점검. [p12#lv2]
-- 로피탈 오용 일곱 가지 (개념) — 부정형 아님, 멈춤 실패, 변신 생략, 몫의 미분 혼동, 무한 루프, 진동의 오독, g′ = 0 함정과 순환 논리. [p12#lv3]
-- 부정형 (0/0) (용어) — 분자와 분모가 모두 0으로 가서 극한이 하나로 정해지지 않는 꼴이다. [p13#toc]
-- 접선 (개념) — 같은 점에서 동시에 0이 되는 두 함수는 그 점 근처에서 확대하면 직선처럼 보이며, 이 직선의 기울기 비가 함수값의 비와 같아진다. [p13#toc]
-- 로피탈 반복 적용 (방법) — 로피탈로 미분한 뒤에도 0/0이 나오면 다시 미분하고, 멈출 때를 판단한다. [p13#toc]
-- 변신시켜 쓰기 (방법) — 0·∞, 1^∞, ∞−∞ 꼴을 분수 꼴로 바꾸어 로피탈을 적용하는 방법이다. [p13#toc]
-- 대입 후 조건 점검 (방법) — 로피탈은 외우는 공식이 아니라 먼저 대입해 보고 점검표로 조건을 확인한 뒤 쓰는 도구이다. [p13#comic]
-- AI 손실 함수의 0·log 0 (개념) — AI 손실 함수의 0 · log 0처럼 다가갈 때의 값을 다루는 곳에서 이 극한 개념이 쓰인다. [p13#three]
-- 복리의 극한과 e (개념) — 이자를 끝없이 자주 붙여도 결과가 e라는 벽을 넘지 못했다. [p14#wrap]
-- 0·log 0의 극한값 약속 (개념) — AI 채점실에서 0·log 0을 극한값 0으로 약속해야 학습이 멈추지 않았다. [p14#wrap]
-- 드론 속도계 시뮬레이션 (개념) — h를 0에 다가가게 해 속도를 구해 보는 사업장으로, 극한과 실제 계산의 차이를 보여 준다. [p14#sim]
-- AI 채점실 (개념) — AI 확률 계산에서 0·log 0 같은 극한 상황을 어떻게 다루는지 보여 주는 사업장이다. [p14#sim]
-- (이 피드 위쪽에 이미 정의된 개념) 극한, 미분, 판단, 실전 연습장
-
-[관계] A → B, C : 관계
-- 극한 (다가가기) → 다가가기 표 : 먼저 알아야 함
-- 다가가기 표 → 왼쪽 극한과 오른쪽 극한 : 먼저 알아야 함
-- 대입 판정 → 0/0 부정형 : 먼저 알아야 함
-- 0/0 부정형 → 약분으로 극한 구하기 : 먼저 알아야 함
-- 평균 기울기와 순간 기울기 → 국소 선형성 (확대하면 직선) : 먼저 알아야 함
-- 국소 선형성 (확대하면 직선) → 미분 공식 : 먼저 알아야 함
-- 접선 근사 (일차 근사) → 값의 비 ≈ 기울기의 비 : 먼저 알아야 함
-- 값의 비 ≈ 기울기의 비 → 출발 속도의 비 : 먼저 알아야 함
-- 로피탈의 정리 → 로피탈 계산 절차 : 먼저 알아야 함
-- 로피탈의 정리 → AI 손실 함수의 0·log 0 : appliesIn
-- 로피탈 계산 절차 → 로피탈 ≠ 몫의 미분 : 먼저 알아야 함
-- 로피탈 반복 적용 → 멈춤 규칙 : 먼저 알아야 함
-- 멈춤 규칙 → 표로 검산하기 : 먼저 알아야 함
-- ∞/∞ 부정형 → 자라는 빠르기 순서 : 먼저 알아야 함
-- ∞/∞ 부정형 → 로피탈의 정리 : appliesIn
-- 자라는 빠르기 순서 → 로피탈 무한 루프 : 먼저 알아야 함
-- 0 × ∞ 부정형 → 1^∞ 부정형과 e : 먼저 알아야 함
-- 1^∞ 부정형과 e → ∞ − ∞ 부정형 : 먼저 알아야 함
-- ∞ − ∞ 부정형 → 0⁰·∞⁰ 부정형 : 먼저 알아야 함
-- 오용: 부정형이 아닌데 적용 → 오용: 멈출 곳을 지나침 : 먼저 알아야 함
-- 오용: 멈출 곳을 지나침 → 오용: 변신 없이 적용 : 먼저 알아야 함
-- 오용: 미분한 비의 극한이 없음 → 슈톨츠 반례 (g′ = 0 함정) : 먼저 알아야 함
-- 슈톨츠 반례 (g′ = 0 함정) → 순환 논리와 미분 불가능 점 : 먼저 알아야 함
-- 로피탈 정리의 역사 → 컴퓨터의 자릿수 잃기 : 먼저 알아야 함
-- 컴퓨터의 자릿수 잃기 → AI의 0 · log 0 = 0 약속 : 먼저 알아야 함
-- 극한 판정 순서 → 기말 쪽지시험 : 먼저 알아야 함
-- 기말 쪽지시험 → 로피탈 오용 일곱 가지 : 먼저 알아야 함
-- 극한 → 부정형 (0/0), 판단, 미분 : 먼저 알아야 함
-- 부정형 (0/0) → 로피탈의 정리 : addressedBy
-- 미분 → 로피탈의 정리 : 먼저 알아야 함
-- 접선 → 로피탈의 정리 : 먼저 알아야 함
+- 미분 → 미분 : ~의 일부
 - 접선 → 미분 : ~의 일부
-- 로피탈 반복 적용 → 로피탈의 정리 : ~에서 나옴
-- 변신시켜 쓰기 → 로피탈의 정리 : ~에서 나옴
-- 복리의 극한과 e → 극한 : appliesIn
-- 0·log 0의 극한값 약속 → 극한 : addressedBy
-- 드론 속도계 시뮬레이션 → 극한 : appliesIn
-- 드론 속도계 시뮬레이션 → 실전 연습장 : ~의 일부
-- AI 채점실 → 실전 연습장 : ~의 일부
+- 숫자 지도 → 숫자 지도·화살표 지도 : ~의 일부
+- 화살표 지도 → 숫자 지도·화살표 지도 : ~의 일부
+- 발산 → 발산·진동 : ~의 일부
+- 회전 → 회전 : ~의 일부
+- 라플라시안 → 라플라시안, 열 퍼짐(라플라시안) : ~의 일부
+- 등고선 → 기울기 : ~의 일부
+- 기울기 정리 → 발산 정리 : 먼저 알아야 함
+- 발산 정리 → 발산 정리 : ~의 일부
+- 스토크스 정리 → 스토크스 정리 : ~의 일부
+- 기울기 정리 → 기울기 정리 : ~의 일부
+- 라그랑주 승수 → 헤시안 : 먼저 알아야 함
+- 헤시안 → 헤시안 : ~의 일부
+- 역전파 → 역전파 : ~의 일부
+- GAN → 도는 학습(GAN) : ~의 일부
+- 균형점 → 도는 학습(GAN) : ~의 일부
+- 거리 지도의 법선 → 회전 잡음 바람 : 먼저 알아야 함
+- 회전 잡음 바람 → 점수 화살표(확산 모델) : 먼저 알아야 함
+- 법선 → 거리 지도의 법선 : ~의 일부
+- 거리 지도 → 거리 지도의 법선 : ~의 일부
+- 확산 모델 → 점수 화살표(확산 모델) : ~의 일부
+- 입자 → 회전 잡음 바람 : ~의 일부
+- 열 퍼짐(라플라시안) → 물질 수지 : 먼저 알아야 함
+- 물질 수지 → 그림자 가격 : 먼저 알아야 함
+- 물질 수지 → 물질 수지 : ~의 일부
+- 그림자 가격 → 예산 울타리와 그림자 가격 : ~의 일부
+- 시간 벌점 → 비용 가중 학습 : 먼저 알아야 함
+- 비용 가중 학습 → 예산 울타리와 그림자 가격 : 먼저 알아야 함
+- 예산 울타리와 그림자 가격 → 파레토 경계 : 먼저 알아야 함
+- 시간 벌점 → 시간 벌점 : ~의 일부
+- 비용 가중 → 비용 가중 학습 : ~의 일부
+- 파레토 경계 → 파레토 경계 : ~의 일부
 
-## 주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기
-주소: https://adminmrobo.github.io/covariant_chase_lab/
-분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학, 수학(해석·대수) · 페이지 6쪽 · 개념 76개 · 관계 70개
-사이트: https://adminmrobo.github.io/covariant_chase_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 주판봇의 초파리 추적 대작전 ① 공변미분 — 진짜로 꺾인 만큼만 재기 — https://adminmrobo.github.io/covariant_chase_lab/index.html
-p2 = 주판봇의 초파리 추적 대작전 ② 추적 드론과 짐벌락 — 회전들의 공간에서 쫓기 — https://adminmrobo.github.io/covariant_chase_lab/part2/index.html
-p3 = 부록 · 세 각의 합이 180°가 아닐 때 — 가우스–보네와 화살표 한 바퀴 — 주판봇의 초파리 추적 대작전 ① — https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.html
-p4 = 마지막 장 · 실전 연습장 — 주판봇의 초파리 추적 대작전 ①·② — https://adminmrobo.github.io/covariant_chase_lab/practice/index.html
-p5 = 부록 · 멀어질수록 신호는 얼마나 약해질까 — 역제곱 법칙과 휘어진 면 — 주판봇의 초파리 추적 대작전 ① — https://adminmrobo.github.io/covariant_chase_lab/practice/inverse_square.html
-p6 = 부록 · 태풍 진로는 왜 어려울까 — 주판봇의 초파리 추적 대작전 ① — https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 편미분 (개념) — 한 방향으로만 조금 움직였을 때 성분 숫자가 바뀐 양. [p1#lv1]
-- 곡선좌표 (개념) — 눈금선이 곧지 않아 축 방향이 자리마다 달라지는 좌표. 극좌표가 대표 예. [p1#lv1]
-- 극좌표 (개념) — 자리를 기준점에서의 거리 r과 각도 θ로 부르는 방법. [p1#lv1]
-- 크리스토펠 기호 (개념) — 자리마다 눈금(기저)이 얼마나 도는지 적은 보정표. 계량을 미분해 구한다. [p1#lv2]
-- 계량 (개념) — 그 자리에서 길이와 각도를 재는 자 눈금 규칙. [p1#lv2]
-- 평행이동 (개념) — 화살표를 꺾지 않고 길을 따라 옮기는 것. [p1#lv3]
-- 대권항로 (개념) — 지구본 위의 측지선. [p1#lv5]
-- 짐벌락 (개념) — 피치 ±90°에서 요 축과 롤 축이 겹쳐 자유도 하나를 잃는 현상. [p1#next]
-- 자연경사 (방법) — 정의 없음 [p1#sum]
-- 기하학적 제어 (방법) — 자세 오차를 회전들의 공간에서 직접 재고 고치는 제어. [p1#sum]
-- 가짜 변화 (눈금이 돈 몫) (개념) — 화살표가 그대로인데 좌표축이 돌아서 성분 숫자만 바뀌는 것. [p1#lv1]
-- 기상 예측 (개념) — 대기의 지금 상태에서 앞으로의 날씨를 계산해 내는 일. 부록 · 태풍 편에서 자세히 다룬다. [p1#sum]
-- 태풍 진로 예보 (개념) — 태풍 중심이 앞으로 어디로 갈지 예보하는 일. 둥근 지구 위의 길(측지선)과 코리올리 효과가 함께 작용한다. [p1#sum]
-- 기상 인공지능 (방법) — 재분석 자료로 학습해 날씨를 예보하는 AI 모델. 구면 위 데이터를 다뤄야 한다. [p1#sum]
-- 코리올리 효과 (개념) — 돌고 있는 지구 위에서 보면 움직이는 공기가 옆으로 휘어 보이는 겉보기 효과. [p1#sum]
-- 오일러각 (요·피치·롤) (개념) — 자세를 세 번의 회전 각도로 적는 방법. 순서 약속이 함께 필요하다. [p2#lv1]
-- 회전 순서의 비가환성 (개념) — 3차원 회전은 순서를 바꾸면 결과가 달라진다. [p2#lv1]
-- 각도 변화율 보정표 (1/cos θ) (개념) — 각속도와 오일러각 변화율을 잇는 관계. 1/cos θ 때문에 피치 90°에서 폭주한다. [p2#lv2]
-- 회전들의 공간 SO(3) (개념) — 3차원 회전을 모두 모은 휘어진 공간. [p2#lv3]
-- 회전 공간의 측지선 (개념) — 두 자세 사이 가장 짧은 회전. 한 축으로 고르게 돌기. [p2#lv3]
-- 구면 선형 보간 (slerp) (방법) — 회전 공간의 측지선을 따라 두 자세를 잇는 보간. [p2#lv3]
-- 단위 쿼터니언 (개념) — 회전축과 반각으로 회전을 적는 숫자 네 개, 길이 1. [p2#lv4]
-- 이중 덮개 (q와 −q) (개념) — 단위 쿼터니언 q와 −q가 같은 자세를 나타내는 성질. [p2#lv4]
-- 자세 오차 e_R (개념) — 회전 공간에서 잰 목표와 지금 자세의 어긋남. [p2#lv5]
-- 세 각도 제어 (방법) — 세 각도의 차이로 오차를 재고 고치는 제어. 짐벌락 근처에서 튄다. [p2#lv5]
-- 자세를 예측하는 AI (개념) — 정의 없음 [p2#sum]
-- 측지선 방정식 (개념) — 눈에 보이는 숫자 변화에 보정(Γ)을 더한 값이 0인지 보는 식. 0이면 측지선. [p2#geotest]
-- 삼각형 세 각의 합 (개념) — 평면에서는 180°, 공에서는 더 크고, 말안장에서는 더 작다. [p3#worlds]
-- 넘친 각(구면 초과) (개념) — 세 각의 합에서 180°(π)를 뺀 값. [p3#law]
-- 가우스 곡률 K (개념) — 면이 휜 정도. 반지름 R인 공이면 1 ÷ R². [p3#worlds]
-- 가우스–보네 식 (삼각형) (방법) — α + β + γ − π = ∬ K dA. 넘친 각은 안에 든 곡률의 합. [p3#law]
-- 측지선 삼각형 (개념) — 세 변이 그 면의 '곧은 선'(측지선)인 삼각형. [p3#worlds]
-- 평행선 공리 (개념) — 평면에서는 한 점을 지나는 평행선이 딱 하나. [p3#worlds]
-- 한 바퀴 회전(홀로노미) (개념) — 화살표를 닫힌 길로 평행이동했을 때 돌아간 각. 넘친 각과 같다. [p3#arrow]
-- 말안장 면(음의 곡률) (개념) — K < 0. 세 각의 합이 180°보다 작다. [p3#saddle]
-- 차원 (개념) — 작업대는 2차원 극좌표로, 지구는 공 모양의 곡면으로 보는 등 현장마다 단순화한 차원의 모형을 쓴다. [p4#scenes]
-- 지구 구형 모형 (용어) — 지구를 완전한 공으로 보고 항법과 거리를 계산하는 단순화 모형이다. [p4#scenes]
-- 기준(눈금)의 회전 (용어) — 좌표의 눈금이 돌아서 숫자가 달라 보이지만 실제로는 변하지 않은 경우를 가리킨다. [p4#scenes]
-- 가상 현장 연습 (방법) — 현장 조건(초록 막대)과 내 결정(파란 막대)을 정하고 성적표와 그래프를 보며 아홉 현장을 직접 운영해 보는 연습 방식이다. [p4#tabs]
-- 게이트 (개념) — 변화가 진짜인지 판단하는 단계에서 통과 여부를 가르는 기준 관문이다. [p4#tabs]
-- 역제곱 법칙 (개념) — 한 점에서 고르게 퍼지는 양의 세기가 거리의 제곱에 반비례하는 규칙. [p5#spread]
-- 구의 겉넓이 4πr² (개념) — 반지름 r인 공의 겉넓이. 반지름이 2배면 4배. [p5#map]
-- 세기(단위 넓이당 양) (개념) — 1제곱미터에 오는 양. 내보낸 양 ÷ 퍼진 넓이. [p5#spread]
-- 점 신호원 (개념) — 크기를 무시할 수 있는 한 점에서 신호가 나온다는 가정. [p5#spread]
-- 조도 (개념) — 면에 닿는 빛의 밝기. 광도 기준 E = I ÷ r². [p5#spread]
-- 전기 힘(쿨롱 법칙) (개념) — 정의 없음 [p5#spread]
-- 만유인력 (개념) — 정의 없음 [p5#spread]
-- 레이더 거리 방정식 (방법) — 레이더가 받는 세기가 거리의 네제곱에 반비례한다는 식. [p5#radar]
-- 왕복 퍼짐(1/r⁴) (개념) — 갈 때와 올 때 두 번 1/r²로 퍼져 1/r⁴이 되는 것. [p5#radar]
-- 탐지 거리 (개념) — 정의 없음 [p5#radar]
-- 구면 위 원의 둘레 2πR·sin(d/R) (개념) — 지표면 거리 d만큼 떨어진 점들이 이루는 원의 둘레. [p5#curved]
-- 정반대 지점 모임 (개념) — 둥근 지구 표면을 따라 퍼진 파동이 출발점의 정반대 지점에 다시 모이는 현상. [p5#curved]
-- 표면파 (개념) — 정의 없음 [p5#curved]
-- 지향류 (개념) — 태풍을 실어 나르는 주변의 큰 바람. [p6#why]
-- 전향 (개념) — 서쪽으로 가던 태풍이 편서풍을 만나 북동쪽으로 꺾이는 것. [p6#why]
-- 베타 표류 (개념) — 코리올리 효과의 세기가 위도마다 달라 태풍이 스스로 극·서쪽으로 흐르는 현상. 보통 초속 1~2 m. [p6#why]
-- 처음 값에 민감한 성질 (나비 효과) (개념) — 처음의 작은 차이가 시간이 지나며 크게 벌어지는 성질. [p6#why]
-- 앙상블 예보 (개념) — 처음 값과 조건을 조금씩 바꾼 여러 예보를 함께 돌려 퍼짐까지 보는 예보. [p6#earth]
-- 확률 원 (개념) — 태풍이 정해진 확률(일본기상청은 70%)로 들어갈 원. [p6#ai]
-- 예보 오차 증가 (개념) — 예보 시간이 길수록 평균 오차가 커지는 것. [p6#why]
-- 행성 띠 바람 (제트 기류) (개념) — 행성의 위도를 따라 띠 모양으로 부는 강한 동서 바람. [p6#hell]
-- 수치예보 (방법) — 물리 방정식을 컴퓨터 알고리즘으로 바꿔 슈퍼컴퓨터로 푸는 예보. [p6#wai]
-- GraphCast (방법) — 정의 없음 [p6#wai]
-- Pangu-Weather (방법) — 정의 없음 [p6#wai]
-- GenCast (방법) — 정의 없음 [p6#wai]
-- AIFS (ECMWF) (방법) — 정의 없음 [p6#wai]
-- ERA5 재분석 자료 (데이터) — 정의 없음 [p6#wai]
-- 구면 위의 데이터 (개념) — 날씨 자료는 둥근 지구 위에 있어, 펼친 격자로 다루면 극 쪽이 왜곡된다. [p6#wai]
-- (이 피드 위쪽에 이미 정의된 개념) 거리, 잡음, 진짜 변화, 공변미분, 자세, 곡률, 측지선, 각속도
-
-[관계] A → B, C : 관계
-- 거리 → 지구 구형 모형 : assumes
-- 공변미분 → 측지선 : 먼저 알아야 함
-- 편미분 → 공변미분 : 먼저 알아야 함
-- 극좌표 → 곡선좌표 : 상위 개념
-- 극좌표 → 가상 현장 연습 : appliesIn
-- 크리스토펠 기호 → 공변미분 : ~의 일부
-- 크리스토펠 기호 → 곡률 : 대비
-- 크리스토펠 기호 → 측지선 방정식 : 먼저 알아야 함
-- 계량 → 크리스토펠 기호, 공변미분 : 먼저 알아야 함
-- 평행이동 → 곡률, 측지선 : 먼저 알아야 함
-- 측지선 → 태풍 진로 예보 : 먼저 알아야 함
-- 대권항로 → 측지선 : 상위 개념
-- 대권항로 → 태풍 진로 예보 : 관련
-- 짐벌락 → 가짜 변화 (눈금이 돈 몫) : analogyOf
-- 기하학적 제어 → 세 각도 제어 : 대비
-- 태풍 진로 예보 → 기상 예측 : ~의 일부
-- 기상 인공지능 → 기상 예측 : ~의 일부
-- 기상 인공지능 → 수치예보 : 대비
-- 기상 인공지능 → ERA5 재분석 자료 : ~에서 평가
-- 코리올리 효과 → 가짜 변화 (눈금이 돈 몫) : analogyOf
-- 코리올리 효과 → 베타 표류 : 먼저 알아야 함
-- 오일러각 (요·피치·롤) → 자세 : ~의 일부
-- 회전 순서의 비가환성 → 오일러각 (요·피치·롤) : 먼저 알아야 함
-- 각속도 → 각도 변화율 보정표 (1/cos θ) : 먼저 알아야 함
-- 각도 변화율 보정표 (1/cos θ) → 짐벌락 : 먼저 알아야 함
-- 각도 변화율 보정표 (1/cos θ) → 크리스토펠 기호 : analogyOf
-- 회전들의 공간 SO(3) → 회전 공간의 측지선, 기하학적 제어 : 먼저 알아야 함
-- 회전 공간의 측지선 → 측지선 : analogyOf
-- 구면 선형 보간 (slerp) → 회전 공간의 측지선 : ~의 일부
-- 단위 쿼터니언 → 구면 선형 보간 (slerp) : 먼저 알아야 함
-- 이중 덮개 (q와 −q) → 단위 쿼터니언 : ~의 일부
-- 자세 오차 e_R → 기하학적 제어 : ~의 일부
-- 자세 오차 e_R → 공변미분 : analogyOf
-- 측지선 방정식 → 측지선 : ~의 일부
-- 삼각형 세 각의 합 → 넘친 각(구면 초과) : 먼저 알아야 함
-- 넘친 각(구면 초과) → 가우스–보네 식 (삼각형) : ~의 일부
-- 가우스 곡률 K → 가우스–보네 식 (삼각형), 구면 위 원의 둘레 2πR·sin(d/R) : 먼저 알아야 함
-- 측지선 삼각형 → 가우스–보네 식 (삼각형) : 먼저 알아야 함
-- 평행선 공리 → 삼각형 세 각의 합 : 관련
-- 한 바퀴 회전(홀로노미) → 가우스–보네 식 (삼각형) : 관련
-- 말안장 면(음의 곡률) → 가우스 곡률 K : 대비
-- 기준(눈금)의 회전 → 진짜 변화 : 먼저 알아야 함
-- 역제곱 법칙 → 레이더 거리 방정식 : 먼저 알아야 함
-- 구의 겉넓이 4πr² → 역제곱 법칙 : 먼저 알아야 함
-- 세기(단위 넓이당 양) → 역제곱 법칙 : ~의 일부
-- 점 신호원 → 역제곱 법칙 : 먼저 알아야 함
-- 조도 → 역제곱 법칙 : 상위 개념
-- 전기 힘(쿨롱 법칙) → 역제곱 법칙 : 관련
-- 만유인력 → 역제곱 법칙 : 관련
-- 레이더 거리 방정식 → 탐지 거리 : 관련
-- 왕복 퍼짐(1/r⁴) → 레이더 거리 방정식 : ~의 일부
-- 구면 위 원의 둘레 2πR·sin(d/R) → 역제곱 법칙 : 대비
-- 구면 위 원의 둘레 2πR·sin(d/R) → 정반대 지점 모임 : 먼저 알아야 함
-- 표면파 → 정반대 지점 모임 : 관련
-- 지향류 → 태풍 진로 예보 : ~의 일부
-- 전향 → 지향류 : ~의 일부
-- 베타 표류 → 태풍 진로 예보 : ~의 일부
-- 베타 표류 → 평행이동 : 관련
-- 처음 값에 민감한 성질 (나비 효과) → 앙상블 예보 : 먼저 알아야 함
-- 앙상블 예보 → 확률 원 : 먼저 알아야 함
-- 예보 오차 증가 → 태풍 진로 예보 : ~의 일부
-- GraphCast → 기상 인공지능 : ~의 일부
-- Pangu-Weather → 기상 인공지능 : ~의 일부
-- GenCast → 기상 인공지능 : ~의 일부
-- AIFS (ECMWF) → 기상 인공지능 : ~의 일부
-- 구면 위의 데이터 → 기상 인공지능 : 먼저 알아야 함
-
-## 같은 ∇, 다른 현장
-주소: https://adminmrobo.github.io/nabla_field_lab/
-분야: 경제·수학·최적화 · 학문 분야: 수학(해석·대수) · 페이지 1쪽 · 개념 13개 · 관계 4개
-사이트: https://adminmrobo.github.io/nabla_field_lab/
+## 벡터 분석 랩 — 네 개의 자로 읽는 화살표
+주소: https://adminmrobo.github.io/vector_analysis_lab/
+분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학, 수학(해석·대수) · 페이지 9쪽 · 개념 23개 · 관계 11개
+사이트: https://adminmrobo.github.io/vector_analysis_lab/
 
 [페이지] 기호 = 제목 — 주소
-p1 = 같은 ∇, 다른 현장 — https://adminmrobo.github.io/nabla_field_lab/index.html
+p1 = 벡터 분석 랩 0편 — 네 개의 자, 하루의 첫 수업 — https://adminmrobo.github.io/vector_analysis_lab/00_orientation.html
+p2 = 벡터 분석 랩 1부 — 같은 1도, 다른 길이 — https://adminmrobo.github.io/vector_analysis_lab/01_everyday.html
+p3 = 벡터 분석 랩 2부 — 경기시계·차익거래·자금순환·집값·상관 — https://adminmrobo.github.io/vector_analysis_lab/02_economy.html
+p4 = 벡터 분석 랩 3부 — 달력 특성·임베딩·RoPE·학습 걸음·흐름 모델·GNN — https://adminmrobo.github.io/vector_analysis_lab/03_ai_ml.html
+p5 = 벡터 분석 랩 0편 대시보드 — 좌표계 놀이터 — https://adminmrobo.github.io/vector_analysis_lab/dash_00.html
+p6 = 벡터 분석 랩 1부 대시보드 — 생활 장면 시뮬레이터 — https://adminmrobo.github.io/vector_analysis_lab/dash_01.html
+p7 = 벡터 분석 랩 2부 대시보드 — 경제 상황실 — https://adminmrobo.github.io/vector_analysis_lab/dash_02.html
+p8 = 벡터 분석 랩 3부 대시보드 — AI 실험실 — https://adminmrobo.github.io/vector_analysis_lab/dash_03.html
+p9 = 벡터 분석 랩 — 네 개의 자로 읽는 화살표 — https://adminmrobo.github.io/vector_analysis_lab/index.html
 
 [개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 변동성 (개념) — 수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다. [p1#room-4]
-- 원통좌표 (개념) — 극좌표 + 높이 (ρ, φ, z). [p1#lineup]
-- 라플라시안 (개념) — 2차 편미분의 합 = 헤시안 고유값의 합 = ∇·∇f. [p1#cast]
-- (이 피드 위쪽에 이미 정의된 개념) 기울기, 화살표(벡터), 벡터, 분산, 길이(노름), 회전, 자세, 배율(스케일 인자), 그래디언트, 직각(직교)
+- 화살표(벡터) (개념) — 자리가 아닌 이동. 같은 자리끼리 더한다. [p1#opening]
+- 두 점 사이 거리 (개념) — √((x₁−x₂)²+(y₁−y₂)²) [p1#room-e]
+- 코사인 유사도 (개념) — 두 벡터가 이루는 각도의 코사인. −1(반대)~1(같은 방향) 값을 가지며 벡터의 길이는 무시한다. [p4#room-14]
+- 학습률 (용어) — 새 나무의 예측을 반영하는 배수. [p4#room-16]
+- 대시보드 (개념) — 정의 없음 [p1#outro]
+- 벡터 (개념) — 숫자 한 줄. 데이터 한 행, 가중치, 임베딩 [p1#outro]
+- 분산 (개념) — 값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다. [p3#room-12]
+- 길이(노름) (개념) — ‖w‖ = √(w₁² + w₂²) [p1#summary]
+- 위도·경도 (개념) — 지구본 자에서 r을 지구 반지름으로 고정하고 남은 각도 두 개. [p2#room-3]
+- 조합 (개념) — 정의 없음 [p3#room-12]
+- 좌표계 (개념) — 자리를 숫자로 적는 약속: 기준점·방향·눈금. [p1#outro]
+- 라디안 (개념) — 호의 길이로 잰 각도. [p2#room-1]
+- 배율(스케일 인자) (개념) — 좌표 1만큼이 실제 거리 몇인가. 원통 (1, r, 1), 구면 (1, r, r sin θ). [p1#opening]
+- 직각(직교) (개념) — 겹침 점수 0. [p1#room-e]
+- 피타고라스 정리 (개념) — 빗변² = 가로² + 세로² — 3번 방 거리의 바탕 [p1#room-e]
+- 경도 1도의 길이 (개념) — 111.2 km × cos(위도). [p2#r2read]
+- 화살표 밭(벡터장) (개념) — 공간의 점마다 화살표 하나가 붙은 것. 바람, 물 흐름. [p5#board]
+- (이 피드 위쪽에 이미 정의된 개념) 기울기, 임베딩, 회전, 라플라시안, 발산·진동, 내적
 
 [관계] A → B, C : 관계
-- 기울기 → 라플라시안 : 먼저 알아야 함
+- 기울기 → 라플라시안, 발산·진동 : 먼저 알아야 함
+- 학습률 → 발산·진동 : causes
 - 벡터 → 길이(노름) : hasPart
 - 회전 → 라플라시안 : 먼저 알아야 함
-- 그래디언트 → 기울기 : ~의 일부
-
-## 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션
-주소: https://adminmrobo.github.io/graph_theory_lab/
-분야: 경제·수학·최적화 · 학문 분야: - · 페이지 13쪽 · 개념 54개 · 관계 35개
-사이트: https://adminmrobo.github.io/graph_theory_lab/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 01 그래프 기초 — 점과 선으로 관계 적기 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/01_graph_fundamentals.html
-p2 = 02 그래프 표현 — 같은 관계, 네 가지 모양 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/02_representations.html
-p3 = 03 경로와 연결 — 어디서 어디로 갈 수 있나 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/03_paths_connectivity.html
-p4 = 04 트리 — 사이클 없이 모두 잇기 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/04_trees.html
-p5 = 05 오일러와 해밀턴 — 모든 길인가, 모든 집인가 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/05_euler_hamilton.html
-p6 = 06 평면성과 색칠 — 겹치지 않게 그리고, 다른 색으로 나누기 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/06_planarity_coloring.html
-p7 = 07 매칭과 흐름 — 짝짓기와 실어 나르기 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/07_matching_flow.html
-p8 = 08 최단 경로 — 가장 적게 드는 길 찾기 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/08_shortest_paths.html
-p9 = 09 스펙트럼 그래프 이론 — 그래프의 숫자 지문 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/09_spectral_graph_theory.html
-p10 = 부록 · 트리는 왜 말안장을 좋아할까 — 휘어진 공간에 그래프 그리기 — 그래프 이론 연구실 — https://adminmrobo.github.io/graph_theory_lab/appendix_curvature.html
-p11 = 연습 문제 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/exercise/index.html
-p12 = 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 · 오리엔테이션 — https://adminmrobo.github.io/graph_theory_lab/index.html
-p13 = 마지막 장 · 실전 연습장 — 그래프 이론 연구실 — 점과 선으로 관계를 보는 법 — https://adminmrobo.github.io/graph_theory_lab/practice/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 희소 표현과 밀집 표현 (개념) — 어휘 크기만큼 차원이 늘고 대부분이 0인 원핫(희소) 표현과, 낮은 고정 차원에 의미 정보를 압축한 워드 임베딩(밀집) 표현의 비교. [p2#lv2]
-- 푸앵카레 임베딩 (방법) — 계층(나무) 데이터를 쌍곡 공간에 넣어 적은 차원으로 표현하는 방법(Nickel·Kiela 2017). [p10#embed]
-- 차수 (용어) — 릴레이션의 속성 개수. [p11#ex01]
-- 차수와 악수 정리 (개념) — 점에 붙은 선의 수를 차수라 하고, 모든 차수의 합은 선 수의 두 배와 같다. [p1#lv1]
-- 방향·무게 있는 그래프 (개념) — 선에 방향(화살표)이나 무게(숫자)를 붙인 그래프. 차수도 들어오는/나가는 차수, 가중 차수로 나눠 센다. [p1#lv2]
-- 인접 리스트·인접 행렬·선 목록 (개념) — 같은 그래프를 점별 이웃 목록, n×n의 0/1 표, 선 한 줄씩의 목록으로 적는 세 가지 저장 방식. [p2#lv1]
-- 걷기·트레일·경로·사이클 (개념) — 그래프 위의 길을 겹침 조건으로 나눈 이름. 트레일은 선이, 경로는 점이 겹치지 않고, 사이클은 출발점으로 돌아오는 경로. [p3#lv1]
-- 연결 그래프와 연결 요소 (개념) — 모든 두 점 사이에 경로가 있으면 연결 그래프, 서로 경로가 있는 점들의 최대 덩어리를 연결 요소라 한다. [p3#lv2]
-- 신장 트리와 최소 신장 트리 (개념) — 그래프의 모든 점을 잇는 트리 모양 부분 그래프. 무게 합이 가장 작은 것이 최소 신장 트리이며 크루스칼 방법으로 찾는다. [p4#lv2]
-- 오일러 회로와 트레일 (개념) — 모든 선을 정확히 한 번씩 지나는 닫힌 길(회로)·열린 길(트레일). 연결 그래프에서 홀수 차수 점이 0개면 회로, 2개면 트레일이 있다. [p5#lv1]
-- 해밀턴 사이클 (개념) — 모든 점을 정확히 한 번씩 지나 출발점으로 돌아오는 사이클. 존재 판정에 알려진 빠른 방법이 없다. [p5#lv2]
-- 평면 그래프와 오일러 공식 (개념) — 선이 엇갈리지 않게 평면에 그릴 수 있는 그래프. 연결된 평면 그래프는 V − E + F = 2를 만족하고 E ≤ 3V − 6이다. [p6#lv1]
-- 그래프 색칠과 채색수 (개념) — 이어진 점끼리 다른 색을 칠하는 것. 필요한 가장 적은 색 수를 채색수 χ(G)라 한다. [p6#lv2]
-- 매칭과 최대 매칭 (개념) — 끝점을 공유하지 않는 선들의 모음. 늘리는 길을 찾아 짝을 뒤집으며 최대 매칭을 찾는다. [p7#lv1]
-- 최대 흐름 최소 절단 (개념) — 용량 제한과 흐름 보존을 지키는 s–t 흐름의 최댓값은 s와 t를 가르는 자르는 선의 용량 합의 최솟값과 같다. [p7#lv2]
-- 다익스트라 최단 경로 (개념) — 무게가 0 이상인 그래프에서 대기 줄의 가장 가까운 점부터 확정하고 이웃 거리를 고쳐 출발점에서 모든 점까지 최단 거리를 구하는 방법. [p8#lv1]
-- 너비 우선 탐색(BFS) (개념) — 출발점에서 가까운 점부터 한 겹씩 방문하는 탐색. 무게가 같은 그래프에서 최단 걸음 수를 구한다. [p8#lv2]
-- 인접 행렬 스펙트럼 (개념) — 인접 행렬의 고윳값 모음. 합은 0, 제곱의 합은 선 수의 두 배이며, 좌우 대칭이면 이분 그래프이다. [p9#lv1]
-- 라플라시안과 둘째 고윳값 (개념) — L = D − A의 고윳값 0의 개수는 연결 요소 수와 같고, 둘째로 작은 고윳값과 그 고유벡터로 그래프를 두 무리로 나눈다. [p9#lv2]
-- 곡률별 원 둘레 (개념) — 공 2π sin r, 평면 2πr, 말안장 2π sinh r. [p10#circle]
-- 트리의 지수적 증가 (개념) — 둘씩 갈라지면 n단계에 2ⁿ개. [p10#map]
-- 그래프 임베딩 (개념) — 그래프의 점에 좌표를 주어 거리로 관계를 나타내기. [p10#embed]
-- 그래프의 곡률(올리비에–리치) (개념) — 선 양 끝의 이웃들이 얼마나 가까운지로 정한 곡률. [p10#graphcurv]
-- 인접 행렬과 인접 리스트 (개념) — 같은 그래프를 행렬이나 리스트로 적을 수 있고, 방향 없는 그래프에서는 선 하나가 두 자리에 적혀 저장량이 달라진다. [p11#ex02]
-- 최소 신장 트리(크루스칼) (방법) — 선을 싼 순서대로 고르되 사이클을 만드는 선은 건너뛰어 모든 점을 가장 싸게 잇는다. [p11#ex04]
-- 오일러 트레일 (개념) — 모든 선을 한 번씩만 지나는 한붓그리기로, 홀수 차수 점이 0개 또는 2개일 때 가능하다. [p11#ex05]
-- 해밀턴 순회 (개념) — 모든 점을 한 번씩 들르고 돌아오는 경로이며, 점이 늘면 경우의 수가 폭발적으로 커진다. [p11#ex05]
-- 흐름 보존 (개념) — 중간 점에서는 들어온 흐름의 양과 나가는 흐름의 양이 같아야 한다. [p11#ex07]
-- 최대 흐름-최소 절단 (이론) — 출발점에서 도착점까지의 최대 흐름은 가장 작은 자르는 선의 용량과 같다. [p11#ex07]
-- 너비 우선 탐색 (방법) — 출발점에서 한 걸음씩 퍼져 나가며 각 점에 처음 닿는 걸음 수로 최소 걸음을 구한다. [p11#ex08]
-- 고윳값(스펙트럼) (용어) — 인접 행렬의 고윳값은 그래프의 숫자 지문 역할을 하며, 그 합은 0이고 제곱의 합은 선 수의 두 배이다. [p11#ex09]
-- 그래프 (개념) — 점과 선으로 관계를 적은 것으로, 반 친구 관계도 같은 구조를 말한다. [p12#terms]
-- 인접 리스트와 인접 행렬 (방법) — 같은 관계를 점별 이웃 목록(인접 리스트)이나 n × n의 0/1 표(인접 행렬)로 적는 방법이다. [p12#terms]
-- 경로와 사이클 (개념) — 경로는 점이 겹치지 않는 길이고, 사이클은 제자리로 돌아오는 길이다. [p12#terms]
-- 연결 요소 (개념) — 서로 길이 있는 점들의 덩어리를 말하며, 다리로 이어진 섬 무리에 비유된다. [p12#terms]
-- 트리와 신장 트리 (개념) — 트리는 사이클 없는 연결 그래프이고, 신장 트리는 모든 점을 잇는 트리다. [p12#terms]
-- 오일러와 해밀턴 경로 (개념) — 오일러 경로는 모든 선을 한 번씩, 해밀턴 경로는 모든 점을 한 번씩 지나는 길이다. [p12#terms]
-- 평면 그래프와 채색수 (개념) — 평면 그래프는 선이 엇갈리지 않게 그릴 수 있는 그래프이고, 채색수는 이웃끼리 다른 색을 칠할 때 필요한 최소 색의 수다. [p12#terms]
-- 매칭과 최대 흐름 (개념) — 매칭은 겹치지 않는 짝을 맺는 것이고, 최대 흐름은 용량 안에서 최대한 많이 보내는 것이다. [p12#terms]
-- 고윳값과 스펙트럼 (개념) — 그래프를 나타낸 행렬의 고윳값 모음으로, 그래프의 숫자 지문 역할을 한다. [p12#terms]
-- 네 기둥 학습 흐름 (틀) — 그래프, 인접 행렬, 경로, 신장 트리, 스펙트럼의 흐름을 기초, 길과 나무, 나누기, 최적과 숫자 지문의 네 기둥으로 나눈 학습 구성이다. [p12#pillars]
-- 그래프 사업장 시뮬레이터 (개념) — 배달 길찾기, 시험 시간표, 물류 관 증설이라는 세 사업장 상황을 그래프로 풀어 보는 연습 도구이다. [p13#sim]
-- 배달 길찾기 (개념) — 배달 센터에서 그래프의 선 무게(이동 시간 등)를 따져 가장 좋은 경로를 찾는 문제이다. [p13#top]
-- 시험 시간표 짜기 (개념) — 시간표 사무실에서 이웃 관계(과목 충돌)를 보며 색 수를 줄이는 방식으로 시험 시간을 배정하는 문제이다. [p13#top]
-- 물류 관 증설 (개념) — 물류 본부에서 관의 크기와 흐름, 가장 좁은 자르는 선을 보며 어디를 늘릴지 정하는 문제이다. [p13#top]
-- 측정 기준에 따라 달라지는 최선의 답 (개념) — 같은 그래프라도 걸음 수인가 시간인가처럼 무엇을 재느냐에 따라 가장 좋은 답이 달라진다. [p13#wrap]
-- (이 피드 위쪽에 이미 정의된 개념) 판단, 실전 연습장, 관계, 연결, 트리, 오일러 공식, 최단 경로(다익스트라), 말안장 공간(음의 곡률)
-
-[관계] A → B, C : 관계
-- 연결 → 트리 : 먼저 알아야 함
-- 트리 → 신장 트리와 최소 신장 트리, 최소 신장 트리(크루스칼) : 먼저 알아야 함
-- 오일러 공식 → 평면 그래프와 오일러 공식 : 먼저 알아야 함
-- 최단 경로(다익스트라) → 그래프 : appliesIn
-- 푸앵카레 임베딩 → 그래프 임베딩 : 상위 개념
-- 차수 → 오일러 트레일 : 먼저 알아야 함
-- 차수 → 그래프 : ~의 일부
-- 차수와 악수 정리 → 방향·무게 있는 그래프 : 먼저 알아야 함
-- 인접 리스트·인접 행렬·선 목록 → 희소 표현과 밀집 표현 : 먼저 알아야 함
-- 걷기·트레일·경로·사이클 → 연결 그래프와 연결 요소 : 먼저 알아야 함
-- 오일러 회로와 트레일 → 해밀턴 사이클 : 먼저 알아야 함
-- 평면 그래프와 오일러 공식 → 그래프 색칠과 채색수 : 먼저 알아야 함
-- 매칭과 최대 매칭 → 최대 흐름 최소 절단 : 먼저 알아야 함
-- 다익스트라 최단 경로 → 너비 우선 탐색(BFS) : 먼저 알아야 함
-- 인접 행렬 스펙트럼 → 라플라시안과 둘째 고윳값 : 먼저 알아야 함
-- 말안장 공간(음의 곡률) → 푸앵카레 임베딩 : 먼저 알아야 함
-- 곡률별 원 둘레 → 말안장 공간(음의 곡률) : 먼저 알아야 함
-- 트리의 지수적 증가 → 푸앵카레 임베딩 : 먼저 알아야 함
-- 그래프의 곡률(올리비에–리치) → 말안장 공간(음의 곡률) : 관련
-- 오일러 트레일 → 해밀턴 순회 : 대비
-- 흐름 보존 → 최대 흐름-최소 절단 : ~의 일부
-- 너비 우선 탐색 → 최단 경로(다익스트라) : 관련
-- 고윳값(스펙트럼) → 인접 행렬과 인접 리스트 : appliesIn
-- 그래프 → 경로와 사이클 : 먼저 알아야 함
-- 인접 리스트와 인접 행렬 → 그래프 : ~에서 나옴
-- 경로와 사이클 → 트리와 신장 트리, 연결 요소 : 먼저 알아야 함
-- 오일러와 해밀턴 경로 → 경로와 사이클 : 대비
-- 고윳값과 스펙트럼 → 인접 리스트와 인접 행렬 : ~에서 나옴
-- 그래프 사업장 시뮬레이터 → 실전 연습장 : ~의 일부
-- 배달 길찾기 → 그래프 사업장 시뮬레이터 : ~의 일부
-- 시험 시간표 짜기 → 그래프 사업장 시뮬레이터 : ~의 일부
-- 물류 관 증설 → 그래프 사업장 시뮬레이터 : ~의 일부
-- 측정 기준에 따라 달라지는 최선의 답 → 판단 : 먼저 알아야 함
+- 회전 → 화살표 밭(벡터장) : ~에서 평가
+- 위도·경도 → 경도 1도의 길이 : 먼저 알아야 함
+- 라플라시안 → 발산·진동 : 관련
+- 발산·진동 → 회전, 라플라시안 : 먼저 알아야 함
+- 발산·진동 → 화살표 밭(벡터장) : ~에서 평가
 
 ## 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션
 주소: https://adminmrobo.github.io/topology_ai_lab/
@@ -995,6 +338,8 @@ p16 = 부록 · 휘어짐을 모두 더하면 — 가우스–보네와 오일�
 p17 = 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이션 — https://adminmrobo.github.io/topology_ai_lab/index.html
 
 [개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 조각 (토큰) (개념) — 모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다. [p17#toc]
+- 가우스 곡률 K (개념) — 면이 휜 정도. 반지름 R인 공이면 1 ÷ R². [p16#triangle]
 - 위상(열린 집합의 세 규칙) (개념) — 공집합과 전체를 포함하고, 임의의 합집합과 유한 교집합에 닫힌 부분집합 목록. [p1#lv2]
 - 이산 위상 (개념) — 모든 부분집합이 열린 집합인 위상. 모든 집합이 열리면서 닫혀 있고 경계는 항상 공집합이다. [p2#lv1]
 - 밀착 위상 (개념) — 열린 집합이 공집합과 전체뿐인 위상. 서로 다른 점을 열린 집합으로 구별할 수 없다. [p2#lv2]
@@ -1045,7 +390,6 @@ p17 = 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이�
 - 꼭짓점의 모자란 각(각 결손) (개념) — 360° − 그 꼭짓점에 모인 면의 각의 합. [p16#defect]
 - 구멍 수(종수) g (개념) — 곡면에 뚫린 손잡이 구멍의 수. [p16#chi]
 - 위상 불변량 (개념) — 찢거나 붙이지 않고 늘이고 구부려도 변하지 않는 값. [p16#chi]
-- (이 피드 위쪽에 이미 정의된 개념) 조각 (토큰), 가우스 곡률 K
 
 [관계] A → B, C : 관계
 - 가우스 곡률 K → 가우스–보네 식 (삼각형) : 먼저 알아야 함
@@ -1082,6 +426,593 @@ p17 = 위상수학 교실 — 고무찰흙 세상의 수학 · 오리엔테이�
 - 세 기둥 (이산 위상의 구조) → 반례 박물관 : 먼저 알아야 함
 - 가우스–보네 식 (삼각형) → 가우스–보네 정리 (닫힌 곡면) : 먼저 알아야 함
 - 구멍 수(종수) g → 오일러 수 V − E + F : 먼저 알아야 함
+
+## 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다
+주소: https://adminmrobo.github.io/stokes_theorem_lab/
+분야: 경제·수학·최적화 · 학문 분야: 수학(해석·대수), 머신러닝 · 페이지 4쪽 · 개념 17개 · 관계 13개
+사이트: https://adminmrobo.github.io/stokes_theorem_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/index.html
+p2 = 1부 · 소용돌이 점검 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part1.html
+p3 = 2부 · 다른 구역도 같은 원리일까 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part2.html
+p4 = 3부 · AI 안전 감시 — 하이퍼 파라미터 안전 점검 — 테두리만 돌아도 안이 보인다 — https://adminmrobo.github.io/stokes_theorem_lab/part3.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 하이퍼파라미터 (용어) — 학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등. [p4#ch13]
+- 오른손 법칙 (개념) — 네 손가락을 도는 쪽으로 감으면 엄지가 회전 화살표 방향. [p2#ch02]
+- 순환량 (개념) — 닫힌 테두리를 한 바퀴 돌며 흐름이 길 방향으로 민 양의 합. [p2#ch01]
+- 안쪽 경계 상쇄 (개념) — 이웃 조각의 공유 경계는 반대 방향으로 지나가 값이 지워지고 바깥 테두리만 남는다. [p2#ch03]
+- 같은 테두리 다른 곡면 (개념) — 테두리와 방향이 같고 흐름이 매끄러우면 어느 곡면으로 계산해도 같다. [p2#ch05]
+- 구멍과 여러 테두리 (개념) — 구멍이 있으면 테두리가 여럿. 곡면을 왼쪽에 두고 걸어 안쪽 테두리는 반대로 돈다. [p2#ch06]
+- 그린 정리 (개념) — 평면판 스토크스 정리. 테두리 순환량 = 안쪽 Qₓ − Pᵧ의 합. [p3#ch07]
+- 물질 수지로 누수 찾기 (방법) — 들어온 양 − 정상 출구 양 = 새는 양(비압축성). [p3#ch08]
+- 미적분 기본정리 (개념) — 기울기의 합 = 끝 값 − 처음 값. 스토크스 정리의 1차원판. [p3#ch09]
+- 일반화된 스토크스 정리 (개념) — ∫_M dω = ∫_∂M ω. 미분형식으로 쓴 안 = 테두리. [p3#ch10]
+- 미분형식 (개념) — 테두리에서 더할 것 ω와 안에서 더할 꼴 dω의 공통 언어. [p3#ch10]
+- 구역 테두리 순찰 (방법) — 구역마다 테두리 순환량을 재 소용돌이 위치를 좁힌다. 구역 수는 사람이 정한다. [p4#ch11]
+- 센서 묶음 이상 탐지 (방법) — 묶음마다 출입량을 학습한 정상 범위와 비교. 묶음이 크면 작은 이상이 묻힌다. [p4#ch12]
+- 영상 흐름의 회전으로 군중 감지 (방법) — 영상 흐름 화살표의 구역 평균 회전이 기준을 넘으면 경보. [p4#ch13]
+- (이 피드 위쪽에 이미 정의된 개념) 회전, 스토크스 정리, 발산 정리
+
+[관계] A → B, C : 관계
+- 회전 → 스토크스 정리 : 먼저 알아야 함
+- 오른손 법칙 → 회전 : ~의 일부
+- 오른손 법칙 → 스토크스 정리 : 관련
+- 순환량 → 스토크스 정리 : 먼저 알아야 함
+- 안쪽 경계 상쇄 → 스토크스 정리 : 관련
+- 구멍과 여러 테두리 → 오른손 법칙 : 관련
+- 그린 정리 → 일반화된 스토크스 정리 : 먼저 알아야 함
+- 발산 정리 → 스토크스 정리 : 먼저 알아야 함
+- 물질 수지로 누수 찾기 → 발산 정리 : 관련
+- 미적분 기본정리 → 일반화된 스토크스 정리 : 먼저 알아야 함
+- 미분형식 → 일반화된 스토크스 정리 : 먼저 알아야 함
+- 구역 테두리 순찰 → 하이퍼파라미터 : 관련
+- 센서 묶음 이상 탐지 → 하이퍼파라미터 : 관련
+
+## 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기
+주소: https://adminmrobo.github.io/sphere_tag_lab/
+분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학, 수학(해석·대수) · 페이지 1쪽 · 개념 28개 · 관계 28개
+사이트: https://adminmrobo.github.io/sphere_tag_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 구슬 행성 술래잡기 — 둥근 땅에서 가장 짧은 길 찾기 — https://adminmrobo.github.io/sphere_tag_lab/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 대원 (공 위의 최단 길) (개념) — 지구 중심을 지나는 평면으로 자른 가장 큰 원. 그 호가 공 위의 최단 길(측지선)이다. 서울→클리퍼턴 12,115 km. [p1#lv3]
+- 구면 코사인 법칙 (항해 삼각형) (방법) — cos a = cos b cos c + sin b sin c cos A. 북극·두 지점의 삼각형으로 위도·경도에서 거리를 구한다. [p1#lv2]
+- 넘친 각 (구면 과잉) (개념) — 공 위 삼각형 각의 합 − 180°. 넓이 = 넘친 각(라디안) × R². 세 섬 삼각형은 59.9°. [p1#lv4]
+- 접평면 (개념) — 곡면의 한 점에 댄 평평한 판. 그 위의 화살표가 방향과 거리를 나타낸다. [p1#lv6]
+- 말안장 공간(음의 곡률) (개념) — K < 0. 원 둘레가 2π sinh r로 지수적으로 늘어난다. [p1#lv4]
+- 위도·경도 → 3차원 좌표 (개념) — x = R cos φ cos λ, y = R cos φ sin λ, z = R sin φ. 계산은 중심을 원점으로 한 좌표로 한다. [p1#lv1]
+- 중심각 (개념) — 행성 중심에서 두 점을 바라본 각. 두 좌표의 내적 ÷ R² = cos(중심각). [p1#lv2]
+- 땅 위 최단 거리 (큰 원 거리) (개념) — 반지름 × 중심각(라디안). 둥근 땅 위에서 두 점 사이의 가장 짧은 거리. [p1#lv2]
+- 땅속 직선 (현) (개념) — 2R sin(θ/2). 두 점을 땅속으로 곧게 잇는 직선. 땅 위로는 갈 수 없다. [p1#lv2]
+- 평평한 지도 위 자 (방법) — 위도·경도 차를 그대로 가로세로로 놓고 피타고라스로 잰 거리. 1° = 1.745 m. [p1#lv2]
+- 위도선 (개념) — 같은 위도를 잇는 작은 원. 적도가 아니면 곧은 길이 아니다. [p1#lv3]
+- 대척점 (개념) — 행성의 정반대 쪽 점. 가장 짧은 길이 끝없이 많다. [p1#lv3]
+- 휘어짐의 부호 (평평·공·안장) (개념) — K = 0 평평, K > 0 공, K < 0 안장. 원 둘레가 2πr보다 짧으면 공, 길면 안장. [p1#lv4]
+- 삼변측량 (방법) — 기준점 셋까지의 거리를 겹쳐 자리를 한 점으로 정한다. 거리 하나가 일차식 하나가 된다. [p1#lv5]
+- 땅에 붙이기 (리트랙션) (방법) — 판 위로 간 점을 다시 곡면 위로 돌려놓는 계산. 공에서는 길이를 R로 맞추는 것. [p1#lv6]
+- 큰 원 걸음 (방법) — 큰 원을 따라 정확히 s만큼 가는 걸음. 가장 정확하지만 계산이 조금 더 든다. [p1#lv6]
+- 리만 최적화 (방법) — 조건이 있는 휘어진 공간 위에서 접평면 한 걸음 + 붙이기를 되풀이해 최적값을 찾는 방법. [p1#lv6]
+- 길이 1 임베딩 (개념) — 자료를 숫자 화살표로 바꾸고 길이를 1로 맞춘 것. 둥근 공간 위의 점이 된다. [p1#lv6]
+- 보이는 곳 쫓기 (순수 추적) (방법) — 매 걸음 도망자의 지금 자리를 큰 원으로 겨냥한다. [p1#duel]
+- 앞질러 가기 (예측 추적) (방법) — 도망자의 속도·방향으로 만날 수 있는 가장 빠른 곳을 계산해 그곳을 겨냥한다. [p1#duel]
+- 잡는 데 걸린 시간 (지표) — 2 m 안으로 다가갈 때까지 걸린 시간. 짧을수록 좋다. [p1#duel]
+- 끝은 없지만 넓이는 정해진 땅 (개념) — 큰 원을 따라 곧게 달려도 멀어지기만 할 수 없다(대척점을 지나면 다시 다가온다). 그래서 같은 속도에서도 앞질러 가기로 잡을 수 있다. [p1#practice]
+- 구 위의 작은 조각 넓이 (넓이 요소) (개념) — 남북 변 R·Δφ × 동서 변 R·cos φ·Δλ = R² cos φ Δφ Δλ. 원자료 표기(θ = 북극에서 잰 각)로는 r² sin θ dθ dφ. [p1#lv4b]
+- 띠 넓이 (아르키메데스) (개념) — 위도선 두 개 사이 띠의 넓이 = 2π × R × 높이 차. 조각을 모두 더하면 4πR². [p1#lv4b]
+- 넓이 가중치 (cos 위도) (방법) — 위도·경도 격자로 평균을 낼 때 격자마다 cos(위도)를 곱해 실제 넓이만큼 무게를 준다. [p1#lv4b]
+- 구 위에 점을 고르게 뿌리기 (방법) — 높이 z를 고르게, 경도를 고르게 뽑는다. 위도를 고르게 뽑으면 극에 몰린다(북위 60° 위 16.7% vs 실제 6.70%). [p1#lv4b]
+- (이 피드 위쪽에 이미 정의된 개념) 코사인 유사도, 위도·경도
+
+[관계] A → B, C : 관계
+- 위도·경도 → 위도·경도 → 3차원 좌표 : 먼저 알아야 함
+- 구면 코사인 법칙 (항해 삼각형) → 넘친 각 (구면 과잉) : 먼저 알아야 함
+- 구면 코사인 법칙 (항해 삼각형) → 땅 위 최단 거리 (큰 원 거리) : 해결
+- 넘친 각 (구면 과잉) → 휘어짐의 부호 (평평·공·안장) : 먼저 알아야 함
+- 넘친 각 (구면 과잉) → 구 위의 작은 조각 넓이 (넓이 요소) : 관련
+- 접평면 → 땅에 붙이기 (리트랙션) : 먼저 알아야 함
+- 말안장 공간(음의 곡률) → 대원 (공 위의 최단 길) : 대비
+- 위도·경도 → 3차원 좌표 → 중심각, 구 위의 작은 조각 넓이 (넓이 요소) : 먼저 알아야 함
+- 중심각 → 구면 코사인 법칙 (항해 삼각형), 코사인 유사도 : 먼저 알아야 함
+- 땅 위 최단 거리 (큰 원 거리) → 대원 (공 위의 최단 길), 삼변측량 : 먼저 알아야 함
+- 땅속 직선 (현) → 땅 위 최단 거리 (큰 원 거리) : 대비
+- 위도선 → 대원 (공 위의 최단 길) : 대비
+- 위도선 → 구 위의 작은 조각 넓이 (넓이 요소) : 먼저 알아야 함
+- 대척점 → 끝은 없지만 넓이는 정해진 땅 : 관련
+- 땅에 붙이기 (리트랙션) → 리만 최적화 : ~의 일부
+- 큰 원 걸음 → 땅에 붙이기 (리트랙션) : 대비
+- 큰 원 걸음 → 앞질러 가기 (예측 추적) : 먼저 알아야 함
+- 리만 최적화 → 길이 1 임베딩 : 해결
+- 길이 1 임베딩 → 코사인 유사도 : 먼저 알아야 함
+- 보이는 곳 쫓기 (순수 추적) → 앞질러 가기 (예측 추적) : 대비
+- 보이는 곳 쫓기 (순수 추적) → 잡는 데 걸린 시간 : ~로 평가
+- 앞질러 가기 (예측 추적) → 잡는 데 걸린 시간 : ~로 평가
+- 구 위의 작은 조각 넓이 (넓이 요소) → 띠 넓이 (아르키메데스), 넓이 가중치 (cos 위도) : 먼저 알아야 함
+- 띠 넓이 (아르키메데스) → 구 위에 점을 고르게 뿌리기 : 먼저 알아야 함
+
+## 하루의 첫 브리핑 — 리만 가설
+주소: https://adminmrobo.github.io/riemann_hypothesis_lab/
+분야: 경제·수학·최적화 · 학문 분야: 논리학, 수학(해석·대수) · 페이지 3쪽 · 개념 22개 · 관계 10개
+사이트: https://adminmrobo.github.io/riemann_hypothesis_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 하루의 첫 브리핑 — 주판봇은 왜 리만 가설을 못 풀었나 | 본문 — https://adminmrobo.github.io/riemann_hypothesis_lab/briefing.html
+p2 = 하루의 첫 브리핑 — 주판봇은 왜 리만 가설을 못 풀었나 — https://adminmrobo.github.io/riemann_hypothesis_lab/index.html
+p3 = 2부 · 주판봇의 증명 나무 — Lean은 증명을 어떻게 검사하나 — https://adminmrobo.github.io/riemann_hypothesis_lab/part2.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 에이전트 (개념) — 목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템. [p1#c3]
+- 대시보드 (용어) — 여러 지표와 그래프를 한 화면에 모은 것. [p2#dash]
+- 빈자리(sorry) (용어) — 나중에 채우겠다고 표시만 해 둔 곳으로, 하나라도 있으면 완성된 증명이 아니다. [p3#p2c2]
+- 가정 목록 (개념) — 증명이 기대는 가정의 목록으로, 몰래 넣은 가정이 없고 표준 가정뿐인지 검토자들이 확인한다. [p3#p2c4]
+- 힐베르트 공간 (개념) — 겹침 점수(내적)가 있고 빈틈이 없는(완비) 방. [p1#epi]
+- 리만 가설 (개념) — 주판봇이 세기만으로는 풀지 못한 문제로, 소수가 얼마나 드물어지는지와 관련된 리만 가설이 이 페이지 브리핑의 주제이다. [p1#prog]
+- 제타 함수 (개념) — 정의 없음 [p1#d5-lmsg]
+- 소수 (개념) — 1부 브리핑에서 다루는 소수는 1~100에서 배수를 지우면 남는 수이며, 쪼개기 기계와 감별 퀴즈로 확인해 볼 수 있다. [p2#dash]
+- 체 거르기 (방법) — 1~100에서 배수를 차례로 지우면 소수만 남는 방법을 주판봇의 체 거르기 대시보드로 해 볼 수 있다. [p2#dash]
+- 소수 세기와 분포 (개념) — 100에서 100만까지 가면 소수가 '몇 개 중 1개'꼴로 점점 드물어지는 곡선을 소수 세기 관측소에서 볼 수 있다. [p2#dash]
+- 세기와 증명의 차이 (개념) — 주판봇이 아무리 많이 세어도 증명이 되는 것은 아니라는 점이 1부의 핵심 구분이다. [p2#parts]
+- 증명 검사기(채점기) (방법) — Lean 같은 채점기는 수를 세지 않고 증명의 각 줄이 타당한지 따져서 검사한다. [p2#parts]
+- 증명 나무 (개념) — 증명은 줄기·가지·먼지로 이루어진 나무 모양이며, 크기를 키워도 모양은 같다. [p2#dash]
+- 어림과 오차 약속 (개념) — 약속 감시판에서는 어림의 빗나감이 약속한 범위 안에 있는지를 확인하고, 점 하나를 범위 밖으로 옮기면 어떻게 되는지 본다. [p2#dash]
+- 꼭대기 문장 (개념) — 증명하려는 최종 문장(정리)으로, 증명은 이 문장을 향해 블록을 한 단계씩 쌓는 일이다. [p3#p2c1]
+- 빌려 온 정리 (개념) — 이미 증명되어 수학 도서관(Mathlib)에 있는 정리로, 다시 증명하지 않고 가져다 쓴다. [p3#p2c1]
+- 수학 도서관(Mathlib) (데이터) — 전 세계 수학자들이 함께 쌓아 온 Lean의 정리 모음으로, 리만 가설이라는 문장도 이미 들어 있었다. [p3#p2c1]
+- Lean 채점기 (방법) — 증명을 한 줄씩 받아 '이 줄이 앞 줄과 규칙에서 정말 나오나?'를 따져 보는 검사 프로그램이다. [p3#p2c2]
+- 검사기 핵심(커널) (개념) — Lean 안에서 최종 판정을 내리는 작은 검사기로, 사람은 이 부분이 제대로 만들어졌는지만 믿으면 된다. [p3#p2c2]
+- 먼지(안 쓰인 파일) (용어) — 증명 나무에서 끝내 쓰이지 않고 버려진 시도들로, 줄기보다 훨씬 많을 수 있다. [p3#p2c3]
+- 진술 확인 (방법) — 꼭대기 문장이 정말 우리가 묻던 문제인지 사람이 확인하는 일로, 채점기는 적힌 문장만 검사한다. [p3#p2c4]
+- (이 피드 위쪽에 이미 정의된 개념) 대시보드
+
+[관계] A → B, C : 관계
+- 빈자리(sorry) → 꼭대기 문장 : 대비
+- 소수 → 리만 가설 : 먼저 알아야 함
+- 체 거르기 → 소수 세기와 분포 : 먼저 알아야 함
+- 소수 세기와 분포 → 세기와 증명의 차이 : 대비
+- 소수 세기와 분포 → 어림과 오차 약속 : 관련
+- 증명 검사기(채점기) → 증명 나무 : measuredBy
+- 빌려 온 정리 → 증명 나무 : ~의 일부
+- 수학 도서관(Mathlib) → 빌려 온 정리 : 먼저 알아야 함
+- 검사기 핵심(커널) → Lean 채점기 : ~의 일부
+- 먼지(안 쓰인 파일) → 증명 나무 : ~의 일부
+
+## 초파리의 세 전선 — 리만 가설 연구실 해설 3부
+주소: https://adminmrobo.github.io/riemann_frontiers_lab/
+분야: 경제·수학·최적화 · 학문 분야: - · 페이지 1쪽 · 개념 5개 · 관계 0개
+사이트: https://adminmrobo.github.io/riemann_frontiers_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 3부 · 초파리의 세 전선 — 리만 가설은 어디까지 와 있었나 — https://adminmrobo.github.io/riemann_frontiers_lab/frontiers.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 에너지 (개념) — 답안마다 매기는 높이. 낮을수록 좋은 답. [p1#c4]
+- 평균 (개념) — 모든 값을 더해 개수로 나눈 값. 데이터의 가운데를 나타냄. [p1#f4-msg]
+- (이 피드 위쪽에 이미 정의된 개념) 대시보드, 고윳값(스펙트럼), 리만 가설
+
+## 그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이
+주소: https://adminmrobo.github.io/polygon_series_lab/
+분야: 경제·수학·최적화 · 학문 분야: - · 페이지 1쪽 · 개념 12개 · 관계 9개
+사이트: https://adminmrobo.github.io/polygon_series_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 그릴 수 있는 등비급수 — 정다각형 속 나선의 넓이 — https://adminmrobo.github.io/polygon_series_lab/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 로그 눈금 (개념) — 10배마다 같은 간격인 축. 같은 비율의 변화가 직선으로 보인다. [p1#c2]
+- 등비급수 (개념) — 등비수열을 끝없이 더한 것. |r| < 1이면 1/(1 − r)로 수렴한다. [p1#c3]
+- 정다각형 (개념) — 변의 길이와 각의 크기가 모두 같은 다각형. [p1#c1]
+- 중점 다각형 (개념) — 각 변의 중점을 이어 만든 안쪽 다각형. 정다각형이면 같은 모양이 된다. [p1#c1]
+- 닮음의 넓이비 (개념) — 닮은 도형의 넓이비는 길이비의 제곱. [p1#c1]
+- 등비수열 (개념) — 앞의 수에 늘 같은 공비를 곱해 만든 수의 줄. [p1#c2]
+- 공비 r = cos²(π/n) (개념) — 한 단계마다 넓이에 곱해지는 비율. [p1#c2]
+- 부분합 (개념) — 처음부터 k번째까지 더한 값. [p1#c3]
+- 수렴과 점근선 (개념) — 부분합이 끝값에 한없이 다가가는 것. 차트에서는 끝값 점선. [p1#c3]
+- 단위 (무엇을 1로 두었나) (개념) — 같은 양도 기준을 무엇으로 두느냐에 따라 숫자가 달라진다. [p1#c4]
+- 이중 축 (개념) — 한 차트에 서로 다른 단위의 축 두 개를 두는 방식. 오해를 부르기 쉽다. [p1#c4]
+- AI 결과 확인 질문 (단위·가정·상식) (개념) — AI가 낸 결과를 받으면 단위, 가정, 상식에 맞는지를 묻는다. [p1#aic]
+
+[관계] A → B, C : 관계
+- 로그 눈금 → 등비수열 : 관련
+- 중점 다각형 → 정다각형 : ~의 일부
+- 닮음의 넓이비 → 공비 r = cos²(π/n) : 먼저 알아야 함
+- 등비수열 → 등비급수 : 먼저 알아야 함
+- 공비 r = cos²(π/n) → 등비수열 : ~의 일부
+- 부분합 → 등비급수 : ~의 일부
+- 수렴과 점근선 → 등비급수 : 관련
+- 단위 (무엇을 1로 두었나) → 이중 축 : 관련
+- AI 결과 확인 질문 (단위·가정·상식) → 단위 (무엇을 1로 두었나) : 관련
+
+## 페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도
+주소: https://adminmrobo.github.io/pacing_problem_lab/
+분야: 경제·수학·최적화 · 학문 분야: - · 페이지 1쪽 · 개념 28개 · 관계 28개
+사이트: https://adminmrobo.github.io/pacing_problem_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 페이싱 문제 연구실 · 기술·사회·정책 세 가지 속도 — https://adminmrobo.github.io/pacing_problem_lab/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 모델 유지(연 3,600만 원) (방법) — 모델 유지(연 3,600만 원) [p1#duel]
+- 쇼핑몰 창업(1억3천 − 1억) (방법) — 쇼핑몰 창업(1억3천 − 1억) [p1#duel]
+- 1년 뒤 손에 남는 돈(만 원) (지표) — 1년 뒤 손에 남는 돈(만 원) [p1#duel]
+- 경제성장 (개념) — 생산가능곡선 자체가 바깥으로 이동하는 것. [p1#links]
+- 생산함수와 AI 대체 (개념) — 보완(레온티에프)부터 완전대체(선형)까지 생산함수 형태에 따라 AI 가격 변화가 노동수요에 주는 영향이 달라진다. [p1#links]
+- 임계임금과 절벽형 노동수요 (개념) — 완전대체 기술에서 노동과 AI의 단위비용이 같아지는 임금. 이를 넘으면 노동수요가 0으로 떨어진다. [p1#links]
+- 조건부 노동수요함수 (개념) — 비용최소화 1계조건을 통해 자본 K를 소거하고 산출 Y와 상대가격 w/r로 구인수요를 도출하는 함수. [p1#links]
+- 솔로우 모형과 정상상태 (이론) — 저축으로 새로 쌓는 자본과 닳고 나눠지는 자본이 같아지는 정상상태에서, 1인당 소득은 기술 성장률만큼 자란다. [p1#lv1]
+- 기술 흡수 속도(사회 속도) (개념) — 최첨단 기술과 사회가 실제로 쓰는 기술의 격차를 해마다 메우는 몫. 오래 지나면 격차는 g ÷ λ에 머문다. [p1#lv2]
+- 페이싱 문제와 정책 시차 (개념) — 사회의 변화 속도와 정책의 대응 속도가 다를 때 생기는 틈. 오래 지나 남는 틈은 대략 두 속도의 비율(v ÷ μ)이 정한다. [p1#lv3]
+- 해밀토니안과 그림자 가격 (방법) — 고르는 값(정책 속도)과 쌓이는 값(보전 비율)을 그림자 가격으로 묶어, 해마다 가장 나은 선택을 찾는 최적 제어 방법. [p1#lv4]
+- 솔로우 모형 (개념) — 저축으로 자본을 쌓고 기술이 자라는 경제의 성장 모형(Solow, 1956). 장기 성장률은 기술 성장률이 정한다. [p1#lv1]
+- 정상상태 (개념) — 새로 쌓는 자본과 닳고 나눠지는 자본이 같아져 k가 더 변하지 않는 상태. [p1#lv1]
+- 기술 성장률 (용어) — 최첨단 기술 수준이 해마다 자라는 비율. 이 페이지의 기술 속도(200km = 연 4%). [p1#lv1]
+- 사회 속도 (용어) — 최첨단과 실제로 쓰는 기술의 격차를 해마다 메우는 몫(50km = 0.25). [p1#lv2]
+- 페이싱 문제 (개념) — 과학기술의 속도와 법·제도가 대응하는 속도 사이에 벌어지는 틈(Marchant 외 편, 2011). [p1#lv3]
+- 보전 공백 (용어) — 실직 비율 u에서 정책이 보전하는 비율 T를 뺀 값. [p1#lv3]
+- 정책 속도 (용어) — 보전 공백을 해마다 메우는 몫. 20km = 0.1. [p1#lv3]
+- 불안 문턱 (개념) — 보전 공백이 이 값(기본 3%p)을 넘은 해를 불안이 커지는 해로 세는 이 페이지의 설명용 기준. [p1#lv3]
+- 해밀토니안 (개념) — 그해의 손익에 그림자 가격 × 상태 변화를 더한 식. 최적 제어 문제를 해마다의 선택으로 나눠 푼다. [p1#lv4]
+- 그림자 가격 (용어) — 쌓이는 값(보전 비율) 1단위를 더 가졌을 때 앞으로 아낄 수 있는 손실. 공동상태 변수. [p1#lv4]
+- 자동 안정화 장치 (용어) — 법을 새로 만들지 않아도 경기가 나빠지거나 실직이 늘면 저절로 커지는 지출(예: 실업급여). [p1#lv4]
+- 규모에 대한 수익 불변 (개념) — 모든 투입을 t배 하면 생산도 t배. [p1#links]
+- 오일러 방법(계단 풀이) (개념) — 짧은 Δt마다 기울기 × Δt만큼 이동해 미분방정식을 푼다. [p1#links]
+- 이전소득 (개념) — 생산에 참여하지 않고 정부·단체로부터 받는 소득. [p1#links]
+- 할인과 시간선호 (개념) — 미래 금액을 1/(1 + r)ᵗ로 곱해 오늘 가치로 바꾸는 것. [p1#links]
+- 라그랑주 승수 (개념) — 제약이 있을 때 목표 − λ × 제약식을 만들어 편미분을 0으로 놓아 푼다. [p1#links]
+- 해밀턴 식 (물리) (개념) — 위상 공간에서 상태가 움직이는 규칙. 경제학의 해밀토니안은 같은 수학 구조를 쓴다. [p1#links]
+
+[관계] A → B, C : 관계
+- 모델 유지(연 3,600만 원) → 쇼핑몰 창업(1억3천 − 1억) : 대비
+- 모델 유지(연 3,600만 원) → 1년 뒤 손에 남는 돈(만 원) : ~로 평가
+- 쇼핑몰 창업(1억3천 − 1억) → 1년 뒤 손에 남는 돈(만 원) : ~로 평가
+- 경제성장 → 솔로우 모형과 정상상태 : 먼저 알아야 함
+- 생산함수와 AI 대체 → 임계임금과 절벽형 노동수요 : 먼저 알아야 함
+- 생산함수와 AI 대체 → 기술 흡수 속도(사회 속도) : 관련
+- 임계임금과 절벽형 노동수요 → 페이싱 문제와 정책 시차 : 관련
+- 조건부 노동수요함수 → 기술 흡수 속도(사회 속도) : 관련
+- 솔로우 모형과 정상상태 → 기술 흡수 속도(사회 속도) : 먼저 알아야 함
+- 기술 흡수 속도(사회 속도) → 페이싱 문제와 정책 시차 : 먼저 알아야 함
+- 페이싱 문제와 정책 시차 → 해밀토니안과 그림자 가격 : 먼저 알아야 함
+- 솔로우 모형 → 솔로우 모형과 정상상태 : ~의 일부
+- 정상상태 → 솔로우 모형과 정상상태 : ~의 일부
+- 기술 성장률 → 솔로우 모형과 정상상태 : ~의 일부
+- 사회 속도 → 기술 흡수 속도(사회 속도) : ~의 일부
+- 페이싱 문제 → 페이싱 문제와 정책 시차 : ~의 일부
+- 보전 공백 → 페이싱 문제와 정책 시차 : ~의 일부
+- 정책 속도 → 페이싱 문제와 정책 시차 : ~의 일부
+- 불안 문턱 → 페이싱 문제와 정책 시차 : ~의 일부
+- 해밀토니안 → 해밀토니안과 그림자 가격 : ~의 일부
+- 그림자 가격 → 해밀토니안과 그림자 가격 : ~의 일부
+- 자동 안정화 장치 → 해밀토니안과 그림자 가격 : ~의 일부
+- 규모에 대한 수익 불변 → 솔로우 모형과 정상상태 : 먼저 알아야 함
+- 오일러 방법(계단 풀이) → 기술 흡수 속도(사회 속도) : 먼저 알아야 함
+- 이전소득 → 페이싱 문제와 정책 시차 : 먼저 알아야 함
+- 할인과 시간선호 → 해밀토니안과 그림자 가격 : 먼저 알아야 함
+- 라그랑주 승수 → 해밀토니안과 그림자 가격 : 먼저 알아야 함
+- 해밀턴 식 (물리) → 해밀토니안과 그림자 가격 : 관련
+
+## 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습
+주소: https://adminmrobo.github.io/optimization_test_lab/
+분야: 경제·수학·최적화 · 학문 분야: 딥러닝, 수학(해석·대수) · 페이지 1쪽 · 개념 10개 · 관계 11개
+사이트: https://adminmrobo.github.io/optimization_test_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 최적화 연습실 — 미공개 X1·X2·X3의 몰래 연습 — https://adminmrobo.github.io/optimization_test_lab/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- Adam (방법) — 걸음 크기를 기울기의 크기에 맞춰 알아서 조절하는 경사 하강법. [p1#p5]
+- 기울기 0인 점 (개념) — 꼭대기·바닥(·안장)의 후보. [p1#p3]
+- 접선의 기울기 (개념) — 곡선의 한 점에 살짝 닿는 직선의 기울기. 그 점의 미분값이며 내리막 방향을 알려 준다. [p1#p1]
+- 변화율 (개념) — x가 변할 때 y가 변하는 빠르기. 평균 변화율 Δy/Δx의 간격을 한없이 줄인 끝이 미분 dy/dx. [p1#p2]
+- 작은 증분 근사 (개념) — 조금 움직이면 Δy ≈ f′(x)·Δx. 움직임이 클수록 틀린 양이 빠르게 커진다. [p1#p4]
+- 바닐라 SGD (방법) — 관성이나 보폭 조절 없이 θ ← θ − η·g만 쓰는 기본 걸음법. [p1#p5]
+- 모멘텀 SGD (방법) — v ← βv + g, θ ← θ − η·v. 앞 걸음 속도의 β배를 이어 받아 완만한 길에서 가속한다. [p1#p5]
+- 휘어진 골짜기 (방향마다 다른 가파름) (개념) — 한 방향은 가파르고 다른 방향은 완만한 오차 지형. 바닐라 SGD가 느려지는 대표 상황. [p1#p5]
+- (이 피드 위쪽에 이미 정의된 개념) 학습률, 경사하강법
+
+[관계] A → B, C : 관계
+- 학습률 → Adam : 먼저 알아야 함
+- 학습률 → 경사하강법 : ~의 일부
+- Adam → 경사하강법 : ~의 일부
+- Adam → 모멘텀 SGD : 대비
+- 경사하강법 → 학습률 : hasPart
+- 경사하강법 → Adam : 상위 개념
+- 접선의 기울기 → 기울기 0인 점 : 먼저 알아야 함
+- 변화율 → 접선의 기울기 : 먼저 알아야 함
+- 작은 증분 근사 → 경사하강법 : 먼저 알아야 함
+- 바닐라 SGD → 경사하강법 : 상위 개념
+- 모멘텀 SGD → 바닐라 SGD : 대비
+
+## 좌표축 위의 그릇 · 3D 지도로 본 모델 최적화
+주소: https://adminmrobo.github.io/optimization_3d_map/
+분야: 경제·수학·최적화 · 학문 분야: 딥러닝, 수학(해석·대수) · 페이지 7쪽 · 개념 113개 · 관계 190개
+사이트: https://adminmrobo.github.io/optimization_3d_map/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 좌표축 위의 그릇 ① 수학 편 — 기울기·굽음·휨으로 읽는 3D 오차 지도 — https://adminmrobo.github.io/optimization_3d_map/1_math_map.html
+p2 = 좌표축 위의 그릇 ② 실험실 편 — 배치·학습률·에포크를 3D 지도 위에서 고르기 — https://adminmrobo.github.io/optimization_3d_map/2_experiment_lab.html
+p3 = 좌표축 위의 그릇 ③ 화살표 밭 편 — x·y·z 세 축 공간에서 읽는 ∇(나블라) — https://adminmrobo.github.io/optimization_3d_map/3_arrow_field.html
+p4 = 최적화 첫걸음 ⓪ 인공지능 모델에서의 최적화 — 모델은 한 번에 만들어지지 않는다 — https://adminmrobo.github.io/optimization_3d_map/first_step_0.html
+p5 = 최적화 첫걸음 ① 혹시… 미분 좋아하세요? — 왜, 언제부터, 어디에 — https://adminmrobo.github.io/optimization_3d_map/first_step_1.html
+p6 = 최적화 첫걸음 ② 공장에서 인공지능까지 — https://adminmrobo.github.io/optimization_3d_map/first_step_2.html
+p7 = 좌표축 위의 그릇 — 3D 지도로 본 모델 최적화 — https://adminmrobo.github.io/optimization_3d_map/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 극한 (개념) — x를 어떤 값에 넣지 않고 다가가기만 해도 식의 값이 어디로 가는지 알 수 있는 개념이다. [p5#s22]
+- 접선 (개념) — 같은 점에서 동시에 0이 되는 두 함수는 그 점 근처에서 확대하면 직선처럼 보이며, 이 직선의 기울기 비가 함수값의 비와 같아진다. [p5#s11]
+- 재현율 (개념) — 실제 부도 기업 중 모델이 찾아낸 비율. [p4#s03]
+- 인공 뉴런과 활성화 함수 (개념) — 여러 입력에 가중치를 곱해 더하고(편향 포함) 활성화 함수(시그모이드, tanh, ReLU)로 비선형성을 부여해 출력하는 신경망의 기본 계산 단위. [p4#s01]
+- 학습·검증·시험 분할 (개념) — 고르기는 검증으로, 자랑은 시험으로 한 번만. [p4#s03]
+- 과적합 (개념) — 학습 데이터의 잡음까지 외운 상태. [p2#s4]
+- 상호작용 (개념) — 한 변수의 효과가 다른 변수 값에 따라 달라지는 현상. [p6#s53]
+- 한계 비용 (개념) — 강도 1 MPa를 더 올릴 때 추가로 드는 돈(강의: 약 1,450원/t). [p5#s12]
+- 시그모이드 (개념) — 점수를 0~1 사이 확률로 바꾸는 함수. [p4#s01]
+- 규제 (개념) — 계수에 벌점을 줘 0 쪽으로 당기기. [p6#s54]
+- 조기 종료 (방법) — 검증 손실이 다시 오르기 전에 학습을 멈추는 방법 [p2#s4]
+- 검증 손실 (지표) — 학습에 쓰지 않은 글로 잰 손실. 학습 손실과 함께 내려가면 외우지 않고 배우는 중. [p2#s3]
+- 배운 범위 밖 (개념) — 시험 입력이 학습 때 본 범위를 벗어나는 것. [p4#s04]
+- 완전경쟁시장 (개념) — 다수의 수요자·공급자, 동질적 제품, 자유로운 진입·퇴출, 완전한 정보를 갖춘 시장. [p5#c3]
+- 한계수입 (개념) — 한 단위 더 팔 때 늘어나는 수입. [p5#s32]
+- 손익분기점 (개념) — 평균총비용의 최저점. 이윤 0. [p5#s33]
+- 고정비·변동비 (개념) — 매출과 상관없이 나가는 돈(임대료 등)과 매출에 따라 늘어나는 돈(원재료 등). [p5#s31]
+- 편미분 (개념) — 한 방향으로만 조금 움직였을 때 성분 숫자가 바뀐 양. [p3#s1]
+- 기울기 (개념) — n을 아주 조금 늘렸을 때 cost가 늘어나는지 줄어드는지와 그 크기. 바닥에서는 0. [p5#s0]
+- 한계(marginal) (개념) — 하나 더 했을 때 늘어나는 양. 경제학에서 미분의 다른 이름. [p5#s12]
+- 특성공학(PolynomialFeatures) (개념) — 원시 데이터에서 모델이 더 잘 배우도록 특성을 새로 만들거나 바꾸는 과정. [p6#s53]
+- 에포크 (개념) — 훈련 데이터 전체를 한 번 다 보기. [p2#s4]
+- 배치 크기 (개념) — 기울기를 계산할 때 보는 데이터 수. [p2#s1]
+- 시험 세트 (용어) — 학습에 쓰지 않고 최종 성능 평가에만 쓰는 데이터. [p2#s4]
+- 고유값(굽음) (개념) — 헤시안을 어느 방향으로 봐도 변하지 않는 굽음 숫자. [p1#s3]
+- 오차 지형 (개념) — 가중치를 바닥 좌표로, 오차를 높이로 세운 그림. [p1#map]
+- 미니배치 학습 (방법) — 훈련 데이터를 묶음(배치)으로 나눠 묶음마다 한 걸음씩 고치는 학습. [p2#s1]
+- 검증 데이터 (개념) — 학습에 쓰지 않고 설정과 멈출 때를 고르는 데 쓰는 데이터. [p2#s4]
+- 라그랑지안 (개념) — 목표 − λ × 울타리 식. 편미분을 모두 0으로 놓아 푼다. [p1#s6]
+- 라그랑주 승수 λ (개념) — 울타리를 한 단위 넓힐 때 목표가 바뀌는 양(그림자 가격). [p1#s6]
+- 등량선·등비용선 (개념) — 같은 생산량 곡선과 같은 비용 직선. 접하는 점이 가장 싼 조합. [p6#s42]
+- 연쇄 법칙 (개념) — 겉 미분 × 속 미분. 역전파의 전부 [p1#s5]
+- 한계생산 (개념) — 한 투입을 한 단위 더 쓸 때 늘어나는 산출. [p6#s41]
+- 추세 추종 (승자 묶음) (방법) — 과거 많이 오른 종목 묶음을 사는 전략. [p2#sum]
+- 비선형성(굽은 관계) (개념) — 곱하고 더하기만으로는 만들 수 없는 굽은 관계. [p6#s53]
+- 좌표축(가중치 축) (개념) — 가중치 하나가 지도의 축 하나. 가중치가 n개면 축이 n개인 지도. [p1#map]
+- 단면 (개념) — 다른 축을 한 값에 묶고 남은 축으로만 본 지형. [p1#s1]
+- 법선 (개념) — 곡면과 직각인 방향. 그래프 곡면에서는 n = (−∂f/∂u, −∂f/∂v, 1). [p1#s2]
+- 접선 벡터 (개념) — 곡면 위 격자선을 따라가는 방향. t_u = (1, 0, ∂f/∂u). [p1#s2]
+- 그래디언트의 회전은 0 (개념) — 그래디언트로 만든 벡터장은 소용돌이가 없다. 내리막 흐름은 제자리를 돌지 않는다. [p1#s2]
+- 보폭 한계 2/λmax (개념) — 2차 근사에서 경사하강이 줄어드는 학습률의 상한. [p1#s3]
+- 길쭉함(조건수) (개념) — 가장 큰 굽음과 가장 작은 굽음의 비. 크면 지그재그로 느리게 내려간다. [p1#s3]
+- 쌍곡포물면 (개념) — z = x²/a² − y²/b². 한 방향은 위로, 다른 방향은 아래로 휜 곡면. [p1#s4]
+- 이중 선직면 (개념) — 곧은 선 두 무리로 다 덮이는 곡면. [p1#s4]
+- 야코비안 (개념) — 벡터 함수의 1차 편미분 표. 작은 원이 어떤 타원이 되는지 알려 준다. [p1#s5]
+- 뉴런 하나 (w, b) (방법) — 예측 = w·x + b. 가중치가 둘뿐이라 오차 지형 전체를 3D로 그릴 수 있다. [p1#map]
+- ① 단면 위 한 걸음 (방법) — 다른 축을 묶어 둔 단면 곡선의 기울기로 한 축만 옮긴다. [p1#s1]
+- ③ 굽음으로 보폭 한계 정하기 (방법) — 헤시안의 가장 큰 고유값으로 학습률의 상한 2/λmax를 정한다. [p1#s3]
+- ④ 헤시안 부호로 임계점 판별 (방법) — 기울기 0인 곳에서 고유값 부호로 바닥·봉우리·안장을 가린다. [p1#s4]
+- 굽음 확인 후 비켜 서기 (방법) — 기울기가 0에 가까우면 헤시안 고유값을 보고, 음수 방향이 있으면 그쪽으로 한 발 비켜 선다. [p1#duel]
+- 기울기 0이면 멈추기 (방법) — 기울기만 보고, 0이 되면 바닥이라고 보고 멈춘다. [p1#duel]
+- 멈춘 곳의 오차 (지표) — 정의 없음 [p1#duel]
+- 제약 있는 최적화 (개념) — g(x) = 0을 지키면서 f(x)를 가장 크게 또는 작게 하는 문제. [p1#s6]
+- 깊이·너비 (개념) — 층의 수와 층마다의 뉴런 수. [p2#map]
+- 풀배치 경사하강 (방법) — 걸음마다 데이터 전부로 정확한 기울기를 재는 방법. [p2#s1]
+- 발산 (개념) — 걸음마다 오차가 커져 숫자가 끝없이 불어나는 것. [p2#s2]
+- 무작위 방향 2차원 단면 (방법) — 학습이 끝난 점을 가운데 두고 무작위 방향 두 개로 평면을 잘라 오차를 그린다. 방향 길이는 층별 가중치 크기에 맞춘다. [p2#s3]
+- 전체 데이터 오차 (지표) — 정의 없음 [p2#s1]
+- ② 학습률 고르기 (방법) — 학습률을 여러 값으로 돌려 보고 오차로 고른다. 굽음이 정한 한계를 넘지 않는다. [p2#s2]
+- 학습률 일정(워밍업·감소) (방법) — 학습 중에 학습률을 바꾸는 방법. 처음엔 올리고 나중엔 줄인다. [p2#sum]
+- 숫자 밭(스칼라장) (개념) — 공간의 점마다 숫자 하나가 붙은 것. 온도, 농도, 오차. [p3#map]
+- x·y·z 세 축 공간 (개념) — 앞뒤·좌우·위아래 세 방향이 모두 공간 축인 좌표계. 점의 주소는 (x, y, z). [p3#map]
+- 등위면(같은 값 껍질) (개념) — 값이 같은 점들을 이은 면. 2차원에서는 등고선. [p3#s2]
+- 열방정식 (개념) — ∂T/∂t = k∇²T. 이웃 평균보다 낮은 곳은 데워진다. [p3#s5]
+- 회전의 발산은 0 (개념) — 회전 화살표로 만든 밭에는 샘도 구멍도 없다. [p3#sum]
+- 이웃 점 찍어 보기(차분) (방법) — 한 좌표를 ±h 움직인 두 점의 값 차이 ÷ 2h로 편미분을 잰다. [p3#s1]
+- 그물 상자 출입 세기 (방법) — 여섯 면의 출입을 더해 부피로 나눠 발산을 잰다. [p3#s3]
+- 바람개비 고리 셈(순환) (방법) — 축에 수직인 작은 고리를 따라 물살을 더해 넓이로 나눈 값 = 회전의 그 축 성분. [p3#s4]
+- 이웃 여섯 평균 비교 (방법) — ∇²f ≈ 6 × (이웃 평균 − 가운데) ÷ h². [p3#s5]
+- 겉모양으로 판단 (방법) — 화살표가 원을 그리면 돈다고 본다. [p3#duel]
+- 회전을 계산해 판단 (방법) — ∂Fy/∂x − ∂Fx/∂y를 이웃 점으로 재서 0이 아니면 돈다고 본다. [p3#duel]
+- 네 곳 중 맞힌 수 (지표) — 정의 없음 [p3#duel]
+- 원통좌표 (개념) — (r, θ, z) — 바닥 거리, 방위각, 높이. [p3#s6]
+- 구면좌표 (개념) — (r, θ, φ) — 원점 거리, 극각, 방위각. 책에 따라 θ·φ를 바꿔 씀. [p3#s6]
+- 좌표에 따라 변하지 않는 그래디언트 (개념) — 가장 가파른 오르막은 하나 — 좌표계는 성분과 단위벡터만 바꾼다. [p3#s6]
+- 반복 학습(한 걸음씩 고치기) (개념) — 오차의 기울기 반대쪽으로 가중치를 조금씩 고치는 일을 여러 번 되풀이한다. [p4#s02]
+- 오경보 (개념) — 양품을 불량으로 잘못 판정한 경우. 재현율과 맞바꾸는 비용. [p4#s03]
+- 되돌아가 다시 정비하기(피봇팅) (방법) — 데이터가 바뀌면 그대로 쓰기·처음부터 다시 배우기·이어서 고치기(미세조정) 가운데 고른다. [p4#s04]
+- 할선 (개념) — 곡선 위 두 점을 이은 직선. [p5#s11]
+- 전미분 (개념) — 모두 조금씩 움직였을 때의 변화 = 편미분 × 움직인 양의 합. [p5#s14]
+- 한계효용 (개념) — 하나 더 쓸 때 늘어나는 만족. [p5#s23]
+- 한계혁명 (개념) — 1871–74년 제번스·멩거·왈라스가 한계효용으로 값어치를 설명한 일. [p5#s23]
+- MR = MC (개념) — 이윤 최대의 1계 조건. MC가 MR을 아래에서 올라와 위로 넘어가는 교점. [p5#s32]
+- 조업중단점 (개념) — 평균가변비용의 최저점. 가격이 이 밑이면 단기에도 문을 닫는다. [p5#s33]
+- MR = MC, 문은 늘 연다 (방법) — 판수는 MR = MC로 고르되, 가격이 조업중단점 밑이어도 문을 연다. [p5#duel]
+- MR = MC에서 멈추기 + 조업중단 (방법) — 정의 없음 [p5#duel]
+- 세 날 이윤 합 (지표) — 정의 없음 [p5#duel]
+- P × MP_L = w (개념) — 한 명 더의 매출 = 임금에서 고용을 멈춘다. [p6#s41]
+- 규모에 대한 수익 불변 (개념) — 모든 투입을 t배 하면 생산도 t배. [p6#s43]
+- 오일러 정리(생산물 소진) (개념) — 1차 동차함수면 Q = MP_L·L + MP_K·K. [p6#s43]
+- 미분방정식 (개념) — 지금 상태가 변화 속도를 정하는 식. [p6#s44]
+- 오일러 방법(계단 풀이) (방법) — 짧은 Δt마다 기울기 × Δt만큼 이동해 미분방정식을 푼다. [p6#s44]
+- 제곱항 추가 (방법) — 1, x₁, x₂, x₁², x₂². [p6#duel]
+- 교차항 추가 (방법) — 1, x₁, x₂, x₁², x₁·x₂. [p6#duel]
+- 검증 평균제곱오차 (지표) — 정의 없음 [p6#duel]
+- (이 피드 위쪽에 이미 정의된 개념) 미분, 기울기, 학습률, 역전파, Adam, 경사하강법, 회전, 배율(스케일 인자), 하이퍼파라미터, 안장점, 라플라시안, 발산·진동, 헤시안, 나블라(∇) 연산자, 그림자 가격, 화살표 밭(벡터장), 오른손 법칙, 기울기 0인 점
+
+[관계] A → B, C : 관계
+- 극한 → 미분 : 먼저 알아야 함
+- 미분 → 한계(marginal), 편미분, 기울기 0인 점 : 먼저 알아야 함
+- 접선 → 미분 : ~의 일부
+- 기울기 → 경사하강법 : ~의 일부
+- 기울기 → 라플라시안, 라그랑주 승수 λ, 발산·진동, 좌표에 따라 변하지 않는 그래디언트 : 먼저 알아야 함
+- 기울기 → 나블라(∇) 연산자 : ~에서 나옴
+- 기울기 → 숫자 밭(스칼라장) : ~에서 평가
+- 재현율 → 학습·검증·시험 분할 : ~의 일부
+- 인공 뉴런과 활성화 함수 → 시그모이드 : 관련
+- 인공 뉴런과 활성화 함수 → 역전파 : 먼저 알아야 함
+- 학습률 → Adam, 배치 크기 : 먼저 알아야 함
+- 학습률 → 경사하강법, 하이퍼파라미터, ② 학습률 고르기 : ~의 일부
+- 학습률 → 발산·진동 : causes
+- 학습률 → 발산 : 한계
+- 학습·검증·시험 분할 → 과적합 : 먼저 알아야 함
+- 과적합 → 조기 종료 : addressedBy
+- 과적합 → 검증 손실 : ~로 평가
+- 과적합 → 에포크, 학습·검증·시험 분할 : 관련
+- 상호작용 → 특성공학(PolynomialFeatures) : ~의 일부
+- 한계 비용 → 한계(marginal) : ~에서 나옴
+- 역전파 → 기울기 : 해결
+- 역전파 → Adam, 경사하강법, 안장점 : 먼저 알아야 함
+- Adam → 경사하강법 : ~의 일부
+- Adam → ② 학습률 고르기 : 관련
+- 규제 → 하이퍼파라미터 : ~의 일부
+- 규제 → 라그랑지안 : 관련
+- 조기 종료 → 에포크 : 관련
+- 조기 종료 → 검증 손실 : ~로 평가
+- 조기 종료 → 검증 데이터 : ~에서 평가
+- 경사하강법 → 역전파, 미니배치 학습, ③ 굽음으로 보폭 한계 정하기 : 먼저 알아야 함
+- 경사하강법 → 학습률 : hasPart
+- 경사하강법 → 기울기, 오일러 방법(계단 풀이) : 관련
+- 경사하강법 → Adam : 상위 개념
+- 배운 범위 밖 → 되돌아가 다시 정비하기(피봇팅) : 관련
+- 회전 → 라플라시안 : 먼저 알아야 함
+- 회전 → 나블라(∇) 연산자 : ~에서 나옴
+- 회전 → 화살표 밭(벡터장) : ~에서 평가
+- 완전경쟁시장 → 한계수입 : 관련
+- 한계수입 → 한계(marginal) : ~에서 나옴
+- 손익분기점 → 고정비·변동비 : ~의 일부
+- 손익분기점 → 조업중단점 : 대비
+- 고정비·변동비 → 조업중단점 : 먼저 알아야 함
+- 편미분 → 기울기, 전미분, 한계생산, 비선형성(굽은 관계), 상호작용 : 먼저 알아야 함
+- 배율(스케일 인자) → 좌표에 따라 변하지 않는 그래디언트 : ~의 일부
+- 기울기 → 미분, 경사하강법 : 먼저 알아야 함
+- 한계(marginal) → MR = MC : 먼저 알아야 함
+- 특성공학(PolynomialFeatures) → 규제 : 대비
+- 특성공학(PolynomialFeatures) → 과적합 : 먼저 알아야 함
+- 에포크 → 조기 종료, 하이퍼파라미터 : ~의 일부
+- 에포크 → 과적합 : 관련
+- 배치 크기 → 에포크 : 먼저 알아야 함
+- 배치 크기 → 하이퍼파라미터, 미니배치 학습 : ~의 일부
+- 하이퍼파라미터 → 경사하강법 : 관련
+- 시험 세트 → 검증 데이터 : 대비
+- 시험 세트 → 과적합 : 관련
+- 시험 세트 → 학습·검증·시험 분할 : ~의 일부
+- 시험 세트 → 인공 뉴런과 활성화 함수 : 먼저 알아야 함
+- 고유값(굽음) → ④ 헤시안 부호로 임계점 판별 : 먼저 알아야 함
+- 고유값(굽음) → 헤시안 : ~의 일부
+- 오차 지형 → 기울기 : 먼저 알아야 함
+- 미니배치 학습 → ② 학습률 고르기 : 먼저 알아야 함
+- 미니배치 학습 → 경사하강법 : 상위 개념
+- 미니배치 학습 → 풀배치 경사하강 : 대비
+- 미니배치 학습 → 전체 데이터 오차 : ~로 평가
+- 미니배치 학습 → 에포크 : ~의 일부
+- 검증 데이터 → 조기 종료, 시험 세트 : 관련
+- 라그랑지안 → 한계 비용, 라그랑주 승수 λ, 규제 : 먼저 알아야 함
+- 라그랑지안 → 제약 있는 최적화 : ~의 일부
+- 라그랑주 승수 λ → 한계 비용, 기울기 : 관련
+- 라그랑주 승수 λ → 라그랑지안 : ~의 일부
+- 등량선·등비용선 → 라그랑지안 : ~의 일부
+- 연쇄 법칙 → 역전파 : ~의 일부
+- 한계생산 → P × MP_L = w : 먼저 알아야 함
+- 안장점 → 고유값(굽음) : ~로 평가
+- 추세 추종 (승자 묶음) → ② 학습률 고르기 : 관련
+- 추세 추종 (승자 묶음) → 경사하강법 : ~의 일부
+- 라플라시안 → 발산·진동 : 관련
+- 라플라시안 → 헤시안, 나블라(∇) 연산자 : ~에서 나옴
+- 라플라시안 → 숫자 밭(스칼라장) : ~에서 평가
+- 발산·진동 → 회전, 라플라시안 : 먼저 알아야 함
+- 발산·진동 → 나블라(∇) 연산자 : ~에서 나옴
+- 발산·진동 → 화살표 밭(벡터장) : ~에서 평가
+- 비선형성(굽은 관계) → 상호작용 : 대비
+- 비선형성(굽은 관계) → 특성공학(PolynomialFeatures) : ~의 일부
+- 좌표축(가중치 축) → 오차 지형 : ~의 일부
+- 단면 → ① 단면 위 한 걸음 : 먼저 알아야 함
+- 단면 → 오차 지형, 무작위 방향 2차원 단면 : ~의 일부
+- 법선 → 기울기 : 관련
+- 접선 벡터 → 법선 : 먼저 알아야 함
+- 그래디언트의 회전은 0 → 기울기 : ~의 일부
+- 그래디언트의 회전은 0 → 회전 : 관련
+- 헤시안 → ③ 굽음으로 보폭 한계 정하기 : 먼저 알아야 함
+- 나블라(∇) 연산자 → 기울기, 발산·진동, 라플라시안, 그래디언트의 회전은 0 : 관련
+- 보폭 한계 2/λmax → 고유값(굽음), 헤시안 : ~에서 나옴
+- 보폭 한계 2/λmax → 학습률 : 관련
+- 길쭉함(조건수) → 고유값(굽음) : ~에서 나옴
+- 쌍곡포물면 → 안장점 : 관련
+- 이중 선직면 → 쌍곡포물면 : ~의 일부
+- 야코비안 → 역전파, 연쇄 법칙 : 먼저 알아야 함
+- ① 단면 위 한 걸음 → 경사하강법 : 먼저 알아야 함
+- ③ 굽음으로 보폭 한계 정하기 → ④ 헤시안 부호로 임계점 판별 : 먼저 알아야 함
+- ④ 헤시안 부호로 임계점 판별 → 역전파 : 먼저 알아야 함
+- 굽음 확인 후 비켜 서기 → 기울기 0이면 멈추기 : 대비
+- 굽음 확인 후 비켜 서기 → 멈춘 곳의 오차 : ~로 평가
+- 굽음 확인 후 비켜 서기 → 안장점 : 관련
+- 기울기 0이면 멈추기 → 멈춘 곳의 오차 : ~로 평가
+- 그림자 가격 → 라그랑주 승수 λ : 관련
+- 깊이·너비 → 하이퍼파라미터 : ~의 일부
+- 풀배치 경사하강 → 경사하강법 : 상위 개념
+- 풀배치 경사하강 → 전체 데이터 오차 : ~로 평가
+- 발산 → 보폭 한계 2/λmax : 관련
+- 무작위 방향 2차원 단면 → 조기 종료 : 먼저 알아야 함
+- 무작위 방향 2차원 단면 → 단면 : 해결
+- 무작위 방향 2차원 단면 → 검증 손실 : ~로 평가
+- ② 학습률 고르기 → 무작위 방향 2차원 단면 : 먼저 알아야 함
+- 학습률 일정(워밍업·감소) → ② 학습률 고르기 : 관련
+- 숫자 밭(스칼라장) → x·y·z 세 축 공간 : ~의 일부
+- 화살표 밭(벡터장) → x·y·z 세 축 공간 : ~의 일부
+- x·y·z 세 축 공간 → 편미분 : 먼저 알아야 함
+- 등위면(같은 값 껍질) → 기울기 : 관련
+- 오른손 법칙 → 회전 : ~의 일부
+- 열방정식 → 라플라시안 : ~에서 나옴
+- 회전의 발산은 0 → 발산·진동, 회전 : 관련
+- 이웃 점 찍어 보기(차분) → 편미분 : 해결
+- 그물 상자 출입 세기 → 발산·진동 : 관련
+- 바람개비 고리 셈(순환) → 회전 : 관련
+- 이웃 여섯 평균 비교 → 라플라시안 : 관련
+- 겉모양으로 판단 → 네 곳 중 맞힌 수 : ~로 평가
+- 회전을 계산해 판단 → 겉모양으로 판단 : 대비
+- 회전을 계산해 판단 → 네 곳 중 맞힌 수 : ~로 평가
+- 회전을 계산해 판단 → 회전 : 관련
+- 원통좌표 → 배율(스케일 인자) : 관련
+- 구면좌표 → 배율(스케일 인자) : 관련
+- 반복 학습(한 걸음씩 고치기) → 경사하강법 : 관련
+- 반복 학습(한 걸음씩 고치기) → 학습·검증·시험 분할, 되돌아가 다시 정비하기(피봇팅) : 먼저 알아야 함
+- 오경보 → 재현율 : 대비
+- 할선 → 미분 : ~의 일부
+- 기울기 0인 점 → MR = MC : 먼저 알아야 함
+- 한계효용 → 한계(marginal) : ~에서 나옴
+- 한계혁명 → 한계효용 : 관련
+- MR = MC → 조업중단점 : 먼저 알아야 함
+- MR = MC → 한계 비용 : 관련
+- MR = MC, 문은 늘 연다 → 세 날 이윤 합 : ~로 평가
+- MR = MC에서 멈추기 + 조업중단 → MR = MC, 문은 늘 연다 : 대비
+- MR = MC에서 멈추기 + 조업중단 → 세 날 이윤 합 : ~로 평가
+- MR = MC에서 멈추기 + 조업중단 → MR = MC : 관련
+- P × MP_L = w → 라그랑지안 : 먼저 알아야 함
+- 규모에 대한 수익 불변 → 오일러 정리(생산물 소진) : 먼저 알아야 함
+- 미분방정식 → 경사하강법 : 먼저 알아야 함
+- 오일러 방법(계단 풀이) → 미분방정식 : 해결
+- 제곱항 추가 → 검증 평균제곱오차 : ~로 평가
+- 제곱항 추가 → 비선형성(굽은 관계) : 관련
+- 교차항 추가 → 제곱항 추가 : 대비
+- 교차항 추가 → 검증 평균제곱오차 : ~로 평가
+- 교차항 추가 → 상호작용 : 관련
+
+## 같은 ∇, 다른 현장
+주소: https://adminmrobo.github.io/nabla_field_lab/
+분야: 경제·수학·최적화 · 학문 분야: 수학(해석·대수) · 페이지 1쪽 · 개념 13개 · 관계 4개
+사이트: https://adminmrobo.github.io/nabla_field_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 같은 ∇, 다른 현장 — https://adminmrobo.github.io/nabla_field_lab/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 자세 (개념) — 물체가 어느 쪽을 보고 얼마나 기울었는지. [p1#cast]
+- 변동성 (개념) — 수익률이 얼마나 크게 출렁이는지. 이 페이지에서는 수익률의 표준편차(σ)로 잰다. [p1#room-4]
+- 원통좌표 (개념) — 극좌표 + 높이 (ρ, φ, z). [p1#lineup]
+- (이 피드 위쪽에 이미 정의된 개념) 기울기, 화살표(벡터), 벡터, 분산, 길이(노름), 회전, 배율(스케일 인자), 그래디언트, 직각(직교), 라플라시안
+
+[관계] A → B, C : 관계
+- 기울기 → 라플라시안 : 먼저 알아야 함
+- 벡터 → 길이(노름) : hasPart
+- 회전 → 라플라시안 : 먼저 알아야 함
+- 그래디언트 → 기울기 : ~의 일부
 
 ## 여론조사 보정 연구실
 주소: https://adminmrobo.github.io/my_article_08_poll_reweighting_lab/
@@ -1196,3 +1127,48 @@ p2 = 사후층화 표 v0 — https://adminmrobo.github.io/my_article_08_poll_rew
 - 연령별 투표율 차이 → 개표 결과와의 차이(3.6%p) : 관련
 - 지난 투표 층 → 시도별 기준값과 출처 표시 : assumes
 - 칸별 투표율 사용 → 차이를 고르게 나누는 보정 : 대비
+
+## 마이너스 칸이 있는 방 — 시아·모아의 민코프스키 시공간
+주소: https://adminmrobo.github.io/minkowski_space_lab/
+분야: 경제·수학·최적화 · 학문 분야: 기하·위상수학 · 페이지 3쪽 · 개념 16개 · 관계 15개
+사이트: https://adminmrobo.github.io/minkowski_space_lab/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 빼기가 하나 있는 방 — 시아·모아의 민코프스키 시공간 — https://adminmrobo.github.io/minkowski_space_lab/index.html
+p2 = 민코프스키 시공간 0편 가방 점검 — 자·끝없는 방·쌍곡선 — https://adminmrobo.github.io/minkowski_space_lab/m0_orientation.html
+p3 = 민코프스키 시공간 ① — 시계가 걸린 복도 — https://adminmrobo.github.io/minkowski_space_lab/m1_clock_corridor.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 돌려도 같은 값 (개념) — 블록을 돌려도 바뀌지 않는 특징(긴 변·짧은 변). 보이는 가로·세로는 방향에 따라 바뀐다. 3부작 최종 미션의 씨앗. [p2#bag1]
+- 유클리드 공간(자와 각도기가 있는 방) (개념) — 숫자 n개 묶음을 점으로 보고 거리·각도를 재는 방 [p1#top]
+- 공간좌표 (개념) — 직각인 자 세 개로 적은 자리 (x, y, z). [p1#top]
+- 민코프스키 시공간 (개념) — 시간 1개와 공간 3개의 축을 묶고, 시간 항목만 빼서 거리²를 재는 시공간. [p1#top]
+- 사건 (개념) — 언제·어디를 함께 적은 시공간의 점 하나. [p1#top]
+- 쌍곡선 (개념) — x² − y² = 일정인 점들. 일정한 값이 0이면 두 대각선이 된다. [p1#h-mk]
+- 길이²는 언제나 0 이상 (개념) — 항목마다 제곱해서 더하므로 길이²는 0 이상이고, 0은 원점뿐이다. [p2#bag2]
+- 시공간 거리² (개념) — −Δt² + Δx² + Δy² + Δz². 관찰자를 바꿔도 그대로인 부호 있는 값. [p3#r2]
+- 빛원뿔 (개념) — 한 사건에서 빛이 퍼지는 원뿔. 안쪽 시간 쪽(음수), 테두리 빛(0), 바깥 공간 쪽(양수). [p3#r3]
+- 관찰자 바꾸기(로렌츠 변환) (개념) — t′ = γ(t − vx), x′ = γ(x − vt). 사건은 거리²가 같은 쌍곡선 위를 미끄러진다. [p3#r4]
+- 시간 팽창 (개념) — 속도 0.6으로 따라간 사람의 시계는 4, 멈춘 사람은 5. [p3#r4]
+- 원인과 결과 판정 (개념) — ① 거리² ≤ 0 ② Δt > 0이면 원인이 될 수 있다. [p3#r5]
+- 동시의 상대성 (개념) — 공간 쪽 두 사건의 순서는 관찰자에 따라 뒤집힌다. [p3#r5]
+- 부호표 η (개념) — diag(−1, 1, 1, 1). 유클리드는 diag(1, 1, 1, 1). [p3#r7]
+- 로렌츠 모형 임베딩 (개념) — 쌍곡면 위에 나무 모양 데이터를 놓는 AI 기법. [p3#r7]
+- (이 피드 위쪽에 이미 정의된 개념) 힐베르트 공간
+
+[관계] A → B, C : 관계
+- 돌려도 같은 값 → 유클리드 공간(자와 각도기가 있는 방) : ~의 일부
+- 돌려도 같은 값 → 민코프스키 시공간 : 먼저 알아야 함
+- 사건 → 민코프스키 시공간 : ~의 일부
+- 쌍곡선 → 민코프스키 시공간 : 먼저 알아야 함
+- 쌍곡선 → 관찰자 바꾸기(로렌츠 변환) : demonstratedBy
+- 길이²는 언제나 0 이상 → 힐베르트 공간 : ~의 일부
+- 길이²는 언제나 0 이상 → 민코프스키 시공간 : 관련
+- 시공간 거리² → 민코프스키 시공간 : ~의 일부
+- 빛원뿔 → 시공간 거리² : ~에서 나옴
+- 관찰자 바꾸기(로렌츠 변환) → 시공간 거리² : 관련
+- 시간 팽창 → 관찰자 바꾸기(로렌츠 변환) : ~에서 나옴
+- 원인과 결과 판정 → 빛원뿔 : ~에서 나옴
+- 동시의 상대성 → 관찰자 바꾸기(로렌츠 변환) : ~에서 나옴
+- 부호표 η → 시공간 거리² : 상위 개념
+- 로렌츠 모형 임베딩 → 부호표 η : ~에서 나옴
