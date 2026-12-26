@@ -12,6 +12,1054 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/simplify-shapes",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "몸을 도형으로 단순화",
+     "@language": "ko"
+    },
+    {
+     "@value": "Simplifying the figure into boxes and cylinders",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "몸을 상자·원기둥으로 바꿔 면의 방향을 먼저 정한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/simplify-forms"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/contour-rings"
+    },
+    {
+     "@id": "lab:concept/lambert"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/contour-rings",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원기둥의 고리선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cross-contour rings",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고리 세로 폭 = 가로 폭 × sin(내려다보는 각)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/volume-planes"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/turnaround"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/turnaround",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "돌려 보기(턴어라운드)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Character turnaround",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "앞·옆·뒤의 폭과 두께를 한 모형에서 맞춘다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/character-sheet"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/foreshortening"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/foreshortening",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원기둥 위 간격의 원근",
+     "@language": "ko"
+    },
+    {
+     "@value": "Foreshortening on a cylinder",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보이는 폭 = 반지름 × (sin 끝각 − sin 시작각)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/perspective"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/layers",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "도형→스케치→선화→색 레이어",
+     "@language": "ko"
+    },
+    {
+     "@value": "Construction-to-color layering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "틀린 단계만 고칠 수 있게 단계별로 쌓는다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/simplify-forms"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:method/guide-maps"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lambert",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "면의 방향과 밝기(cos)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lambertian shading",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "밝기 = max(0, cos θ), 90°가 그림자 경계",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/light-shadow"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/form-cast-shadow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/form-cast-shadow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "입체 그림자와 떨어지는 그림자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Form shadow vs cast shadow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빛을 등진 면 / 다른 물체가 가린 자리",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/light-shadow"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/island-shadow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/island-shadow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섬 그림자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Floating fold shadows",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주름 산의 빛 반대쪽 그림자만 선 없이 칠한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/light-shadow"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/penumbra"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/penumbra",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "그림자 흐림과 반사광",
+     "@language": "ko"
+    },
+    {
+     "@value": "Penumbra and bounce light",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "흐린 폭 = 광원 크기 × 높이 ÷ 광원 거리",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/light-shadow"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/render-passes"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/mc-noise"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/render-passes",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "VFX 렌더 층",
+     "@language": "ko"
+    },
+    {
+     "@value": "Render passes",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기본 색·직접광·그림자·주변 가림을 따로 계산해 합친다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s5"
+   },
+   "lab:explains": [
+    {
+     "@id": "lab:concept/island-shadow"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fold-types",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주름 세 종류",
+     "@language": "ko"
+    },
+    {
+     "@value": "Tension, compression and drape folds",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "당김·모임·처짐 — 접점·힘·중력의 결과",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clothing-folds"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/fold-spots"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/fold-spots",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주름이 생기는 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Where folds form",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "관절·걸림·고임 6곳",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clothing-folds"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/flow-tension"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/flow-tension",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "흐름과 꺾임(소재감)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Flow and tension in fold lines",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "S자 흐름은 부드러움, 날카로운 꺾임은 빳빳함",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clothing-folds"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/bend-excess"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bend-excess",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "굽힘과 남는 천",
+     "@language": "ko"
+    },
+    {
+     "@value": "Excess cloth at a bent joint",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "남는 길이 = 소매 반지름 × 굽힌 각(라디안)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clothing-folds"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/cloth-sim"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cloth-sim",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "천 시뮬레이션",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mass-spring cloth simulation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점과 용수철 + 중력으로 주름을 계산한다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s5"
+   }
+  },
+  {
+   "@id": "lab:concept/clustering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비슷한 그림끼리 묶기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Unsupervised clustering (k-means)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이름표 없이 가까운 것끼리 묶는다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clustering"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/latent-space"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/latent-space",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잠재공간",
+     "@language": "ko"
+    },
+    {
+     "@value": "Latent space",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림 하나 = 지도 위 점 하나",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/latent-variable-models"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/diffusion"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/character-faces-aug"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/autoencoder"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:method/vae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/diffusion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확산 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diffusion model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "섞인 그림 = √ᾱ 원본 + √(1−ᾱ) 잡음, 큰 구조부터",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/diffusion"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/cfg"
+    }
+   ],
+   "lab:explains": [
+    {
+     "@id": "lab:concept/img2img-strength"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cfg",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "안내 강도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Classifier-free guidance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "결과 = 없음 + w × (있음 − 없음)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/conditioning-guidance"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/identity-tokens"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/identity-tokens",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "캐릭터 고정 문장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Character identity tokens",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바뀌면 안 되는 특징(없음·좌우 포함)을 매번 같은 문장으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/style-consistency"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/style-transfer"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/style-transfer",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "화풍 바꾸기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Style change by re-drawing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "늘리기가 아니라 다시 그리기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/style-transfer-drawing"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/img2img-strength"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/img2img-strength",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원본 반영 정도(강도)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Image-to-image denoising strength",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다시 그리는 단계 수 = 강도 × 전체 단계",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/image-editing-inpainting"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/guide-maps"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/guide-maps",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "포즈·선화·깊이 가이드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pose, edge and depth conditioning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구조를 지도로 AI에게 건넨다",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/conditioning-guidance"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/prompt-assembly"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/prompt-assembly",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프롬프트 조립",
+     "@language": "ko"
+    },
+    {
+     "@value": "Structured prompt assembly",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "고정값→자세→빛→소재→화풍→금지",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prompt-for-images"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:method/diagnosis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/diagnosis",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실패 진단 순서",
+     "@language": "ko"
+    },
+    {
+     "@value": "Failure diagnosis checklist",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "구조→빛→천→고정값→강도·화풍",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/06_failure_lab.html#s1"
+   }
+  },
+  {
+   "@id": "lab:concept/gaussian-curvature-cloth",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가우스 곡률(두 방향 휨의 곱)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gaussian curvature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "두 방향 휨을 곱한 값. 원기둥 0, 공 +, 말안장 −.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#flat"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/excess-rim"
+    },
+    {
+     "@id": "lab:concept/short-rim"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/developable-surface",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "펼칠 수 있는 면(원기둥)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Developable surface",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "K = 0이라 평평한 천으로 주름 없이 감쌀 수 있는 면.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#flat"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/excess-rim"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/excess-rim",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공 모양에서 남는 천",
+     "@language": "ko"
+    },
+    {
+     "@value": "Excess fabric on a dome",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2πr − 2πR sin(r/R). 모임 주름·다트가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/dart"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/short-rim",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "말안장 모양에서 모자란 천",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fabric shortfall on a saddle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "2πR sinh(r/R) − 2πr. 당김 주름이 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#saddle"
+   }
+  },
+  {
+   "@id": "lab:method/dart",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다트(남는 천 접어 꿰매기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Darts",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "남는 가장자리를 쐐기 모양으로 접어 둥근 모양을 만든다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
+   }
+  },
+  {
+   "@id": "lab:method/curvature-fold-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "곡률로 주름 자리 정하기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Locating folds by body curvature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원기둥은 매끈, 공은 모임, 말안장은 당김.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#use"
+   },
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/gaussian-curvature-cloth"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/small-patch-law",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "작은 조각의 남는 길이 ≈ πKr³/3",
+     "@language": "ko"
+    },
+    {
+     "@value": "Circumference defect of small geodesic circles",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/excess-rim"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/derivative",
    "@type": [
     "skos:Concept",
@@ -69,45 +1117,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/interpretability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/diffusion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "확산 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diffusion model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "섞인 그림 = √ᾱ 원본 + √(1−ᾱ) 잡음, 큰 구조부터",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/voice_x_ai/episodes/05_noise/index.html#lp"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/diffusion"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/cfg"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:concept/img2img-strength"
     }
    ]
   },
@@ -3186,92 +4195,6 @@
    }
   },
   {
-   "@id": "lab:concept/turnaround",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "돌려 보기(턴어라운드)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Character turnaround",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "앞·옆·뒤의 폭과 두께를 한 모형에서 맞춘다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/movie_x_ai/episodes/00_math_stats/index.html#code"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/character-sheet"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/foreshortening"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/latent-space",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잠재공간",
-     "@language": "ko"
-    },
-    {
-     "@value": "Latent space",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림 하나 = 지도 위 점 하나",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/movie_x_ai/episodes/07_neural_motion/index.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/latent-variable-models"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/diffusion"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/character-faces-aug"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/autoencoder"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:method/vae"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/markov-chain",
    "@type": [
     "skos:Concept",
@@ -4651,40 +5574,6 @@
     },
     {
      "@id": "lab:topic/reproducibility"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/prompt-assembly",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프롬프트 조립",
-     "@language": "ko"
-    },
-    {
-     "@value": "Structured prompt assembly",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고정값→자세→빛→소재→화풍→금지",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_prompt_design_00/practice/index.html#build"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/prompt-for-images"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/diagnosis"
     }
    ]
   },
@@ -11333,30 +12222,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/drawing_lab_12/09_rules.html#judging"
-   }
-  },
-  {
-   "@id": "lab:method/diagnosis",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "실패 진단 순서",
-     "@language": "ko"
-    },
-    {
-     "@value": "Failure diagnosis checklist",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구조→빛→천→고정값→강도·화풍",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/drawing_lab_11/06_failure_lab.html#s1"
    }
   },
   {
@@ -20077,40 +20942,6 @@
    }
   },
   {
-   "@id": "lab:concept/cfg",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "안내 강도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Classifier-free guidance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "결과 = 없음 + w × (있음 − 없음)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/character_x_ai_generate/02_supervised/index.html#real"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/conditioning-guidance"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/identity-tokens"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/llm-agent",
    "@type": [
     "skos:Concept",
@@ -23329,45 +24160,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/human-in-the-loop-creation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/penumbra",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "그림자 흐림과 반사광",
-     "@language": "ko"
-    },
-    {
-     "@value": "Penumbra and bounce light",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "흐린 폭 = 광원 크기 × 높이 ÷ 광원 거리",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ai_rendering/part3/3-4_relight_with_ai.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/light-shadow"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/render-passes"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/mc-noise"
     }
    ]
   },
@@ -29582,798 +30374,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/ai_rendering/part3/3-5_any_angle_assistant.html#lv2"
    }
-  },
-  {
-   "@id": "lab:concept/simplify-shapes",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "몸을 도형으로 단순화",
-     "@language": "ko"
-    },
-    {
-     "@value": "Simplifying the figure into boxes and cylinders",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "몸을 상자·원기둥으로 바꿔 면의 방향을 먼저 정한다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/simplify-forms"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/contour-rings"
-    },
-    {
-     "@id": "lab:concept/lambert"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/contour-rings",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원기둥의 고리선",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cross-contour rings",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "고리 세로 폭 = 가로 폭 × sin(내려다보는 각)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volume-planes"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/turnaround"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/foreshortening",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원기둥 위 간격의 원근",
-     "@language": "ko"
-    },
-    {
-     "@value": "Foreshortening on a cylinder",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "보이는 폭 = 반지름 × (sin 끝각 − sin 시작각)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/perspective"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/layers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/layers",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "도형→스케치→선화→색 레이어",
-     "@language": "ko"
-    },
-    {
-     "@value": "Construction-to-color layering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "틀린 단계만 고칠 수 있게 단계별로 쌓는다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/01_structure.html#s5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/simplify-forms"
-    }
-   ],
-   "lab:explains": [
-    {
-     "@id": "lab:method/guide-maps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lambert",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "면의 방향과 밝기(cos)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Lambertian shading",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "밝기 = max(0, cos θ), 90°가 그림자 경계",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/light-shadow"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/form-cast-shadow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/form-cast-shadow",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "입체 그림자와 떨어지는 그림자",
-     "@language": "ko"
-    },
-    {
-     "@value": "Form shadow vs cast shadow",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "빛을 등진 면 / 다른 물체가 가린 자리",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/light-shadow"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/island-shadow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/island-shadow",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "섬 그림자",
-     "@language": "ko"
-    },
-    {
-     "@value": "Floating fold shadows",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주름 산의 빛 반대쪽 그림자만 선 없이 칠한다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/light-shadow"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/penumbra"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/render-passes",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VFX 렌더 층",
-     "@language": "ko"
-    },
-    {
-     "@value": "Render passes",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기본 색·직접광·그림자·주변 가림을 따로 계산해 합친다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/02_light.html#s5"
-   },
-   "lab:explains": [
-    {
-     "@id": "lab:concept/island-shadow"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/fold-types",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "주름 세 종류",
-     "@language": "ko"
-    },
-    {
-     "@value": "Tension, compression and drape folds",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "당김·모임·처짐 — 접점·힘·중력의 결과",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clothing-folds"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/fold-spots"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/fold-spots",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "주름이 생기는 자리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Where folds form",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관절·걸림·고임 6곳",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clothing-folds"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/flow-tension"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/flow-tension",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "흐름과 꺾임(소재감)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Flow and tension in fold lines",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "S자 흐름은 부드러움, 날카로운 꺾임은 빳빳함",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clothing-folds"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/bend-excess"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bend-excess",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "굽힘과 남는 천",
-     "@language": "ko"
-    },
-    {
-     "@value": "Excess cloth at a bent joint",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "남는 길이 = 소매 반지름 × 굽힌 각(라디안)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clothing-folds"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/cloth-sim"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/cloth-sim",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "천 시뮬레이션",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mass-spring cloth simulation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점과 용수철 + 중력으로 주름을 계산한다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/03_folds.html#s5"
-   }
-  },
-  {
-   "@id": "lab:concept/clustering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비슷한 그림끼리 묶기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Unsupervised clustering (k-means)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이름표 없이 가까운 것끼리 묶는다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/04_ai_learns.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/clustering"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/latent-space"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/identity-tokens",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "캐릭터 고정 문장",
-     "@language": "ko"
-    },
-    {
-     "@value": "Character identity tokens",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "바뀌면 안 되는 특징(없음·좌우 포함)을 매번 같은 문장으로",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/style-consistency"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/style-transfer"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/style-transfer",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "화풍 바꾸기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Style change by re-drawing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "늘리기가 아니라 다시 그리기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/style-transfer-drawing"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/img2img-strength"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/img2img-strength",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원본 반영 정도(강도)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Image-to-image denoising strength",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다시 그리는 단계 수 = 강도 × 전체 단계",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/image-editing-inpainting"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/guide-maps"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/guide-maps",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "포즈·선화·깊이 가이드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pose, edge and depth conditioning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구조를 지도로 AI에게 건넨다",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/05_pixel_to_real.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/conditioning-guidance"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:method/prompt-assembly"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/gaussian-curvature-cloth",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가우스 곡률(두 방향 휨의 곱)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gaussian curvature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 방향 휨을 곱한 값. 원기둥 0, 공 +, 말안장 −.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#flat"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/excess-rim"
-    },
-    {
-     "@id": "lab:concept/short-rim"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/developable-surface",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "펼칠 수 있는 면(원기둥)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Developable surface",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "K = 0이라 평평한 천으로 주름 없이 감쌀 수 있는 면.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#flat"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/excess-rim"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/excess-rim",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공 모양에서 남는 천",
-     "@language": "ko"
-    },
-    {
-     "@value": "Excess fabric on a dome",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "2πr − 2πR sin(r/R). 모임 주름·다트가 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/dart"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/short-rim",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "말안장 모양에서 모자란 천",
-     "@language": "ko"
-    },
-    {
-     "@value": "Fabric shortfall on a saddle",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "2πR sinh(r/R) − 2πr. 당김 주름이 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#saddle"
-   }
-  },
-  {
-   "@id": "lab:method/dart",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다트(남는 천 접어 꿰매기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Darts",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "남는 가장자리를 쐐기 모양으로 접어 둥근 모양을 만든다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
-   }
-  },
-  {
-   "@id": "lab:method/curvature-fold-map",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "곡률로 주름 자리 정하기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Locating folds by body curvature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원기둥은 매끈, 공은 모임, 말안장은 당김.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#use"
-   },
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/gaussian-curvature-cloth"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/small-patch-law",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "작은 조각의 남는 길이 ≈ πKr³/3",
-     "@language": "ko"
-    },
-    {
-     "@value": "Circumference defect of small geodesic circles",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/appendix_curvature_folds.html#dome"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/excess-rim"
-    }
-   ]
   },
   {
    "@id": "lab:term/classification",
