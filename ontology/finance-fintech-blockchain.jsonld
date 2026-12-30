@@ -7,7 +7,7 @@
  },
  "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/finance-fintech-blockchain.jsonld",
  "dct:title": "ahnboat lab 온톨로지 — 금융·핀테크·블록체인",
- "dct:modified": "2026-12-30",
+ "dct:modified": "2026-12-31",
  "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
@@ -86,12 +86,24 @@
      "@language": "en"
     }
    ],
+   "skos:definition": {
+    "@value": "여러 지표와 그래프를 한 화면에 모은 것.",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/valuation_without_revenue/index.html#how"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/dashboard"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/dashboards"
+    },
+    {
+     "@id": "lab:topic/primes"
     }
    ]
   },
@@ -152,6 +164,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/valuation_without_revenue/02_proforma_vc.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-05-startup-analysis/7"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/break-even"
@@ -194,6 +211,79 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/tobins-q",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "토빈의 Q",
+     "@language": "ko"
+    },
+    {
+     "@value": "Tobin's Q",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시장가치 ÷ 자산 대체원가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/valuation_without_revenue/03_value_models.html#part2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:theory/tobin-q"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/valuation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/level-study"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/free-cash-flow",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잉여현금흐름",
+     "@language": "ko"
+    },
+    {
+     "@value": "free cash flow",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "영업활동 현금흐름 − 영업투자액.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/valuation_without_revenue/03_value_models.html#lv5"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:indicator/free-cash-flow"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cf-activities"
     }
    ]
   },
@@ -805,35 +895,6 @@
    }
   },
   {
-   "@id": "lab:metric/tobins-q",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "토빈의 Q",
-     "@language": "ko"
-    },
-    {
-     "@value": "Tobin's Q",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시장가치 ÷ 자산 대체원가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/valuation_without_revenue/03_value_models.html#part2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/level-study"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/financial-variables",
    "@type": [
     "skos:Concept",
@@ -1220,35 +1281,6 @@
    "lab:derivedFrom": [
     {
      "@id": "lab:concept/cost-of-equity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/free-cash-flow",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잉여현금흐름",
-     "@language": "ko"
-    },
-    {
-     "@value": "free cash flow",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "영업활동 현금흐름 − 영업투자액.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/valuation_without_revenue/03_value_models.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cf-activities"
     }
    ]
   },
@@ -1716,6 +1748,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/correlation"
+    },
+    {
+     "@id": "lab:term/correlation-coefficient"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/correlation"
@@ -1727,6 +1767,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/independence"
+    },
+    {
+     "@id": "lab:concept/diversification"
     }
    ],
    "lab:prerequisiteOf": [
@@ -1758,9 +1801,133 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv4"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/portfolio-diversification"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/diversification"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/markov-chain"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standard-deviation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준편차",
+     "@language": "ko"
+    },
+    {
+     "@value": "standard deviation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch3/index.html#kg"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/std"
+    },
+    {
+     "@id": "lab:metric/standard-deviation"
+    },
+    {
+     "@id": "lab:term/standard-deviation"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/expectation-variance"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/diversification"
+    },
+    {
+     "@id": "lab:method/standardization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/central-tendency-skewness"
+    },
+    {
+     "@id": "lab:concept/normalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/variance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산",
+     "@language": "ko"
+    },
+    {
+     "@value": "variance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/variance"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:usedIn": [
+    {
+     "@id": "lab:method/standardization"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/covariance"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/random-walk"
     }
    ]
   },
@@ -1816,6 +1983,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/시계열"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/time-series"
@@ -1836,92 +2008,69 @@
    ]
   },
   {
-   "@id": "lab:concept/standard-deviation",
+   "@id": "lab:metric/pearson",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Metric"
    ],
    "skos:prefLabel": [
     {
-     "@value": "표준편차",
+     "@value": "피어슨 상관계수",
      "@language": "ko"
     },
     {
-     "@value": "standard deviation",
+     "@value": "Pearson correlation",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "데이터가 평균에서 보통 얼마나 떨어져 있는지 나타내는 폭. 표준화의 한 눈금.",
+    "@value": "두 변수의 직선 관계 강도와 방향(−1~1).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch3/index.html#kg"
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/pearson"
+    },
+    {
+     "@id": "lab:method/pearson-correlation"
+    },
+    {
+     "@id": "lab:metric/correlation"
+    },
+    {
+     "@id": "lab:metric/pearson-r"
+    },
+    {
+     "@id": "lab:term/pearson-correlation"
+    }
+   ],
    "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/expectation-variance"
-    },
     {
      "@id": "lab:topic/probability-statistics"
     }
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:method/standardization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/central-tendency-skewness"
+     "@id": "lab:concept/diversification"
     },
     {
-     "@id": "lab:concept/normalization"
+     "@id": "lab:method/lagged-correlation"
     }
-   ]
-  },
-  {
-   "@id": "lab:concept/variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
    ],
-   "skos:prefLabel": [
+   "lab:evaluatedOn": [
     {
-     "@value": "분산",
-     "@language": "ko"
+     "@id": "lab:dataset/thesis-corr"
     },
     {
-     "@value": "variance",
-     "@language": "en"
+     "@id": "lab:dataset/crypto-kospi-2015-2020"
     }
    ],
-   "skos:definition": {
-    "@value": "값이 평균에서 흩어진 정도. 주성분이 담은 분산의 몫으로 정보량을 가늠한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/index.html#kg"
-   },
-   "lab:topic": [
+   "lab:evaluatedBy": [
     {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/covariance"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/random-walk"
+     "@id": "lab:metric/pearson-r-kospi"
     }
    ]
   },
@@ -1956,6 +2105,40 @@
    "lab:evaluatedOn": [
     {
      "@id": "lab:dataset/krx"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/z-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Z 점수",
+     "@language": "ko"
+    },
+    {
+     "@value": "z-score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "(값 − 평균) ÷ 표준편차. 평균에서 표준편차 몇 개만큼 떨어졌는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-5_descriptive-stats.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/z-score"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/fat-tail"
     }
    ]
   },
@@ -2004,6 +2187,51 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/leverage-effect"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/t-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "t-분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "t distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정규분포보다 꼬리가 두꺼운 분포. 자유도가 작을수록 극단값이 잦다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-1_literature-map.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:dist/t"
+    },
+    {
+     "@id": "lab:distribution/student-t"
+    },
+    {
+     "@id": "lab:distribution/t"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/t-chi2-f"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/value-at-risk"
     }
    ]
   },
@@ -2064,17 +2292,33 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-1_time-series.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/volatility"
+    },
+    {
+     "@id": "lab:term/volatility"
+    }
+   ],
    "lab:topic": [
     {
+     "@id": "lab:topic/volatility-decomposition"
+    },
+    {
      "@id": "lab:topic/volatility-models"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/price-tag-sim"
+    },
+    {
+     "@id": "lab:concept/feature-engineering"
     }
    ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/value-at-risk"
-    },
-    {
-     "@id": "lab:metric/var"
     }
    ]
   },
@@ -2101,6 +2345,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/random-walk"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/efficient-market-hypothesis"
@@ -2148,6 +2397,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/autocorrelation"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/autocorrelation"
@@ -2259,9 +2513,92 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/significance"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/ljung-box-test"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/null-hypothesis",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "귀무가설",
+     "@language": "ko"
+    },
+    {
+     "@value": "null hypothesis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "차이가 없다는 기본 가정. 검정은 이것을 버릴 증거가 있는지 묻는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/null-hypothesis"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/null-alternative"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ljung-box-test"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/r-squared",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결정계수(R²)",
+     "@language": "ko"
+    },
+    {
+     "@value": "r-squared",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기준선에서는 0 근처로 나타나는, 모델이 설명하는 정도를 보여 주는 점수이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/r-squared"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lm-test"
     }
    ]
   },
@@ -2288,19 +2625,24 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-3_research-model.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/kalman-filter"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/time-series"
     }
    ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/state-space-model"
+    }
+   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:method/hmm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/state-space-model"
     }
    ],
    "lab:evaluatedBy": [
@@ -2361,6 +2703,45 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-5_arch-garch.html#lv2"
    }
+  },
+  {
+   "@id": "lab:method/state-space-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태공간모형",
+     "@language": "ko"
+    },
+    {
+     "@value": "state space model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "눈에 보이는 값(관측)을 보이지 않는 상태 변수들로 설명하는 모형. 관측방정식과 이행방정식 두 줄로 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-3_research-model.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/state-space-model"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:method/adequacy-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/contribution-regression"
+    }
+   ]
   },
   {
    "@id": "lab:concept/risk-premium",
@@ -3094,14 +3475,14 @@
    ]
   },
   {
-   "@id": "lab:concept/weak-form-efficiency",
+   "@id": "lab:concept/emh-weak-form",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "약형 효율성",
+     "@value": "약형 효율적 시장",
      "@language": "ko"
     },
     {
@@ -3110,12 +3491,20 @@
     }
    ],
    "skos:definition": {
-    "@value": "과거 주가 정보만으로는 초과이익을 낼 수 없다는 형태.",
+    "@value": "과거 가격 정보가 이미 반영돼 과거 가격으로 미래를 예측할 수 없다는 형태.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/weak-form-efficiency"
+    },
+    {
+     "@id": "lab:concept/weak-form-emh"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/efficient-market-hypothesis"
@@ -3129,6 +3518,9 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/random-walk"
+    },
+    {
+     "@id": "lab:concept/semi-strong-emh"
     }
    ]
   },
@@ -3155,6 +3547,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/information-set"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/random-walk"
@@ -3257,9 +3654,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-2_efficient-market.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/market-timing"
+    }
+   ],
    "lab:contrastsWith": [
     {
-     "@id": "lab:concept/weak-form-efficiency"
+     "@id": "lab:concept/emh-weak-form"
     }
    ]
   },
@@ -3298,7 +3700,7 @@
    ],
    "lab:contrastsWith": [
     {
-     "@id": "lab:concept/weak-form-efficiency"
+     "@id": "lab:concept/emh-weak-form"
     }
    ],
    "lab:relatedTo": [
@@ -3405,7 +3807,7 @@
    ],
    "lab:evaluatedBy": [
     {
-     "@id": "lab:term/pearson-correlation"
+     "@id": "lab:metric/pearson"
     }
    ],
    "lab:contrastsWith": [
@@ -3605,6 +4007,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/var"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/risk-measurement"
@@ -3613,6 +4020,9 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/constant-variance"
+    },
+    {
+     "@id": "lab:concept/heteroskedasticity"
     }
    ],
    "lab:evaluatedBy": [
@@ -3625,10 +4035,10 @@
    ]
   },
   {
-   "@id": "lab:term/confidence-level",
+   "@id": "lab:concept/confidence-level",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
@@ -3641,15 +4051,28 @@
     }
    ],
    "skos:definition": {
-    "@value": "VaR에서 '이 확률로는 손실이 한도를 넘지 않는다'의 확률. 95%, 99%를 흔히 쓴다.",
+    "@value": "방법의 적중률.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-3_risk-measures.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/confidence-level"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/ci-interpretation"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/value-at-risk"
+    },
+    {
+     "@id": "lab:concept/confidence-interval"
     }
    ]
   },
@@ -3982,6 +4405,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/conditional-variance"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/volatility-models"
@@ -4075,35 +4503,6 @@
    ]
   },
   {
-   "@id": "lab:term/null-hypothesis",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "귀무가설",
-     "@language": "ko"
-    },
-    {
-     "@value": "null hypothesis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "'차이·관계가 없다'는 기본 가정. 데이터가 이것과 너무 안 맞으면 기각한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ljung-box-test"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/lm-test",
    "@type": [
     "skos:Concept",
@@ -4133,35 +4532,6 @@
    ]
   },
   {
-   "@id": "lab:term/r-squared",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정계수 R²",
-     "@language": "ko"
-    },
-    {
-     "@value": "r squared",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "회귀식이 종속변수의 출렁임을 얼마나 설명하는지(0~1).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lm-test"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/maximum-likelihood",
    "@type": [
     "skos:Concept",
@@ -4184,6 +4554,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-4_clustering-tests.html#lv4"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/maximum-likelihood"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/maximum-likelihood"
@@ -5222,6 +5597,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch1/1-7_volatility-index.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/vkospi"
+    }
+   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/cds"
@@ -5240,6 +5620,12 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/expectation-variable"
+    },
+    {
+     "@id": "lab:dataset/crypto-kospi-2015-2020"
+    },
+    {
+     "@id": "lab:method/k1-composite-index"
     }
    ]
   },
@@ -5395,40 +5781,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/component-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/t-distribution",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "t-분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "t distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정규분포보다 꼬리가 두꺼운 분포. 자유도가 작을수록 극단값이 잦다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-1_literature-map.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/t-chi2-f"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/value-at-risk"
     }
    ]
   },
@@ -5876,40 +6228,6 @@
    ]
   },
   {
-   "@id": "lab:method/state-space-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상태공간모형",
-     "@language": "ko"
-    },
-    {
-     "@value": "state space model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "눈에 보이는 값(관측)을 보이지 않는 상태 변수들로 설명하는 모형. 관측방정식과 이행방정식 두 줄로 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-3_research-model.html#lv2"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:method/adequacy-regression"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/contribution-regression"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/adequacy-regression",
    "@type": [
     "skos:Concept",
@@ -6199,57 +6517,70 @@
    ]
   },
   {
-   "@id": "lab:term/ssr",
+   "@id": "lab:concept/sse",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Metric"
    ],
    "skos:prefLabel": [
     {
-     "@value": "잔차제곱합(SSR)",
+     "@value": "잔차 제곱합(SSE)",
      "@language": "ko"
     },
     {
-     "@value": "ssr",
+     "@value": "Sum of squared errors",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "회귀선으로 설명하지 못한 부분(잔차)을 제곱해 더한 값. 작을수록 잘 맞는다.",
+    "@value": "잔차를 제곱해 더한 값",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-4_periods-chow.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/ssr"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/chow-test"
+    },
+    {
+     "@id": "lab:method/least-squares"
     }
    ]
   },
   {
-   "@id": "lab:concept/f-distribution",
+   "@id": "lab:dist/f",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Distribution"
    ],
    "skos:prefLabel": [
     {
-     "@value": "F 분포",
+     "@value": "F분포",
      "@language": "ko"
     },
     {
-     "@value": "f distribution",
+     "@value": "F distribution",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "두 분산의 비가 따르는 분포. Chow 검정 통계량이 귀무가설 아래에서 F(k, n−2k)를 따른다.",
+    "@value": "두 카이제곱을 각자의 자유도로 나눈 비율. 분산분석에 쓴다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-4_periods-chow.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/f-distribution"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/chow-test"
@@ -6493,35 +6824,6 @@
    ]
   },
   {
-   "@id": "lab:term/z-score",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준점수 (z)",
-     "@language": "ko"
-    },
-    {
-     "@value": "z score",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 값이 평균에서 표준편차 몇 개만큼 떨어졌는지. z = (x − 평균)/표준편차.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-5_descriptive-stats.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/fat-tail"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/cornish-fisher",
    "@type": [
     "skos:Concept",
@@ -6629,40 +6931,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/volatility-clustering"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/pearson-correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피어슨 상관계수",
-     "@language": "ko"
-    },
-    {
-     "@value": "pearson correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 변수가 직선적으로 함께 움직이는 정도(−1~1). 원문 표 4.24~4.27의 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch2/2-6_independence-correlation.html#lv3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/diversification"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/thesis-corr"
     }
    ]
   },
@@ -7565,9 +7833,20 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_00_Korean_stockmarket_volatility_study/ch3/3-6_usdf-k200f.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/dol"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/expectation-variable"
+    },
+    {
+     "@id": "lab:dataset/crypto-kospi-2015-2020"
+    },
+    {
+     "@id": "lab:method/k1-composite-index"
     }
    ],
    "lab:contrastsWith": [
@@ -7926,6 +8205,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#split"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/token"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/tokenization"
@@ -7955,6 +8239,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#task"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/knn"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/knn"
@@ -7965,17 +8254,65 @@
      "@id": "lab:concept/confusion-matrix"
     }
    ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/svm"
-    },
-    {
-     "@id": "lab:method/decision-tree"
     }
    ],
    "lab:contrastsWith": [
     {
      "@id": "lab:method/logistic-regression"
+    },
+    {
+     "@id": "lab:concept/decision-tree"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/one-hot",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "원-핫",
+     "@language": "ko"
+    },
+    {
+     "@value": "One-hot encoding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어휘 수만큼 긴 줄에서 제 번호 자리에만 1",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/4_html_deploy.html#omit"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/one-hot"
+    },
+    {
+     "@id": "lab:method/one-hot-encoding"
+    },
+    {
+     "@id": "lab:term/one-hot-encoding"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/encoding-categorical"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
     }
    ]
   },
@@ -8002,7 +8339,15 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#prompt"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/prompt"
+    }
+   ],
    "lab:topic": [
+    {
+     "@id": "lab:topic/prompt-for-images"
+    },
     {
      "@id": "lab:topic/prompting"
     },
@@ -8012,18 +8357,18 @@
    ]
   },
   {
-   "@id": "lab:method/decision-tree",
+   "@id": "lab:concept/decision-tree",
    "@type": [
     "skos:Concept",
-    "lab:Method"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "판단나무",
+     "@value": "결정 트리",
      "@language": "ko"
     },
     {
-     "@value": "decision tree",
+     "@value": "Decision tree",
      "@language": "en"
     }
    ],
@@ -8034,6 +8379,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#practice"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/decision-tree"
+    },
+    {
+     "@id": "lab:term/decision-tree"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/decision-tree"
@@ -8046,15 +8399,93 @@
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:method/feature-engineering"
+     "@id": "lab:concept/feature-engineering"
     },
     {
      "@id": "lab:method/gradient-boosting"
+    },
+    {
+     "@id": "lab:concept/model-comparison"
     }
    ],
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/gini-impurity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/standardization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준화",
+     "@language": "ko"
+    },
+    {
+     "@value": "standardization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/4_html_deploy.html#verdict"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/12"
+    },
+    {
+     "@id": "lab:concept/input-normalization"
+    },
+    {
+     "@id": "lab:concept/standardization"
+    },
+    {
+     "@id": "lab:concept/표준화"
+    },
+    {
+     "@id": "lab:method/standard-scaler"
+    },
+    {
+     "@id": "lab:method/standardize"
+    },
+    {
+     "@id": "lab:term/standardization"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
+     "@id": "lab:topic/high-dim-geometry"
+    },
+    {
+     "@id": "lab:topic/normalization-layers"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/knn"
+    },
+    {
+     "@id": "lab:concept/learning-rate"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:method/linear-regression"
     }
    ]
   },
@@ -8081,6 +8512,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/index.html#assign"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/data-augmentation"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/data-augmentation"
@@ -8115,52 +8551,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/5_similar_cases.html#priorities"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/loss"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/loss-function"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/standardization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준화",
-     "@language": "ko"
-    },
-    {
-     "@value": "standardization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/4_html_deploy.html#verdict"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    },
-    {
-     "@id": "lab:topic/normalization-layers"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/knn"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:method/linear-regression"
     }
    ]
   },
@@ -8187,6 +8585,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#define"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/bias-term"
+    },
+    {
+     "@id": "lab:term/bias-term"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/unbiasedness"
@@ -8236,6 +8642,95 @@
    ]
   },
   {
+   "@id": "lab:concept/cross-validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교차검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cross-validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다섯 조각으로 다섯 번 재기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#task"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/교차검증"
+    },
+    {
+     "@id": "lab:term/cross-validation"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cross-validation"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:평가": [
+    {
+     "@id": "lab:concept/feature-engineering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weighted-mean",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "weighted mean",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "항목마다 중요도(가중치)를 곱해 더한 뒤 가중치 합으로 나눈 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#decomp"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/weighted-average"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/central-tendency"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/data-collection"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/gradient-boosting",
    "@type": [
     "skos:Concept",
@@ -8265,7 +8760,7 @@
    ],
    "lab:builtOn": [
     {
-     "@id": "lab:method/decision-tree"
+     "@id": "lab:concept/decision-tree"
     }
    ]
   },
@@ -8320,106 +8815,6 @@
    ]
   },
   {
-   "@id": "lab:concept/one-hot",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "원-핫",
-     "@language": "ko"
-    },
-    {
-     "@value": "One-hot encoding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어휘 수만큼 긴 줄에서 제 번호 자리에만 1",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/4_html_deploy.html#omit"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/encoding-categorical"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weighted-mean",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "weighted mean",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "항목마다 중요도(가중치)를 곱해 더한 뒤 가중치 합으로 나눈 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/2_group_errors.html#decomp"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/central-tendency"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/data-collection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/cross-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "교차검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cross-validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다섯 조각으로 다섯 번 재기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#task"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cross-validation"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/bootstrap",
    "@type": [
     "skos:Concept",
@@ -8442,6 +8837,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/3_problems_fixes.html#fix1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/bootstrap"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/bootstrap"
@@ -8471,6 +8871,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_02/1_kfold_cv.html#split-top"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/validation-data"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/data-splitting"
@@ -8562,12 +8967,26 @@
     }
    ],
    "skos:definition": {
-    "@value": "|실제 − 예측|의 평균.",
+    "@value": "Mean Absolute Error, 평균 절대 오차. 예측과 실제의 차이(절댓값)의 평균.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html#how"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/7"
+    },
+    {
+     "@id": "lab:metric/mean-abs-error"
+    },
+    {
+     "@id": "lab:metric/mean-absolute-error"
+    },
+    {
+     "@id": "lab:term/mae"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
@@ -8575,10 +8994,10 @@
    ],
    "lab:contrastsWith": [
     {
-     "@id": "lab:metric/rmse"
+     "@id": "lab:metric/mse"
     },
     {
-     "@id": "lab:metric/mse"
+     "@id": "lab:metric/rmse"
     }
    ],
    "lab:partOf": [
@@ -8613,6 +9032,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/3_five_models.html#tune"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/m13-lr"
+    },
+    {
+     "@id": "lab:concept/학습률"
+    },
+    {
+     "@id": "lab:term/learning-rate"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/gradient-descent"
@@ -8624,6 +9054,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
     }
    ]
   },
@@ -8650,6 +9083,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/3_five_models.html#full"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/r-squared"
+    },
+    {
+     "@id": "lab:metric/explained-variance"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
@@ -8658,6 +9099,14 @@
    "lab:partOf": [
     {
      "@id": "lab:metric/regression-metrics"
+    },
+    {
+     "@id": "lab:method/regression"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sse"
     }
    ]
   },
@@ -8684,6 +9133,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/3_five_models.html#practice"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
+    },
+    {
+     "@id": "lab:term/overfitting"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/bias-variance"
@@ -8708,11 +9165,17 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/cross-validation"
     }
    ],
    "lab:addressedBy": [
     {
      "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:concept/data-augmentation"
     }
    ],
    "lab:relatedTo": [
@@ -8744,6 +9207,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/5_surrogate_tree.html#teacher"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/accuracy"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/accuracy-metrics"
@@ -8758,39 +9226,20 @@
     {
      "@id": "lab:concept/confusion-matrix"
     }
-   ]
-  },
-  {
-   "@id": "lab:concept/decision-tree",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
    ],
-   "skos:prefLabel": [
+   "lab:contrastsWith": [
     {
-     "@value": "결정 트리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Decision tree",
-     "@language": "en"
+     "@id": "lab:metric/f1"
     }
    ],
-   "skos:definition": {
-    "@value": "예/아니오 질문을 이어 나누기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/3_five_models.html#lv-1"
-   },
-   "lab:topic": [
+   "lab:measuredBy": [
     {
-     "@id": "lab:topic/decision-tree"
+     "@id": "lab:method/cross-validation"
     }
    ],
-   "lab:prerequisiteOf": [
+   "lab:relatedTo": [
     {
-     "@id": "lab:concept/model-comparison"
+     "@id": "lab:concept/train-test-split"
     }
    ]
   },
@@ -8817,6 +9266,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/3_five_models.html#full"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/feature"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/feature-engineering"
@@ -8824,10 +9278,52 @@
    ],
    "lab:prerequisiteOf": [
     {
+     "@id": "lab:concept/feature-engineering"
+    },
+    {
      "@id": "lab:method/knn"
     },
     {
      "@id": "lab:concept/euclidean-distance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/outlier",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "외톨이",
+     "@language": "ko"
+    },
+    {
+     "@value": "outlier",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다른 데이터와 멀리 떨어진 데이터. 묶음 하나를 혼자 차지하기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html#map"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/outlier"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/missing-and-outliers"
     }
    ]
   },
@@ -8854,9 +9350,22 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html#data"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/train-test-split"
+    },
+    {
+     "@id": "lab:term/train-test-split"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/standardization"
     }
    ],
    "lab:prerequisiteOf": [
@@ -8936,35 +9445,6 @@
    ]
   },
   {
-   "@id": "lab:term/outlier",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이상치",
-     "@language": "ko"
-    },
-    {
-     "@value": "outlier",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다른 값들에서 멀리 떨어진 값. 오타일 수도, 실제 사건일 수도 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/insurtech",
    "@type": [
     "skos:Concept",
@@ -9014,9 +9494,18 @@
      "@language": "en"
     }
    ],
+   "skos:definition": {
+    "@value": "모델이 특정 그룹에 체계적으로 더 크게 틀리거나 불리하지 않은지에 대한 점검.",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/1_charges_question.html#data"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/fairness"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/fairness"
@@ -9084,35 +9573,6 @@
    "lab:measuredBy": [
     {
      "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/r-squared",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결정계수(R²)",
-     "@language": "ko"
-    },
-    {
-     "@value": "r-squared",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기준선에서는 0 근처로 나타나는, 모델이 설명하는 정도를 보여 주는 점수이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_regreesion_model_01/index.html#data"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
     }
    ]
   },
@@ -9260,6 +9720,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/2_conditional_accuracy.html#define"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/m06-cond"
+    },
+    {
+     "@id": "lab:term/conditional-probability"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/conditional-probability"
@@ -9304,6 +9772,70 @@
    ]
   },
   {
+   "@id": "lab:metric/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 불량 중 잡은 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#trap"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/recall"
+    },
+    {
+     "@id": "lab:concept/재현율"
+    },
+    {
+     "@id": "lab:term/recall"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/balanced-accuracy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/pseudonymization"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:concept/class-imbalance"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/balanced-accuracy",
    "@type": [
     "skos:Concept",
@@ -9333,51 +9865,6 @@
    ]
   },
   {
-   "@id": "lab:metric/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 불량 중 잡은 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#trap"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/precision"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/pseudonymization"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/precision",
    "@type": [
     "skos:Concept",
@@ -9400,6 +9887,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#trap"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/precision"
+    },
+    {
+     "@id": "lab:concept/정밀도"
+    },
+    {
+     "@id": "lab:term/precision"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/precision-recall"
@@ -9447,6 +9945,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#task"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/svm"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/svm"
@@ -9481,9 +9984,59 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/3_problems_fixes.html#p3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/confidence-interval"
+    }
+   ],
    "lab:topic": [
     {
+     "@id": "lab:topic/bootstrap"
+    },
+    {
+     "@id": "lab:topic/ci-interpretation"
+    },
+    {
      "@id": "lab:topic/confidence-interval"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/roc-auc",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ROC·AUC",
+     "@language": "ko"
+    },
+    {
+     "@value": "ROC and AUC",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "임계값을 바꾸며 얻은 (FPR, TPR) 점을 이은 곡선. 왼쪽 위에 붙을수록 좋다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#answer"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/roc-auc"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/roc-auc"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/model-optimization"
     }
    ]
   },
@@ -9510,6 +10063,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/3_problems_fixes.html#summary"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/AUC"
+    },
+    {
+     "@id": "lab:concept/auc"
+    },
+    {
+     "@id": "lab:term/auc"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/roc-auc"
@@ -9520,7 +10084,12 @@
      "@id": "lab:concept/behavioral-data"
     },
     {
-     "@id": "lab:metric/roc-auc"
+     "@id": "lab:concept/roc-auc"
+    }
+   ],
+   "lab:요약": [
+    {
+     "@id": "lab:metric/recall"
     }
    ]
   },
@@ -9554,28 +10123,33 @@
    ]
   },
   {
-   "@id": "lab:concept/coefficient",
+   "@id": "lab:term/coefficient",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "계수 (가중치)",
+     "@value": "계수",
      "@language": "ko"
     },
     {
-     "@value": "coefficient (weight)",
+     "@value": "coefficient",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "학습으로 정해지는 숫자. ①층위.",
+    "@value": "각 과거 값에 곱하는 고정된 숫자. 학습이 끝나면 입력이 무엇이든 그대로다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/answers.html#a4"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/coefficient"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/regularization"
@@ -9583,30 +10157,13 @@
     {
      "@id": "lab:concept/sensitivity"
     }
-   ]
-  },
-  {
-   "@id": "lab:concept/roc-auc",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
    ],
-   "skos:prefLabel": [
+   "lab:partOf": [
     {
-     "@value": "ROC·AUC",
-     "@language": "ko"
+     "@id": "lab:method/arima"
     },
     {
-     "@value": "ROC and AUC",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/1_kfold_cv.html#answer"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/roc-auc"
+     "@id": "lab:method/ar-model"
     }
    ]
   },
@@ -9633,14 +10190,24 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/3_problems_fixes.html#p3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/ci"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/confidence-interval"
     }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/confidence-interval"
+    }
    ]
   },
   {
-   "@id": "lab:concept/llm-benchmarks",
+   "@id": "lab:concept/benchmark",
    "@type": [
     "skos:Concept",
     "lab:Concept"
@@ -9651,13 +10218,22 @@
      "@language": "ko"
     },
     {
-     "@value": "Benchmarks",
+     "@value": "benchmark",
      "@language": "en"
     }
    ],
+   "skos:definition": {
+    "@value": "여러 모델에 똑같이 내는 공용 시험지와 채점 규칙.",
+    "@language": "ko"
+   },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_02/5_similar_cases.html#cases"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/llm-benchmarks"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/llm-benchmarks"
@@ -9745,17 +10321,98 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#baseline"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/8"
+    },
+    {
+     "@id": "lab:concept/혼동행렬"
+    },
+    {
+     "@id": "lab:method/confusion-matrix-plot"
+    },
+    {
+     "@id": "lab:metric/confusion-matrix"
+    },
+    {
+     "@id": "lab:term/confusion-matrix"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/confusion-matrix"
+    },
+    {
+     "@id": "lab:topic/llm-benchmarks"
     }
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:concept/recall"
+     "@id": "lab:metric/recall"
     },
     {
-     "@id": "lab:metric/roc-auc"
+     "@id": "lab:concept/roc-auc"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임계값",
+     "@language": "ko"
+    },
+    {
+     "@value": "decision threshold",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "불량 확률이 이 값 이상이면 불량으로 판정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#practice"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/decision-threshold"
+    },
+    {
+     "@id": "lab:concept/문턱값"
+    },
+    {
+     "@id": "lab:term/decision-threshold"
+    },
+    {
+     "@id": "lab:term/threshold"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:metric/recall"
+    },
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/auc"
     }
    ]
   },
@@ -9782,6 +10439,17 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/answers.html#a3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/규제"
+    },
+    {
+     "@id": "lab:method/regularization"
+    },
+    {
+     "@id": "lab:term/regularization"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/generalization"
@@ -9792,12 +10460,26 @@
    ],
    "lab:partOf": [
     {
+     "@id": "lab:method/model-optimization"
+    },
+    {
      "@id": "lab:method/logistic-regression"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
     }
    ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/kernel"
+    },
+    {
+     "@id": "lab:method/ensemble"
+    }
+   ],
+   "lab:개선": [
+    {
+     "@id": "lab:metric/rmse"
     }
    ],
    "lab:relatedTo": [
@@ -9829,6 +10511,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#metrics"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/클래스-불균형"
+    },
+    {
+     "@id": "lab:term/class-imbalance"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/labeling"
@@ -9842,6 +10532,11 @@
    "lab:relatedTo": [
     {
      "@id": "lab:metric/f1"
+    }
+   ],
+   "lab:대응": [
+    {
+     "@id": "lab:concept/class-weight"
     }
    ]
   },
@@ -9874,31 +10569,41 @@
    ]
   },
   {
-   "@id": "lab:concept/threshold",
+   "@id": "lab:concept/iqr",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Term"
    ],
    "skos:prefLabel": [
     {
-     "@value": "임계값",
+     "@value": "IQR",
      "@language": "ko"
     },
     {
-     "@value": "decision threshold",
+     "@value": "interquartile range",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "확률이 이 값을 넘으면 양성으로 부르는 기준.",
+    "@value": "사분위 범위 = Q3 − Q1. 가운데 50%의 폭.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#practice"
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/2_data_cleaning.html#m2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/iqr"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/confusion-matrix"
+     "@id": "lab:concept/missing-and-outliers"
     }
    ]
   },
@@ -9921,6 +10626,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/6_judge_app.html#operate"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/배포"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/deployment"
@@ -9986,31 +10696,44 @@
    ]
   },
   {
-   "@id": "lab:concept/iqr",
+   "@id": "lab:concept/random-state",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "IQR",
+     "@value": "random_state (시작 번호)",
      "@language": "ko"
     },
     {
-     "@value": "interquartile range",
+     "@value": "random seed (random_state)",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "사분위 범위 = Q3 − Q1. 가운데 50%의 폭.",
+    "@value": "무작위 섞기의 시작 번호. 같은 번호면 같은 결과가 다시 나온다. 재현성 도구이지 튜닝 대상이 아니다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/2_data_cleaning.html#m2"
+    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#prompt"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/random-state"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/missing-and-outliers"
+     "@id": "lab:method/standardization"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
     }
    ]
   },
@@ -10037,40 +10760,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#data"
    },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/random-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "random_state (시작 번호)",
-     "@language": "ko"
-    },
-    {
-     "@value": "random seed (random_state)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무작위 섞기의 시작 번호. 같은 번호면 같은 결과가 다시 나온다. 재현성 도구이지 튜닝 대상이 아니다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/insurtech__case_classification_model_01/1_claim_question.html#prompt"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
-    }
-   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/train-test-split"
@@ -10128,54 +10817,119 @@
     }
    ],
    "skos:definition": {
-    "@value": "들쭉날쭉 속 추세 — 이동평균으로 고르기",
+    "@value": "최근 10개 값의 평균. 그 시점 이전 값만.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/13_robo_advisor.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/rolling-mean"
+    },
+    {
+     "@id": "lab:term/moving-average"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/moving-average-crossover"
+    },
+    {
+     "@id": "lab:concept/feature-engineering"
     }
    ]
   },
   {
-   "@id": "lab:concept/recall",
+   "@id": "lab:concept/euclidean-distance",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "재현율",
+     "@value": "유클리드 거리",
      "@language": "ko"
     },
     {
-     "@value": "Recall",
+     "@value": "Euclidean distance",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "실제 부도 기업 중 모델이 찾아낸 비율.",
+    "@value": "곧게 잰 거리. 시아 (4, 0, 10)와 모아 (12, 5, 7)는 √98 = 9.899.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rE"
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv1"
    },
-   "lab:topic": [
+   "skos:exactMatch": [
     {
-     "@id": "lab:topic/precision-recall"
+     "@id": "lab:concept/euclid-distance"
+    },
+    {
+     "@id": "lab:method/euclidean-distance"
+    },
+    {
+     "@id": "lab:term/euclidean"
     }
    ],
-   "lab:prerequisiteOf": [
+   "lab:topic": [
     {
-     "@id": "lab:concept/balanced-accuracy"
+     "@id": "lab:topic/distance-angle"
+    },
+    {
+     "@id": "lab:topic/euclidean-space"
+    },
+    {
+     "@id": "lab:topic/knn"
     }
    ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/class-imbalance"
+     "@id": "lab:method/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/deep-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "딥러닝",
+     "@language": "ko"
+    },
+    {
+     "@value": "Deep learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "층을 여러 겹 쌓은 신경망으로 데이터에서 단서를 스스로 찾아 배우는 방법. 머신러닝의 한 갈래.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/deep-learning"
+    },
+    {
+     "@id": "lab:term/deep-learning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mlp"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -10244,6 +10998,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/unstructured-data"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/document-kv-stores"
@@ -10293,6 +11052,116 @@
    ]
   },
   {
+   "@id": "lab:method/crawling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "크롤링",
+     "@language": "ko"
+    },
+    {
+     "@value": "web crawling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "웹 페이지를 링크를 따라 자동으로 돌아다니며 모으는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/web-crawling"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/data-collection"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/missing-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "결측값",
+     "@language": "ko"
+    },
+    {
+     "@value": "missing value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "비어 있는 값. 0과 다르며, 평균 계산에서 빼고 응답 수를 함께 보고한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rB"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/missing-value-term"
+    },
+    {
+     "@id": "lab:term/missing"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hidden-missing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/jupyter",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "주피터 노트북",
+     "@language": "ko"
+    },
+    {
+     "@value": "Jupyter Notebook",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 단위로 코드를 실행하고 설명·그림을 함께 적는 대화형 분석 환경.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rA"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/notebook"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/first-look"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/bi-tool",
    "@type": [
     "skos:Concept",
@@ -10322,7 +11191,7 @@
    ]
   },
   {
-   "@id": "lab:term/hyperparameter",
+   "@id": "lab:concept/hyperparameter",
    "@type": [
     "skos:Concept",
     "lab:Term"
@@ -10333,23 +11202,147 @@
      "@language": "ko"
     },
     {
-     "@value": "hyperparameter",
+     "@value": "Hyperparameter",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "학습 전에 사람이 정하는 설정값(차원, 학습률, 반복 횟수 등).",
+    "@value": "학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/하이퍼파라미터"
+    },
+    {
+     "@id": "lab:term/hyperparameter"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/model-optimization"
     },
     {
      "@id": "lab:concept/model-comparison"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/rmse",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RMSE",
+     "@language": "ko"
+    },
+    {
+     "@value": "Root mean squared error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균 제곱근 오차. 목표와 같은 단위.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/RMSE"
+    },
+    {
+     "@id": "lab:concept/rmse"
+    },
+    {
+     "@id": "lab:term/rmse"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/llm-benchmarks"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:metric/regression-metrics"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sigmoid",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시그모이드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Sigmoid",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점수를 0~1 사이 확률로 바꾸는 함수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/시그모이드"
+    },
+    {
+     "@id": "lab:method/sigmoid"
+    },
+    {
+     "@id": "lab:term/sigmoid"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/logistic-regression"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/relu"
     }
    ]
   },
@@ -10376,6 +11369,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/classification-model"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/supervised-learning"
@@ -10430,6 +11428,43 @@
    ]
   },
   {
+   "@id": "lab:metric/f1",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "F1 점수",
+     "@language": "ko"
+    },
+    {
+     "@value": "F1 score",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정밀도와 재현율의 조화평균. 불균형 데이터에서 정확도보다 믿을 만함.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/f1-score"
+    },
+    {
+     "@id": "lab:term/f1"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/artificial-neuron",
    "@type": [
     "skos:Concept",
@@ -10462,7 +11497,118 @@
      "@id": "lab:concept/stationarity"
     }
    ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
    "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sigmoid"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/activation-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Activation function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/activation"
+    },
+    {
+     "@id": "lab:method/activation-function"
+    },
+    {
+     "@id": "lab:term/activation"
+    },
+    {
+     "@id": "lab:term/activation-function"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/sigmoid"
+    },
+    {
+     "@id": "lab:method/relu"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/relu",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ReLU",
+     "@language": "ko"
+    },
+    {
+     "@value": "Rectified linear unit",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "0보다 작은 값을 0으로 바꾸는 규칙. f(x) = max(0, x).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/relu"
+    },
+    {
+     "@id": "lab:term/relu"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/activation-function"
+    }
+   ],
+   "lab:contrastsWith": [
     {
      "@id": "lab:concept/sigmoid"
     }
@@ -10491,6 +11637,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/rnn"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/rnn"
@@ -10504,6 +11655,9 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
     }
    ]
   },
@@ -10555,6 +11709,45 @@
    ]
   },
   {
+   "@id": "lab:concept/phishing",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "피싱",
+     "@language": "ko"
+    },
+    {
+     "@value": "Phishing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "진짜 사이트를 흉내 내 개인정보를 빼내는 가짜 페이지",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rB"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/phishing"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/phishing"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/hidden-missing"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/residual",
    "@type": [
     "skos:Concept",
@@ -10584,40 +11777,6 @@
    ]
   },
   {
-   "@id": "lab:metric/rmse",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RMSE",
-     "@language": "ko"
-    },
-    {
-     "@value": "Root mean squared error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 제곱근 오차. 목표와 같은 단위.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/llm-benchmarks"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:metric/regression-metrics"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/data-leakage",
    "@type": [
     "skos:Concept",
@@ -10640,6 +11799,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/03_collection_plan.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/leakage"
+    },
+    {
+     "@id": "lab:concept/정보-누수"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/data-leakage"
@@ -10691,7 +11858,7 @@
    },
    "lab:partOf": [
     {
-     "@id": "lab:method/feature-engineering"
+     "@id": "lab:concept/feature-engineering"
     }
    ]
   },
@@ -10718,6 +11885,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/confounder"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/confounding"
@@ -10809,7 +11981,7 @@
    ],
    "lab:partOf": [
     {
-     "@id": "lab:method/feature-engineering"
+     "@id": "lab:concept/feature-engineering"
     }
    ]
   },
@@ -10842,6 +12014,65 @@
     },
     {
      "@id": "lab:concept/hidden-missing"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/reinforcement-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "강화학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "reinforcement learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/reinforcement"
+    },
+    {
+     "@id": "lab:concept/reinforcement-learning"
+    },
+    {
+     "@id": "lab:concept/강화학습"
+    },
+    {
+     "@id": "lab:term/reinforcement-learning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:area/rl"
+    },
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/reward"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ml-taxonomy"
     }
    ]
   },
@@ -10886,7 +12117,7 @@
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:method/decision-tree"
+     "@id": "lab:concept/decision-tree"
     },
     {
      "@id": "lab:method/knn"
@@ -10916,6 +12147,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/support-vector"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/svm"
@@ -10924,108 +12160,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/activation-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "활성화 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Activation function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중합을 비선형으로 바꾸는 함수. 시그모이드, tanh, ReLU 등이 있고, 없으면 층을 쌓아도 직선 하나와 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sigmoid",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시그모이드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Sigmoid",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점수를 0~1 사이 확률로 바꾸는 함수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/regularization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규화",
-     "@language": "ko"
-    },
-    {
-     "@value": "regularization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 너무 복잡해지지 않게 벌점을 주는 방법. (표준화·정규분포와 다른 뜻)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weight-decay"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/model-optimization"
     }
    ]
   },
@@ -11052,6 +12186,23 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/gd"
+    },
+    {
+     "@id": "lab:concept/m13-gd"
+    },
+    {
+     "@id": "lab:concept/경사하강법"
+    },
+    {
+     "@id": "lab:method/gd"
+    },
+    {
+     "@id": "lab:term/gradient-descent"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/gradient-descent"
@@ -11072,9 +12223,77 @@
      "@id": "lab:metric/mse"
     }
    ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/test-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시험 세트",
+     "@language": "ko"
+    },
+    {
+     "@value": "test set",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않고 최종 성능 평가에만 쓰는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/test-data"
+    },
+    {
+     "@id": "lab:term/test-set"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:metric/accuracy"
+    },
+    {
+     "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -11101,6 +12320,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/underfitting"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/bias-variance"
@@ -11126,60 +12350,274 @@
    ]
   },
   {
-   "@id": "lab:concept/outlier",
+   "@id": "lab:concept/supervised-learning",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "외톨이",
+     "@value": "지도 학습",
      "@language": "ko"
     },
     {
-     "@value": "outlier",
+     "@value": "supervised learning",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "다른 데이터와 멀리 떨어진 데이터. 묶음 하나를 혼자 차지하기도 한다.",
+    "@value": "사람이 붙인 이름표(정답)를 맞히도록 배우는 방식.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv2"
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/supervised"
+    },
+    {
+     "@id": "lab:concept/지도학습"
+    },
+    {
+     "@id": "lab:method/supervised-learning"
+    },
+    {
+     "@id": "lab:term/supervised-learning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/unsupervised-learning"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/reinforcement-learning"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/missing-and-outliers"
+     "@id": "lab:concept/ml-taxonomy"
     }
    ]
   },
   {
-   "@id": "lab:metric/f1",
+   "@id": "lab:concept/unsupervised-learning",
    "@type": [
     "skos:Concept",
-    "lab:Metric"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "F1 점수",
+     "@value": "비지도 학습",
      "@language": "ko"
     },
     {
-     "@value": "F1 score",
+     "@value": "unsupervised learning",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "정밀도와 재현율의 조화평균. 둘의 균형.",
+    "@value": "정답 없이 데이터를 묶거나 패턴을 찾는 방식.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv1"
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/unsupervised"
+    },
+    {
+     "@id": "lab:concept/비지도학습"
+    },
+    {
+     "@id": "lab:method/unsupervised-learning"
+    },
+    {
+     "@id": "lab:term/unsupervised-learning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/confusion-matrix"
+     "@id": "lab:concept/ml-taxonomy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/label",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이름표",
+     "@language": "ko"
+    },
+    {
+     "@value": "label",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 데이터에 붙인 정답.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/label"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    },
+    {
+     "@id": "lab:concept/labeling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/fpr",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "FPR",
+     "@language": "ko"
+    },
+    {
+     "@value": "false positive rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거짓양성비율 = FP ÷ (FP + TN). 괜히 의심한 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:metric/false-alarm-rate"
+    },
+    {
+     "@id": "lab:metric/false-positive-rate"
+    },
+    {
+     "@id": "lab:term/false-positive-rate"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/roc-auc"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/roc-auc"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/de-identification",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비식별화",
+     "@language": "ko"
+    },
+    {
+     "@value": "de identification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이름·단가처럼 누구 것인지 알 수 있는 정보를 지우거나 바꿔, 공개 도구에 넣어도 되게 만드는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/de-identification"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/k-anonymity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/stratified-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "층화 분할",
+     "@language": "ko"
+    },
+    {
+     "@value": "stratified split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 조각이 같은 비율의 불량을 갖도록 나누는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/stratify"
+    },
+    {
+     "@id": "lab:method/stratified-split"
+    }
+   ],
+   "lab:refines": [
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/standardization"
     }
    ]
   },
@@ -12127,6 +13565,9 @@
    },
    "lab:partOf": [
     {
+     "@id": "lab:concept/diversification"
+    },
+    {
      "@id": "lab:method/robo-advisor-allocation"
     }
    ]
@@ -12154,6 +13595,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/median"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/central-tendency-skewness"
@@ -12369,6 +13815,79 @@
    }
   },
   {
+   "@id": "lab:metric/availability",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가용성",
+     "@language": "ko"
+    },
+    {
+     "@value": "availability",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시스템이 필요할 때 실제로 동작하고 있는 시간의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/availability"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cia-triad"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/integrity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "무결성",
+     "@language": "ko"
+    },
+    {
+     "@value": "integrity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터가 허락 없이 바뀌지 않았음이 보장되는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/integrity"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/blockchain-consensus"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cia-triad"
+    }
+   ]
+  },
+  {
    "@id": "lab:method/cross-validation",
    "@type": [
     "skos:Concept",
@@ -12406,44 +13925,91 @@
    ],
    "lab:relatedTo": [
     {
+     "@id": "lab:concept/hyperparameter"
+    },
+    {
      "@id": "lab:concept/data-leakage"
     }
    ]
   },
   {
-   "@id": "lab:method/reinforcement-learning",
+   "@id": "lab:term/google-colab",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Colab",
+     "@language": "ko"
+    },
+    {
+     "@value": "google colab",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설치 없이 브라우저에서 파이썬을 실행하는 무료 노트북 도구.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/colab"
+    },
+    {
+     "@id": "lab:term/colab"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/python-data-structures"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/log-scale",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "강화학습",
+     "@value": "로그 눈금",
      "@language": "ko"
     },
     {
-     "@value": "reinforcement learning",
+     "@value": "Logarithmic scale",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "행동하고 보상을 받으며 좋은 행동 규칙을 배우는 방법.",
+    "@value": "10배마다 같은 간격인 축. 같은 비율의 변화가 직선으로 보인다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rC"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/log-scale"
+    }
+   ],
    "lab:topic": [
     {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/reward"
+     "@id": "lab:topic/chart-selection"
     }
    ],
    "lab:partOf": [
     {
-     "@id": "lab:concept/ml-taxonomy"
+     "@id": "lab:concept/normalization"
     }
    ]
   },
@@ -12550,6 +14116,43 @@
    ]
   },
   {
+   "@id": "lab:concept/metadata",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메타데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "metadata",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "데이터에 대한 데이터. 열 이름·뜻·형식·출처·갱신일 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/03_collection_plan.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/metadata"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/data-dictionary"
+    },
+    {
+     "@id": "lab:method/data-collection-plan"
+    }
+   ]
+  },
+  {
    "@id": "lab:term/tuple",
    "@type": [
     "skos:Concept",
@@ -12601,9 +14204,63 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/03_collection_plan.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/data-warehouse"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/fintech-platform"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/api",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Open API",
+     "@language": "ko"
+    },
+    {
+     "@value": "open API",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "소프트웨어 시스템끼리 통신하고 데이터를 주고받기 위한 규칙. 공공·금융 기관이 Open API로 데이터를 제공한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/open-api"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/etl-elt"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/web-scraping"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/data-collection"
     }
    ]
   },
@@ -12698,6 +14355,16 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "stats:k-anonymity"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/privacy"
+    }
+   ],
    "lab:broader": [
     {
      "@id": "lab:concept/pseudonymization"
@@ -12832,6 +14499,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv3"
    },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/pearson"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/generalization"
@@ -12923,39 +14595,10 @@
     {
      "@id": "lab:method/svm"
     }
-   ]
-  },
-  {
-   "@id": "lab:metric/roc-auc",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ROC 곡선과 AUC",
-     "@language": "ko"
-    },
-    {
-     "@value": "ROC and AUC",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "임계값을 바꾸며 얻은 (FPR, TPR) 점을 이은 곡선. 왼쪽 위에 붙을수록 좋다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/roc-auc"
-    }
    ],
    "lab:prerequisiteOf": [
     {
-     "@id": "lab:method/model-optimization"
+     "@id": "lab:concept/feature-engineering"
     }
    ]
   },
@@ -12982,9 +14625,23 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/ensemble"
+    },
+    {
+     "@id": "lab:concept/앙상블"
+    },
+    {
+     "@id": "lab:term/ensemble"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:area/ensemble"
+    },
+    {
+     "@id": "lab:topic/bagging"
     },
     {
      "@id": "lab:topic/random-forest"
@@ -13027,6 +14684,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/knn-regression"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/knn"
@@ -13035,6 +14697,11 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/polynomial-regression"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/knn"
     }
    ]
   },
@@ -13061,6 +14728,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/polynomial"
+    },
+    {
+     "@id": "lab:term/polynomial-regression"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/linear-regression"
@@ -13074,6 +14749,114 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:metric/regression-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/pruning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가지치기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Pruning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "절댓값이 작은 가중치부터 0으로",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/pruning"
+    },
+    {
+     "@id": "lab:term/pruning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    },
+    {
+     "@id": "lab:topic/sparse-representation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/decision-tree"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특성공학(PolynomialFeatures)",
+     "@language": "ko"
+    },
+    {
+     "@value": "feature engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원시 데이터에서 모델이 더 잘 배우도록 특성을 새로 만들거나 바꾸는 과정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/특성-공학"
+    },
+    {
+     "@id": "lab:method/feature-engineering"
+    },
+    {
+     "@id": "lab:term/feature-engineering"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/regularization"
     }
    ]
   },
@@ -13100,12 +14883,27 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/differencing"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/stationarity"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/stationarity"
     },
     {
-     "@id": "lab:method/pearson-correlation"
+     "@id": "lab:metric/pearson"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/arima"
     }
    ]
   },
@@ -13211,6 +15009,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/chart-choice"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/data-driven-fintech-service"
@@ -13240,6 +15043,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/지니-불순도"
+    },
+    {
+     "@id": "lab:term/gini-impurity"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/decision-tree"
@@ -13247,44 +15058,68 @@
    ],
    "lab:partOf": [
     {
-     "@id": "lab:method/decision-tree"
+     "@id": "lab:concept/decision-tree"
     }
    ]
   },
   {
-   "@id": "lab:method/pruning",
+   "@id": "lab:metric/mse",
    "@type": [
     "skos:Concept",
-    "lab:Method"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "가지치기",
+     "@value": "MSE",
      "@language": "ko"
     },
     {
-     "@value": "Pruning",
+     "@value": "mean squared error",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "절댓값이 작은 가중치부터 0으로",
+    "@value": "평균 제곱 오차. 큰 오차에 민감.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv2"
+    "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
    },
-   "lab:topic": [
+   "skos:exactMatch": [
     {
-     "@id": "lab:topic/deployment"
+     "@id": "lab:concept/mean-squared-error"
     },
     {
-     "@id": "lab:topic/sparse-representation"
+     "@id": "lab:concept/mse"
+    },
+    {
+     "@id": "lab:concept/mse-loss"
+    },
+    {
+     "@id": "lab:term/mse"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/loss-function"
     }
    ],
    "lab:partOf": [
     {
-     "@id": "lab:method/decision-tree"
+     "@id": "lab:metric/regression-metrics"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/loss"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/generalization"
     }
    ]
   },
@@ -13311,6 +15146,27 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/12_visualization.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/scatter-plot"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/correlation"
+    },
+    {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/pearson"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/chart-selection"
@@ -13342,6 +15198,9 @@
    },
    "lab:partOf": [
     {
+     "@id": "lab:method/chart-selection"
+    },
+    {
      "@id": "lab:concept/missing-and-outliers"
     }
    ]
@@ -13372,117 +15231,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/correlation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/mse",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "MSE",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean squared error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균 제곱 오차. 큰 오차에 민감.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    },
-    {
-     "@id": "lab:topic/loss-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:metric/regression-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/euclidean-distance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유클리드 거리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Euclidean distance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "곧게 잰 거리. 시아 (4, 0, 10)와 모아 (12, 5, 7)는 √98 = 9.899.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distance-angle"
-    },
-    {
-     "@id": "lab:topic/euclidean-space"
-    },
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/relu",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ReLU",
-     "@language": "ko"
-    },
-    {
-     "@value": "ReLU",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "max(0, z). 음수를 0으로 눌러 선을 꺾인 판으로 바꾸는 활성화 함수. 판을 더해 굽은 경계를 만든다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -13982,40 +15730,6 @@
    ]
   },
   {
-   "@id": "lab:method/open-api",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Open API",
-     "@language": "ko"
-    },
-    {
-     "@value": "open API",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "외부에서 프로그램으로 데이터를 요청할 수 있게 공개한 인터페이스.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/etl-elt"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/data-collection"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/open-data",
    "@type": [
     "skos:Concept",
@@ -14038,40 +15752,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv2"
    },
-   "lab:topic": [
+   "skos:exactMatch": [
     {
-     "@id": "lab:topic/etl-elt"
+     "@id": "lab:concept/public-data"
     }
    ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/data-collection"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/web-crawling",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "웹 크롤링",
-     "@language": "ko"
-    },
-    {
-     "@value": "web crawling",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "링크를 따라 여러 웹 페이지를 자동으로 돌며 수집하는 기술.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv2"
-   },
    "lab:topic": [
     {
      "@id": "lab:topic/etl-elt"
@@ -14135,6 +15820,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/pseudonymous-information"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/privacy"
@@ -14143,6 +15833,11 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/pseudonymization"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/anonymous-data"
     }
    ]
   },
@@ -14169,6 +15864,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/02_data_collection.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/anonymous-information"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/privacy"
@@ -14261,35 +15961,6 @@
    ],
    "skos:definition": {
     "@value": "중복·오류·누락 데이터를 찾아 고치거나 지워 품질을 높이는 작업.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/03_collection_plan.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/data-collection-plan"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/metadata",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메타데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "metadata",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터에 대한 데이터. 열 이름·뜻·형식·출처·갱신일 등.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -14518,131 +16189,6 @@
    ]
   },
   {
-   "@id": "lab:method/supervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지도학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "supervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력과 정답(레이블)을 함께 주고 패턴을 배우는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/supervised-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/ml-taxonomy"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/unsupervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/unsupervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비지도학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "unsupervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 없이 데이터의 구조(무리 등)를 찾는 방법. K-means가 대표.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/unsupervised-learning"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/ml-taxonomy"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/test-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험 세트",
-     "@language": "ko"
-    },
-    {
-     "@value": "test set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않고 최종 성능 평가에만 쓰는 데이터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/04_analysis_concepts.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/labeling",
    "@type": [
     "skos:Concept",
@@ -14672,43 +16218,14 @@
    ]
   },
   {
-   "@id": "lab:term/colab",
+   "@id": "lab:concept/python-list",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "Colab",
-     "@language": "ko"
-    },
-    {
-     "@value": "Google Colaboratory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "구글의 클라우드 컴퓨터에서 파이썬을 실행하는 무료 노트북 환경.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/python-data-structures"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/list",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "List",
+     "@value": "목록",
      "@language": "ko"
     },
     {
@@ -14717,12 +16234,17 @@
     }
    ],
    "skos:definition": {
-    "@value": "순서가 있고 바꿀 수 있는 값의 목록. [1, 2, 3].",
+    "@value": "값을 순서대로 담는 그릇. 번호(0부터)로 꺼낸다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/list"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/python-data-structures"
@@ -14759,14 +16281,14 @@
    ]
   },
   {
-   "@id": "lab:term/dataframe",
+   "@id": "lab:concept/dataframe",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "DataFrame",
+     "@value": "표",
      "@language": "ko"
     },
     {
@@ -14775,44 +16297,20 @@
     }
    ],
    "skos:definition": {
-    "@value": "pandas의 표 자료형. 행과 열로 이뤄짐.",
+    "@value": "이름 있는 열들로 이루어진 표. 엑셀 시트에 해당.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/dataframe"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/python-data-structures"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/label",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "라벨",
-     "@language": "ko"
-    },
-    {
-     "@value": "label",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 맞혀야 할 정답. 분류에서는 0/1 등 숫자로 바꿔 씀.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/05_preprocessing.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/labeling"
     }
    ]
   },
@@ -14875,118 +16373,39 @@
    ]
   },
   {
-   "@id": "lab:term/class-weight",
+   "@id": "lab:concept/class-weight",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Method"
    ],
    "skos:prefLabel": [
     {
-     "@value": "class_weight",
+     "@value": "클래스 가중치",
      "@language": "ko"
     },
     {
-     "@value": "class weight",
+     "@value": "Class weight",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "수가 적은 클래스에 무게를 더 주는 scikit-learn 설정. \"balanced\".",
+    "@value": "적은 쪽을 틀리면 벌점을 크게",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/클래스-가중치"
+    },
+    {
+     "@id": "lab:term/class-weight"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/svm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/train-test-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "train_test_split",
-     "@language": "ko"
-    },
-    {
-     "@value": "train_test_split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터를 학습·시험으로 무작위로 나누는 scikit-learn 함수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/standardization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/stratified-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "층화",
-     "@language": "ko"
-    },
-    {
-     "@value": "stratified split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "나눈 뒤에도 각 클래스의 비율이 원래와 같게 유지하는 분할.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/standardization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/random-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "random_state",
-     "@language": "ko"
-    },
-    {
-     "@value": "random seed",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무작위 과정을 똑같이 다시 만들기 위한 씨앗값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/06_knn_svm.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/standardization"
     }
    ]
   },
@@ -15013,35 +16432,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv3"
    }
-  },
-  {
-   "@id": "lab:metric/fpr",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "FPR",
-     "@language": "ko"
-    },
-    {
-     "@value": "false positive rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거짓양성비율 = FP ÷ (FP + TN). 괜히 의심한 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/07_model_evaluation.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:metric/roc-auc"
-    }
-   ]
   },
   {
    "@id": "lab:metric/regression-metrics",
@@ -15073,10 +16463,10 @@
    ]
   },
   {
-   "@id": "lab:term/reshape",
+   "@id": "lab:method/reshape",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Method"
    ],
    "skos:prefLabel": [
     {
@@ -15084,17 +16474,22 @@
      "@language": "ko"
     },
     {
-     "@value": "reshape",
+     "@value": "Reshape",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "배열의 모양을 바꾸는 numpy 함수. reshape(-1, 1)은 한 열짜리 2차원으로.",
+    "@value": "원소 순서는 그대로 두고 끊어 읽는 모양만 바꾼다. 모양의 곱 = 원소 개수.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/reshape"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/knn-regression"
@@ -15124,7 +16519,24 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/least-squares"
+    },
+    {
+     "@id": "lab:term/least-squares"
+    },
+    {
+     "@id": "lab:term/ols"
+    }
+   ],
    "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    },
+    {
+     "@id": "lab:topic/loss-function"
+    },
     {
      "@id": "lab:topic/regression-analysis"
     }
@@ -15132,6 +16544,9 @@
    "lab:partOf": [
     {
      "@id": "lab:method/polynomial-regression"
+    },
+    {
+     "@id": "lab:method/regression"
     }
    ],
    "lab:prerequisiteOf": [
@@ -15163,43 +16578,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/09_regression.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/adj-r2"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:metric/regression-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/feature-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특성공학",
-     "@language": "ko"
-    },
-    {
-     "@value": "feature engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기존 열을 변환·조합(제곱, 곱, 비율, 구간)하거나 도메인 지식으로 새 특성을 만들어 모델 성능을 높이는 작업.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -15233,7 +16619,7 @@
    ]
   },
   {
-   "@id": "lab:term/leaf-node",
+   "@id": "lab:term/leaf",
    "@type": [
     "skos:Concept",
     "lab:Term"
@@ -15244,20 +16630,25 @@
      "@language": "ko"
     },
     {
-     "@value": "leaf node",
+     "@value": "leaf",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "더 나누지 않는 나무의 마지막 구역. 여기의 다수 클래스가 예측.",
+    "@value": "나무에서 더 나누지 않는 끝. 그 묶음의 평균 값이 예측이 된다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/10_logistic_tree.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/leaf-node"
+    }
+   ],
    "lab:partOf": [
     {
-     "@id": "lab:method/decision-tree"
+     "@id": "lab:concept/decision-tree"
     }
    ]
   },
@@ -15286,7 +16677,7 @@
    },
    "lab:partOf": [
     {
-     "@id": "lab:method/feature-engineering"
+     "@id": "lab:concept/feature-engineering"
     }
    ]
   },
@@ -15326,40 +16717,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/arima"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/deep-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "딥러닝",
-     "@language": "ko"
-    },
-    {
-     "@value": "deep learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "은닉층이 여러 개인 신경망으로 특성을 스스로 학습하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/11_deep_learning_timeseries.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mlp"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/artificial-neuron"
     }
    ]
   },
@@ -16076,93 +17433,6 @@
    ]
   },
   {
-   "@id": "lab:term/integrity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "무결성",
-     "@language": "ko"
-    },
-    {
-     "@value": "integrity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보가 허락 없이 바뀌지 않고 정확하게 유지되는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cia-triad"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/availability",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가용성",
-     "@language": "ko"
-    },
-    {
-     "@value": "availability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "필요할 때 정보와 서비스를 쓸 수 있는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cia-triad"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/de-identification",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비식별",
-     "@language": "ko"
-    },
-    {
-     "@value": "de-identification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "개인을 알아볼 수 없게 데이터를 가명·총계·삭제·범주화·마스킹하는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/14_security_quality.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/k-anonymity"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/generalization",
    "@type": [
     "skos:Concept",
@@ -16603,35 +17873,6 @@
    ]
   },
   {
-   "@id": "lab:concept/missing-value-term",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "결측값",
-     "@language": "ko"
-    },
-    {
-     "@value": "missing value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "빈 값의 정식 이름.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rB"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/hidden-missing"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/csv",
    "@type": [
     "skos:Concept",
@@ -16654,6 +17895,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rA"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/pylib-csv"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/first-look"
@@ -16683,6 +17929,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rA"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/pylib-pandas"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/first-look"
@@ -16690,14 +17941,14 @@
    ]
   },
   {
-   "@id": "lab:term/shape",
+   "@id": "lab:concept/shape",
    "@type": [
     "skos:Concept",
     "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "shape",
+     "@value": "모양(shape)",
      "@language": "ko"
     },
     {
@@ -16706,15 +17957,25 @@
     }
    ],
    "skos:definition": {
-    "@value": "표의 (줄 수, 열 수)를 알려 주는 명령.",
+    "@value": "축마다 길이를 적은 목록. 예: (6, 8, 3).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rA"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/shape"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/first-look"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/reshape"
     }
    ]
   },
@@ -16748,28 +18009,33 @@
    ]
   },
   {
-   "@id": "lab:term/dtype",
+   "@id": "lab:concept/dtype",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
-     "@value": "자료형",
+     "@value": "자료형(dtype)",
      "@language": "ko"
     },
     {
-     "@value": "data type",
+     "@value": "Data type",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "값의 종류. 숫자(int·float)인지 글자(object·str)인지.",
+    "@value": "원소 하나의 종류와 크기(예: int32는 4바이트 정수).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rC"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/dtype"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/normalization"
@@ -16806,103 +18072,6 @@
    ]
   },
   {
-   "@id": "lab:term/log-scale",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "로그 눈금",
-     "@language": "ko"
-    },
-    {
-     "@value": "log scale",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 간격이 \"몇 배\"를 뜻하는 눈금(10→100→1000).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rC"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/normalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전체 중 맞힌 비율. 불균형 데이터에서는 높게 나와도 속을 수 있음.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rE"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/class-imbalance"
-    }
-   ],
-   "lab:measuredBy": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/phishing",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피싱",
-     "@language": "ko"
-    },
-    {
-     "@value": "phishing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "진짜처럼 꾸민 가짜 사이트로 개인정보를 빼 가는 사기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rB"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/hidden-missing"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/fraud-claim",
    "@type": [
     "skos:Concept",
@@ -16928,35 +18097,6 @@
    "lab:partOf": [
     {
      "@id": "lab:concept/hidden-missing"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/notebook",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "노트북",
-     "@language": "ko"
-    },
-    {
-     "@value": "Jupyter notebook",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "코드와 설명·실행 결과를 한 문서에 담는 파일(.ipynb). Colab에서 열 수 있음.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fintech_data_analysis/hands_on_01.html#rA"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/first-look"
     }
    ]
   },
@@ -17268,6 +18408,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/cashflow-lab/index.html#lv3"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/cash-flow-indirect-method"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/direct-indirect-method"
@@ -17348,10 +18493,10 @@
    ]
   },
   {
-   "@id": "lab:account/accounts-receivable",
+   "@id": "lab:concept/accounts-receivable",
    "@type": [
     "skos:Concept",
-    "lab:Account"
+    "lab:Concept"
    ],
    "skos:prefLabel": [
     {
@@ -17364,15 +18509,28 @@
     }
    ],
    "skos:definition": {
-    "@value": "외상으로 판매하고 아직 받지 못한 돈. 늘면 이익보다 현금이 덜 들어온 것.",
+    "@value": "팔았지만 아직 받지 못한 돈을 받을 권리. 자산.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/cashflow-lab/index.html#map"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:account/accounts-receivable"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/balance-sheet"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/working-capital-change"
+    },
+    {
+     "@id": "lab:concept/accrual-basis"
     }
    ]
   },
@@ -17788,6 +18946,98 @@
    }
   },
   {
+   "@id": "lab:method/proof-of-work",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "작업증명",
+     "@language": "ko"
+    },
+    {
+     "@value": "Proof of Work",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계산 작업을 해냈다는 증거(목표보다 작은 해시)로 블록 생성 권한을 정하는 합의 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-01_pow-vs-pos.html#why"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/proof-of-work"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/blockchain-consensus"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/mining-race"
+    },
+    {
+     "@id": "lab:concept/longest-chain"
+    },
+    {
+     "@id": "lab:concept/mining-farm"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/expected-attempts"
+    },
+    {
+     "@id": "lab:metric/energy-units"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/proof-of-stake"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/underlying-asset",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기초자산",
+     "@language": "ko"
+    },
+    {
+     "@value": "underlying asset",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어떤 자산의 가치를 받쳐 주는 실물이나 권리. 교안은 비트코인에 이것이 없다고 지적한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-06_is-it-money.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/underlying-asset"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/two-views"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/ledger",
    "@type": [
     "skos:Concept",
@@ -17878,6 +19128,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-01_pow-vs-pos.html#why"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "fin:bitcoin"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/bitcoin"
@@ -18105,59 +19360,6 @@
    "lab:broader": [
     {
      "@id": "lab:method/proof-of-work"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/proof-of-work",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "작업증명",
-     "@language": "ko"
-    },
-    {
-     "@value": "Proof of Work",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계산 작업을 해냈다는 증거(목표보다 작은 해시)로 블록 생성 권한을 정하는 합의 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-01_pow-vs-pos.html#why"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/blockchain-consensus"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/mining-race"
-    },
-    {
-     "@id": "lab:concept/longest-chain"
-    },
-    {
-     "@id": "lab:concept/mining-farm"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/expected-attempts"
-    },
-    {
-     "@id": "lab:metric/energy-units"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/proof-of-stake"
     }
    ]
   },
@@ -18471,6 +19673,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-01_pow-vs-pos.html#lv2"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/51-percent-attack"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/blockchain-consensus"
@@ -19804,40 +21011,6 @@
    ]
   },
   {
-   "@id": "lab:metric/volatility",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "변동성",
-     "@language": "ko"
-    },
-    {
-     "@value": "volatility",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가격이 오르내리는 폭. 클수록 가격표와 계약을 자주 고쳐야 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-06_is-it-money.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/volatility-decomposition"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/price-tag-sim"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/fiat-money",
    "@type": [
     "skos:Concept",
@@ -19855,35 +21028,6 @@
    ],
    "skos:definition": {
     "@value": "국가가 모든 채무의 정당한 지불수단임을 보증해 가치가 보장되는 화폐.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch03/3-06_is-it-money.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/two-views"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/underlying-asset",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기초자산",
-     "@language": "ko"
-    },
-    {
-     "@value": "underlying asset",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 자산의 가치를 받쳐 주는 실물이나 권리. 교안은 비트코인에 이것이 없다고 지적한다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -20145,6 +21289,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-01_block-bundle.html#why"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/distributed-ledger"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/ledger-evolution"
@@ -20250,6 +21399,9 @@
     },
     {
      "@id": "lab:method/tip-comparison"
+    },
+    {
+     "@id": "lab:method/knn"
     }
    ]
   },
@@ -20537,6 +21689,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-02_hash-fingerprint.html#why"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/hash"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/blockchain-consensus"
@@ -20624,6 +21781,11 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-02_hash-fingerprint.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "crypt:avalanche-effect"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:concept/hash-function"
@@ -20656,35 +21818,6 @@
    "lab:evaluatedBy": [
     {
      "@id": "lab:metric/recovery-probability"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/integrity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "무결성",
-     "@language": "ko"
-    },
-    {
-     "@value": "integrity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "데이터가 허락 없이 바뀌지 않았음이 보장되는 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-02_hash-fingerprint.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/blockchain-consensus"
     }
    ]
   },
@@ -20934,6 +22067,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/blockchain_finance_ch02/2-04_history-not-database.html#lv1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/database"
+    },
+    {
+     "@id": "lab:term/database"
+    }
+   ],
    "lab:topic": [
     {
      "@id": "lab:topic/relational-model"
@@ -22568,30 +23709,6 @@
    ]
   },
   {
-   "@id": "lab:metric/availability",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가용성",
-     "@language": "ko"
-    },
-    {
-     "@value": "availability",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시스템이 필요할 때 실제로 동작하고 있는 시간의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch01/1-06_bank-ledger.html#lv2"
-   }
-  },
-  {
    "@id": "lab:method/costly-vote",
    "@type": [
     "skos:Concept",
@@ -22757,31 +23874,46 @@
    ]
   },
   {
-   "@id": "lab:term/distributed-ledger",
+   "@id": "lab:method/lagged-correlation",
    "@type": [
     "skos:Concept",
-    "lab:Term"
+    "lab:Method"
    ],
    "skos:prefLabel": [
     {
-     "@value": "분산 장부",
+     "@value": "시차 상관",
      "@language": "ko"
     },
     {
-     "@value": "distributed ledger",
+     "@value": "lagged correlation",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "한 기관이 아니라 여러 참여자가 같은 거래 기록을 나눠 갖고 함께 검증하는 장부.",
+    "@value": "한 변수를 k일 앞당겨 다른 변수의 오늘 값과 상관을 재는 방법.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/blockchain_finance_ch01/index.html#toc"
+    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#r2"
    },
-   "lab:topic": [
+   "skos:exactMatch": [
     {
-     "@id": "lab:topic/ledger-evolution"
+     "@id": "lab:concept/lag-correlation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/event-period-split"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/pearson-r-kospi"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/crypto-kospi-2015-2020"
     }
    ]
   },
@@ -22849,41 +23981,7 @@
    ]
   },
   {
-   "@id": "lab:concept/emh-weak-form",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약형 효율적 시장",
-     "@language": "ko"
-    },
-    {
-     "@value": "weak-form efficiency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 가격 정보가 이미 반영돼 과거 가격으로 미래를 예측할 수 없다는 형태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#q1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/emh-semi-strong-form"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/emh-semi-strong-form",
+   "@id": "lab:concept/semi-strong-emh",
    "@type": [
     "skos:Concept",
     "lab:Concept"
@@ -22894,25 +23992,35 @@
      "@language": "ko"
     },
     {
-     "@value": "semi-strong-form efficiency",
+     "@value": "semi-strong-form EMH",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "발표된 공개 정보까지 즉시 가격에 반영된다는 형태.",
+    "@value": "과거 정보에 더해 t기에 발표된 공개 정보까지 즉시 가격에 반영된다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#q1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/emh-semi-strong-form"
+    }
+   ],
    "lab:broader": [
     {
      "@id": "lab:concept/efficient-market-hypothesis"
     }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/strong-emh"
+    }
    ]
   },
   {
-   "@id": "lab:concept/emh-strong-form",
+   "@id": "lab:concept/strong-emh",
    "@type": [
     "skos:Concept",
     "lab:Concept"
@@ -22923,17 +24031,22 @@
      "@language": "ko"
     },
     {
-     "@value": "strong-form efficiency",
+     "@value": "strong-form EMH",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "내부 정보까지 가격에 반영돼 있다는 형태.",
+    "@value": "내부 정보까지 이미 가격에 반영되어 있다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#q1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/emh-strong-form"
+    }
+   ],
    "lab:broader": [
     {
      "@id": "lab:concept/efficient-market-hypothesis"
@@ -22970,45 +24083,6 @@
    ]
   },
   {
-   "@id": "lab:method/pearson-correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "피어슨 상관계수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Pearson correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "두 변수가 직선적으로 함께 움직이는 정도(−1~+1).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#r1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lagged-correlation"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/pearson-r-kospi"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/crypto-kospi-2015-2020"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/significance-level",
    "@type": [
     "skos:Concept",
@@ -23034,45 +24108,6 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/confidence-interval"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lagged-correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차 상관",
-     "@language": "ko"
-    },
-    {
-     "@value": "lagged correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 변수를 k일 앞당겨 다른 변수의 오늘 값과 상관을 재는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#r2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/event-period-split"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/pearson-r-kospi"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/crypto-kospi-2015-2020"
     }
    ]
   },
@@ -23104,30 +24139,6 @@
      "@id": "lab:method/k1-composite-index"
     }
    ]
-  },
-  {
-   "@id": "lab:metric/explained-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "설명력 r²",
-     "@language": "ko"
-    },
-    {
-     "@value": "coefficient of determination",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상관계수의 제곱. 직선으로 설명되는 흔들림의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#r2"
-   }
   },
   {
    "@id": "lab:method/k1-composite-index",
@@ -23431,38 +24442,6 @@
    ]
   },
   {
-   "@id": "lab:term/vkospi",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공포 온도계(VKOSPI)",
-     "@language": "ko"
-    },
-    {
-     "@value": "VKOSPI",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "변동성 지수 일별 종가(KRX).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#cast"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:dataset/crypto-kospi-2015-2020"
-    },
-    {
-     "@id": "lab:method/k1-composite-index"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/gold",
    "@type": [
     "skos:Concept",
@@ -23480,38 +24459,6 @@
    ],
    "skos:definition": {
     "@value": "금 가격지수 일별 종가(KRX, 원).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_01_bitcoin_price_analytics/crypto_info_efficiency.html#cast"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:dataset/crypto-kospi-2015-2020"
-    },
-    {
-     "@id": "lab:method/k1-composite-index"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/dol",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "달러 선물 지수",
-     "@language": "ko"
-    },
-    {
-     "@value": "DOL",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "달러 선물지수 일별 종가(KRX).",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -23549,6 +24496,14 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r4"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/sentiment-analysis"
+    },
+    {
+     "@id": "lab:term/sentiment-analysis"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/text-mining"
@@ -23556,10 +24511,10 @@
    ]
   },
   {
-   "@id": "lab:term/nlp",
+   "@id": "lab:method/nlp",
    "@type": [
     "skos:Concept",
-    "lab:Concept"
+    "lab:Method"
    ],
    "skos:prefLabel": [
     {
@@ -23567,17 +24522,30 @@
      "@language": "ko"
     },
     {
-     "@value": "natural language processing",
+     "@value": "Natural language processing",
      "@language": "en"
     }
    ],
    "skos:definition": {
-    "@value": "사람의 언어를 컴퓨터가 처리하는 기술(NLP).",
+    "@value": "글로벌 VOC센터가 10회차에서 다루는, 텍스트 데이터를 베이지안 방식으로 분석하는 방법이다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r4"
-   }
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/nlp"
+    },
+    {
+     "@id": "lab:term/nlp"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/prior-posterior"
+    }
+   ]
   },
   {
    "@id": "lab:method/lda",
@@ -23653,35 +24621,6 @@
    ]
   },
   {
-   "@id": "lab:term/standard-deviation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준편차",
-     "@language": "ko"
-    },
-    {
-     "@value": "standard deviation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값들이 평균에서 보통 얼마나 떨어져 있는지 나타내는 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/efficiency",
    "@type": [
     "skos:Concept",
@@ -23733,9 +24672,48 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/04_decentralization_gini.html#r1"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/lorenz-curve"
+    }
+   ],
    "lab:prerequisiteOf": [
     {
      "@id": "lab:method/holding-levels"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/decile-ratio",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "십분위 분배율",
+     "@language": "ko"
+    },
+    {
+     "@value": "decile distribution ratio",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "하위 40%의 몫 ÷ 상위 20%의 몫. 클수록 평등(완전 균등이면 2).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/04_decentralization_gini.html#r1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/decile-ratio"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/gini"
     }
    ]
   },
@@ -23762,6 +24740,85 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r4"
    }
+  },
+  {
+   "@id": "lab:concept/normal-distribution",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정규분포",
+     "@language": "ko"
+    },
+    {
+     "@value": "normal distribution",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "종 모양 분포. 비율 추정에서 모집단이 이 모양일 필요는 없다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/m09-normal"
+    },
+    {
+     "@id": "lab:term/normal-distribution"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/continuous-distributions"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/confidence-interval"
+    },
+    {
+     "@id": "lab:method/standardization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/gini",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지니계수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Gini coefficient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "로렌츠 곡선과 완전 균등선 사이 면적 A를 A+B로 나눈 값. 0은 완전 균등, 1에 가까울수록 쏠림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/04_decentralization_gini.html#r1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/gini"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/lorenz-curve"
+    }
+   ]
   },
   {
    "@id": "lab:concept/virtual-currency",
@@ -24316,35 +25373,6 @@
    ]
   },
   {
-   "@id": "lab:metric/var",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "VaR",
-     "@language": "ko"
-    },
-    {
-     "@value": "Value at Risk",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주어진 신뢰수준에서 정해진 기간 동안 생길 수 있는 최대 손실 금액.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/heteroskedasticity"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/autoregressive-volatility",
    "@type": [
     "skos:Concept",
@@ -24524,146 +25552,6 @@
    }
   },
   {
-   "@id": "lab:term/normal-distribution",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정규분포",
-     "@language": "ko"
-    },
-    {
-     "@value": "normal distribution",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균을 중심으로 좌우 대칭인 종 모양 분포. 정규분포 VaR는 수익률이 이 분포를 따른다고 본다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/continuous-distributions"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/autocorrelation",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기상관",
-     "@language": "ko"
-    },
-    {
-     "@value": "autocorrelation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 값이 몇 시점 전의 자기 값과 얼마나 같이 움직이는지 나타내는 상관.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/conditional-variance",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조건부 분산",
-     "@language": "ko"
-    },
-    {
-     "@value": "conditional variance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어제까지 알려진 정보를 바탕으로 예측한 오늘의 분산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r3"
-   }
-  },
-  {
-   "@id": "lab:term/maximum-likelihood",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "최대우도",
-     "@language": "ko"
-    },
-    {
-     "@value": "maximum likelihood",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "관측한 데이터가 나올 확률(우도)을 가장 크게 만드는 모수를 고르는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#lab"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/maximum-likelihood"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/random-walk",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "랜덤워크",
-     "@language": "ko"
-    },
-    {
-     "@value": "random walk",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "오늘 값 = 어제 값 + 예측할 수 없는 충격. 03편에서 자세히 다룬다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/alpha-garch",
    "@type": [
     "skos:Concept",
@@ -24710,103 +25598,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/02_volatility_garch.html#r3"
    }
-  },
-  {
-   "@id": "lab:concept/weak-form-emh",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "약형 효율적 시장",
-     "@language": "ko"
-    },
-    {
-     "@value": "weak-form EMH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보집합이 과거 정보(가격·거래). 기술적 분석으로 미래 가격을 예측할 수 없다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/semi-strong-emh"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/semi-strong-emh",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "준강형 효율적 시장",
-     "@language": "ko"
-    },
-    {
-     "@value": "semi-strong-form EMH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 정보에 더해 t기에 발표된 공개 정보까지 즉시 가격에 반영된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/strong-emh"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/strong-emh",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "강형 효율적 시장",
-     "@language": "ko"
-    },
-    {
-     "@value": "strong-form EMH",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "내부 정보까지 이미 가격에 반영되어 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/efficient-market-hypothesis"
-    }
-   ]
   },
   {
    "@id": "lab:method/ar3-price-regression",
@@ -24947,7 +25738,17 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r2"
-   }
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/durbin-watson"
+    }
+   ],
+   "lab:assesses": [
+    {
+     "@id": "lab:concept/independence"
+    }
+   ]
   },
   {
    "@id": "lab:metric/excess-return",
@@ -25081,30 +25882,6 @@
    ]
   },
   {
-   "@id": "lab:term/information-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정보집합",
-     "@language": "ko"
-    },
-    {
-     "@value": "information set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "t기에 이용할 수 있는 정보의 모음. 범위에 따라 약형·준강형·강형이 나뉜다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
-   }
-  },
-  {
    "@id": "lab:term/excess-return",
    "@type": [
     "skos:Concept",
@@ -25126,30 +25903,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#q"
-   }
-  },
-  {
-   "@id": "lab:term/market-timing",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "마켓타이밍",
-     "@language": "ko"
-    },
-    {
-     "@value": "market timing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "단기 가격 변동 유형에 근거해 매매 시기를 정하는 전략(원문 각주 13).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
    }
   },
   {
@@ -25199,64 +25952,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/03_efficient_market_news.html#r1"
    }
-  },
-  {
-   "@id": "lab:metric/gini",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지니계수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Gini coefficient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "로렌츠 곡선과 완전 균등선 사이 면적 A를 A+B로 나눈 값. 0은 완전 균등, 1에 가까울수록 쏠림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/04_decentralization_gini.html#r1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/lorenz-curve"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/decile-ratio",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "십분위 분배율",
-     "@language": "ko"
-    },
-    {
-     "@value": "decile distribution ratio",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "하위 40%의 몫 ÷ 상위 20%의 몫. 클수록 평등(완전 균등이면 2).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/my_article_07_media_blockchain/04_decentralization_gini.html#r1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/gini"
-    }
-   ]
   },
   {
    "@id": "lab:method/holding-levels",
@@ -25663,6 +26358,16 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#sec-diag"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/markov-chain"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mdp"
+    }
+   ],
    "lab:contrastsWith": [
     {
      "@id": "lab:method/hmm"
@@ -25692,6 +26397,19 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/my_article_02_crypto_predict_model_analytics/01_crypto_timeseries.html#sec-diag"
    },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/hidden-markov-model"
+    },
+    {
+     "@id": "lab:term/hmm"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/state-space-model"
+    }
+   ],
    "lab:partOf": [
     {
      "@id": "lab:method/viterbi-path"
