@@ -124,7 +124,7 @@ ahnboat.xyz에 끼워 넣는 '연구실 도구함' 배너입니다. 홈페이지
 | `ontology/<분야>.jsonld` | 분야 하나의 전체 온톨로지(SKOS 기반 JSON-LD). 기계가 읽는 용도 |
 | `feeds/index.json` | 분야 목록·통계. 지시문 생성 페이지가 읽음 |
 | `llms.txt` | 생성 AI가 이 사이트를 읽는 법 |
-| `snapshot/concepts.jsonl` | 로컬 LLM·RAG·MCP용 전체 스냅샷. 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계·이웃 12개, 임베딩용 `text`). 줄마다 라이선스·출처 표기 포함 |
+| `snapshot/concepts.jsonl` | 로컬 LLM·RAG·MCP용 전체 스냅샷. 한 줄 = 개념 하나(id·이름·유형·정의·분야·출처 URL·관계·이웃 12개·합친 다른 id `same_as`, 임베딩용 `text`). 줄마다 라이선스·출처 표기 포함 |
 | `snapshot/contents.jsonl` | 한 줄 = 해설 시리즈 하나(제목·분야·사이트·페이지 목록·개념 id) |
 | `ontology/_layers.jsonld` | 층(분야·토픽 노드)·관점(자동 보기)·통로(공유 개념 확정·후보) — `scripts/build_layers.py`가 만든다 |
 | `feeds/layers.json` | 분야 원형 온톨로지 보기(`layers/`) 화면용 압축 데이터 |

@@ -503,6 +503,7 @@ def write_snapshot(onto, fields, index, contents, repo_info):
                    definition=d, fields=[c for c in n.get("c", []) if c in fields], domains=n.get("d") or [],
                    topics=n.get("tp") or [], source_url=urls[0] if urls else "", sources=urls[:8],
                    relations=rels.get(n["id"], []), neighbors=nbrs.get(n["id"], [])[:12],
+                   same_as=n.get("same") or [],   # 이 개념으로 합친 다른 id (예전 id로 찾을 때 쓴다)
                    text="%s%s (%s): %s" % (ko, " / " + en if en else "", TYPE_KO.get(t, t), d or "정의 없음"))
         lines.append(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
     cpath = os.path.join(out_dir, "concepts.jsonl")
@@ -617,6 +618,8 @@ def write_jsonld(slug, name, lst, nodes, edges, updated, src_link):
         if n.get("def"):
             g["skos:definition"] = {"@value": n["def"], "@language": "ko"}
         g["rdfs:isDefinedBy"] = {"@id": where[nid]}
+        if n.get("same"):
+            g["skos:exactMatch"] = [{"@id": i} for i in n["same"]]
         if n.get("tp"):
             g["lab:topic"] = [{"@id": t} for t in n["tp"]]
         for r, targets in rel[nid].items():
