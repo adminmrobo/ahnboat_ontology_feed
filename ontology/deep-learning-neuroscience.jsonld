@@ -4673,6 +4673,502 @@
    ]
   },
   {
+   "@id": "lab:concept/cnn-vision-pipeline",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "신경망이 그림을 보는 네 단계",
+     "@language": "ko"
+    },
+    {
+     "@value": "How a CNN sees: four steps",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "숫자 격자 → 필터 → ReLU·풀링 → 깊은 층의 부품·전체",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#map"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/convolution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:bio/photoreceptor-ommatidium",
+   "@type": [
+    "skos:Concept",
+    "lab:BioAnalogue"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시각 세포·초파리 낱눈",
+     "@language": "ko"
+    },
+    {
+     "@value": "Photoreceptors and ommatidia",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 점의 밝기를 맡는 생물의 감각 단위",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sensory-processing"
+    }
+   ],
+   "lab:bioAnalogueOf": [
+    {
+     "@id": "lab:concept/pixel-grid"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/convolution-filter",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "3×3 필터 합성곱 (소벨 경계 필터)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Convolution with 3×3 edge filters",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "필터 숫자 × 진하기를 아홉 번 더해 점수, 196곳",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/convolution"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/max-pooling"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cnn-vision-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:bio/orientation-cell",
+   "@type": [
+    "skos:Concept",
+    "lab:BioAnalogue"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "방향 선택 세포 (고양이 시각 피질), T4·T5 (초파리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Orientation-selective cells; Drosophila T4/T5",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "특정 방향의 경계에 크게 반응",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sensory-processing"
+    }
+   ],
+   "lab:bioAnalogueOf": [
+    {
+     "@id": "lab:method/convolution-filter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:bio/complex-cell",
+   "@type": [
+    "skos:Concept",
+    "lab:BioAnalogue"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "복합 세포",
+     "@language": "ko"
+    },
+    {
+     "@value": "Complex cells",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조금 넓은 범위 어디든 선이 있으면 반응",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/sensory-processing"
+    }
+   ],
+   "lab:bioAnalogueOf": [
+    {
+     "@id": "lab:concept/max-pooling"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-hierarchy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "선 → 부품 → 전체 (특징의 위계)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Feature hierarchy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "깊은 층일수록 큰 모양에 반응",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/convolution"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
+    },
+    {
+     "@id": "lab:term/overfitting"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:concept/dropout"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    },
+    {
+     "@id": "lab:concept/data-augmentation"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/train-accuracy"
+    },
+    {
+     "@id": "lab:metric/validation-accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/variance"
+    }
+   ],
+   "lab:raises": [
+    {
+     "@id": "lab:concept/double-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inverted-dropout",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "역 드롭아웃 (×2)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Inverted dropout",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 때 살아남은 뉴런 출력에 1/(1−p)=2를 곱해 두어, 학습이 끝난 뒤 모두 켰을 때 출력 크기가 그대로 맞게 하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dropout"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dropout"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/implicit-ensemble",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "작은 망들의 평균 (암묵적 앙상블)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Implicit ensemble of thinned networks",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "스텝마다 다른 뉴런을 끈 작은 망이 시험되고, 학습 뒤에는 모든 뉴런을 켜서 그 작은 망들의 평균처럼 동작한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bagging"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/dropout"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/generalization-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "새 점 오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "Error on unseen points",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않은 새 점 99개에서 잰 오차. 일반 망 0.135, 드롭아웃 망 0.045.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   }
+  },
+  {
+   "@id": "lab:concept/training-error",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습 점 오차",
+     "@language": "ko"
+    },
+    {
+     "@value": "Training error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓴 점 12개에서 잰 오차. 일반 망 0.000, 드롭아웃 망 0.069.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   }
+  },
+  {
+   "@id": "lab:method/mlp-1-64-1",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1-64-1 tanh 망",
+     "@language": "ko"
+    },
+    {
+     "@value": "1-64-1 tanh network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입력 1개, tanh 은닉 뉴런 64개, 출력 1개의 작은 신경망.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/mlp"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/tanh",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "tanh 활성화 함수",
+     "@language": "ko"
+    },
+    {
+     "@value": "tanh activation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어떤 수든 −1~1로 누르는 활성화 함수. 기울기는 1 − h².",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/activation-function"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/mlp-1-64-1"
+    },
+    {
+     "@id": "lab:concept/forward-pass"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/noisy-sin3x",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "잡음 섞인 sin(3x) 점 12개",
+     "@language": "ko"
+    },
+    {
+     "@value": "12 noisy points of sin(3x)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓴 점 12개와 새 점 99개.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
+   }
+  },
+  {
    "@id": "lab:concept/word-embedding",
    "@type": [
     "skos:Concept",
@@ -5074,7 +5570,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "그 자리에서 길이와 각도를 재는 자 눈금 규칙.",
+    "@value": "그 자리에서 길이와 각도를 재는 자 눈금 규칙. 수를 1 바꿨을 때 실제로 간 거리를 자리마다 적어 둔 표.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -5988,7 +6484,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "인포그래픽이 말하는 rank는 축의 개수(차수)이고, 행렬의 rank는 독립인 열의 개수다. 이 페이지는 '차수'로 통일한다.",
+    "@value": "인포그래픽이 말하는 rank는 축의 개수(차수)이고, 행렬의 rank는 일차독립인 열의 최대 개수다. 이 페이지는 '차수'로 통일한다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -8485,92 +8981,6 @@
    ]
   },
   {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/one_day_deep_learning/index.html#r4"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
-    },
-    {
-     "@id": "lab:term/overfitting"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:concept/dropout"
-    },
-    {
-     "@id": "lab:concept/train-validation-split"
-    },
-    {
-     "@id": "lab:concept/data-augmentation"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
-    },
-    {
-     "@id": "lab:metric/train-accuracy"
-    },
-    {
-     "@id": "lab:metric/validation-accuracy"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/underfitting"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/variance"
-    }
-   ],
-   "lab:raises": [
-    {
-     "@id": "lab:concept/double-descent"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/weight-and-bias",
    "@type": [
     "skos:Concept",
@@ -11053,205 +11463,6 @@
    ]
   },
   {
-   "@id": "lab:concept/cnn-vision-pipeline",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "신경망이 그림을 보는 네 단계",
-     "@language": "ko"
-    },
-    {
-     "@value": "How a CNN sees: four steps",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "숫자 격자 → 필터 → ReLU·풀링 → 깊은 층의 부품·전체",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#map"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/convolution"
-    }
-   ]
-  },
-  {
-   "@id": "lab:bio/photoreceptor-ommatidium",
-   "@type": [
-    "skos:Concept",
-    "lab:BioAnalogue"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시각 세포·초파리 낱눈",
-     "@language": "ko"
-    },
-    {
-     "@value": "Photoreceptors and ommatidia",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 점의 밝기를 맡는 생물의 감각 단위",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sensory-processing"
-    }
-   ],
-   "lab:bioAnalogueOf": [
-    {
-     "@id": "lab:concept/pixel-grid"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/convolution-filter",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "3×3 필터 합성곱 (소벨 경계 필터)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Convolution with 3×3 edge filters",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "필터 숫자 × 진하기를 아홉 번 더해 점수, 196곳",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/convolution"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/max-pooling"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cnn-vision-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:bio/orientation-cell",
-   "@type": [
-    "skos:Concept",
-    "lab:BioAnalogue"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "방향 선택 세포 (고양이 시각 피질), T4·T5 (초파리)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Orientation-selective cells; Drosophila T4/T5",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "특정 방향의 경계에 크게 반응",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sensory-processing"
-    }
-   ],
-   "lab:bioAnalogueOf": [
-    {
-     "@id": "lab:method/convolution-filter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:bio/complex-cell",
-   "@type": [
-    "skos:Concept",
-    "lab:BioAnalogue"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "복합 세포",
-     "@language": "ko"
-    },
-    {
-     "@value": "Complex cells",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조금 넓은 범위 어디든 선이 있으면 반응",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/sensory-processing"
-    }
-   ],
-   "lab:bioAnalogueOf": [
-    {
-     "@id": "lab:concept/max-pooling"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/feature-hierarchy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "선 → 부품 → 전체 (특징의 위계)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Feature hierarchy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "깊은 층일수록 큰 모양에 반응",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_see_lab/index.html#s4"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/convolution"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/mae",
    "@type": [
     "skos:Concept",
@@ -11386,43 +11597,6 @@
    "lab:prerequisiteOf": [
     {
      "@id": "lab:concept/loss"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/tanh",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "tanh 활성화 함수",
-     "@language": "ko"
-    },
-    {
-     "@value": "tanh activation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어떤 수든 −1~1로 누르는 활성화 함수. 기울기는 1 − h².",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/neural_net_from_scratch_lab/index.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/activation-function"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/mlp-1-64-1"
-    },
-    {
-     "@id": "lab:concept/forward-pass"
     }
    ]
   },
@@ -13454,180 +13628,6 @@
    },
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/LoRA-fine-tuning-tutorial/index.html#stage"
-   }
-  },
-  {
-   "@id": "lab:concept/inverted-dropout",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "역 드롭아웃 (×2)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Inverted dropout",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 때 살아남은 뉴런 출력에 1/(1−p)=2를 곱해 두어, 학습이 끝난 뒤 모두 켰을 때 출력 크기가 그대로 맞게 하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dropout"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dropout"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/implicit-ensemble",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "작은 망들의 평균 (암묵적 앙상블)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Implicit ensemble of thinned networks",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "스텝마다 다른 뉴런을 끈 작은 망이 시험되고, 학습 뒤에는 모든 뉴런을 켜서 그 작은 망들의 평균처럼 동작한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bagging"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/dropout"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/generalization-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "새 점 오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "Error on unseen points",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않은 새 점 99개에서 잰 오차. 일반 망 0.135, 드롭아웃 망 0.045.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
-   }
-  },
-  {
-   "@id": "lab:concept/training-error",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습 점 오차",
-     "@language": "ko"
-    },
-    {
-     "@value": "Training error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓴 점 12개에서 잰 오차. 일반 망 0.000, 드롭아웃 망 0.069.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
-   }
-  },
-  {
-   "@id": "lab:method/mlp-1-64-1",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1-64-1 tanh 망",
-     "@language": "ko"
-    },
-    {
-     "@value": "1-64-1 tanh network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "입력 1개, tanh 은닉 뉴런 64개, 출력 1개의 작은 신경망.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/mlp"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:dataset/noisy-sin3x",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "잡음 섞인 sin(3x) 점 12개",
-     "@language": "ko"
-    },
-    {
-     "@value": "12 noisy points of sin(3x)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓴 점 12개와 새 점 99개.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Dropout-neural-network-tutorial/index.html#stage"
    }
   },
   {

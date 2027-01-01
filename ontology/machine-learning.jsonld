@@ -12,6 +12,1370 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/hyperparameter",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하이퍼파라미터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hyperparameter",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv5"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/하이퍼파라미터"
+    },
+    {
+     "@id": "lab:term/hyperparameter"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    },
+    {
+     "@id": "lab:topic/gradient-descent"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/seed"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/parameter"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/optimization-layers"
+    },
+    {
+     "@id": "lab:method/sgd"
+    },
+    {
+     "@id": "lab:concept/model-comparison"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/grid-search"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/r2",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "R² (결정계수)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coefficient of determination",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "설명된 변동의 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/r-squared"
+    },
+    {
+     "@id": "lab:metric/explained-variance"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/coefficient-interpretation"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/sse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
+    },
+    {
+     "@id": "lab:term/overfitting"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    },
+    {
+     "@id": "lab:metric/train-test-gap"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:method/early-stopping"
+    },
+    {
+     "@id": "lab:concept/dropout"
+    },
+    {
+     "@id": "lab:concept/train-validation-split"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    },
+    {
+     "@id": "lab:concept/data-augmentation"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/underfitting"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/cross-validation"
+    },
+    {
+     "@id": "lab:concept/decision-tree-regression"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/variance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/dashboards",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대시보드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Dashboards",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 지표와 그래프를 한 화면에 모은 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/index.html#top"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/dashboard"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dashboards"
+    },
+    {
+     "@id": "lab:topic/primes"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/grid-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "격자 탐색",
+     "@language": "ko"
+    },
+    {
+     "@value": "grid search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv5"
+   },
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/curse-of-dimensionality"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/linear-regression",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일차함수 예측식(단순 선형 회귀)",
+     "@language": "ko"
+    },
+    {
+     "@value": "simple linear regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/linear-regression"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    },
+    {
+     "@id": "lab:metric/mse"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/polynomial-regression"
+    },
+    {
+     "@id": "lab:method/ridge"
+    },
+    {
+     "@id": "lab:method/lasso"
+    },
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/polynomial-features"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market"
+    },
+    {
+     "@id": "lab:dataset/fish-market-x10"
+    },
+    {
+     "@id": "lab:dataset/perch"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/closed-form"
+    },
+    {
+     "@id": "lab:concept/feature-engineering"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/mlp"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/standardization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "표준화",
+     "@language": "ko"
+    },
+    {
+     "@value": "standardization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/12"
+    },
+    {
+     "@id": "lab:concept/input-normalization"
+    },
+    {
+     "@id": "lab:concept/standardization"
+    },
+    {
+     "@id": "lab:concept/표준화"
+    },
+    {
+     "@id": "lab:method/standard-scaler"
+    },
+    {
+     "@id": "lab:method/standardize"
+    },
+    {
+     "@id": "lab:term/standardization"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/dispersion"
+    },
+    {
+     "@id": "lab:topic/feature-engineering"
+    },
+    {
+     "@id": "lab:topic/high-dim-geometry"
+    },
+    {
+     "@id": "lab:topic/normalization-layers"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/knn"
+    },
+    {
+     "@id": "lab:concept/learning-rate"
+    },
+    {
+     "@id": "lab:method/adam"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:concept/collinear-valley"
+    },
+    {
+     "@id": "lab:method/linear-regression"
+    },
+    {
+     "@id": "lab:method/ridge"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    }
+   ],
+   "lab:motivates": [
+    {
+     "@id": "lab:concept/silhouette"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/ml-workflow"
+    },
+    {
+     "@id": "lab:concept/knn-svm-practice"
+    },
+    {
+     "@id": "lab:concept/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특징",
+     "@language": "ko"
+    },
+    {
+     "@value": "feature",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이와 무게 같은 변수에서 분류에 쓸 단서로 뽑아낸 값이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#brief"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/feature"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/k-means"
+    },
+    {
+     "@id": "lab:concept/feature-engineering"
+    },
+    {
+     "@id": "lab:method/knn"
+    },
+    {
+     "@id": "lab:concept/euclidean-distance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/feature-vector"
+    },
+    {
+     "@id": "lab:concept/features-targets"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/regularization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "규제",
+     "@language": "ko"
+    },
+    {
+     "@value": "regularization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수에 벌점을 줘 0 쪽으로 당기기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/규제"
+    },
+    {
+     "@id": "lab:method/regularization"
+    },
+    {
+     "@id": "lab:term/regularization"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    },
+    {
+     "@id": "lab:topic/weight-decay"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/logistic-regression"
+    },
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/kernel"
+    },
+    {
+     "@id": "lab:method/ensemble"
+    }
+   ],
+   "lab:개선": [
+    {
+     "@id": "lab:metric/rmse"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/generalization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/underfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과소적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Underfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 점수도 낮은 상태. 모델이 너무 단순하다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/underfitting"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/generalization"
+    },
+    {
+     "@id": "lab:concept/midterm-map"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/regularization"
+    },
+    {
+     "@id": "lab:concept/bias"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cross-validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "교차검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cross-validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다섯 조각으로 다섯 번 재기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/index.html#top"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/교차검증"
+    },
+    {
+     "@id": "lab:term/cross-validation"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cross-validation"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:평가": [
+    {
+     "@id": "lab:concept/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/precision-recall"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sensitivity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "민감도",
+     "@language": "ko"
+    },
+    {
+     "@value": "sensitivity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 있는 경우를 양성으로 잡아내는 비율. TP ÷ (TP+FN)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/bayes-theorem"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/train-test-split",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습/시험 나누기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Train-test split",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/train-test-split"
+    },
+    {
+     "@id": "lab:term/train-test-split"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    },
+    {
+     "@id": "lab:method/cross-validation"
+    },
+    {
+     "@id": "lab:concept/train-optimum"
+    },
+    {
+     "@id": "lab:metric/mae"
+    },
+    {
+     "@id": "lab:concept/choose-k"
+    },
+    {
+     "@id": "lab:concept/overfitting"
+    },
+    {
+     "@id": "lab:concept/data-leakage"
+    },
+    {
+     "@id": "lab:metric/accuracy"
+    },
+    {
+     "@id": "lab:concept/ml-workflow"
+    },
+    {
+     "@id": "lab:concept/accuracy-trap"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/standardization"
+    },
+    {
+     "@id": "lab:concept/optimization-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/cross-validation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "5겹 교차검증",
+     "@language": "ko"
+    },
+    {
+     "@value": "5-fold cross-validation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다섯 판 평균과 흔들림",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv5"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/cross-validation"
+    },
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/model-selection"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    },
+    {
+     "@id": "lab:concept/data-leakage"
+    }
+   ],
+   "lab:raises": [
+    {
+     "@id": "lab:concept/selection-bias"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/evaluation-trust"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-engineering",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특성공학(PolynomialFeatures)",
+     "@language": "ko"
+    },
+    {
+     "@value": "feature engineering",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원시 데이터에서 모델이 더 잘 배우도록 특성을 새로 만들거나 바꾸는 과정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/특성-공학"
+    },
+    {
+     "@id": "lab:method/feature-engineering"
+    },
+    {
+     "@id": "lab:term/feature-engineering"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/split-variability"
+    },
+    {
+     "@id": "lab:concept/overfitting"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/classifier-function"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/generalization",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일반화와 과대적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "generalization and overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "처음 보는 데이터에서도 잘 맞히는 능력(일반화). 학습 데이터만 잘 맞히고 새 데이터에 약하면 과대적합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#brief"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/coefficient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "계수",
+     "@language": "ko"
+    },
+    {
+     "@value": "coefficient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 과거 값에 곱하는 고정된 숫자. 학습이 끝나면 입력이 무엇이든 그대로다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/coefficient"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/regularization"
+    },
+    {
+     "@id": "lab:concept/sensitivity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/coefficient-dynamics"
+    },
+    {
+     "@id": "lab:concept/loss-landscape"
+    },
+    {
+     "@id": "lab:concept/optimization-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ridge",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "릿지 회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ridge regression",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "XᵀX에 λI를 더해 흔들리는 답을 안정시킴",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/ridge"
+    },
+    {
+     "@id": "lab:method/ridge-regression"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weight-decay"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/lasso"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/perch"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lasso",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "라쏘 회귀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Lasso",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기울기 절댓값 벌점(L1)으로 쓸모없는 기울기를 0으로 만드는 엔진.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv4"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/lasso"
+    },
+    {
+     "@id": "lab:method/lasso-regression"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/variable-selection"
+    },
+    {
+     "@id": "lab:topic/weight-decay"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/r2"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cross-validation"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/feature-selection"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/perch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/polynomial-features",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특성 늘리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "polynomial features",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "길이², 길이×높이처럼 기존 특성을 곱해 새 특성을 만드는 방법(PolynomialFeatures).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/ridge"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/feature-engineering"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/perch"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/l2-penalty",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제곱합 묶기",
+     "@language": "ko"
+    },
+    {
+     "@value": "L2 penalty",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수를 제곱해 더한 값을 작게 유지하려는 조건. 큰 계수일수록 훨씬 강하게 줄어듦.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/ridge"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/l1-penalty",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "절댓값 합 묶기",
+     "@language": "ko"
+    },
+    {
+     "@value": "L1 penalty",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "계수의 절댓값을 더한 값을 작게 유지하려는 조건. 작은 계수는 0으로 떨어지기 쉬움.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lasso"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/feature-selection",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특성 고르기",
+     "@language": "ko"
+    },
+    {
+     "@value": "feature selection",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "예측에 쓸 특성만 남기고 나머지를 빼는 일. 라쏘는 계수를 0으로 만들어 저절로 함.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv4"
+   }
+  },
+  {
+   "@id": "lab:concept/objective",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "학습 목표",
+     "@language": "ko"
+    },
+    {
+     "@value": "objective function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 줄이려는 값. 규제 모델은 '틀린 정도 + alpha × 계수 크기'를 함께 줄임.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/regularization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/alpha",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "alpha",
+     "@language": "ko"
+    },
+    {
+     "@value": "alpha (regularization strength)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "규제의 세기를 정하는 손잡이. 클수록 계수를 강하게 누름.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/objective"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/hyperparameter"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/train-test-gap",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "훈련-테스트 차이",
+     "@language": "ko"
+    },
+    {
+     "@value": "train-test gap",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "훈련 R²에서 테스트 R²를 뺀 값. 클수록 과적합.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv5"
+   }
+  },
+  {
+   "@id": "lab:dataset/perch",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "농어 56마리",
+     "@language": "ko"
+    },
+    {
+     "@value": "perch measurements (56 fish)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "농어의 길이·높이·폭(cm)과 무게(g). 훈련 42, 테스트 14(random_state=42).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#hero"
+   }
+  },
+  {
    "@id": "lab:concept/loss-function",
    "@type": [
     "skos:Concept",
@@ -1340,98 +2704,6 @@
    ]
   },
   {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-2_machine_learning.html#s8"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
-    },
-    {
-     "@id": "lab:term/overfitting"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    },
-    {
-     "@id": "lab:metric/train-test-gap"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:method/early-stopping"
-    },
-    {
-     "@id": "lab:concept/dropout"
-    },
-    {
-     "@id": "lab:concept/train-validation-split"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    },
-    {
-     "@id": "lab:concept/data-augmentation"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/underfitting"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    },
-    {
-     "@id": "lab:concept/cross-validation"
-    },
-    {
-     "@id": "lab:concept/decision-tree-regression"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/variance"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/accuracy",
    "@type": [
     "skos:Concept",
@@ -2621,83 +3893,6 @@
    "lab:partOf": [
     {
      "@id": "lab:method/expert-system"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/train-test-split",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습/시험 나누기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Train-test split",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "20%를 시험지로 봉인하고 80%로만 학습",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/rulebase_to_agent/1-2_machine_learning.html#s7"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:method/train-test-split"
-    },
-    {
-     "@id": "lab:term/train-test-split"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    },
-    {
-     "@id": "lab:method/cross-validation"
-    },
-    {
-     "@id": "lab:concept/train-optimum"
-    },
-    {
-     "@id": "lab:metric/mae"
-    },
-    {
-     "@id": "lab:concept/choose-k"
-    },
-    {
-     "@id": "lab:concept/overfitting"
-    },
-    {
-     "@id": "lab:concept/data-leakage"
-    },
-    {
-     "@id": "lab:metric/accuracy"
-    },
-    {
-     "@id": "lab:concept/ml-workflow"
-    },
-    {
-     "@id": "lab:concept/accuracy-trap"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/standardization"
-    },
-    {
-     "@id": "lab:concept/optimization-layers"
     }
    ]
   },
@@ -4965,7 +6160,7 @@
     }
    ],
    "skos:definition": {
-    "@value": "워커끼리는 말을 섞지 않고 지휘자만 거치는 구조. 지금 대부분의 멀티에이전트가 이 모습이다.",
+    "@value": "워커가 따로 떨어져 일하고 지휘자가 조율하는 구조. 제품에 따라 워커끼리 말할 수 있는 것도 있다.",
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
@@ -5361,75 +6556,6 @@
    ]
   },
   {
-   "@id": "lab:concept/hyperparameter",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하이퍼파라미터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hyperparameter",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 전에 사람이 정하는 값. 학습률, 배치 크기, 층 수, 규제 세기 등.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch15"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/하이퍼파라미터"
-    },
-    {
-     "@id": "lab:term/hyperparameter"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    },
-    {
-     "@id": "lab:topic/gradient-descent"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/seed"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/parameter"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/optimization-layers"
-    },
-    {
-     "@id": "lab:method/sgd"
-    },
-    {
-     "@id": "lab:concept/model-comparison"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:method/grid-search"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/parameter",
    "@type": [
     "skos:Concept",
@@ -5642,189 +6768,6 @@
    ]
   },
   {
-   "@id": "lab:method/linear-regression",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일차함수 예측식(단순 선형 회귀)",
-     "@language": "ko"
-    },
-    {
-     "@value": "simple linear regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "품질 = a × 온도 + b. 대결에서 시차의 효과만 비교하려고 쓴 가장 단순한 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/linear-regression"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    },
-    {
-     "@id": "lab:metric/mse"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/polynomial-regression"
-    },
-    {
-     "@id": "lab:method/ridge"
-    },
-    {
-     "@id": "lab:method/lasso"
-    },
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:method/polynomial-features"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/fish-market"
-    },
-    {
-     "@id": "lab:dataset/fish-market-x10"
-    },
-    {
-     "@id": "lab:dataset/perch"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/closed-form"
-    },
-    {
-     "@id": "lab:concept/feature-engineering"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/mlp"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/standardization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "표준화",
-     "@language": "ko"
-    },
-    {
-     "@value": "standardization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "길이와 무게처럼 크기가 다른 값을 같은 기준으로 맞춰 거리 기반 분류에 쓰는 처리이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch22"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/12"
-    },
-    {
-     "@id": "lab:concept/input-normalization"
-    },
-    {
-     "@id": "lab:concept/standardization"
-    },
-    {
-     "@id": "lab:concept/표준화"
-    },
-    {
-     "@id": "lab:method/standard-scaler"
-    },
-    {
-     "@id": "lab:method/standardize"
-    },
-    {
-     "@id": "lab:term/standardization"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dispersion"
-    },
-    {
-     "@id": "lab:topic/feature-engineering"
-    },
-    {
-     "@id": "lab:topic/high-dim-geometry"
-    },
-    {
-     "@id": "lab:topic/normalization-layers"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/knn"
-    },
-    {
-     "@id": "lab:concept/learning-rate"
-    },
-    {
-     "@id": "lab:method/adam"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:concept/collinear-valley"
-    },
-    {
-     "@id": "lab:method/linear-regression"
-    },
-    {
-     "@id": "lab:method/ridge"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
-   "lab:motivates": [
-    {
-     "@id": "lab:concept/silhouette"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/ml-workflow"
-    },
-    {
-     "@id": "lab:concept/knn-svm-practice"
-    },
-    {
-     "@id": "lab:concept/gradient-descent"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/sgd",
    "@type": [
     "skos:Concept",
@@ -5880,6 +6823,51 @@
    "lab:relatedTo": [
     {
      "@id": "lab:concept/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/adam",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Adam",
+     "@language": "ko"
+    },
+    {
+     "@value": "Adam optimizer",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "걸음 크기를 기울기의 크기에 맞춰 알아서 조절하는 경사 하강법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch32"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    },
+    {
+     "@id": "lab:method/mlp"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/bias-correction"
     }
    ]
   },
@@ -7231,6 +8219,250 @@
    ]
   },
   {
+   "@id": "lab:method/momentum",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모멘텀",
+     "@language": "ko"
+    },
+    {
+     "@value": "Momentum",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 많이 오른 종목 묶음을 사는 전략.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch29"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/gradient-descent"
+    },
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/gradient-descent"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/adagrad",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AdaGrad",
+     "@language": "ko"
+    },
+    {
+     "@value": "AdaGrad",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "G ← G + g², θ ← θ − η·g/(√G+ε). 기울기 제곱을 모두 더해 실제 보폭이 줄기만 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch30"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/rare-input-advantage"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/rare-input-advantage",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "드문 입력에 학습률이 큰 채로 남는다",
+     "@language": "ko"
+    },
+    {
+     "@value": "Larger learning rate survives for rare inputs",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch30"
+   }
+  },
+  {
+   "@id": "lab:method/rmsprop",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RMSprop",
+     "@language": "ko"
+    },
+    {
+     "@value": "RMSprop",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "s ← 0.9s + 0.1g², θ ← θ − η·g/(√s+ε). 요즘 기울기 제곱을 평균 내어 실제 보폭이 다시 커질 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch31"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/adagrad"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bias-correction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "치우침 보정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bias correction",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch32"
+   }
+  },
+  {
+   "@id": "lab:method/adamw",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AdamW",
+     "@language": "ko"
+    },
+    {
+     "@value": "AdamW",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "θ ← θ − ηλθ 뒤에 Adam 한 걸음. 가중치 감쇠를 나누기 밖에서 따로 적용한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch33"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/momentum-adam"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/adam"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/decoupled-weight-decay"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weight-decay",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치 감쇠 λ",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight decay",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch33"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weight-decay"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/decoupled-weight-decay"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/decoupled-weight-decay",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "감쇠를 나누기 뒤로 빼기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Decoupled weight decay",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/gradient_descent_zero_lab/dialogue.html#ch33"
+   }
+  },
+  {
    "@id": "lab:concept/regression-analysis",
    "@type": [
     "skos:Concept",
@@ -7523,109 +8755,6 @@
     },
     {
      "@id": "lab:topic/unsupervised-learning"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/r2",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "R² (결정계수)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Coefficient of determination",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "설명된 변동의 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/unsupervised_fish_lab/03_folding.html#s3"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/r-squared"
-    },
-    {
-     "@id": "lab:metric/explained-variance"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/coefficient-interpretation"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/sse"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/feature",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특징",
-     "@language": "ko"
-    },
-    {
-     "@value": "feature",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "길이와 무게 같은 변수에서 분류에 쓸 단서로 뽑아낸 값이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/unsupervised_fish_lab/01_no_answer_key.html#map"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/feature"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/k-means"
-    },
-    {
-     "@id": "lab:concept/feature-engineering"
-    },
-    {
-     "@id": "lab:method/knn"
-    },
-    {
-     "@id": "lab:concept/euclidean-distance"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/feature-vector"
-    },
-    {
-     "@id": "lab:concept/features-targets"
     }
    ]
   },
@@ -10329,130 +11458,6 @@
    ]
   },
   {
-   "@id": "lab:concept/regularization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "규제",
-     "@language": "ko"
-    },
-    {
-     "@value": "regularization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계수에 벌점을 줘 0 쪽으로 당기기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/규제"
-    },
-    {
-     "@id": "lab:method/regularization"
-    },
-    {
-     "@id": "lab:term/regularization"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/generalization"
-    },
-    {
-     "@id": "lab:topic/weight-decay"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/logistic-regression"
-    },
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/kernel"
-    },
-    {
-     "@id": "lab:method/ensemble"
-    }
-   ],
-   "lab:개선": [
-    {
-     "@id": "lab:metric/rmse"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/generalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/underfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과소적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Underfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "훈련 점수도 낮은 상태. 모델이 너무 단순하다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/weeks/w08_midterm_review.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/underfitting"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/generalization"
-    },
-    {
-     "@id": "lab:concept/midterm-map"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/regularization"
-    },
-    {
-     "@id": "lab:concept/bias"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/k-means",
    "@type": [
     "skos:Concept",
@@ -10811,58 +11816,6 @@
    ]
   },
   {
-   "@id": "lab:concept/cross-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "교차검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cross-validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다섯 조각으로 다섯 번 재기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/교차검증"
-    },
-    {
-     "@id": "lab:term/cross-validation"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cross-validation"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ],
-   "lab:평가": [
-    {
-     "@id": "lab:concept/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/precision-recall"
-    }
-   ]
-  },
-  {
    "@id": "lab:term/baseline",
    "@type": [
     "skos:Concept",
@@ -11182,64 +12135,6 @@
    ]
   },
   {
-   "@id": "lab:concept/feature-engineering",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특성공학(PolynomialFeatures)",
-     "@language": "ko"
-    },
-    {
-     "@value": "feature engineering",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원시 데이터에서 모델이 더 잘 배우도록 특성을 새로 만들거나 바꾸는 과정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/특성-공학"
-    },
-    {
-     "@id": "lab:method/feature-engineering"
-    },
-    {
-     "@id": "lab:term/feature-engineering"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/split-variability"
-    },
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/regularization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/classifier-function"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/gini-impurity",
    "@type": [
     "skos:Concept",
@@ -11498,54 +12393,6 @@
     },
     {
      "@id": "lab:concept/decision-tree-regression"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/coefficient",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "계수",
-     "@language": "ko"
-    },
-    {
-     "@value": "coefficient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "각 과거 값에 곱하는 고정된 숫자. 학습이 끝나면 입력이 무엇이든 그대로다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/python_machine_learning_lab/index.html#floors"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/coefficient"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/regularization"
-    },
-    {
-     "@id": "lab:concept/sensitivity"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/coefficient-dynamics"
-    },
-    {
-     "@id": "lab:concept/loss-landscape"
-    },
-    {
-     "@id": "lab:concept/optimization-layers"
     }
    ]
   },
@@ -15356,43 +16203,6 @@
    ]
   },
   {
-   "@id": "lab:concept/dashboards",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대시보드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Dashboards",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 지표와 그래프를 한 화면에 모은 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ml_project_lab/materials/w03_fish_two_species_dashboard.html#kg"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/dashboard"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/dashboards"
-    },
-    {
-     "@id": "lab:topic/primes"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/time-series",
    "@type": [
     "skos:Concept",
@@ -15470,46 +16280,6 @@
    "lab:raises": [
     {
      "@id": "lab:concept/data-leakage"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/adam",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Adam",
-     "@language": "ko"
-    },
-    {
-     "@value": "Adam optimizer",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "걸음 크기를 기울기의 크기에 맞춰 알아서 조절하는 경사 하강법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ml_project_lab/materials/w01_tensor_dashboard.html#land2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/gradient-descent"
-    },
-    {
-     "@id": "lab:topic/momentum-adam"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/gradient-descent"
-    },
-    {
-     "@id": "lab:method/mlp"
     }
    ]
   },
@@ -18264,95 +19034,6 @@
    ]
   },
   {
-   "@id": "lab:method/grid-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "격자 탐색",
-     "@language": "ko"
-    },
-    {
-     "@value": "grid search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "일정 간격의 모든 조합을 다 계산하는 탐색. 이 페이지의 탐색 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/03_rate_batch_epoch.html#lv4"
-   },
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/curse-of-dimensionality"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/cross-validation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "5겹 교차검증",
-     "@language": "ko"
-    },
-    {
-     "@value": "5-fold cross-validation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다섯 판 평균과 흔들림",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/fish_market_learning_epoch_etc/01_setting_the_board.html#lv5"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/cross-validation"
-    },
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/model-selection"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/hyperparameter"
-    },
-    {
-     "@id": "lab:concept/data-leakage"
-    }
-   ],
-   "lab:raises": [
-    {
-     "@id": "lab:concept/selection-bias"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/evaluation-trust"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/cross-entropy-loss",
    "@type": [
     "skos:Concept",
@@ -19854,128 +20535,6 @@
    ]
   },
   {
-   "@id": "lab:method/ridge",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "릿지 회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Ridge regression",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "XᵀX에 λI를 더해 흔들리는 답을 안정시킴",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_model_lab_01/part4_learn.html#ch19"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/ridge"
-    },
-    {
-     "@id": "lab:method/ridge-regression"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weight-decay"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/lasso"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/regularization"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/perch"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lasso",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "라쏘 회귀",
-     "@language": "ko"
-    },
-    {
-     "@value": "Lasso",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기울기 절댓값 벌점(L1)으로 쓸모없는 기울기를 0으로 만드는 엔진.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_model_lab_01/part4_learn.html#ch20"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/lasso"
-    },
-    {
-     "@id": "lab:method/lasso-regression"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/variable-selection"
-    },
-    {
-     "@id": "lab:topic/weight-decay"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/regularization"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cross-validation"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/feature-selection"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/perch"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/regression-tree",
    "@type": [
     "skos:Concept",
@@ -21064,45 +21623,6 @@
    "lab:contrastsWith": [
     {
      "@id": "lab:concept/generalization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/generalization",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "일반화와 과대적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "generalization and overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "처음 보는 데이터에서도 잘 맞히는 능력(일반화). 학습 데이터만 잘 맞히고 새 데이터에 약하면 과대적합.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Over_fitting_lab/part1_sia.html#ch1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/r2"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/test-set"
     }
    ]
   },
@@ -22815,277 +23335,6 @@
      "@id": "lab:term/baseline"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/sensitivity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "민감도",
-     "@language": "ko"
-    },
-    {
-     "@value": "sensitivity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 있는 경우를 양성으로 잡아내는 비율. TP ÷ (TP+FN)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/bayes-theorem"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/overfitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/polynomial-features",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특성 늘리기",
-     "@language": "ko"
-    },
-    {
-     "@value": "polynomial features",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "길이², 길이×높이처럼 기존 특성을 곱해 새 특성을 만드는 방법(PolynomialFeatures).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/ridge"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/feature-engineering"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/perch"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/l2-penalty",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제곱합 묶기",
-     "@language": "ko"
-    },
-    {
-     "@value": "L2 penalty",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계수를 제곱해 더한 값을 작게 유지하려는 조건. 큰 계수일수록 훨씬 강하게 줄어듦.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/ridge"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/l1-penalty",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "절댓값 합 묶기",
-     "@language": "ko"
-    },
-    {
-     "@value": "L1 penalty",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "계수의 절댓값을 더한 값을 작게 유지하려는 조건. 작은 계수는 0으로 떨어지기 쉬움.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lasso"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/feature-selection",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특성 고르기",
-     "@language": "ko"
-    },
-    {
-     "@value": "feature selection",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "예측에 쓸 특성만 남기고 나머지를 빼는 일. 라쏘는 계수를 0으로 만들어 저절로 함.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv4"
-   }
-  },
-  {
-   "@id": "lab:concept/objective",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "학습 목표",
-     "@language": "ko"
-    },
-    {
-     "@value": "objective function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 줄이려는 값. 규제 모델은 '틀린 정도 + alpha × 계수 크기'를 함께 줄임.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/regularization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/alpha",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "alpha",
-     "@language": "ko"
-    },
-    {
-     "@value": "alpha (regularization strength)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "규제의 세기를 정하는 손잡이. 클수록 계수를 강하게 누름.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/objective"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/hyperparameter"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/train-test-gap",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "훈련-테스트 차이",
-     "@language": "ko"
-    },
-    {
-     "@value": "train-test gap",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "훈련 R²에서 테스트 R²를 뺀 값. 클수록 과적합.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#lv5"
-   }
-  },
-  {
-   "@id": "lab:dataset/perch",
-   "@type": [
-    "skos:Concept",
-    "lab:Dataset"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "농어 56마리",
-     "@language": "ko"
-    },
-    {
-     "@value": "perch measurements (56 fish)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "농어의 길이·높이·폭(cm)과 무게(g). 훈련 42, 테스트 14(random_state=42).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/Regression_ridge_lasso/RG_ridge_lasso.html#hero"
-   }
   },
   {
    "@id": "lab:metric/f1",
