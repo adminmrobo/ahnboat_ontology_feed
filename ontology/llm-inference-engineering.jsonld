@@ -12,6 +12,3467 @@
  "dct:creator": "안상선 (Ahn Sangsun)",
  "@graph": [
   {
+   "@id": "lab:concept/token",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 (토큰)",
+     "@language": "ko"
+    },
+    {
+     "@value": "token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/token"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/tokenization"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/tokenization"
+    },
+    {
+     "@id": "lab:concept/next-token-prediction"
+    },
+    {
+     "@id": "lab:concept/context-window"
+    },
+    {
+     "@id": "lab:concept/token-sampling"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
+    },
+    {
+     "@id": "lab:method/text-encoder"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hidden-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hidden state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/hidden-state"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn-lstm"
+    },
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:term/lm-head"
+    },
+    {
+     "@id": "lab:method/hmm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 빗나감",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Mean Absolute Error, 평균 절대 오차. 예측과 실제의 차이(절댓값)의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/7"
+    },
+    {
+     "@id": "lab:metric/mean-abs-error"
+    },
+    {
+     "@id": "lab:metric/mean-absolute-error"
+    },
+    {
+     "@id": "lab:term/mae"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/classification-vs-regression"
+    },
+    {
+     "@id": "lab:concept/validation-set"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/rmse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLM",
+     "@language": "ko"
+    },
+    {
+     "@value": "large language model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/llm"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/decoder-only"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/llm-at-work"
+    },
+    {
+     "@id": "lab:method/rag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rnn",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "RNN",
+     "@language": "ko"
+    },
+    {
+     "@value": "recurrent neural network",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/rnn"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn-lstm"
+    },
+    {
+     "@id": "lab:concept/artificial-neuron"
+    },
+    {
+     "@id": "lab:concept/deep-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:concept/attention"
+    },
+    {
+     "@id": "lab:method/transformer"
+    },
+    {
+     "@id": "lab:method/bptt"
+    },
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/hidden-state"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:term/vanishing-gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/vanishing-gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기 소실",
+     "@language": "ko"
+    },
+    {
+     "@value": "vanishing gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/vanishing-gradient"
+    },
+    {
+     "@id": "lab:concept/기울기-소실"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
+    },
+    {
+     "@id": "lab:topic/rnn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn-lstm"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/exploding-gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lstm",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LSTM",
+     "@language": "ko"
+    },
+    {
+     "@value": "long short-term memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn-lstm"
+    },
+    {
+     "@id": "lab:concept/artificial-neuron"
+    }
+   ],
+   "lab:specialCaseOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:term/cell-state"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/test-accuracy"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/rag",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LLM과 RAG",
+     "@language": "ko"
+    },
+    {
+     "@value": "large language models and retrieval-augmented generation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대규모 언어모델에 벡터 데이터베이스에서 검색한 관련 문서를 함께 넣어, 최신·조직 고유 정보를 근거로 답을 생성하게 하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/rag"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/graphrag"
+    },
+    {
+     "@id": "lab:concept/llm-agent"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/context-engineering"
+    },
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ],
+   "lab:derivedFrom": [
+    {
+     "@id": "lab:concept/vector-database"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/precision-recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정밀도·재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Precision and recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "경보 중 진짜 비율과 공격 중 잡은 비율",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/9"
+    },
+    {
+     "@id": "lab:concept/precision-recall"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/crime-anomaly-detection"
+    },
+    {
+     "@id": "lab:topic/llm-benchmarks"
+    },
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/classification-evaluation"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/over-extraction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/llm-agent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "에이전트",
+     "@language": "ko"
+    },
+    {
+     "@value": "LLM agent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/agent"
+    },
+    {
+     "@id": "lab:concept/ai-agent"
+    },
+    {
+     "@id": "lab:method/ai-agent"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:area/systems"
+    },
+    {
+     "@id": "lab:topic/mdp"
+    },
+    {
+     "@id": "lab:topic/planning-agents"
+    },
+    {
+     "@id": "lab:topic/pretrained-lm"
+    },
+    {
+     "@id": "lab:topic/prompting"
+    }
+   ],
+   "lab:uses": [
+    {
+     "@id": "lab:concept/llm"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/tool-calling"
+    },
+    {
+     "@id": "lab:concept/knowledge-graph"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:term/hallucination"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/overfitting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "과적합",
+     "@language": "ko"
+    },
+    {
+     "@value": "Overfitting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습 데이터의 잡음까지 외운 상태.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
+    },
+    {
+     "@id": "lab:term/overfitting"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/bias-variance"
+    },
+    {
+     "@id": "lab:topic/generalization"
+    }
+   ],
+   "lab:addressedBy": [
+    {
+     "@id": "lab:concept/dropout"
+    },
+    {
+     "@id": "lab:concept/train-test-split"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/validation-loss"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/epoch"
+    },
+    {
+     "@id": "lab:concept/benchmark-contamination"
+    },
+    {
+     "@id": "lab:concept/variance"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/cross-validation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lag",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시차(공정 지연)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lag / process delay",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/autocorrelation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/time-series",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시계열",
+     "@language": "ko"
+    },
+    {
+     "@value": "time series",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간 순서대로 쌓인 측정값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#why"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/시계열"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    },
+    {
+     "@id": "lab:topic/trend-seasonality"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/lookback"
+    },
+    {
+     "@id": "lab:concept/sliding-window"
+    },
+    {
+     "@id": "lab:concept/autocorrelation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lookback",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "창 길이 (lookback)",
+     "@language": "ko"
+    },
+    {
+     "@value": "lookback",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "거슬러 보는 과거 날 수. 이 페이지의 “창 길이”. 창에 들어가는 날 수. 이 페이지의 모델에서는 기억의 길이와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sliding-window"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/embedding",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "임베딩",
+     "@language": "ko"
+    },
+    {
+     "@value": "embedding",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-01-how-genai-works/2"
+    },
+    {
+     "@id": "lab:term/embedding"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/word-embedding"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/next-token-prediction"
+    },
+    {
+     "@id": "lab:concept/softmax"
+    },
+    {
+     "@id": "lab:concept/attention"
+    },
+    {
+     "@id": "lab:method/positional-encoding"
+    },
+    {
+     "@id": "lab:method/semantic-search"
+    },
+    {
+     "@id": "lab:method/memorilla"
+    },
+    {
+     "@id": "lab:concept/vector-database"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/bag-of-words"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/cell-state",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "셀 상태",
+     "@language": "ko"
+    },
+    {
+     "@value": "cell state",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "LSTM의 장기 기억 줄. 게이트가 지우고 더하며 시점마다 다음으로 넘긴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/cell-state"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/forget-gate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/input-gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "입력 게이트",
+     "@language": "ko"
+    },
+    {
+     "@value": "input gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 후보 내용(g)을 셀 상태에 얼마나 더할지 정하는 문.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/input-gate"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/attention",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어텐션",
+     "@language": "ko"
+    },
+    {
+     "@value": "attention",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-01-how-genai-works/12"
+    },
+    {
+     "@id": "lab:term/attention"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/attention-mechanism"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/gpt"
+    },
+    {
+     "@id": "lab:method/scaled-dot-product-attention"
+    },
+    {
+     "@id": "lab:concept/quadratic-cost"
+    },
+    {
+     "@id": "lab:method/transformer"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/language-model"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/autocorrelation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자기상관(ACF·PACF)",
+     "@language": "ko"
+    },
+    {
+     "@value": "autocorrelation (ACF, PACF)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "현재 값이 자기 자신의 과거 값과 얼마나 닮았는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/autocorrelation"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/autocorrelation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/time-series"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/short-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/context-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모장(문맥)",
+     "@language": "ko"
+    },
+    {
+     "@value": "context",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/context-language-model"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/sliding-window"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/quadratic-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/forget-gate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "망각 게이트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Forget gate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "옛 기억을 얼마나 남길지 정하는 문. 1에 가까우면 유지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/잊음-게이트"
+    },
+    {
+     "@id": "lab:term/forget-gate"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/lstm-gru"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/lstm"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/constant-error-path"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/exploding-gradient",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기울기 폭발",
+     "@language": "ko"
+    },
+    {
+     "@value": "Exploding gradient",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "반대로 층을 지날수록 기울기가 커져 학습이 튕겨 나가는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:method/bptt",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시간을 펼친 역전파 (BPTT)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Backpropagation through time",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "걸음마다 칸을 복사해 펼친 긴 망으로 보고, 손실에서 기울기를 거꾸로 흘리는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/backprop-through-time"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/backpropagation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rnn"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:term/vanishing-gradient"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/echo",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메아리 디테일",
+     "@language": "ko"
+    },
+    {
+     "@value": "Echo details",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 디테일 8개 가운데 2~4개를 고정값에서",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/autocorrelation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/ar-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "AR·ARIMA 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "autoregressive and ARIMA models",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "과거 값들의 가중합(AR), 과거 오차의 가중합(MA), 차분(I)을 조합한 시계열 예측 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/arima"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/validation-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검증 데이터",
+     "@language": "ko"
+    },
+    {
+     "@value": "Validation set",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않고 설정과 멈출 때를 고르는 데 쓰는 데이터.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/validation-data"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/semantic-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "의미 검색",
+     "@language": "ko"
+    },
+    {
+     "@value": "Semantic search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문장 임베딩과 벡터 DB로 뜻이 가까운 글을 찾기",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/semantic-search"
+    },
+    {
+     "@id": "lab:method/embedding-search"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/embedding-space"
+    },
+    {
+     "@id": "lab:topic/vector-search"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/chunk-topk-retrieval"
+    },
+    {
+     "@id": "lab:metric/f1"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:topic/rag"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/top1-hit"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/pebble-lamp-toy"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:method/rag"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/agent-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억 (메모)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이미 조회한 결과를 적어 두어 같은 조회를 되풀이하지 않게 하는 자리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/reproducibility"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/react-loop"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/sliding-window",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "창 (window)",
+     "@language": "ko"
+    },
+    {
+     "@value": "sliding window",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "다음 값을 짐작할 때 펼쳐 놓는 과거 구간. 거슬러 보는 날 수(lookback)와 같은 말로 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/memory-horizon"
+    },
+    {
+     "@id": "lab:concept/context-window"
+    },
+    {
+     "@id": "lab:concept/training-sample"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-horizon",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억의 길이",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory horizon",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델의 예측에 영향을 줄 수 있는 가장 먼 과거까지의 거리. 창 모델에서는 창 길이와 같다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/context-window"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/training-sample",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "연습 문제 (학습 샘플)",
+     "@language": "ko"
+    },
+    {
+     "@value": "training sample",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "(창, 정답 하루) 한 쌍. 창이 길수록 만들 수 있는 개수가 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/sliding-window"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/naive-forecast",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어제 값 그대로 (나이브 예측)",
+     "@language": "ko"
+    },
+    {
+     "@value": "naive forecast",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "내일 값을 오늘 값으로 두는 가장 쉬운 기준선.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/time-series"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/ar-model"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/baseline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/seasonality",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "되풀이되는 흐름 (계절성)",
+     "@language": "ko"
+    },
+    {
+     "@value": "seasonality",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요일·달처럼 일정한 간격으로 되풀이되는 오르내림.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/short-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/short-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단기기억 (빨리 꺼지는 메아리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "short memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메아리가 하루마다 일정한 비율로 줄어 금방 0이 되는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/long-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/half-life",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "반감기",
+     "@language": "ko"
+    },
+    {
+     "@value": "half-life",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메아리가 절반으로 줄어드는 데 걸리는 날 수.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/decay-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하루 뒤 남는 비율 (φ)",
+     "@language": "ko"
+    },
+    {
+     "@value": "decay rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "하루가 지날 때 메아리가 몇 배로 남는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/half-life"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/deseasonalize",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "요일 평균 빼기",
+     "@language": "ko"
+    },
+    {
+     "@value": "deseasonalizing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요일별 평균을 빼서 되풀이되는 흐름을 걷어 내는 손질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
+   },
+   "lab:solves": [
+    {
+     "@id": "lab:concept/seasonality"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/long-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "장기기억 (천천히 꺼지는 메아리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "long memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메아리가 날 수의 거듭제곱으로 천천히 줄어 몇 달이 지나도 남는 기록의 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/hurst-exponent",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "허스트 지수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Hurst exponent",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메아리가 얼마나 오래 가는지 나타내는 숫자. 0.5면 기억 없음, 1에 가까울수록 오래 간다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/long-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hyperbolic-decay",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "나누기로 줄기 (거듭제곱 감쇠)",
+     "@language": "ko"
+    },
+    {
+     "@value": "hyperbolic decay",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메아리가 날 수의 거듭제곱에 반비례해 줄어드는 모양.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/long-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/fractional-differencing",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분수 차분",
+     "@language": "ko"
+    },
+    {
+     "@value": "fractional differencing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "천천히 꺼지는 메아리를 세기 d 하나로 담는 방법. ARFIMA의 핵심.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
+   },
+   "lab:solves": [
+    {
+     "@id": "lab:concept/long-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/mean-reversion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평소로 돌아가기",
+     "@language": "ko"
+    },
+    {
+     "@value": "mean reversion",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시간이 지나면 값이 평소 수준 쪽으로 돌아오는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/long-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/running-memo",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "메모 한 자리 (지수 평균)",
+     "@language": "ko"
+    },
+    {
+     "@value": "running memo (exponential average)",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 값이 올 때마다 옛 메모를 일정 비율 남기고 새 값을 더해 고쳐 쓰는 숫자 하나.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/hidden-state"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/multi-timescale"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/retention-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "남기는 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "retention rate",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "메모를 고쳐 쓸 때 옛 메모를 얼마나 남기는지.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/running-memo"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/multi-timescale",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "속도가 다른 메모 여러 자리",
+     "@language": "ko"
+    },
+    {
+     "@value": "multiple timescales",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "빠른 메모와 느린 메모를 함께 써서 천천히 꺼지는 메아리를 흉내 내는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/constant-error-path",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "줄지 않는 길",
+     "@language": "ko"
+    },
+    {
+     "@value": "constant error path",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지우개가 1에 가까울 때 메모와 학습 신호가 줄지 않고 지나가는 경로.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/no-single-best-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기록이 승자를 정한다",
+     "@language": "ko"
+    },
+    {
+     "@value": "no single best memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어느 기억 방식이 좋은지는 기록의 성질과 과제에 따라 달라진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/record-property",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기록의 성질",
+     "@language": "ko"
+    },
+    {
+     "@value": "properties of a record",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "되풀이되는 무늬가 있는지, 메아리가 빨리 꺼지는지 오래 가는지 같은 특성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/no-single-best-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/stateless-model",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "간직하지 않는 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "stateless inference",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델은 요청을 처리한 뒤 아무것도 들고 있지 않는다. 대화 중에 모델 속 숫자는 바뀌지 않는다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/history-resend"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/history-resend",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지난 대화 다시 보내기",
+     "@language": "ko"
+    },
+    {
+     "@value": "conversation history resend",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화 프로그램이 지난 대화 전체를 새 질문 앞에 붙여 매번 다시 보내는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/truncation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/truncation",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "앞부분 잘라 내기",
+     "@language": "ko"
+    },
+    {
+     "@value": "truncation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화가 창보다 길 때 가장 오래된 부분부터 버리는 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/quadratic-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "제곱으로 느는 값",
+     "@language": "ko"
+    },
+    {
+     "@value": "quadratic cost",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "조각이 n개면 견줄 쌍이 n × n개가 되어, 조각 수보다 빠르게 일이 느는 성질.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/lost-in-the-middle",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가운데 놓침",
+     "@language": "ko"
+    },
+    {
+     "@value": "lost in the middle",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "긴 입력의 가운데에 놓인 정보가 앞·끝에 놓인 정보보다 덜 쓰이는 경향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/position-effect",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자리 효과",
+     "@language": "ko"
+    },
+    {
+     "@value": "position effect",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 정보라도 입력 안의 자리에 따라 답에 쓰이는 정도가 달라지는 현상.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv2"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/lost-in-the-middle"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/horizontal-context-scaling",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "맥락의 수평 확장",
+     "@language": "ko"
+    },
+    {
+     "@value": "Horizontal context scaling",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "창 하나를 키우는 대신 읽을 것을 여러 에이전트에게 나눠 맡기고 각자 제 창으로 읽게 하는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#sum"
+   }
+  },
+  {
+   "@id": "lab:concept/parametric-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델 속 기억 (가중치)",
+     "@language": "ko"
+    },
+    {
+     "@value": "parametric memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습으로 모델의 숫자에 담긴 지식. 고치려면 다시 학습하거나 편집해야 한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/external-memory"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/staleness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/contextual-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "창 안의 기억",
+     "@language": "ko"
+    },
+    {
+     "@value": "contextual memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "이번 요청에 넣은 글. 요청이 끝나면 사라진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/external-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/external-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "바깥 기억 (외부 저장소)",
+     "@language": "ko"
+    },
+    {
+     "@value": "external memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델 밖의 문서·표·색인에 보관한 정보. 모델과 따로 남고 직접 고칠 수 있다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
+   },
+   "lab:solves": [
+    {
+     "@id": "lab:concept/staleness"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/memory-combination"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/staleness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "낡은 답",
+     "@language": "ko"
+    },
+    {
+     "@value": "staleness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "세상의 사실이 바뀌었는데 예전 사실로 답하는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/memory-combination",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세 서랍을 함께 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "combining memory types",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "답 하나에 모델 속 지식, 창 안의 글, 바깥에서 찾아온 정보가 함께 쓰이는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:method/compaction",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대화 압축 (요약하며 가기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "conversation compaction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "오래된 대화를 짧은 요약으로 바꿔 창 안에 남기는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/summary-of-summary",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "요약의 요약",
+     "@language": "ko"
+    },
+    {
+     "@value": "summary of summaries",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지난 요약을 새 요약에 합쳐 다시 줄이는 일. 거듭할수록 세부가 빠진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/compaction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/retention-per-pass",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "한 번에 남는 비율",
+     "@language": "ko"
+    },
+    {
+     "@value": "retention per pass",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요약을 한 번 거칠 때 사실 하나가 빠지지 않고 남을 가능성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/summary-of-summary"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/lexical-search",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "낱말로 찾기",
+     "@language": "ko"
+    },
+    {
+     "@value": "lexical search",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질문과 같은 낱말이 든 글을 찾는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/note-store",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "쪽지 서랍",
+     "@language": "ko"
+    },
+    {
+     "@value": "note store",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화에서 나온 말을 날짜와 함께 한 장씩 보관한 바깥 저장소.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/rag"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-tradeoff",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "값과 성적의 엇갈림",
+     "@language": "ko"
+    },
+    {
+     "@value": "cost-accuracy tradeoff",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "더 많이 맞히는 방법일수록 요청마다 읽는 글이 많아지는 경향.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/hybrid-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/hybrid-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "섞어 쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "hybrid memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 원문, 요점, 꺼내 읽기를 한 창에 층으로 겹쳐 쓰는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/token-budget",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "조각 예산",
+     "@language": "ko"
+    },
+    {
+     "@value": "token budget",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "창 하나를 층마다 얼마씩 나눠 쓸지 정한 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hybrid-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-layers",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억의 층",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory layers",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 원문 층, 요점 층, 꺼내 읽기 층처럼 맡은 일이 다른 기억의 겹.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hybrid-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/semantic-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사실 기억 (의미 기억)",
+     "@language": "ko"
+    },
+    {
+     "@value": "semantic memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "무엇이 어떠한지에 관한 기억. 답의 근거가 된다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/episodic-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/episodic-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "경험 기억 (일화 기억)",
+     "@language": "ko"
+    },
+    {
+     "@value": "episodic memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전에 어떻게 했더니 어떻게 됐는지에 관한 기억. 본보기로 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/experience-memory"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/procedural-memory"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/llm-agent"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/revisiting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/procedural-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "하는 법 기억 (절차 기억)",
+     "@language": "ko"
+    },
+    {
+     "@value": "procedural memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "말투와 일하는 방식에 관한 기억. 늘 적용한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/over-extraction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "너무 많이 적기 (과잉 추출)",
+     "@language": "ko"
+    },
+    {
+     "@value": "over-extraction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "쓸모없는 말까지 적어 서랍을 흐리는 것. 정밀도가 떨어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/under-extraction"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/under-extraction",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "너무 적게 적기 (과소 추출)",
+     "@language": "ko"
+    },
+    {
+     "@value": "under-extraction",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "필요한 말을 적지 않아 서랍에 없는 것. 재현율이 떨어진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/hot-path-write",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대화 중에 적기",
+     "@language": "ko"
+    },
+    {
+     "@value": "hot-path memory formation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화가 진행되는 동안 바로 기억을 저장하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/background-write"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/write-latency"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/background-write",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "대화 뒤에 적기",
+     "@language": "ko"
+    },
+    {
+     "@value": "background memory formation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대화가 끝난 뒤 돌아보며 기억을 뽑아 저장하는 방식.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/write-latency",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적느라 늘어나는 기다림",
+     "@language": "ko"
+    },
+    {
+     "@value": "write latency",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기억을 고르고 저장하는 동안 답이 늦어지는 시간.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/profile-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "프로필 (한 장에 고쳐 쓰기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "profile memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "주제마다 한 자리를 두고 새 정보가 오면 그 자리를 고쳐 쓰는 기억.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/collection-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/collection-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모음 (쪽지 더하기)",
+     "@language": "ko"
+    },
+    {
+     "@value": "collection memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "새 정보가 올 때마다 기록을 하나씩 더하고 필요할 때 찾아 쓰는 기억.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/memory-maintenance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억 돌보기 (유지)",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory maintenance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "어긋난 기억을 찾고, 지금 맞는 것을 표시하고, 이력을 남기는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/hybrid-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/conflicting-memories",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "어긋난 쪽지",
+     "@language": "ko"
+    },
+    {
+     "@value": "conflicting memories",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "같은 주제인데 내용이 다른 옛 기록과 새 기록.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/memory-maintenance"
+    },
+    {
+     "@id": "lab:concept/staleness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/supersede",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "덮어쓰기",
+     "@language": "ko"
+    },
+    {
+     "@value": "overwrite",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "옛 기록을 새 내용으로 바꾸는 처리. 이력은 사라진다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/invalidate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/invalidate",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "낡음 표시하기",
+     "@language": "ko"
+    },
+    {
+     "@value": "invalidate with history",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "옛 기록을 지우지 않고 언제까지 맞았는지 표시해 두는 처리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/knowledge-graph",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "지식 그래프",
+     "@language": "ko"
+    },
+    {
+     "@value": "knowledge graph",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "대상과 관계를 뽑아 “누가 — 무슨 관계 — 무엇”으로 이어 둔 기록.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knowledge-graph"
+    }
+   ],
+   "lab:solves": [
+    {
+     "@id": "lab:concept/conflicting-memories"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/graph-visualization"
+    },
+    {
+     "@id": "lab:method/five-graph-questions"
+    },
+    {
+     "@id": "lab:concept/context-graph"
+    },
+    {
+     "@id": "lab:method/graphrag"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/rag"
+    }
+   ],
+   "lab:governedBy": [
+    {
+     "@id": "lab:method/shacl"
+    }
+   ],
+   "lab:measuredBy": [
+    {
+     "@id": "lab:metric/kg-fact-count"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/temporal-validity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "언제 맞았는지 적기",
+     "@language": "ko"
+    },
+    {
+     "@value": "temporal validity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기록마다 그 내용이 맞았던 기간을 함께 적어 두는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/invalidate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/memorilla",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Memorilla",
+     "@language": "ko"
+    },
+    {
+     "@value": "Memorilla",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "저장된 문서 전체에서 질문에 필요한 것을 고정된 수의 기억 토큰으로 모아 모델에 넘기는 기억 장치.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/memory-token",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기억 토큰",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory token",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "글이 아니라 모델의 입력 자리에 바로 넣는 숫자 묶음. Memorilla는 16개를 쓴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/memorilla"
+    },
+    {
+     "@id": "lab:concept/textworld"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/query-conditioned-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "질문을 보고 만드는 기억",
+     "@language": "ko"
+    },
+    {
+     "@value": "query-conditioned memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "질문이 온 뒤에 그 질문에 맞게 꺼내어 줄이는 기억. 질문을 모르고 미리 줄이는 요약과 다르다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/memorilla"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/frozen-llm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "손대지 않는 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "frozen LLM",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가중치를 바꾸지 않고 그대로 쓰는 모델.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/memorilla"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/benchmark-reading",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "성적표 끝까지 읽기",
+     "@language": "ko"
+    },
+    {
+     "@value": "reading the full benchmark table",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "평균이나 대표 수치만 보지 않고 시험별로 앞선 곳과 뒤진 곳을 가르는 읽기.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/visited-set",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가 본 방 목록",
+     "@language": "ko"
+    },
+    {
+     "@value": "visited set",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지나온 곳을 적어 둔 가장 단순한 경험 기억.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
+   },
+   "lab:broader": [
+    {
+     "@id": "lab:concept/episodic-memory"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/revisiting",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "맴돌기",
+     "@language": "ko"
+    },
+    {
+     "@value": "revisiting",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "지나온 곳을 기억하지 못해 같은 곳을 되풀이해 가는 것.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/textworld",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "글로 하는 게임 (TextWorld)",
+     "@language": "ko"
+    },
+    {
+     "@value": "TextWorld",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "방 설명을 글로 읽고 행동을 글로 적어 목표를 이루는 게임 환경.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv2"
+   }
+  },
+  {
+   "@id": "lab:concept/swarm",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스웜(에이전트 묶음)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Agent swarm",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "에이전트 여러 대를 한꺼번에 띄워 하나의 일을 맡기는 구성.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/deployment"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/swarm-written-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "여럿이 만든 기억 파일",
+     "@language": "ko"
+    },
+    {
+     "@value": "Swarm-written memory files",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "에이전트 묶음이 지난 기록을 함께 읽고 추려 만든 기억 파일. 그 파일을 받은 다른 에이전트가 새 문제를 푼다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/swarm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/peer-messaging",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "일꾼끼리 직접 통신",
+     "@language": "ko"
+    },
+    {
+     "@value": "Peer-to-peer worker messaging",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "일하는 에이전트가 지휘자를 거치지 않고 서로에게 바로 알린 것을 전하는 길.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/swarm"
+    }
+   ],
+   "lab:hasLimitation": [
+    {
+     "@id": "lab:concept/token-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-length",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "길이 (얼마나 멀리)",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory length",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "얼마나 먼 과거의 정보가 답에 닿을 수 있는가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/memory-fidelity"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-fidelity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "충실도 (얼마나 정확히)",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory fidelity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "닿은 정보가 얼마나 원래 내용 그대로인가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/memory-freshness"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/memory-freshness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "갱신 (얼마나 지금에 맞게)",
+     "@language": "ko"
+    },
+    {
+     "@value": "memory freshness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "바뀐 사실이 얼마나 빨리, 틀림없이 반영되는가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
+   }
+  },
+  {
+   "@id": "lab:concept/system-vs-model-memory",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "모델의 기억과 시스템의 기억",
+     "@language": "ko"
+    },
+    {
+     "@value": "model memory vs system memory",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모델 스스로 가진 것(가중치와 창)과, 모델을 둘러싼 장치가 넣어 주는 것의 구분.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/memory-layers"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/arima",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "ARIMA",
+     "@language": "ko"
+    },
+    {
+     "@value": "ARIMA",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/arima"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/harness",
    "@type": [
     "skos:Concept",
@@ -917,136 +4378,6 @@
    ]
   },
   {
-   "@id": "lab:method/rag",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM과 RAG",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language models and retrieval-augmented generation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대규모 언어모델에 벡터 데이터베이스에서 검색한 관련 문서를 함께 넣어, 최신·조직 고유 정보를 근거로 답을 생성하게 하는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ontology_trend_report/index.html#g-graphrag"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rag"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/graphrag"
-    },
-    {
-     "@id": "lab:concept/llm-agent"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/context-engineering"
-    },
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ],
-   "lab:derivedFrom": [
-    {
-     "@id": "lab:concept/vector-database"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm-agent",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "에이전트",
-     "@language": "ko"
-    },
-    {
-     "@value": "LLM agent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "목표를 받아 도구를 부르고 여러 단계를 스스로 실행하는 AI 시스템.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ontology_trend_report/index.html#g-agent"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/agent"
-    },
-    {
-     "@id": "lab:concept/ai-agent"
-    },
-    {
-     "@id": "lab:method/ai-agent"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:area/systems"
-    },
-    {
-     "@id": "lab:topic/mdp"
-    },
-    {
-     "@id": "lab:topic/planning-agents"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    },
-    {
-     "@id": "lab:topic/prompting"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/llm"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/tool-calling"
-    },
-    {
-     "@id": "lab:concept/knowledge-graph"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:term/hallucination"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
    "@id": "lab:concept/ontology",
    "@type": [
     "skos:Concept",
@@ -1101,69 +4432,6 @@
    "lab:governedBy": [
     {
      "@id": "lab:standard/owl2"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/knowledge-graph",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지식 그래프",
-     "@language": "ko"
-    },
-    {
-     "@value": "knowledge graph",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대상과 관계를 뽑아 “누가 — 무슨 관계 — 무엇”으로 이어 둔 기록.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ontology_trend_report/index.html#g-kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knowledge-graph"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/conflicting-memories"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/graph-visualization"
-    },
-    {
-     "@id": "lab:method/five-graph-questions"
-    },
-    {
-     "@id": "lab:concept/context-graph"
-    },
-    {
-     "@id": "lab:method/graphrag"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/rag"
-    }
-   ],
-   "lab:governedBy": [
-    {
-     "@id": "lab:method/shacl"
-    }
-   ],
-   "lab:measuredBy": [
-    {
-     "@id": "lab:metric/kg-fact-count"
     }
    ]
   },
@@ -4644,3158 +7912,6 @@
    "rdfs:isDefinedBy": {
     "@id": "https://adminmrobo.github.io/nlp20_five_floor_map/index.html#duel"
    }
-  },
-  {
-   "@id": "lab:concept/token",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 (토큰)",
-     "@language": "ko"
-    },
-    {
-     "@value": "token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델이 글을 읽는 단위. 낱말보다 잘게 나뉘기도 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/token"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/tokenization"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/tokenization"
-    },
-    {
-     "@id": "lab:concept/next-token-prediction"
-    },
-    {
-     "@id": "lab:concept/context-window"
-    },
-    {
-     "@id": "lab:concept/token-sampling"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/embedding"
-    },
-    {
-     "@id": "lab:method/text-encoder"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hidden-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hidden state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지금까지 읽은 것을 요약한 64칸짜리 숫자 묶음 h. 걸음마다 새로 계산되어 덮어써진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/hidden-state"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn-lstm"
-    },
-    {
-     "@id": "lab:method/lstm"
-    },
-    {
-     "@id": "lab:method/rnn"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:term/lm-head"
-    },
-    {
-     "@id": "lab:method/hmm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 빗나감",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Mean Absolute Error, 평균 절대 오차. 예측과 실제의 차이(절댓값)의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/7"
-    },
-    {
-     "@id": "lab:metric/mean-abs-error"
-    },
-    {
-     "@id": "lab:metric/mean-absolute-error"
-    },
-    {
-     "@id": "lab:term/mae"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/classification-vs-regression"
-    },
-    {
-     "@id": "lab:concept/validation-set"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/rmse"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/llm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LLM",
-     "@language": "ko"
-    },
-    {
-     "@value": "large language model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "수십억~수조 파라미터의 대규모 언어모델. 범용성·창발성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/llm"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/decoder-only"
-    },
-    {
-     "@id": "lab:topic/pretrained-lm"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/llm-at-work"
-    },
-    {
-     "@id": "lab:method/rag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/rnn",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "RNN",
-     "@language": "ko"
-    },
-    {
-     "@value": "recurrent neural network",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "순환 신경망. 이전 은닉 상태를 다음 시점에 넘기며 순서를 처리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/rnn"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn-lstm"
-    },
-    {
-     "@id": "lab:concept/artificial-neuron"
-    },
-    {
-     "@id": "lab:concept/deep-learning"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm"
-    },
-    {
-     "@id": "lab:concept/attention"
-    },
-    {
-     "@id": "lab:method/transformer"
-    },
-    {
-     "@id": "lab:method/bptt"
-    },
-    {
-     "@id": "lab:concept/embedding"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:concept/hidden-state"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:term/vanishing-gradient"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/vanishing-gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기 소실",
-     "@language": "ko"
-    },
-    {
-     "@value": "vanishing gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "긴 순서를 거꾸로 거치며 학습 신호가 거듭 곱해져 사라지는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/vanishing-gradient"
-    },
-    {
-     "@id": "lab:concept/기울기-소실"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
-    },
-    {
-     "@id": "lab:topic/rnn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn-lstm"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/exploding-gradient"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lstm",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LSTM",
-     "@language": "ko"
-    },
-    {
-     "@value": "long short-term memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "셀 상태와 망각·입력·출력 게이트로 장기 기억을 지키는 RNN.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn-lstm"
-    },
-    {
-     "@id": "lab:concept/artificial-neuron"
-    }
-   ],
-   "lab:specialCaseOf": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ],
-   "lab:uses": [
-    {
-     "@id": "lab:term/cell-state"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/test-accuracy"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/precision-recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정밀도·재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Precision and recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "경보 중 진짜 비율과 공격 중 잡은 비율",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/9"
-    },
-    {
-     "@id": "lab:concept/precision-recall"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/crime-anomaly-detection"
-    },
-    {
-     "@id": "lab:topic/llm-benchmarks"
-    },
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/classification-evaluation"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/over-extraction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/overfitting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "과적합",
-     "@language": "ko"
-    },
-    {
-     "@value": "Overfitting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습 데이터의 잡음까지 외운 상태.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/11"
-    },
-    {
-     "@id": "lab:term/overfitting"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/bias-variance"
-    },
-    {
-     "@id": "lab:topic/generalization"
-    }
-   ],
-   "lab:addressedBy": [
-    {
-     "@id": "lab:concept/dropout"
-    },
-    {
-     "@id": "lab:concept/train-test-split"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/validation-loss"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/epoch"
-    },
-    {
-     "@id": "lab:concept/benchmark-contamination"
-    },
-    {
-     "@id": "lab:concept/variance"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/cross-validation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lag",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차(공정 지연)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lag / process delay",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "원인 변화가 결과에 나타나기까지의 시간. 항상 과거 방향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/time-series",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시계열",
-     "@language": "ko"
-    },
-    {
-     "@value": "time series",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간 순서대로 쌓인 측정값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#why"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/시계열"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/time-series"
-    },
-    {
-     "@id": "lab:topic/trend-seasonality"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/lookback"
-    },
-    {
-     "@id": "lab:concept/sliding-window"
-    },
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lookback",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "창 길이 (lookback)",
-     "@language": "ko"
-    },
-    {
-     "@value": "lookback",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "거슬러 보는 과거 날 수. 이 페이지의 “창 길이”. 창에 들어가는 날 수. 이 페이지의 모델에서는 기억의 길이와 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/sliding-window"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/embedding",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "임베딩",
-     "@language": "ko"
-    },
-    {
-     "@value": "embedding",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "그림·글을 의미가 담긴 짧은 숫자 묶음으로 바꾼 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-01-how-genai-works/2"
-    },
-    {
-     "@id": "lab:term/embedding"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/word-embedding"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/next-token-prediction"
-    },
-    {
-     "@id": "lab:concept/softmax"
-    },
-    {
-     "@id": "lab:concept/attention"
-    },
-    {
-     "@id": "lab:method/positional-encoding"
-    },
-    {
-     "@id": "lab:method/semantic-search"
-    },
-    {
-     "@id": "lab:method/memorilla"
-    },
-    {
-     "@id": "lab:concept/vector-database"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/bag-of-words"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/cell-state",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "셀 상태",
-     "@language": "ko"
-    },
-    {
-     "@value": "cell state",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "LSTM의 장기 기억 줄. 게이트가 지우고 더하며 시점마다 다음으로 넘긴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/cell-state"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/forget-gate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/input-gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "입력 게이트",
-     "@language": "ko"
-    },
-    {
-     "@value": "input gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 후보 내용(g)을 셀 상태에 얼마나 더할지 정하는 문.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/input-gate"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/attention",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어텐션",
-     "@language": "ko"
-    },
-    {
-     "@value": "attention",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질의와 키의 맞음 정도로 가중치를 정해 값들을 가중 평균하는 계산.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-01-how-genai-works/12"
-    },
-    {
-     "@id": "lab:term/attention"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/attention-mechanism"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/gpt"
-    },
-    {
-     "@id": "lab:method/scaled-dot-product-attention"
-    },
-    {
-     "@id": "lab:concept/quadratic-cost"
-    },
-    {
-     "@id": "lab:method/transformer"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/language-model"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/autocorrelation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자기상관(ACF·PACF)",
-     "@language": "ko"
-    },
-    {
-     "@value": "autocorrelation (ACF, PACF)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "현재 값이 자기 자신의 과거 값과 얼마나 닮았는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/autocorrelation"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/autocorrelation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/time-series"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/short-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/context-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모장(문맥)",
-     "@language": "ko"
-    },
-    {
-     "@value": "context",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "AI가 지금 펼쳐 두고 읽는 글 전체. 질문, 대화, 검색 결과가 모두 여기에 쌓인다. 한도가 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/context-language-model"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/sliding-window"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/quadratic-cost"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/forget-gate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "망각 게이트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Forget gate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "옛 기억을 얼마나 남길지 정하는 문. 1에 가까우면 유지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/잊음-게이트"
-    },
-    {
-     "@id": "lab:term/forget-gate"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/lstm-gru"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/lstm"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/constant-error-path"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/exploding-gradient",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기울기 폭발",
-     "@language": "ko"
-    },
-    {
-     "@value": "Exploding gradient",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "반대로 층을 지날수록 기울기가 커져 학습이 튕겨 나가는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:method/bptt",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시간을 펼친 역전파 (BPTT)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Backpropagation through time",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "걸음마다 칸을 복사해 펼친 긴 망으로 보고, 손실에서 기울기를 거꾸로 흘리는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/backprop-through-time"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/backpropagation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rnn"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:term/vanishing-gradient"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/echo",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메아리 디테일",
-     "@language": "ko"
-    },
-    {
-     "@value": "Echo details",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 디테일 8개 가운데 2~4개를 고정값에서",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/autocorrelation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/ar-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "AR·ARIMA 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "autoregressive and ARIMA models",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "과거 값들의 가중합(AR), 과거 오차의 가중합(MA), 차분(I)을 조합한 시계열 예측 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/arima"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/validation-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검증 데이터",
-     "@language": "ko"
-    },
-    {
-     "@value": "Validation set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않고 설정과 멈출 때를 고르는 데 쓰는 데이터.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/validation-data"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/data-splitting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/semantic-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "의미 검색",
-     "@language": "ko"
-    },
-    {
-     "@value": "Semantic search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문장 임베딩과 벡터 DB로 뜻이 가까운 글을 찾기",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/semantic-search"
-    },
-    {
-     "@id": "lab:method/embedding-search"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/embedding-space"
-    },
-    {
-     "@id": "lab:topic/vector-search"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/chunk-topk-retrieval"
-    },
-    {
-     "@id": "lab:metric/f1"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:topic/rag"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/top1-hit"
-    }
-   ],
-   "lab:evaluatedOn": [
-    {
-     "@id": "lab:dataset/pebble-lamp-toy"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:method/rag"
-    }
-   ],
-   "lab:measuredBy": [
-    {
-     "@id": "lab:concept/cosine-similarity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/agent-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억 (메모)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Agent memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이미 조회한 결과를 적어 두어 같은 조회를 되풀이하지 않게 하는 자리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/reproducibility"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/react-loop"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/sliding-window",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "창 (window)",
-     "@language": "ko"
-    },
-    {
-     "@value": "sliding window",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "다음 값을 짐작할 때 펼쳐 놓는 과거 구간. 거슬러 보는 날 수(lookback)와 같은 말로 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/memory-horizon"
-    },
-    {
-     "@id": "lab:concept/context-window"
-    },
-    {
-     "@id": "lab:concept/training-sample"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-horizon",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억의 길이",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory horizon",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델의 예측에 영향을 줄 수 있는 가장 먼 과거까지의 거리. 창 모델에서는 창 길이와 같다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/context-window"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/training-sample",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "연습 문제 (학습 샘플)",
-     "@language": "ko"
-    },
-    {
-     "@value": "training sample",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "(창, 정답 하루) 한 쌍. 창이 길수록 만들 수 있는 개수가 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/sliding-window"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/naive-forecast",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어제 값 그대로 (나이브 예측)",
-     "@language": "ko"
-    },
-    {
-     "@value": "naive forecast",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "내일 값을 오늘 값으로 두는 가장 쉬운 기준선.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_1_window_is_memory.html#lv1"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/time-series"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/ar-model"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/baseline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/seasonality",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "되풀이되는 흐름 (계절성)",
-     "@language": "ko"
-    },
-    {
-     "@value": "seasonality",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요일·달처럼 일정한 간격으로 되풀이되는 오르내림.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/short-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/short-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단기기억 (빨리 꺼지는 메아리)",
-     "@language": "ko"
-    },
-    {
-     "@value": "short memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메아리가 하루마다 일정한 비율로 줄어 금방 0이 되는 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/long-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/half-life",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "반감기",
-     "@language": "ko"
-    },
-    {
-     "@value": "half-life",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메아리가 절반으로 줄어드는 데 걸리는 날 수.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/decay-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하루 뒤 남는 비율 (φ)",
-     "@language": "ko"
-    },
-    {
-     "@value": "decay rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "하루가 지날 때 메아리가 몇 배로 남는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/half-life"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/deseasonalize",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "요일 평균 빼기",
-     "@language": "ko"
-    },
-    {
-     "@value": "deseasonalizing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요일별 평균을 빼서 되풀이되는 흐름을 걷어 내는 손질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_2_fading_echo.html#lv2"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/seasonality"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/long-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "장기기억 (천천히 꺼지는 메아리)",
-     "@language": "ko"
-    },
-    {
-     "@value": "long memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메아리가 날 수의 거듭제곱으로 천천히 줄어 몇 달이 지나도 남는 기록의 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/hurst-exponent",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "허스트 지수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Hurst exponent",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메아리가 얼마나 오래 가는지 나타내는 숫자. 0.5면 기억 없음, 1에 가까울수록 오래 간다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/long-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hyperbolic-decay",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "나누기로 줄기 (거듭제곱 감쇠)",
-     "@language": "ko"
-    },
-    {
-     "@value": "hyperbolic decay",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메아리가 날 수의 거듭제곱에 반비례해 줄어드는 모양.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/long-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/fractional-differencing",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분수 차분",
-     "@language": "ko"
-    },
-    {
-     "@value": "fractional differencing",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "천천히 꺼지는 메아리를 세기 d 하나로 담는 방법. ARFIMA의 핵심.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv1"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/long-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/mean-reversion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평소로 돌아가기",
-     "@language": "ko"
-    },
-    {
-     "@value": "mean reversion",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시간이 지나면 값이 평소 수준 쪽으로 돌아오는 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_3_long_memory.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/long-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/running-memo",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "메모 한 칸 (지수 평균)",
-     "@language": "ko"
-    },
-    {
-     "@value": "running memo (exponential average)",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 값이 올 때마다 옛 메모를 일정 비율 남기고 새 값을 더해 고쳐 쓰는 숫자 하나.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/hidden-state"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/multi-timescale"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/retention-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "남기는 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "retention rate",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "메모를 고쳐 쓸 때 옛 메모를 얼마나 남기는지.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/running-memo"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/multi-timescale",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "속도가 다른 메모 여러 칸",
-     "@language": "ko"
-    },
-    {
-     "@value": "multiple timescales",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "빠른 메모와 느린 메모를 함께 써서 천천히 꺼지는 메아리를 흉내 내는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_4_reading_state.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/constant-error-path",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "줄지 않는 길",
-     "@language": "ko"
-    },
-    {
-     "@value": "constant error path",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지우개가 1에 가까울 때 메모와 학습 신호가 줄지 않고 지나가는 경로.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_5_eraser_notepad.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/no-single-best-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기록이 승자를 정한다",
-     "@language": "ko"
-    },
-    {
-     "@value": "no single best memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어느 기억 방식이 좋은지는 기록의 성질과 과제에 따라 달라진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/record-property",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기록의 성질",
-     "@language": "ko"
-    },
-    {
-     "@value": "properties of a record",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "되풀이되는 무늬가 있는지, 메아리가 빨리 꺼지는지 오래 가는지 같은 특성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/1_6_duel_summary.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/no-single-best-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/stateless-model",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "간직하지 않는 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "stateless inference",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델은 요청을 처리한 뒤 아무것도 들고 있지 않는다. 대화 중에 모델 속 숫자는 바뀌지 않는다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/history-resend"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/history-resend",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "지난 대화 다시 보내기",
-     "@language": "ko"
-    },
-    {
-     "@value": "conversation history resend",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대화 프로그램이 지난 대화 전체를 새 질문 앞에 붙여 매번 다시 보내는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/truncation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/truncation",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "앞부분 잘라 내기",
-     "@language": "ko"
-    },
-    {
-     "@value": "truncation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대화가 창보다 길 때 가장 오래된 부분부터 버리는 처리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_1_context_window.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/quadratic-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "제곱으로 느는 값",
-     "@language": "ko"
-    },
-    {
-     "@value": "quadratic cost",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "조각이 n개면 견줄 쌍이 n × n개가 되어, 조각 수보다 빠르게 일이 느는 성질.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/lost-in-the-middle",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가운데 놓침",
-     "@language": "ko"
-    },
-    {
-     "@value": "lost in the middle",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "긴 입력의 가운데에 놓인 정보가 앞·끝에 놓인 정보보다 덜 쓰이는 경향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/position-effect",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자리 효과",
-     "@language": "ko"
-    },
-    {
-     "@value": "position effect",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 정보라도 입력 안의 자리에 따라 답에 쓰이는 정도가 달라지는 현상.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_2_bigger_window.html#lv2"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/lost-in-the-middle"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/parametric-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델 속 기억 (가중치)",
-     "@language": "ko"
-    },
-    {
-     "@value": "parametric memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습으로 모델의 숫자에 담긴 지식. 고치려면 다시 학습하거나 편집해야 한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/external-memory"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/staleness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/contextual-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "창 안의 기억",
-     "@language": "ko"
-    },
-    {
-     "@value": "contextual memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "이번 요청에 넣은 글. 요청이 끝나면 사라진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/external-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/external-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "바깥 기억 (외부 저장소)",
-     "@language": "ko"
-    },
-    {
-     "@value": "external memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델 밖의 문서·표·색인에 보관한 정보. 모델과 따로 남고 직접 고칠 수 있다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
-   },
-   "lab:solves": [
-    {
-     "@id": "lab:concept/staleness"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/memory-combination"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/staleness",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낡은 답",
-     "@language": "ko"
-    },
-    {
-     "@value": "staleness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "세상의 사실이 바뀌었는데 예전 사실로 답하는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/memory-combination",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "세 서랍을 함께 쓰기",
-     "@language": "ko"
-    },
-    {
-     "@value": "combining memory types",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "답 하나에 모델 속 지식, 창 안의 글, 바깥에서 찾아온 정보가 함께 쓰이는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_3_three_drawers.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:method/compaction",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대화 압축 (요약하며 가기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "conversation compaction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "오래된 대화를 짧은 요약으로 바꿔 창 안에 남기는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/summary-of-summary",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "요약의 요약",
-     "@language": "ko"
-    },
-    {
-     "@value": "summary of summaries",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지난 요약을 새 요약에 합쳐 다시 줄이는 일. 거듭할수록 세부가 빠진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/compaction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/retention-per-pass",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "한 번에 남는 비율",
-     "@language": "ko"
-    },
-    {
-     "@value": "retention per pass",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요약을 한 번 거칠 때 사실 하나가 빠지지 않고 남을 가능성.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_4_compaction.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/summary-of-summary"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/lexical-search",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낱말로 찾기",
-     "@language": "ko"
-    },
-    {
-     "@value": "lexical search",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질문과 같은 낱말이 든 글을 찾는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/note-store",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "쪽지 서랍",
-     "@language": "ko"
-    },
-    {
-     "@value": "note store",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대화에서 나온 말을 날짜와 함께 한 장씩 보관한 바깥 저장소.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_5_retrieval.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/rag"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-tradeoff",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "값과 성적의 엇갈림",
-     "@language": "ko"
-    },
-    {
-     "@value": "cost-accuracy tradeoff",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "더 많이 맞히는 방법일수록 요청마다 읽는 글이 많아지는 경향.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/hybrid-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/hybrid-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "섞어 쓰기",
-     "@language": "ko"
-    },
-    {
-     "@value": "hybrid memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 원문, 요점, 꺼내 읽기를 한 창에 층으로 겹쳐 쓰는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/token-budget",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "조각 예산",
-     "@language": "ko"
-    },
-    {
-     "@value": "token budget",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "창 하나를 층마다 얼마씩 나눠 쓸지 정한 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hybrid-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-layers",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억의 층",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory layers",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 원문 층, 요점 층, 꺼내 읽기 층처럼 맡은 일이 다른 기억의 겹.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/2_6_duel_summary.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hybrid-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/semantic-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사실 기억 (의미 기억)",
-     "@language": "ko"
-    },
-    {
-     "@value": "semantic memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "무엇이 어떠한지에 관한 기억. 답의 근거가 된다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/episodic-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/episodic-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "경험 기억 (일화 기억)",
-     "@language": "ko"
-    },
-    {
-     "@value": "episodic memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전에 어떻게 했더니 어떻게 됐는지에 관한 기억. 본보기로 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/experience-memory"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/procedural-memory"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/llm-agent"
-    }
-   ],
-   "lab:solves": [
-    {
-     "@id": "lab:concept/revisiting"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/procedural-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "하는 법 기억 (절차 기억)",
-     "@language": "ko"
-    },
-    {
-     "@value": "procedural memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "말투와 일하는 방식에 관한 기억. 늘 적용한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/over-extraction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "너무 많이 적기 (과잉 추출)",
-     "@language": "ko"
-    },
-    {
-     "@value": "over-extraction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "쓸모없는 말까지 적어 서랍을 흐리는 것. 정밀도가 떨어진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/under-extraction"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/under-extraction",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "너무 적게 적기 (과소 추출)",
-     "@language": "ko"
-    },
-    {
-     "@value": "under-extraction",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "필요한 말을 적지 않아 서랍에 없는 것. 재현율이 떨어진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_1_what_to_remember.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/hot-path-write",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대화 중에 적기",
-     "@language": "ko"
-    },
-    {
-     "@value": "hot-path memory formation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대화가 진행되는 동안 바로 기억을 저장하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/background-write"
-    }
-   ],
-   "lab:hasLimitation": [
-    {
-     "@id": "lab:concept/write-latency"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/background-write",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "대화 뒤에 적기",
-     "@language": "ko"
-    },
-    {
-     "@value": "background memory formation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "대화가 끝난 뒤 돌아보며 기억을 뽑아 저장하는 방식.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/write-latency",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "적느라 늘어나는 기다림",
-     "@language": "ko"
-    },
-    {
-     "@value": "write latency",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기억을 고르고 저장하는 동안 답이 늦어지는 시간.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/profile-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "프로필 (한 장에 고쳐 쓰기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "profile memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "주제마다 한 칸을 두고 새 정보가 오면 그 칸을 고쳐 쓰는 기억.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/collection-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/collection-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모음 (쪽지 더하기)",
-     "@language": "ko"
-    },
-    {
-     "@value": "collection memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "새 정보가 올 때마다 기록을 하나씩 더하고 필요할 때 찾아 쓰는 기억.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_2_when_to_write.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/memory-maintenance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억 돌보기 (유지)",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory maintenance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "어긋난 기억을 찾고, 지금 맞는 것을 표시하고, 이력을 남기는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/hybrid-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/conflicting-memories",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "어긋난 쪽지",
-     "@language": "ko"
-    },
-    {
-     "@value": "conflicting memories",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "같은 주제인데 내용이 다른 옛 기록과 새 기록.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/memory-maintenance"
-    },
-    {
-     "@id": "lab:concept/staleness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/supersede",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "덮어쓰기",
-     "@language": "ko"
-    },
-    {
-     "@value": "overwrite",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "옛 기록을 새 내용으로 바꾸는 처리. 이력은 사라진다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/invalidate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/invalidate",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "낡음 표시하기",
-     "@language": "ko"
-    },
-    {
-     "@value": "invalidate with history",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "옛 기록을 지우지 않고 언제까지 맞았는지 표시해 두는 처리.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/temporal-validity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "언제 맞았는지 적기",
-     "@language": "ko"
-    },
-    {
-     "@value": "temporal validity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기록마다 그 내용이 맞았던 기간을 함께 적어 두는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_3_maintain.html#lv2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/invalidate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/memorilla",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Memorilla",
-     "@language": "ko"
-    },
-    {
-     "@value": "Memorilla",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "저장된 문서 전체에서 질문에 필요한 것을 고정된 수의 기억 토큰으로 모아 모델에 넘기는 기억 장치.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/memory-token",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기억 토큰",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory token",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "글이 아니라 모델의 입력 자리에 바로 넣는 숫자 묶음. Memorilla는 16개를 쓴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/memorilla"
-    },
-    {
-     "@id": "lab:concept/textworld"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/query-conditioned-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "질문을 보고 만드는 기억",
-     "@language": "ko"
-    },
-    {
-     "@value": "query-conditioned memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "질문이 온 뒤에 그 질문에 맞게 꺼내어 줄이는 기억. 질문을 모르고 미리 줄이는 요약과 다르다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/memorilla"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/frozen-llm",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "손대지 않는 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "frozen LLM",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가중치를 바꾸지 않고 그대로 쓰는 모델.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/memorilla"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/benchmark-reading",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "성적표 끝까지 읽기",
-     "@language": "ko"
-    },
-    {
-     "@value": "reading the full benchmark table",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "평균이나 대표 수치만 보지 않고 시험별로 앞선 곳과 뒤진 곳을 가르는 읽기.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_4_memorilla.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/visited-set",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가 본 방 목록",
-     "@language": "ko"
-    },
-    {
-     "@value": "visited set",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지나온 곳을 적어 둔 가장 단순한 경험 기억.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
-   },
-   "lab:broader": [
-    {
-     "@id": "lab:concept/episodic-memory"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/revisiting",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "맴돌기",
-     "@language": "ko"
-    },
-    {
-     "@value": "revisiting",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "지나온 곳을 기억하지 못해 같은 곳을 되풀이해 가는 것.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/textworld",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "글로 하는 게임 (TextWorld)",
-     "@language": "ko"
-    },
-    {
-     "@value": "TextWorld",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "방 설명을 글로 읽고 행동을 글로 적어 목표를 이루는 게임 환경.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_5_agent_experience.html#lv2"
-   }
-  },
-  {
-   "@id": "lab:concept/memory-length",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "길이 (얼마나 멀리)",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory length",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "얼마나 먼 과거의 정보가 답에 닿을 수 있는가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/memory-fidelity"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-fidelity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "충실도 (얼마나 정확히)",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory fidelity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "닿은 정보가 얼마나 원래 내용 그대로인가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/memory-freshness"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/memory-freshness",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "갱신 (얼마나 지금에 맞게)",
-     "@language": "ko"
-    },
-    {
-     "@value": "memory freshness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "바뀐 사실이 얼마나 빨리, 틀림없이 반영되는가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
-   }
-  },
-  {
-   "@id": "lab:concept/system-vs-model-memory",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "모델의 기억과 시스템의 기억",
-     "@language": "ko"
-    },
-    {
-     "@value": "model memory vs system memory",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모델 스스로 가진 것(가중치와 창)과, 모델을 둘러싼 장치가 넣어 주는 것의 구분.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/3_6_duel_wrapup.html#lv1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/memory-layers"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/arima",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "ARIMA",
-     "@language": "ko"
-    },
-    {
-     "@value": "ARIMA",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/llm_memory_trilogy/index.html#top"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/arima"
-    }
-   ]
   },
   {
    "@id": "lab:method/rlhf",
