@@ -10,46 +10,10 @@
     <copyright>CC BY-NC 4.0 · 안상선 ((주)M-Robo)</copyright>
     <atom:link href="https://adminmrobo.github.io/ahnboat_ontology_feed/feeds/llm-inference-engineering-p1.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)</title>
-      <link>https://adminmrobo.github.io/Tokenization-BPE-tutorial/</link>
-      <guid isPermaLink="false">ahnboat:Tokenization-BPE-tutorial:68aec4776e</guid>
-      <pubDate>Fri, 01 Jan 2027 05:04:37 +0000</pubDate>
-      <category>LLM·추론 엔지니어링</category>
-      <description><![CDATA[분야: LLM·추론 엔지니어링 · 학문 분야: - · 페이지 1쪽 · 개념 11개 · 관계 10개
-사이트: https://adminmrobo.github.io/Tokenization-BPE-tutorial/
-
-[페이지] 기호 = 제목 — 주소
-p1 = 하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE) — https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html
-
-[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
-- 토큰화 (개념) — 토큰화 — 글자는 그대로 계산식에 들어가지 못한다 [p1#stage]
-- 줄인 비율 (지표) — 192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배. [p1#stage]
-- 바이트 쌍 인코딩 (방법) — 자주 붙어 나오는 글자 조각을 묶어 토큰을 만드는 방법. 영-독 공용 어휘 약 37000. [p1#stage]
-- 합치기 규칙 (개념) — 가장 많이 붙어 있는 짝을 고르고, 횟수가 같으면 글에서 먼저 나온 짝을 고른다. 첫 합치기는 i+n(9번). [p1#stage]
-- 낱말 조각 (서브워드) (개념) — 글자와 낱말 사이 크기의 조각. 처음 보는 morning도 m·o·r·n·ing으로 자를 수 있다. [p1#stage]
-- 사전과 번호 (개념) — 글자 21 + 합친 조각 30 = 51개. 번호는 만든 순서(in 21번, haru 43번). [p1#stage]
-- 낱말 단위로 자르기 (방법) — 낱말 사전으로 자르면 19가지. 철자가 틀린 figurnes는 사전에 없다. [p1#stage]
-- 한 글자씩 자르기 (방법) — 글자 수 그대로 177토큰. 줄이 길어진다. [p1#stage]
-- UTF-8 바이트 (한글) (개념) — 한글 13글자 '하루가 피규어를 정리해요'는 UTF-8로 35바이트(한 글자 3바이트). [p1#stage]
-- 조각 → 숫자 → 벡터 (개념) — 토큰 번호를 벡터로 바꾼다. 페이지는 함께 나온 횟수(PPMI)를 SVD로 3차원으로 줄인 좌표를 보여 준다. [p1#stage]
-- PPMI + SVD로 줄인 좌표 (방법) — 앞뒤 두 토큰 안에 함께 나온 횟수로 만든 행렬을 SVD로 3차원으로 줄였다(첫 축은 건너뜀). [p1#stage]
-
-[관계] A → B, C : 관계
-- 바이트 쌍 인코딩 → 토큰화 : ~의 일부
-- 바이트 쌍 인코딩 → 낱말 단위로 자르기 : 대비
-- 바이트 쌍 인코딩 → 낱말 조각 (서브워드), 사전과 번호 : 먼저 알아야 함
-- 바이트 쌍 인코딩 → 줄인 비율 : ~로 평가
-- 합치기 규칙 → 바이트 쌍 인코딩 : ~의 일부
-- 사전과 번호 → 조각 → 숫자 → 벡터 : 먼저 알아야 함
-- 한 글자씩 자르기 → 바이트 쌍 인코딩 : 먼저 알아야 함
-- UTF-8 바이트 (한글) → 바이트 쌍 인코딩 : 먼저 알아야 함
-- PPMI + SVD로 줄인 좌표 → 조각 → 숫자 → 벡터 : ~의 일부]]></description>
-    </item>
-    <item>
       <title>기억 3부작 · LLM은 어디까지 기억할 수 있을까</title>
       <link>https://adminmrobo.github.io/llm_memory_trilogy/</link>
       <guid isPermaLink="false">ahnboat:llm_memory_trilogy:5bfc60e810</guid>
-      <pubDate>Fri, 01 Jan 2027 04:19:44 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 06:11:30 +0000</pubDate>
       <category>LLM·추론 엔지니어링</category>
       <category domain="lab:domain">딥러닝</category>
       <category domain="lab:domain">LLM·추론 엔지니어링</category>
@@ -271,6 +235,42 @@ p19 = 기억 3부작 · 목차 — https://adminmrobo.github.io/llm_memory_trilo
 - 길이 (얼마나 멀리) → 충실도 (얼마나 정확히) : 대비
 - 충실도 (얼마나 정확히) → 갱신 (얼마나 지금에 맞게) : 대비
 - 모델의 기억과 시스템의 기억 → 기억의 층 : 먼저 알아야 함]]></description>
+    </item>
+    <item>
+      <title>하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE)</title>
+      <link>https://adminmrobo.github.io/Tokenization-BPE-tutorial/</link>
+      <guid isPermaLink="false">ahnboat:Tokenization-BPE-tutorial:68aec4776e</guid>
+      <pubDate>Fri, 01 Jan 2027 05:04:37 +0000</pubDate>
+      <category>LLM·추론 엔지니어링</category>
+      <description><![CDATA[분야: LLM·추론 엔지니어링 · 학문 분야: - · 페이지 1쪽 · 개념 11개 · 관계 10개
+사이트: https://adminmrobo.github.io/Tokenization-BPE-tutorial/
+
+[페이지] 기호 = 제목 — 주소
+p1 = 하루의 실험실 EP.05 : 글을 조각으로 — 토큰 나누기(BPE) — https://adminmrobo.github.io/Tokenization-BPE-tutorial/index.html
+
+[개념] 이름 (유형) — 정의 [출처 페이지 기호#위치]
+- 토큰화 (개념) — 토큰화 — 글자는 그대로 계산식에 들어가지 못한다 [p1#stage]
+- 줄인 비율 (지표) — 192 ÷ 16 = 12배. 해상도를 2배로 하면 작업용 숫자는 4배. [p1#stage]
+- 바이트 쌍 인코딩 (방법) — 자주 붙어 나오는 글자 조각을 묶어 토큰을 만드는 방법. 영-독 공용 어휘 약 37000. [p1#stage]
+- 합치기 규칙 (개념) — 가장 많이 붙어 있는 짝을 고르고, 횟수가 같으면 글에서 먼저 나온 짝을 고른다. 첫 합치기는 i+n(9번). [p1#stage]
+- 낱말 조각 (서브워드) (개념) — 글자와 낱말 사이 크기의 조각. 처음 보는 morning도 m·o·r·n·ing으로 자를 수 있다. [p1#stage]
+- 사전과 번호 (개념) — 글자 21 + 합친 조각 30 = 51개. 번호는 만든 순서(in 21번, haru 43번). [p1#stage]
+- 낱말 단위로 자르기 (방법) — 낱말 사전으로 자르면 19가지. 철자가 틀린 figurnes는 사전에 없다. [p1#stage]
+- 한 글자씩 자르기 (방법) — 글자 수 그대로 177토큰. 줄이 길어진다. [p1#stage]
+- UTF-8 바이트 (한글) (개념) — 한글 13글자 '하루가 피규어를 정리해요'는 UTF-8로 35바이트(한 글자 3바이트). [p1#stage]
+- 조각 → 숫자 → 벡터 (개념) — 토큰 번호를 벡터로 바꾼다. 페이지는 함께 나온 횟수(PPMI)를 SVD로 3차원으로 줄인 좌표를 보여 준다. [p1#stage]
+- PPMI + SVD로 줄인 좌표 (방법) — 앞뒤 두 토큰 안에 함께 나온 횟수로 만든 행렬을 SVD로 3차원으로 줄였다(첫 축은 건너뜀). [p1#stage]
+
+[관계] A → B, C : 관계
+- 바이트 쌍 인코딩 → 토큰화 : ~의 일부
+- 바이트 쌍 인코딩 → 낱말 단위로 자르기 : 대비
+- 바이트 쌍 인코딩 → 낱말 조각 (서브워드), 사전과 번호 : 먼저 알아야 함
+- 바이트 쌍 인코딩 → 줄인 비율 : ~로 평가
+- 합치기 규칙 → 바이트 쌍 인코딩 : ~의 일부
+- 사전과 번호 → 조각 → 숫자 → 벡터 : 먼저 알아야 함
+- 한 글자씩 자르기 → 바이트 쌍 인코딩 : 먼저 알아야 함
+- UTF-8 바이트 (한글) → 바이트 쌍 인코딩 : 먼저 알아야 함
+- PPMI + SVD로 줄인 좌표 → 조각 → 숫자 → 벡터 : ~의 일부]]></description>
     </item>
     <item>
       <title>스스로 고치는 AI는 어디까지 왔나 — 재귀적 자기개선(RSI) 기초 정리 · 연구실 해설</title>
