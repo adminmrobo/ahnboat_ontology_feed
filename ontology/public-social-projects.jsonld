@@ -2141,6 +2141,607 @@
    ]
   },
   {
+   "@id": "lab:concept/expected-loss",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기대 손실",
+     "@language": "ko"
+    },
+    {
+     "@value": "expected loss",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "손실에 그 손실이 일어날 확률을 곱해 더한 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/incentive-discount"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/info-map",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "쉬움 × 믿음직함 지도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Ease × trust map",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/data-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/unit-conversion",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "단위 맞추기(백만·억·조)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Unit conversion",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/data-pipeline"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/market-share",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시장 점유율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Market share",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "회사 매출 ÷ 산업 매출 × 100",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/hhi"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/hhi",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "HHI(허핀달-허쉬만 지수)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Herfindahl-Hirschman index",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Σ 점유율²",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/market-bot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/funnel",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시장 깔때기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Market funnel",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/market-funnel"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/data-pipeline",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수집·정제·분석 데이터 엔진",
+     "@language": "ko"
+    },
+    {
+     "@value": "Crawl-clean-analyze pipeline",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/market-bot"
+    },
+    {
+     "@id": "lab:method/risk-bot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/market-bot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Market-Bot 맞춤형 시장 정보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Market-Bot",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "산업별 시장 규모·점유율 정보 서비스",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
+   }
+  },
+  {
+   "@id": "lab:method/market-funnel",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "깔때기 시장 추정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Funnel sizing",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s4"
+   }
+  },
+  {
+   "@id": "lab:method/risk-bot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Risk-bot 부도 위험 예보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Risk-bot",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#duel"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/default-count"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/default-count",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "바구니 속 부도 기업 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "Defaults in basket",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#duel"
+   }
+  },
+  {
+   "@id": "lab:concept/smart-grid",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "스마트그리드",
+     "@language": "ko"
+    },
+    {
+     "@value": "Smart grid",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보통신 기술로 발전소와 소비자가 실시간 정보를 주고받는 지능형 전력망.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/demand-response"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/demand-response",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수요반응(DR)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Demand response",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요금·보상 신호로 사용자가 전기 사용을 줄이거나 옮기게 하는 제도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/user-side-security"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/customer-side",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "수용가(사용자 쪽)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Customer side",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "전기를 받아 쓰는 집·가게·공장.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/user-side-security"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/at-least-one",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "적어도 하나의 확률",
+     "@language": "ko"
+    },
+    {
+     "@value": "At least one",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "모두 일어나지 않을 확률을 1에서 빼서 구한다. 서로 영향이 없으면 1 − (1 − p)ⁿ.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/at-least-one"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:supports": [
+    {
+     "@id": "lab:method/user-side-security"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/weight",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가중치",
+     "@language": "ko"
+    },
+    {
+     "@value": "Weight",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "문항마다 다르게 주는 무게.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/weights-and-biases"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/security-risk-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/user-side-security",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사용자 쪽 보안 접근",
+     "@language": "ko"
+    },
+    {
+     "@value": "User-side security approach",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/security-risk-score"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/security-risk-score",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "보안 점수 검사(Risk Scoring Test)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Security risk scoring test",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "점수 = 40 − 규모 R + 노력 E",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/incentive-discount"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/capture-rate"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/incentive-discount",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "전기료·보험료 감면",
+     "@language": "ko"
+    },
+    {
+     "@value": "Electricity and insurance discount",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s3"
+   }
+  },
+  {
+   "@id": "lab:metric/capture-rate",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사고 가구 포착률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Incident capture rate",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#duel"
+   }
+  },
+  {
+   "@id": "lab:concept/disclosure",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기업공시",
+     "@language": "ko"
+    },
+    {
+     "@value": "Corporate disclosure",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "상장 기업이 중요한 사실을 투자자에게 의무로 알리는 일.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#easy"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/robot-journalism"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/diversification",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분산 투자",
+     "@language": "ko"
+    },
+    {
+     "@value": "Diversification",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "여러 종목에 나눠 담으면 흩어짐이 σ ÷ √n으로 준다(서로 따로 움직일 때).",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/portfolio-diversification"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/diversification"
+    }
+   ]
+  },
+  {
    "@id": "lab:concept/growth-rate",
    "@type": [
     "skos:Concept",
@@ -2161,7 +2762,7 @@
     "@language": "ko"
    },
    "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/mrobo_legacy_04_startup/startup2017/01_money_robo/index.html#s1"
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s2"
    },
    "skos:exactMatch": [
     {
@@ -2189,6 +2790,1364 @@
      "@id": "lab:method/three-principles"
     }
    ]
+  },
+  {
+   "@id": "lab:concept/surprise",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "실적 놀람",
+     "@language": "ko"
+    },
+    {
+     "@value": "Earnings surprise",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 − 시장 기대",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/robot-journalism"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/liquidity",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유동성(영업 현금흐름)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Liquidity (operating cash flow)",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/three-principles"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/three-principles",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "세 가지 투자 원칙",
+     "@language": "ko"
+    },
+    {
+     "@value": "Three investment principles",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "매출·영업이익·영업 현금흐름 증가율이 모두 0보다 큰 기업만 남긴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s3"
+   }
+  },
+  {
+   "@id": "lab:method/revenue-decomposition",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "매출식 A×B×C×D×E×F",
+     "@language": "ko"
+    },
+    {
+     "@value": "Revenue decomposition",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s4"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/kpi-visit-click"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/kpi-visit-click",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "KPI: 방문율·클릭 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "KPI: visit and click rate",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s4"
+   }
+  },
+  {
+   "@id": "lab:concept/access",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 접근성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Information accessibility",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보 이용자에게 서비스 이용이 편리한가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/home-chart"
+    },
+    {
+     "@id": "lab:method/price-alert"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/richness",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "정보 충실성",
+     "@language": "ko"
+    },
+    {
+     "@value": "Information richness",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정보 이용자에게 충분한 정보를 주는가.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/search-trend"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/moving-average",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이동평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "Moving average",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최근 10개 값의 평균. 그 시점 이전 값만.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/rolling-mean"
+    },
+    {
+     "@id": "lab:term/moving-average"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/price-alert"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/checking-anomalies"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/lagged-correlation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시차 상관",
+     "@language": "ko"
+    },
+    {
+     "@value": "lagged correlation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "한 변수를 k일 앞당겨 다른 변수의 오늘 값과 상관을 재는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/lag-correlation"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/search-trend"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/social-bigdata",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "소셜 빅데이터(검색어)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Social big data",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/search-trend"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/home-chart",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "첫 화면 가격 차트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Home-screen price chart",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/price-alert"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/price-alert",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "급등·급락 SNS 자동 알림",
+     "@language": "ko"
+    },
+    {
+     "@value": "Price spike alert via SNS",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/false-alarm"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/search-trend",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "검색어 시장 동향 정보",
+     "@language": "ko"
+    },
+    {
+     "@value": "Search-trend market signal",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/false-alarm",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "헛알림 수",
+     "@language": "ko"
+    },
+    {
+     "@value": "False alarms",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
+   }
+  },
+  {
+   "@id": "lab:metric/mae",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "평균 빗나감",
+     "@language": "ko"
+    },
+    {
+     "@value": "Mean absolute error",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Mean Absolute Error, 평균 절대 오차. 예측과 실제의 차이(절댓값)의 평균.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#duel"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/7"
+    },
+    {
+     "@id": "lab:metric/mean-abs-error"
+    },
+    {
+     "@id": "lab:metric/mean-absolute-error"
+    },
+    {
+     "@id": "lab:term/mae"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/output-contract-and-metrics"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/rmse"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/patent-status",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특허 상태(출원·등록·거절)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Patent status",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:term/expected-value"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/patent-factcheck"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/expected-value",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기댓값",
+     "@language": "ko"
+    },
+    {
+     "@value": "Expected value",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "값마다 확률을 곱해 모두 더한 것. 여러 번 되풀이했을 때 한 번당 평균이 다가가는 값.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/expected-value"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/probability-statistics"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/patent-factcheck"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/jaccard",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자카드 유사도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Jaccard similarity",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "|A∩B| ÷ |A∪B|",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:term/jaccard"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/feature-engineering"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/patent-factcheck"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/abnormal-return",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "초과수익률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Abnormal return",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "기업 수익률 − 시장 수익률",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/event-study"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/domain-term",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "분야 용어 번역",
+     "@language": "ko"
+    },
+    {
+     "@value": "Domain terminology in translation",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s4"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/public-knowledge-bot"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/patent-factcheck",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "특허 Fact-Check",
+     "@language": "ko"
+    },
+    {
+     "@value": "Patent fact-check",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "발표 문장과 특허 원문을 겹침 점수로 맞추고 상태로 판정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/event-study"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/event-study",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "사건 연구(누적 초과수익률)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Event study",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사건 전·후 주가를 시장 평균과의 차이(초과수익률)로 비교한다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/efficient-market-hypothesis"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/car"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/public-knowledge-bot",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "공공 지식 SNS 봇·버튼 챗봇",
+     "@language": "ko"
+    },
+    {
+     "@value": "Public knowledge bot",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s4"
+   }
+  },
+  {
+   "@id": "lab:metric/car",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "누적 초과수익률",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cumulative abnormal return",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
+   }
+  },
+  {
+   "@id": "lab:concept/lng",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "LNG(액화천연가스)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Liquefied natural gas",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/scenario-analysis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/bog",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "BOG(증발가스)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Boil-off gas",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#why"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/cost-minimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/scenario-ev",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시나리오 가중 평균",
+     "@language": "ko"
+    },
+    {
+     "@value": "Scenario-weighted expectation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "Σ pₖ × Pₖ",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/scenario-analysis"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/vertex",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이차함수 꼭짓점",
+     "@language": "ko"
+    },
+    {
+     "@value": "Vertex of a quadratic",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "x = −b ÷ 2a",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-minimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cost-function",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "비용 함수 C = E + L + T",
+     "@language": "ko"
+    },
+    {
+     "@value": "Cost function",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/cost-minimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/scenario-analysis",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가격 시나리오 분석",
+     "@language": "ko"
+    },
+    {
+     "@value": "Price scenario analysis",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "보수·기준·낙관의 세 경우로 미래를 범위로 표현.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s1"
+   }
+  },
+  {
+   "@id": "lab:method/cost-minimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "운용비용 최소화 알고리즘",
+     "@language": "ko"
+    },
+    {
+     "@value": "Operating cost minimization",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "최적 재액화량 x* = min(g ÷ p, B)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/seasonal-optimization"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/seasonal-optimization",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "성수기·비수기 고려 알고리즘",
+     "@language": "ko"
+    },
+    {
+     "@value": "Seasonal optimization",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s3"
+   },
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/annual-cost"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/annual-cost",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1년 운용 비용",
+     "@language": "ko"
+    },
+    {
+     "@value": "Annual operating cost",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s3"
+   }
+  },
+  {
+   "@id": "lab:concept/bmd",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "골밀도(BMD)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Bone mineral density",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/inequality-bins",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "부등식 구간 판정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Interval classification",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s1"
+   },
+   "lab:partOf": [
+    {
+     "@id": "lab:method/work-profile-threshold"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/euclidean-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "유클리드 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "Euclidean distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "곧게 잰 거리. 시아 (4, 0, 10)와 모아 (12, 5, 7)는 √98 = 9.899.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/euclid-distance"
+    },
+    {
+     "@id": "lab:method/euclidean-distance"
+    },
+    {
+     "@id": "lab:term/euclidean"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/distance-angle"
+    },
+    {
+     "@id": "lab:topic/euclidean-space"
+    },
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/knn"
+    },
+    {
+     "@id": "lab:concept/cosine-similarity"
+    }
+   ],
+   "lab:relatedTo": [
+    {
+     "@id": "lab:concept/embedding"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confusion-matrix",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "혼동 행렬",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confusion matrix",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/genai-strategy-08-data-analysis/8"
+    },
+    {
+     "@id": "lab:concept/혼동행렬"
+    },
+    {
+     "@id": "lab:method/confusion-matrix-plot"
+    },
+    {
+     "@id": "lab:metric/confusion-matrix"
+    },
+    {
+     "@id": "lab:term/confusion-matrix"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/confusion-matrix"
+    },
+    {
+     "@id": "lab:topic/llm-benchmarks"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:metric/recall"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix-and-metrics"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ]
+  },
+  {
+   "@id": "lab:metric/recall",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "재현율",
+     "@language": "ko"
+    },
+    {
+     "@value": "Recall",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "실제 불량 중 잡은 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/recall"
+    },
+    {
+     "@id": "lab:concept/재현율"
+    },
+    {
+     "@id": "lab:term/recall"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/precision-recall"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/balanced-accuracy"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:metric/precision"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/confusion-matrix-and-metrics"
+    },
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:concept/class-imbalance"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/majority-baseline",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "다수 클래스 기준선",
+     "@language": "ko"
+    },
+    {
+     "@value": "Majority-class baseline",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
+   },
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:method/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/balanced-accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "균형 정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "Balanced accuracy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "재현율과 특이도의 평균",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#duel"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/work-profile-threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "작업 환경별 4단계 위험 판정",
+     "@language": "ko"
+    },
+    {
+     "@value": "Work-profile risk levels",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s1"
+   },
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/knn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/knn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "근접 이웃 분류(KNN)",
+     "@language": "ko"
+    },
+    {
+     "@value": "K-nearest neighbors",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/knn"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/coordinate-threshold"
+    },
+    {
+     "@id": "lab:concept/sampling-bias"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/random-forest",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "랜덤 포레스트",
+     "@language": "ko"
+    },
+    {
+     "@value": "Random forest",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "나무 수백 그루의 다수결",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:method/random-forest"
+    },
+    {
+     "@id": "lab:term/random-forest"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/random-forest"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:concept/confusion-matrix"
+    },
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/coordinate-threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "요추 좌표 임계점 찾기",
+     "@language": "ko"
+    },
+    {
+     "@value": "Coordinate threshold search",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s4"
+   }
   },
   {
    "@id": "lab:concept/weighted-scoring",
@@ -4041,1965 +6000,6 @@
      "@id": "lab:method/button-chatbot"
     }
    ]
-  },
-  {
-   "@id": "lab:concept/expected-loss",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기대 손실",
-     "@language": "ko"
-    },
-    {
-     "@value": "expected loss",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "손실에 그 손실이 일어날 확률을 곱해 더한 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/incentive-discount"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/info-map",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "쉬움 × 믿음직함 지도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Ease × trust map",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/data-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/unit-conversion",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "단위 맞추기(백만·억·조)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Unit conversion",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/data-pipeline"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/market-share",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시장 점유율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Market share",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "회사 매출 ÷ 산업 매출 × 100",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/hhi"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/hhi",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "HHI(허핀달-허쉬만 지수)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Herfindahl-Hirschman index",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Σ 점유율²",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/market-bot"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/funnel",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시장 깔때기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Market funnel",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/market-funnel"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/data-pipeline",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "수집·정제·분석 데이터 엔진",
-     "@language": "ko"
-    },
-    {
-     "@value": "Crawl-clean-analyze pipeline",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/market-bot"
-    },
-    {
-     "@id": "lab:method/risk-bot"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/market-bot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Market-Bot 맞춤형 시장 정보",
-     "@language": "ko"
-    },
-    {
-     "@value": "Market-Bot",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "산업별 시장 규모·점유율 정보 서비스",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s3"
-   }
-  },
-  {
-   "@id": "lab:method/market-funnel",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "깔때기 시장 추정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Funnel sizing",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#s4"
-   }
-  },
-  {
-   "@id": "lab:method/risk-bot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "Risk-bot 부도 위험 예보",
-     "@language": "ko"
-    },
-    {
-     "@value": "Risk-bot",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#duel"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/default-count"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/default-count",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "바구니 속 부도 기업 수",
-     "@language": "ko"
-    },
-    {
-     "@value": "Defaults in basket",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/01_gyeonggi_bigdata/index.html#duel"
-   }
-  },
-  {
-   "@id": "lab:concept/smart-grid",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "스마트그리드",
-     "@language": "ko"
-    },
-    {
-     "@value": "Smart grid",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보통신 기술로 발전소와 소비자가 실시간 정보를 주고받는 지능형 전력망.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#why"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/demand-response"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/demand-response",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "수요반응(DR)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Demand response",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요금·보상 신호로 사용자가 전기 사용을 줄이거나 옮기게 하는 제도.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/user-side-security"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/customer-side",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "수용가(사용자 쪽)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Customer side",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "전기를 받아 쓰는 집·가게·공장.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/user-side-security"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/at-least-one",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "적어도 하나의 확률",
-     "@language": "ko"
-    },
-    {
-     "@value": "At least one",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "모두 일어나지 않을 확률을 1에서 빼서 구한다. 서로 영향이 없으면 1 − (1 − p)ⁿ.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/at-least-one"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:supports": [
-    {
-     "@id": "lab:method/user-side-security"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/weight",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가중치",
-     "@language": "ko"
-    },
-    {
-     "@value": "Weight",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "문항마다 다르게 주는 무게.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s2"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/weights-and-biases"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/security-risk-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/user-side-security",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사용자 쪽 보안 접근",
-     "@language": "ko"
-    },
-    {
-     "@value": "User-side security approach",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/security-risk-score"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/security-risk-score",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "보안 점수 검사(Risk Scoring Test)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Security risk scoring test",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "점수 = 40 − 규모 R + 노력 E",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/incentive-discount"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/capture-rate"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/incentive-discount",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "전기료·보험료 감면",
-     "@language": "ko"
-    },
-    {
-     "@value": "Electricity and insurance discount",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#s3"
-   }
-  },
-  {
-   "@id": "lab:metric/capture-rate",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사고 가구 포착률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Incident capture rate",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/02_smartgrid_security/index.html#duel"
-   }
-  },
-  {
-   "@id": "lab:concept/disclosure",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기업공시",
-     "@language": "ko"
-    },
-    {
-     "@value": "Corporate disclosure",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "상장 기업이 중요한 사실을 투자자에게 의무로 알리는 일.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#easy"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/robot-journalism"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/diversification",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분산 투자",
-     "@language": "ko"
-    },
-    {
-     "@value": "Diversification",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "여러 종목에 나눠 담으면 흩어짐이 σ ÷ √n으로 준다(서로 따로 움직일 때).",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:method/portfolio-diversification"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/diversification"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/surprise",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "실적 놀람",
-     "@language": "ko"
-    },
-    {
-     "@value": "Earnings surprise",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 − 시장 기대",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/robot-journalism"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/liquidity",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유동성(영업 현금흐름)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Liquidity (operating cash flow)",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/three-principles"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/three-principles",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "세 가지 투자 원칙",
-     "@language": "ko"
-    },
-    {
-     "@value": "Three investment principles",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "매출·영업이익·영업 현금흐름 증가율이 모두 0보다 큰 기업만 남긴다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s3"
-   }
-  },
-  {
-   "@id": "lab:method/revenue-decomposition",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "매출식 A×B×C×D×E×F",
-     "@language": "ko"
-    },
-    {
-     "@value": "Revenue decomposition",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s4"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/kpi-visit-click"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/kpi-visit-click",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "KPI: 방문율·클릭 수",
-     "@language": "ko"
-    },
-    {
-     "@value": "KPI: visit and click rate",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/03_fintech_api/index.html#s4"
-   }
-  },
-  {
-   "@id": "lab:concept/access",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정보 접근성",
-     "@language": "ko"
-    },
-    {
-     "@value": "Information accessibility",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보 이용자에게 서비스 이용이 편리한가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#why"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/home-chart"
-    },
-    {
-     "@id": "lab:method/price-alert"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/richness",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "정보 충실성",
-     "@language": "ko"
-    },
-    {
-     "@value": "Information richness",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정보 이용자에게 충분한 정보를 주는가.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#why"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/search-trend"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/moving-average",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이동평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "Moving average",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최근 10개 값의 평균. 그 시점 이전 값만.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:method/rolling-mean"
-    },
-    {
-     "@id": "lab:term/moving-average"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/price-alert"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/checking-anomalies"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/lagged-correlation",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시차 상관",
-     "@language": "ko"
-    },
-    {
-     "@value": "lagged correlation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "한 변수를 k일 앞당겨 다른 변수의 오늘 값과 상관을 재는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/lag-correlation"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/search-trend"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/social-bigdata",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "소셜 빅데이터(검색어)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Social big data",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/search-trend"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/home-chart",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "첫 화면 가격 차트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Home-screen price chart",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/price-alert"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/price-alert",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "급등·급락 SNS 자동 알림",
-     "@language": "ko"
-    },
-    {
-     "@value": "Price spike alert via SNS",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/false-alarm"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/search-trend",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "검색어 시장 동향 정보",
-     "@language": "ko"
-    },
-    {
-     "@value": "Search-trend market signal",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s3"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/false-alarm",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "헛알림 수",
-     "@language": "ko"
-    },
-    {
-     "@value": "False alarms",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#s2"
-   }
-  },
-  {
-   "@id": "lab:metric/mae",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "평균 빗나감",
-     "@language": "ko"
-    },
-    {
-     "@value": "Mean absolute error",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Mean Absolute Error, 평균 절대 오차. 예측과 실제의 차이(절댓값)의 평균.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/04_treebot_forest_price/index.html#duel"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/7"
-    },
-    {
-     "@id": "lab:metric/mean-abs-error"
-    },
-    {
-     "@id": "lab:metric/mean-absolute-error"
-    },
-    {
-     "@id": "lab:term/mae"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/output-contract-and-metrics"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/rmse"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/patent-status",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특허 상태(출원·등록·거절)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Patent status",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:term/expected-value"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/patent-factcheck"
-    }
-   ]
-  },
-  {
-   "@id": "lab:term/expected-value",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기댓값",
-     "@language": "ko"
-    },
-    {
-     "@value": "Expected value",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "값마다 확률을 곱해 모두 더한 것. 여러 번 되풀이했을 때 한 번당 평균이 다가가는 값.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s1"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/expected-value"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/probability-statistics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/patent-factcheck"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/jaccard",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "자카드 유사도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Jaccard similarity",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "|A∩B| ÷ |A∪B|",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:term/jaccard"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/feature-engineering"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/patent-factcheck"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/abnormal-return",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "초과수익률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Abnormal return",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "기업 수익률 − 시장 수익률",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/event-study"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/domain-term",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "분야 용어 번역",
-     "@language": "ko"
-    },
-    {
-     "@value": "Domain terminology in translation",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s4"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/public-knowledge-bot"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/patent-factcheck",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "특허 Fact-Check",
-     "@language": "ko"
-    },
-    {
-     "@value": "Patent fact-check",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "발표 문장과 특허 원문을 겹침 점수로 맞추고 상태로 판정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/event-study"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/event-study",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "사건 연구(누적 초과수익률)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Event study",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사건 전·후 주가를 시장 평균과의 차이(초과수익률)로 비교한다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/efficient-market-hypothesis"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/car"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/public-knowledge-bot",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "공공 지식 SNS 봇·버튼 챗봇",
-     "@language": "ko"
-    },
-    {
-     "@value": "Public knowledge bot",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s4"
-   }
-  },
-  {
-   "@id": "lab:metric/car",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "누적 초과수익률",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cumulative abnormal return",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/05_uos_ip_service/index.html#s3"
-   }
-  },
-  {
-   "@id": "lab:concept/lng",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "LNG(액화천연가스)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Liquefied natural gas",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#why"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/scenario-analysis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/bog",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "BOG(증발가스)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Boil-off gas",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#why"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/cost-minimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/scenario-ev",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시나리오 가중 평균",
-     "@language": "ko"
-    },
-    {
-     "@value": "Scenario-weighted expectation",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "Σ pₖ × Pₖ",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/scenario-analysis"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/vertex",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이차함수 꼭짓점",
-     "@language": "ko"
-    },
-    {
-     "@value": "Vertex of a quadratic",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "x = −b ÷ 2a",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cost-minimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/cost-function",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "비용 함수 C = E + L + T",
-     "@language": "ko"
-    },
-    {
-     "@value": "Cost function",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "요소가격과 산출이 주어졌을 때의 최소비용.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/cost-minimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/scenario-analysis",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "가격 시나리오 분석",
-     "@language": "ko"
-    },
-    {
-     "@value": "Price scenario analysis",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "보수·기준·낙관의 세 경우로 미래를 범위로 표현.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s1"
-   }
-  },
-  {
-   "@id": "lab:method/cost-minimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "운용비용 최소화 알고리즘",
-     "@language": "ko"
-    },
-    {
-     "@value": "Operating cost minimization",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "최적 재액화량 x* = min(g ÷ p, B)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/seasonal-optimization"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/seasonal-optimization",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "성수기·비수기 고려 알고리즘",
-     "@language": "ko"
-    },
-    {
-     "@value": "Seasonal optimization",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s3"
-   },
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/annual-cost"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/annual-cost",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1년 운용 비용",
-     "@language": "ko"
-    },
-    {
-     "@value": "Annual operating cost",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/06_kogas_bigdata_ai/index.html#s3"
-   }
-  },
-  {
-   "@id": "lab:concept/bmd",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "골밀도(BMD)",
-     "@language": "ko"
-    },
-    {
-     "@value": "Bone mineral density",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/inequality-bins",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "부등식 구간 판정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Interval classification",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s1"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:method/work-profile-threshold"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/euclidean-distance",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "유클리드 거리",
-     "@language": "ko"
-    },
-    {
-     "@value": "Euclidean distance",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "곧게 잰 거리. 시아 (4, 0, 10)와 모아 (12, 5, 7)는 √98 = 9.899.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/euclid-distance"
-    },
-    {
-     "@id": "lab:method/euclidean-distance"
-    },
-    {
-     "@id": "lab:term/euclidean"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/distance-angle"
-    },
-    {
-     "@id": "lab:topic/euclidean-space"
-    },
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:method/knn"
-    },
-    {
-     "@id": "lab:concept/cosine-similarity"
-    }
-   ],
-   "lab:relatedTo": [
-    {
-     "@id": "lab:concept/embedding"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/confusion-matrix",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "혼동 행렬",
-     "@language": "ko"
-    },
-    {
-     "@value": "Confusion matrix",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답 클래스와 모델이 고른 클래스를 표로 세어 어떤 실수를 했는지 보여 준다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/genai-strategy-08-data-analysis/8"
-    },
-    {
-     "@id": "lab:concept/혼동행렬"
-    },
-    {
-     "@id": "lab:method/confusion-matrix-plot"
-    },
-    {
-     "@id": "lab:metric/confusion-matrix"
-    },
-    {
-     "@id": "lab:term/confusion-matrix"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/confusion-matrix"
-    },
-    {
-     "@id": "lab:topic/llm-benchmarks"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:metric/recall"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix-and-metrics"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/precision"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/recall",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "재현율",
-     "@language": "ko"
-    },
-    {
-     "@value": "Recall",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "실제 불량 중 잡은 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/recall"
-    },
-    {
-     "@id": "lab:concept/재현율"
-    },
-    {
-     "@id": "lab:term/recall"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/precision-recall"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/balanced-accuracy"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:metric/precision"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/confusion-matrix-and-metrics"
-    },
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:concept/class-imbalance"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/majority-baseline",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "다수 클래스 기준선",
-     "@language": "ko"
-    },
-    {
-     "@value": "Majority-class baseline",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s3"
-   },
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:method/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/balanced-accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "균형 정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "Balanced accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "재현율과 특이도의 평균",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#duel"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/work-profile-threshold",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "작업 환경별 4단계 위험 판정",
-     "@language": "ko"
-    },
-    {
-     "@value": "Work-profile risk levels",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s1"
-   },
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/knn"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/knn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "근접 이웃 분류(KNN)",
-     "@language": "ko"
-    },
-    {
-     "@value": "K-nearest neighbors",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "가까운 이웃 데이터의 부류를 보고 새 데이터를 분류하는 방법이다.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/knn"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/knn"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:method/coordinate-threshold"
-    },
-    {
-     "@id": "lab:concept/sampling-bias"
-    }
-   ]
-  },
-  {
-   "@id": "lab:concept/random-forest",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "랜덤 포레스트",
-     "@language": "ko"
-    },
-    {
-     "@value": "Random forest",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "나무 수백 그루의 다수결",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:method/random-forest"
-    },
-    {
-     "@id": "lab:term/random-forest"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/random-forest"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:concept/confusion-matrix"
-    },
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/coordinate-threshold",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "요추 좌표 임계점 찾기",
-     "@language": "ko"
-    },
-    {
-     "@value": "Coordinate threshold search",
-     "@language": "en"
-    }
-   ],
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ahns_rewards_lab/07_aihub_bone_guard/index.html#s4"
-   }
   },
   {
    "@id": "lab:term/judgment",
