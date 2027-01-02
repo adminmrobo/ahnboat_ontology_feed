@@ -7,7 +7,7 @@
 "@id": "https://adminmrobo.github.io/ahnboat_ontology_feed/ontology/_layers.jsonld",
 "dct:title": "ahnboat lab 온톨로지 — 층·관점·통로",
 "dct:description": "층(분야·토픽 노드), 관점(자동 태깅한 보기), 층 사이 통로(공유 개념·후보). 원본 개념 노드는 ontology/<분야>.jsonld에 있다.",
-"dct:modified": "2027-01-01",
+"dct:modified": "2027-01-02",
 "dct:license": "https://creativecommons.org/licenses/by-nc/4.0/",
 "dct:creator": "안상선 (Ahn Sangsun)",
 "@graph": [
@@ -10505,7 +10505,7 @@
 "skos:Concept",
 "lab:Topic"
 ],
-"lab:members": 19,
+"lab:members": 21,
 "lab:inField": [
 {
 "@id": "lab:field/d130000"
@@ -12954,13 +12954,16 @@
 "skos:Concept",
 "lab:Topic"
 ],
-"lab:members": 9,
+"lab:members": 10,
 "lab:inField": [
 {
 "@id": "lab:field/d130000"
 },
 {
 "@id": "lab:field/b030000"
+},
+{
+"@id": "lab:field/g030000"
 }
 ],
 "skos:prefLabel": [
@@ -35487,6 +35490,141 @@
 "AI 감각·생성",
 "머신러닝"
 ]
+},
+{
+"@id": "lab:concept/maze",
+"lab:inField": [
+{
+"@id": "lab:field/d130000"
+}
+],
+"lab:rack": [
+"인공지능 응용"
+]
+},
+{
+"@id": "lab:concept/state-action",
+"lab:inField": [
+{
+"@id": "lab:field/d130000"
+}
+],
+"lab:inTopic": [
+{
+"@id": "lab:topic/reward"
+}
+],
+"lab:rack": [
+"인공지능 응용"
+]
+},
+{
+"@id": "lab:method/wall-follower",
+"lab:inField": [
+{
+"@id": "lab:field/d130000"
+}
+],
+"lab:rack": [
+"인공지능 응용"
+]
+},
+{
+"@id": "lab:view/method-wall-follower/procedure",
+"@type": "lab:View",
+"lab:concept": {
+"@id": "lab:method/wall-follower"
+},
+"lab:perspective": {
+"@id": "lab:perspective/procedure"
+},
+"lab:source": "https://adminmrobo.github.io/ai_game_lab/maze/index.html#c3",
+"lab:evidence": "P1:종류",
+"lab:status": "auto"
+},
+{
+"@id": "lab:method/q-learning",
+"lab:inField": [
+{
+"@id": "lab:field/d130000"
+},
+{
+"@id": "lab:field/g030000"
+},
+{
+"@id": "lab:field/h070000"
+}
+],
+"lab:inTopic": [
+{
+"@id": "lab:topic/q-learning"
+},
+{
+"@id": "lab:topic/value-function"
+}
+],
+"lab:junction": true,
+"lab:rack": [
+"인공지능 응용",
+"AI 감각·생성",
+"머신러닝",
+"딥러닝·뇌과학"
+]
+},
+{
+"@id": "lab:view/method-q-learning/measure",
+"@type": "lab:View",
+"lab:concept": {
+"@id": "lab:method/q-learning"
+},
+"lab:perspective": {
+"@id": "lab:perspective/measure"
+},
+"lab:source": "https://adminmrobo.github.io/ai_game_lab/maze/index.html#c5",
+"lab:evidence": "D3:측정 낱말",
+"lab:status": "auto"
+},
+{
+"@id": "lab:view/method-q-learning/procedure",
+"@type": "lab:View",
+"lab:concept": {
+"@id": "lab:method/q-learning"
+},
+"lab:perspective": {
+"@id": "lab:perspective/procedure"
+},
+"lab:source": "https://adminmrobo.github.io/ai_game_lab/maze/index.html#c5",
+"lab:evidence": "P1:종류",
+"lab:status": "auto"
+},
+{
+"@id": "lab:concept/reward-shaping",
+"lab:inField": [
+{
+"@id": "lab:field/d130000"
+}
+],
+"lab:inTopic": [
+{
+"@id": "lab:topic/reward"
+}
+],
+"lab:rack": [
+"인공지능 응용"
+]
+},
+{
+"@id": "lab:view/concept-reward-shaping/measure",
+"@type": "lab:View",
+"lab:concept": {
+"@id": "lab:concept/reward-shaping"
+},
+"lab:perspective": {
+"@id": "lab:perspective/measure"
+},
+"lab:source": "https://adminmrobo.github.io/ai_game_lab/maze/index.html#c5",
+"lab:evidence": "D3:측정 낱말",
+"lab:status": "auto"
 },
 {
 "@id": "lab:concept/slime-race",
@@ -80711,49 +80849,6 @@
 "딥러닝·뇌과학",
 "금융·핀테크·블록체인"
 ]
-},
-{
-"@id": "lab:method/q-learning",
-"lab:inField": [
-{
-"@id": "lab:field/d130000"
-},
-{
-"@id": "lab:field/g030000"
-},
-{
-"@id": "lab:field/h070000"
-}
-],
-"lab:inTopic": [
-{
-"@id": "lab:topic/q-learning"
-}
-],
-"lab:rankHint": "topic",
-"skos:exactMatch": {
-"@id": "lab:topic/q-learning"
-},
-"lab:junction": true,
-"lab:rack": [
-"AI 감각·생성",
-"머신러닝",
-"딥러닝·뇌과학",
-"인공지능 응용"
-]
-},
-{
-"@id": "lab:view/method-q-learning/procedure",
-"@type": "lab:View",
-"lab:concept": {
-"@id": "lab:method/q-learning"
-},
-"lab:perspective": {
-"@id": "lab:perspective/procedure"
-},
-"lab:source": "https://adminmrobo.github.io/character_x_ai_classify/03_reinforcement/index.html#real",
-"lab:evidence": "P1:종류",
-"lab:status": "auto"
 },
 {
 "@id": "lab:method/toolformer",
@@ -222299,7 +222394,7 @@
 "@id": "lab:concept/delivery-pathfinding"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.458,
+"lab:score": 0.459,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -222429,7 +222524,7 @@
 "@id": "lab:concept/emotion-family"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.458,
+"lab:score": 0.459,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -222494,7 +222589,7 @@
 "@id": "lab:concept/emotion-family"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.434,
+"lab:score": 0.436,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -222507,7 +222602,7 @@
 "@id": "lab:concept/genai-strategy-07-character-prompt/4"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.502,
+"lab:score": 0.503,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -222572,7 +222667,7 @@
 "@id": "lab:method/skill-optimization-loop"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.318,
+"lab:score": 0.317,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -223196,7 +223291,7 @@
 "@id": "lab:concept/list-scatter"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.392,
+"lab:score": 0.393,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -223391,7 +223486,7 @@
 "@id": "lab:method/read-equation-outside-in"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.417,
+"lab:score": 0.418,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -223469,7 +223564,7 @@
 "@id": "lab:concept/open-model"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.424,
+"lab:score": 0.421,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -223547,7 +223642,7 @@
 "@id": "lab:concept/data-instruction-separation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.444,
+"lab:score": 0.443,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224626,7 +224721,7 @@
 "@id": "lab:concept/predict-update"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.375,
+"lab:score": 0.376,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224639,7 +224734,7 @@
 "@id": "lab:method/bayesian-updating"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.486,
+"lab:score": 0.487,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224704,7 +224799,7 @@
 "@id": "lab:concept/m01-equation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.516,
+"lab:score": 0.515,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224743,7 +224838,7 @@
 "@id": "lab:concept/global-gain"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.306,
+"lab:score": 0.307,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224756,7 +224851,7 @@
 "@id": "lab:method/firth-correction"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.4,
+"lab:score": 0.401,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224769,7 +224864,7 @@
 "@id": "lab:method/length-control"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.623,
+"lab:score": 0.624,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -224834,7 +224929,7 @@
 "@id": "lab:concept/common-industry-bias"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.346,
+"lab:score": 0.347,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -225094,7 +225189,7 @@
 "@id": "lab:concept/decision-report"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.314,
+"lab:score": 0.315,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -225328,7 +225423,7 @@
 "@id": "lab:method/reinforcement-learning-evaluation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.325,
+"lab:score": 0.324,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -225406,7 +225501,7 @@
 "@id": "lab:method/04-duel-robo"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.363,
+"lab:score": 0.364,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -226381,7 +226476,7 @@
 "@id": "lab:concept/class-design"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.483,
+"lab:score": 0.484,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -226459,7 +226554,7 @@
 "@id": "lab:concept/majority-baseline"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.383,
+"lab:score": 0.384,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -226758,7 +226853,7 @@
 "@id": "lab:method/monte-carlo-simulation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.319,
+"lab:score": 0.318,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -227304,7 +227399,7 @@
 "@id": "lab:metric/axlab_ch29"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.394,
+"lab:score": 0.396,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -227356,7 +227451,7 @@
 "@id": "lab:method/disaggregation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.306,
+"lab:score": 0.307,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -227694,7 +227789,7 @@
 "@id": "lab:concept/m07-formula"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.421,
+"lab:score": 0.422,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -229384,7 +229479,7 @@
 "@id": "lab:metric/axlab_ch29"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.395,
+"lab:score": 0.397,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -230099,7 +230194,7 @@
 "@id": "lab:term/duplicate-table"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.409,
+"lab:score": 0.41,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -230489,7 +230584,7 @@
 "@id": "lab:room/r20"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.303,
+"lab:score": 0.304,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -230684,7 +230779,7 @@
 "@id": "lab:concept/liquidity"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.441,
+"lab:score": 0.44,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -230762,7 +230857,7 @@
 "@id": "lab:method/reinforcement-learning-evaluation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.378,
+"lab:score": 0.377,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -230931,7 +231026,7 @@
 "@id": "lab:concept/시간-순서-분할"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.353,
+"lab:score": 0.354,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -231620,7 +231715,7 @@
 "@id": "lab:method/log-transform"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.432,
+"lab:score": 0.433,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -231646,7 +231741,7 @@
 "@id": "lab:concept/structured-peer-feedback"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.46,
+"lab:score": 0.462,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -231685,7 +231780,7 @@
 "@id": "lab:concept/structured-peer-feedback"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.408,
+"lab:score": 0.41,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -231724,7 +231819,7 @@
 "@id": "lab:concept/structured-peer-feedback"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.356,
+"lab:score": 0.357,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -231776,7 +231871,7 @@
 "@id": "lab:metric/abs-corr-kospi"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.496,
+"lab:score": 0.497,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -232283,7 +232378,7 @@
 "@id": "lab:method/04S-duel-robo"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.365,
+"lab:score": 0.366,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -232426,7 +232521,7 @@
 "@id": "lab:method/lstm-1997"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.332,
+"lab:score": 0.333,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -232634,7 +232729,7 @@
 "@id": "lab:method/cut-splitting"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.598,
+"lab:score": 0.599,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -232790,7 +232885,7 @@
 "@id": "lab:method/18-duel-robo"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.347,
+"lab:score": 0.348,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -233466,7 +233561,7 @@
 "@id": "lab:concept/loop-stop-conditions"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.459,
+"lab:score": 0.46,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -233960,7 +234055,7 @@
 "@id": "lab:concept/next-token"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.328,
+"lab:score": 0.329,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234324,7 +234419,7 @@
 "@id": "lab:method/view-planning"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.375,
+"lab:score": 0.376,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234389,7 +234484,7 @@
 "@id": "lab:concept/receding-horizon"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.311,
+"lab:score": 0.312,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234402,7 +234497,7 @@
 "@id": "lab:method/moving-sd-60"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.387,
+"lab:score": 0.388,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234480,7 +234575,7 @@
 "@id": "lab:method/curvature-fold-map"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.469,
+"lab:score": 0.47,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234610,7 +234705,7 @@
 "@id": "lab:method/read-equation-outside-in"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.43,
+"lab:score": 0.431,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -234623,7 +234718,7 @@
 "@id": "lab:dataset/technomagia-twin-valley"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.352,
+"lab:score": 0.354,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -235429,7 +235524,7 @@
 "@id": "lab:concept/learning-paradigms"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.375,
+"lab:score": 0.374,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -235819,7 +235914,7 @@
 "@id": "lab:term/labeling-guide"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.34,
+"lab:score": 0.341,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -236365,7 +236460,7 @@
 "@id": "lab:method/lens-words"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.364,
+"lab:score": 0.365,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -236391,7 +236486,7 @@
 "@id": "lab:method/style-word"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.544,
+"lab:score": 0.545,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -236417,7 +236512,7 @@
 "@id": "lab:method/mood-remake"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.312,
+"lab:score": 0.313,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -236638,7 +236733,7 @@
 "@id": "lab:concept/task-triage"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.38,
+"lab:score": 0.381,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -237431,7 +237526,7 @@
 "@id": "lab:method/hybrid-motion"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.323,
+"lab:score": 0.324,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -237457,7 +237552,7 @@
 "@id": "lab:metric/management_ch03"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.484,
+"lab:score": 0.485,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -238939,7 +239034,7 @@
 "@id": "lab:concept/through-hole"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.351,
+"lab:score": 0.352,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -239225,7 +239320,7 @@
 "@id": "lab:metric/common_ch15"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.453,
+"lab:score": 0.454,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -239641,7 +239736,7 @@
 "@id": "lab:concept/shortest-solution"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.325,
+"lab:score": 0.322,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -239654,7 +239749,7 @@
 "@id": "lab:term/action"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.317,
+"lab:score": 0.314,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -240200,7 +240295,7 @@
 "@id": "lab:concept/policy"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.301,
+"lab:score": 0.302,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -240876,7 +240971,7 @@
 "@id": "lab:concept/prediction-error-update"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.368,
+"lab:score": 0.369,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241058,7 +241153,7 @@
 "@id": "lab:method/grid-search"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.364,
+"lab:score": 0.365,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241084,7 +241179,7 @@
 "@id": "lab:concept/sm-w08-06"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.369,
+"lab:score": 0.371,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241097,7 +241192,7 @@
 "@id": "lab:method/axlab_ch18-fly"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.352,
+"lab:score": 0.354,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241110,7 +241205,7 @@
 "@id": "lab:metric/common_ch03"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.316,
+"lab:score": 0.32,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241136,7 +241231,7 @@
 "@id": "lab:method/projected-coordinate-descent"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.357,
+"lab:score": 0.358,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -241916,7 +242011,7 @@
 "@id": "lab:metric/common_ch07"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.363,
+"lab:score": 0.362,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242007,7 +242102,7 @@
 "@id": "lab:method/semantic-search"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.335,
+"lab:score": 0.334,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242124,7 +242219,20 @@
 "@id": "lab:metric/default-count"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.424,
+"lab:score": 0.423,
+"lab:status": "candidate",
+"lab:crossField": true
+},
+{
+"@type": "lab:Passage",
+"lab:from": {
+"@id": "lab:concept/right-hand-rule"
+},
+"lab:to": {
+"@id": "lab:method/wall-follower"
+},
+"lab:kind": "similarDef",
+"lab:score": 0.391,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242254,7 +242362,7 @@
 "@id": "lab:metric/axlab_ch11"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.363,
+"lab:score": 0.362,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242306,7 +242414,7 @@
 "@id": "lab:method/management_ch04-robo"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.557,
+"lab:score": 0.558,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242579,7 +242687,7 @@
 "@id": "lab:method/weighted-score"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.389,
+"lab:score": 0.39,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242605,7 +242713,7 @@
 "@id": "lab:concept/state-space-search"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.306,
+"lab:score": 0.307,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -242618,7 +242726,7 @@
 "@id": "lab:method/a-star-search"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.433,
+"lab:score": 0.432,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -243424,7 +243532,7 @@
 "@id": "lab:term/exploitation"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.475,
+"lab:score": 0.476,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -244412,7 +244520,7 @@
 "@id": "lab:concept/steps"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.346,
+"lab:score": 0.347,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -244607,7 +244715,7 @@
 "@id": "lab:method/rlhf"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.326,
+"lab:score": 0.325,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -244620,7 +244728,7 @@
 "@id": "lab:method/structured-prompt"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.334,
+"lab:score": 0.335,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -244893,7 +245001,7 @@
 "@id": "lab:method/unit-root-test"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.454,
+"lab:score": 0.455,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -245192,7 +245300,7 @@
 "@id": "lab:concept/thresholding-components"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.363,
+"lab:score": 0.364,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -245777,7 +245885,7 @@
 "@id": "lab:metric/storage-bytes"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.304,
+"lab:score": 0.305,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -246011,7 +246119,7 @@
 "@id": "lab:method/uniform-sphere-sampling"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.469,
+"lab:score": 0.47,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -247155,7 +247263,7 @@
 "@id": "lab:method/denoise"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.381,
+"lab:score": 0.38,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -247714,7 +247822,7 @@
 "@id": "lab:metric/connected-pairs"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.304,
+"lab:score": 0.305,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -248676,7 +248784,7 @@
 "@id": "lab:method/frame-height"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.325,
+"lab:score": 0.324,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -248845,7 +248953,7 @@
 "@id": "lab:method/motion-camera"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.415,
+"lab:score": 0.416,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -249638,7 +249746,7 @@
 "@id": "lab:method/face-diagnosis"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.309,
+"lab:score": 0.31,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -249781,7 +249889,7 @@
 "@id": "lab:method/histogram"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.3,
+"lab:score": 0.301,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -251159,7 +251267,7 @@
 "@id": "lab:method/silhouette-test"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.37,
+"lab:score": 0.371,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -251263,7 +251371,7 @@
 "@id": "lab:metric/log-loss"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.387,
+"lab:score": 0.388,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -251315,7 +251423,7 @@
 "@id": "lab:term/eta"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.371,
+"lab:score": 0.372,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -251393,7 +251501,7 @@
 "@id": "lab:method/read-equation-outside-in"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.404,
+"lab:score": 0.405,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -251991,7 +252099,7 @@
 "@id": "lab:method/scale01"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.768,
+"lab:score": 0.769,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -252537,7 +252645,7 @@
 "@id": "lab:metric/management_ch03"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.316,
+"lab:score": 0.317,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -252992,7 +253100,7 @@
 "@id": "lab:term/cost-weighting"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.389,
+"lab:score": 0.39,
 "lab:status": "candidate",
 "lab:crossField": true
 },
@@ -254305,7 +254413,7 @@
 "@id": "lab:term/pareto-improvement"
 },
 "lab:kind": "similarDef",
-"lab:score": 0.312,
+"lab:score": 0.313,
 "lab:status": "candidate",
 "lab:crossField": true
 },
