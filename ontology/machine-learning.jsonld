@@ -1486,6 +1486,480 @@
    ]
   },
   {
+   "@id": "lab:metric/test-accuracy",
+   "@type": [
+    "skos:Concept",
+    "lab:Metric"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "시험 정확도",
+     "@language": "ko"
+    },
+    {
+     "@value": "test accuracy",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "학습에 쓰지 않은 데이터를 맞힌 비율.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv1"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/test-accuracy"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/semi-supervised-learning",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "준지도 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "Semi-supervised learning",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "정답이 붙은 적은 데이터와 정답 없는 많은 데이터를 함께 쓰는 방법.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#three"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/semi-supervised-learning"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    },
+    {
+     "@id": "lab:topic/unsupervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:concept/machine-learning"
+    }
+   ],
+   "lab:contrastsWith": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:term/label",
+   "@type": [
+    "skos:Concept",
+    "lab:Term"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이름표",
+     "@language": "ko"
+    },
+    {
+     "@value": "label",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 데이터에 붙인 정답.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#three"
+   },
+   "skos:exactMatch": [
+    {
+     "@id": "lab:concept/label"
+    }
+   ],
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/supervised-learning"
+    },
+    {
+     "@id": "lab:method/semi-supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/one-nn",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "1-NN 판정",
+     "@language": "ko"
+    },
+    {
+     "@value": "1-nearest-neighbour decision",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "시험 글씨와 가장 가까운 견본 하나의 숫자를 그대로 답하는 판정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/few-shot"
+    }
+   ],
+   "lab:evaluatedOn": [
+    {
+     "@id": "lab:dataset/fish-market-4"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confidence",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자신감과 허세",
+     "@language": "ko"
+    },
+    {
+     "@value": "Confidence versus bluffing",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "입은 웃고 눈은 덜 웃는다. 미간 주름·땀이 끼면 허세",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/self-training"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/baseline",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "기준 모델",
+     "@language": "ko"
+    },
+    {
+     "@value": "Baseline model",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "큰 모델과 비교할 단순한 출발 모델 (TF-IDF + 로지스틱 회귀)",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/accuracy-metrics"
+    },
+    {
+     "@id": "lab:topic/data-splitting"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:concept/underfitting"
+    },
+    {
+     "@id": "lab:concept/confidence"
+    },
+    {
+     "@id": "lab:method/lstm"
+    },
+    {
+     "@id": "lab:concept/capacity"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:concept/test-set"
+    }
+   ],
+   "lab:evaluatedBy": [
+    {
+     "@id": "lab:metric/mae"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/standardized-distance",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "퍼진 폭으로 나눈 거리",
+     "@language": "ko"
+    },
+    {
+     "@value": "standardized distance",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "각 값을 표준편차로 나눈 뒤 피타고라스로 잰 거리.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv1"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/knn"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/one-nn"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/pseudo-label",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "가짜 라벨",
+     "@language": "ko"
+    },
+    {
+     "@value": "pseudo-label",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "사람이 아니라 모델이 예측해서 붙인 임시 라벨.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv2"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/self-training",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "자기 학습",
+     "@language": "ko"
+    },
+    {
+     "@value": "self-training",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "확신도가 문턱 이상인 예측만 가짜 라벨로 붙이고 다시 예측하기를 반복.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/semi-supervised-learning"
+    }
+   ],
+   "lab:prerequisiteOf": [
+    {
+     "@id": "lab:method/label-propagation"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/confidence-threshold",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "확신 문턱",
+     "@language": "ko"
+    },
+    {
+     "@value": "confidence threshold",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가짜 라벨을 붙일 최소 확신도.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv3"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/supervised-learning"
+    }
+   ],
+   "lab:partOf": [
+    {
+     "@id": "lab:method/self-training"
+    }
+   ]
+  },
+  {
+   "@id": "lab:method/label-propagation",
+   "@type": [
+    "skos:Concept",
+    "lab:Method"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "이웃 따라 퍼뜨리기",
+     "@language": "ko"
+    },
+    {
+     "@value": "label propagation",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "라벨 있는 물고기에 가장 가까운 라벨 없는 물고기부터 한 마리씩 라벨을 넘긴다.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clustering"
+    }
+   ],
+   "lab:broader": [
+    {
+     "@id": "lab:method/semi-supervised-learning"
+    }
+   ]
+  },
+  {
+   "@id": "lab:concept/cluster-assumption",
+   "@type": [
+    "skos:Concept",
+    "lab:Concept"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "무리 가정",
+     "@language": "ko"
+    },
+    {
+     "@value": "cluster assumption",
+     "@language": "en"
+    }
+   ],
+   "skos:definition": {
+    "@value": "가까운 데이터는 같은 종(같은 무리)이라는 가정.",
+    "@language": "ko"
+   },
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#lv4"
+   },
+   "lab:topic": [
+    {
+     "@id": "lab:topic/clustering"
+    }
+   ]
+  },
+  {
+   "@id": "lab:dataset/fish-market-4",
+   "@type": [
+    "skos:Concept",
+    "lab:Dataset"
+   ],
+   "skos:prefLabel": [
+    {
+     "@value": "Fish Market 네 종 122마리(도미·농어·강꼬치고기·빙어)",
+     "@language": "ko"
+    },
+    {
+     "@value": "Fish Market four species",
+     "@language": "en"
+    }
+   ],
+   "rdfs:isDefinedBy": {
+    "@id": "https://adminmrobo.github.io/semi_supervised_fish_lab/index.html#big"
+   }
+  },
+  {
    "@id": "lab:concept/loss-function",
    "@type": [
     "skos:Concept",
@@ -13850,40 +14324,6 @@
    ]
   },
   {
-   "@id": "lab:term/label",
-   "@type": [
-    "skos:Concept",
-    "lab:Term"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "이름표",
-     "@language": "ko"
-    },
-    {
-     "@value": "label",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "사람이 데이터에 붙인 정답.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ml_project_lab/materials/w13_unsupervised_learning_slides.html#deck"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/label"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/supervised-learning"
-    }
-   ]
-  },
-  {
    "@id": "lab:metric/silhouette-score",
    "@type": [
     "skos:Concept",
@@ -15128,56 +15568,6 @@
    ]
   },
   {
-   "@id": "lab:concept/baseline",
-   "@type": [
-    "skos:Concept",
-    "lab:Concept"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "기준 모델",
-     "@language": "ko"
-    },
-    {
-     "@value": "Baseline model",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "큰 모델과 비교할 단순한 출발 모델 (TF-IDF + 로지스틱 회귀)",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/ml_project_lab/materials/w15_final_gd_assignment.html#kg"
-   },
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    }
-   ],
-   "lab:prerequisiteOf": [
-    {
-     "@id": "lab:concept/underfitting"
-    },
-    {
-     "@id": "lab:method/lstm"
-    },
-    {
-     "@id": "lab:concept/capacity"
-    }
-   ],
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/test-set"
-    }
-   ],
-   "lab:evaluatedBy": [
-    {
-     "@id": "lab:metric/mae"
-    }
-   ]
-  },
-  {
    "@id": "lab:dataset/fish",
    "@type": [
     "skos:Concept",
@@ -15619,43 +16009,6 @@
    "lab:topic": [
     {
      "@id": "lab:topic/tsne-umap"
-    }
-   ]
-  },
-  {
-   "@id": "lab:metric/test-accuracy",
-   "@type": [
-    "skos:Concept",
-    "lab:Metric"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "시험 정확도",
-     "@language": "ko"
-    },
-    {
-     "@value": "test accuracy",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "학습에 쓰지 않은 데이터를 맞힌 비율.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/machine_learning_in_3d/guide.html#kg"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/test-accuracy"
-    }
-   ],
-   "lab:topic": [
-    {
-     "@id": "lab:topic/accuracy-metrics"
-    },
-    {
-     "@id": "lab:topic/data-splitting"
     }
    ]
   },
@@ -25788,35 +26141,6 @@
    ]
   },
   {
-   "@id": "lab:method/one-nn",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "1-NN 판정",
-     "@language": "ko"
-    },
-    {
-     "@value": "1-nearest-neighbour decision",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "시험 글씨와 가장 가까운 견본 하나의 숫자를 그대로 답하는 판정.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/DL_model_hiring_committee/6-5_siamese.html#m2"
-   },
-   "lab:partOf": [
-    {
-     "@id": "lab:concept/few-shot"
-    }
-   ]
-  },
-  {
    "@id": "lab:method/knn-pixels",
    "@type": [
     "skos:Concept",
@@ -26703,45 +27027,6 @@
    "lab:addressedBy": [
     {
      "@id": "lab:method/missing-value-imputation"
-    }
-   ]
-  },
-  {
-   "@id": "lab:method/semi-supervised-learning",
-   "@type": [
-    "skos:Concept",
-    "lab:Method"
-   ],
-   "skos:prefLabel": [
-    {
-     "@value": "준지도 학습",
-     "@language": "ko"
-    },
-    {
-     "@value": "Semi-supervised learning",
-     "@language": "en"
-    }
-   ],
-   "skos:definition": {
-    "@value": "정답이 붙은 적은 데이터와 정답 없는 많은 데이터를 함께 쓰는 방법.",
-    "@language": "ko"
-   },
-   "rdfs:isDefinedBy": {
-    "@id": "https://adminmrobo.github.io/one_day_machine_learning/index.html#r2"
-   },
-   "skos:exactMatch": [
-    {
-     "@id": "lab:concept/semi-supervised-learning"
-    }
-   ],
-   "lab:broader": [
-    {
-     "@id": "lab:concept/machine-learning"
-    }
-   ],
-   "lab:contrastsWith": [
-    {
-     "@id": "lab:concept/supervised-learning"
     }
    ]
   },
